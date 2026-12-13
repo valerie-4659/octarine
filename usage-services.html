@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Services: keys, model lists and image services — Octarine</title>
+  <meta name="description" content="Put a service key in, press Update model lists, read what is new, and render a job on an image service. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-services.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-services.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Services: keys, model lists and image services" />
+  <meta property="og:description" content="Put a service key in, press Update model lists, read what is new, and render a job on an image service. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Services: keys, model lists and image services" />
+  <meta name="twitter:description" content="Put a service key in, press Update model lists, read what is new, and render a job on an image service. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>The engine room, 6 of 6</p>
+        <h1 id="a-h">Services <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">The sites and AI helpers it works with, on your own keys.</p>
+        <p class="u-lede">The app works with other services besides ComfyUI: for pictures, video, songs, text and model downloads. Each one runs on your own key, which stays on this computer. Four steps.</p>
+        <ul class="u-meta"><li>4 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:05</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="services" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/services/poster.jpg" alt="The film: Services" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Keys, model lists, and a job on an image service.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Services. The sites and AI helpers the app can work with, on your own keys.</li>
+            <li><time>0:06</time>In Settings, under Services and keys, each service has one key field. The key stays on this computer. Press Test, and the app says whether it works. Set up a service walks you through it, starting from what you want done.</li>
+            <li><time>0:21</time>Services add new models faster than an app can follow. So Update model lists asks every service you have set up what it offers now, once, when you press it.</li>
+            <li><time>0:31</time>The report says what is new, what is gone, and which services had no key. A new model that describes its own inputs can be used right away.</li>
+            <li><time>0:40</time>To render a job on an image service, choose Wavespeed, Venice, Mage or Higgsfield as the job's target. Its Machine stage then shows the provider, the model, and the options that model takes. Render as usual; it is sent on your key.</li>
+            <li><time>0:56</time>Nothing asks a service in the background. Lists change only when you press the button.</li>
+            <li><time>1:01</time>That is all there is to it.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Put a key in</a></li>
+            <li><a href="#step-2"><span>2</span>Update model lists</a></li>
+            <li><a href="#step-3"><span>3</span>Read the report</a></li>
+            <li><a href="#step-4"><span>4</span>Render a job on an image service</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>At least one key: for an image service, the key of Wavespeed, Venice, Mage or Higgsfield, from that service’s own website. Each key field names where to find it.</li>
+              <li>For the update itself: nothing more. Services you have no key for are skipped.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Put a key in</h2></header>
+            <p>Open Settings › <span class="ui">Services &amp; keys</span>. The services are grouped by what they do: AI providers, render services, video, model sites. Each has a key field, a <span class="ui">KEY SAVED</span> lamp, a link to where the key comes from, <span class="ui">About</span> and <span class="ui">Test</span>. A key is tested as soon as you press <span class="ui">Test</span>, and it is stored on this computer only.</p>
+<figure class="shot"><a href="assets/usage/services/02-keys.webp"><img src="assets/usage/services/02-keys.webp" width="1996" height="760" alt="Render services in Settings: the Wavespeed and Venice.ai key fields with KEY SAVED, About and Test" loading="lazy" decoding="async" /></a><figcaption>One field per service. The keys here are placeholders.</figcaption></figure>
+            <p><span class="ui">Set up a service</span> at the top of a group is the guided way: it asks <i>What for</i>, then <i>Which service</i>, <i>Account and key</i> and, for AI services, the <i>Model</i>. A service without a key simply does not appear as a target anywhere in the app. All of it is optional; none of it is needed to render with ComfyUI.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Update model lists</h2></header>
+            <p>Services add models faster than an app can follow. Scroll to <span class="ui">Model lists</span> (or pick it in the list at the left) and press <span class="ui">Update model lists</span>. The app asks every service you have set up what it offers now, once, and keeps the answers. It asks nowhere else and never on a timer; the line beside the button says when the lists were saved.</p>
+<figure class="shot half"><a href="assets/usage/services/03-model-lists.webp"><img src="assets/usage/services/03-model-lists.webp" width="1000" height="660" alt="Model lists in Settings: the Update model lists button, Lists saved with a date, and the report under Images" loading="lazy" decoding="async" /></a><figcaption>The button, and the report below it.</figcaption></figure>
+            <p>A service you have no key for is not asked. The Video sheet has a button that runs the same update.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Read the report</h2></header>
+            <p>The report has one line per service under Images, Video, Music and Text (AI writers): <i>2 new · 1 gone</i>, <i>no change</i>, <i>no key — not asked</i>, <i>not reached — the saved list stays</i>. A service that cannot be reached keeps its old list.</p>
+            <p>What a new model does depends on the service. A service that describes the inputs of its models (Wavespeed, Venice and Mage do) makes a new model usable right after the update, with a plain form built from that description; the pickers label it “from Wavespeed’s description”. For the others the app has a catalogue of models, which the update reloads from the public repo, so a new model needs a catalogue entry, not a release. A model that needs a control the app does not have yet still needs a release.</p>
+            <aside class="callout"><p><span class="runin">Text models too.</span> The AI writers’ model lists are saved by the same update. You can always type a model id yourself.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Render a job on an image service</h2></header>
+            <p>An image service job is a job whose target is Wavespeed, Venice, Mage or Higgsfield. Its Machine stage shows <span class="ui">Provider</span> and <span class="ui">Model</span> (switch either, and the job keeps its prompt setup), then <span class="ui">Options for</span> the model you picked: the picture field if it takes one, its ratio and size as <i>Sent as …</i>, and, for Mage, the saved characters by their handle. The options follow the model, so a model that takes no seed shows none.</p>
+            <p>You render from the job’s head as with any job; the picture is made on that service and paid on your key there. A model with a prompt limit says so, and a picture you selected for a model that takes none is not sent, and the rack says it.</p>
+            <p>From a ComfyUI job, <span class="ui">Send to an image service</span> in the prompt strip head hands the finished prompt over. It asks your AI once to write it for that model, lets you edit the result, and sends it into <span class="ui">Last used</span> (the image service job you visited last) or <span class="ui">A new Image service job</span>. It shows only when at least one of these services has a key.</p>
+          </section>
+
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-cloud.html"><span class="lab">Before this</span><b>A cloud PC</b></a>
+            <a class="nx" href="usage-library.html"><span class="lab">Next</span><b>Your picture library</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

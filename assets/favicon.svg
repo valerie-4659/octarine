@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Octarine">
+  <title>Octarine</title>
+  <defs>
+    <linearGradient id="f-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2130"/>
+      <stop offset="1" stop-color="#0d0f15"/>
+    </linearGradient>
+    <radialGradient id="f-warm" cx=".72" cy=".28" r=".6">
+      <stop offset="0" stop-color="#ab4afb" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ab4afb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fr-g" gradientUnits="userSpaceOnUse" x1="31" y1="7.7" x2="56.5" y2="33.2">
+      <stop offset="0" stop-color="#d2fc4a"/>
+      <stop offset=".55" stop-color="#f7fe94"/>
+      <stop offset="1" stop-color="#d2fc4a"/>
+    </linearGradient>
+    <filter id="fr-glow" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4.08"/>
+    </filter>
+    <filter id="fr-halo" x="-150%" y="-150%" width="400%" height="400%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9.79"/>
+    </filter>
+    <filter id="fr-bloom" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.84"/>
+    </filter>
+  </defs>
+  <g>
+    <rect x="0" y="0" width="64" height="64" rx="14.08" fill="url(#f-tile)"/>
+    <rect x="0" y="0" width="64" height="64" rx="14.08" fill="url(#f-warm)"/>
+    <rect x="0.38" y="0.38" width="63.23" height="63.23" rx="13.7" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="0.77"/>
+    </g>
+    <path d="M43.61 8.16L56.04 20.59L46.14 24.69L39.51 18.06Z" fill="#ab4afb" opacity="0.9" filter="url(#fr-halo)"/>
+    <path d="M43.61 8.16L56.04 20.59L46.14 24.69L39.51 18.06Z" fill="#ab4afb" opacity="0.9" filter="url(#fr-glow)"/>
+    <path d="M43.61 8.16L56.04 20.59L46.14 24.69L39.51 18.06Z" fill="#d2fc4a" opacity=".55" filter="url(#fr-bloom)"/>
+    <path d="M54.56 24.41L54.56 41.99L44.66 37.89L44.66 28.51Z" fill="#e6857e"/>
+    <path d="M53.88 43.64L41.44 56.08L37.34 46.18L43.98 39.54Z" fill="#de8f57"/>
+    <path d="M39.79 56.76L22.21 56.76L26.31 46.86L35.69 46.86Z" fill="#bca341"/>
+    <path d="M20.56 56.08L8.12 43.64L18.02 39.54L24.66 46.18Z" fill="#69ba7c"/>
+    <path d="M7.44 41.99L7.44 24.41L17.34 28.51L17.34 37.89Z" fill="#14bbc2"/>
+    <path d="M8.12 22.76L20.56 10.32L24.66 20.22L18.02 26.86Z" fill="#6fa7ee"/>
+    <path d="M22.21 9.64L39.79 9.64L35.69 19.54L26.31 19.54Z" fill="#b093e5"/>
+    <path d="M43.61 8.16L56.04 20.59L46.14 24.69L39.51 18.06Z" fill="url(#fr-g)"/>
+</svg>

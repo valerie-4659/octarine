@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Prompt Builder: every model in its own words — Octarine</title>
+  <meta name="description" content="A job tied to one base model, the prompt written the way that model reads it, Draft and Prod on one seed, other models side by side, and an AI check." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/builder.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/builder.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Prompt Builder: every model in its own words" />
+  <meta property="og:description" content="A job tied to one base model, the prompt written the way that model reads it, Draft and Prod on one seed, other models side by side, and an AI check." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Prompt Builder: every model in its own words" />
+  <meta name="twitter:description" content="A job tied to one base model, the prompt written the way that model reads it, Draft and Prod on one seed, other models side by side, and an AI check." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/builder.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/picgen.js" defer></script>
+  <script src="js/builder.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="pictures">
+  <a class="skip" href="#rail">Skip the camera</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a aria-current="page" href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="cam-sec" id="cam" aria-labelledby="p-h">
+      <div class="cam-wrap">
+        <div class="cam-words">
+          <h1 id="p-h">Prompt <span>Builder</span></h1>
+          <p class="cam-sub">Every model gets the prompt in its own words.</p>
+          <p class="cam-lede">This is where the pictures are made. A job is tied to one base model, so the Prompt Builder writes your characters and your scene the way that model reads them: tags for one, sentences for the next. Fire a Draft to find a seed you like; Prod renders the finished picture on that same seed.</p>
+          <figure class="tape-out">
+            <div class="tape-paper" aria-live="polite">
+              <p class="tape-model">Krea 2 reads sentences</p>
+              <p class="tape-text">Painted illustration. A wide shot: on a grassy hill beside a lone tree stands Iris, a young woman with long red hair in a green coat, looking out over the valley under a wide sky.</p>
+            </div>
+            <figcaption>Roughly how each model is spoken to; the app writes the real prompt from your character and your scene. The pictures on this page were made for the website with AI image models, to show the idea; the app renders with your models.</figcaption>
+          </figure>
+        </div>
+
+        <div class="camera">
+          <span class="screw c1" aria-hidden="true"></span><span class="screw c2" aria-hidden="true"></span>
+          <div class="topplate">
+            <div class="presets" role="group" aria-label="Base model">
+              <span class="pl" aria-hidden="true">Model</span>
+              <button class="preset" type="button" data-style="krea" aria-pressed="true">Krea 2</button>
+              <button class="preset" type="button" data-style="anima" aria-pressed="false">Anima</button>
+              <button class="preset" type="button" data-style="illu" aria-pressed="false">Illustrious</button>
+              <button class="preset" type="button" data-style="flux" aria-pressed="false">FLUX.1 dev</button>
+            </div>
+            <div class="counter" aria-label="Seed">
+              <span class="pl" aria-hidden="true">Seed</span>
+              <span class="wheels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="vh seed-read">048213</span>
+            </div>
+          </div>
+          <div class="body">
+            <div class="hood">
+              <div class="glass">
+                <img class="glass-still" src="assets/img/hill-painted-a.webp" width="1600" height="1073" alt="A painted picture: Iris in a green coat on a grassy hill beside a lone oak, looking over a valley at golden hour" />
+                <canvas class="glass-cv" width="1200" height="800" aria-label="Iris in a green coat on a grassy hill beside a lone tree, rendered as a draft and then as the finished picture" role="img"></canvas>
+                <span class="corners" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="readline">
+              <p class="ro" aria-live="polite"><b class="ro-mode">Ready</b> <span class="ro-rest">press Draft</span></p>
+              <span class="prog" aria-hidden="true"><i></i></span>
+              <div class="fire">
+              <button class="fkey draft" type="button"><i class="flamp" aria-hidden="true"></i>Draft</button>
+              <button class="fkey prod" type="button" disabled><i class="flamp" aria-hidden="true"></i>Prod</button>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="cam-hint js-only">Press Draft until one is right. Then Prod: same seed, the finished picture. On your own ComfyUI the picture comes up step by step in the live preview, and Prod picks up the Draft's base and runs only the later steps, on the same machine.</p>
+    </section>
+
+    <section class="sheet" id="rail" aria-labelledby="rail-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">One sheet, six stages</p>
+          <h2 id="rail-h">The heart of it.</h2>
+          <p>Everything else feeds this: <a href="characters.html">your characters</a>, the poses, backgrounds, styles and <a href="wildcards.html">wildcards</a>. The Prompt Builder is one scrolling sheet with a rail of six stages down its side, from the base model to the last polish, and the prompt and the picture stay beside it the whole way.</p>
+        </header>
+        <div class="board" role="list">
+          <div class="brow" role="listitem"><span class="bno">01</span><span class="flap" data-t="BASE">BASE</span><span class="bdesc">The base model, its checkpoint and workflow. The job keeps to that family.</span></div>
+          <div class="brow" role="listitem"><span class="bno">02</span><span class="flap" data-t="CAST">CAST</span><span class="bdesc">Who is in it, each in the variant she plays. The cast table sets frame, body and who looks at whom.</span></div>
+          <div class="brow" role="listitem"><span class="bno">03</span><span class="flap" data-t="SCENE">SCENE</span><span class="bdesc">A pose, a place from the wall of backgrounds, a moment, an outfit.</span></div>
+          <div class="brow" role="listitem"><span class="bno">04</span><span class="flap" data-t="TEXT">TEXT</span><span class="bdesc">The Description, with AI Write to start it, change it, or swap the pose. Under it, each character's prompt as the model gets it.</span></div>
+          <div class="brow" role="listitem"><span class="bno">05</span><span class="flap" data-t="MACHINE">MACHINE</span><span class="bdesc">Where it renders: your PC, a PC in your network, a cloud PC, Comfy Cloud.</span></div>
+          <div class="brow" role="listitem"><span class="bno">06</span><span class="flap" data-t="POLISH">POLISH</span><span class="bdesc">The Style Block, boosters and global wildcards. Then AI Optimize, if you like, before Render.</span></div>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/builder-main.jpg"><img src="assets/shots/builder-main.jpg" width="1800" height="1125" alt="The Prompt Builder with the stage rail (Base, Cast, Scene, Text, Machine, Polish), the cast with Iris and Sora, and the Picture tab with the live preview and the session's renders" loading="lazy" decoding="async" /></a>
+          <figcaption>The real Prompt Builder: the rail on the left, the picture on the right. Demo cast.</figcaption>
+        </figure>
+        <p class="note">"Krea 2 reads sentences," says the hint line, and offers to rewrite your Description for the model the job is on. Yours and the rewrite side by side; nothing changes until you take it. <a class="more" href="description.html">The Description editor</a></p>
+      </div>
+    </section>
+
+    <section class="sheet" id="try" aria-labelledby="try-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Try on other models</p>
+          <h2 id="try-h">Same seed, four hands. <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Try on other models opens beside Render. Your setup is copied into a lane per model, every lane gets the same seed, and it runs in Draft or Quality, on your own ComfyUI, on Comfy Cloud or on an image service. Nothing renders until you press Render. It remembers your usual setup for each base model, every picture in a lane can be saved, copied or dragged out, and Make it a job turns the winning lane into a job of its own.</p>
+        </header>
+        <div class="lanes">
+          <figure class="lane"><canvas width="810" height="540" aria-hidden="true"></canvas><figcaption><span class="lane-head"><b>Krea 2</b><span>Draft</span></span><span class="lane-prompt">Painted illustration. A wide shot: on a grassy hill beside a lone tree stands Iris, a young woman with long red hair in a green coat, looking out over the valley under a wide sky.</span></figcaption></figure>
+          <figure class="lane"><canvas width="810" height="540" aria-hidden="true"></canvas><figcaption><span class="lane-head"><b>Anima</b><span>Draft</span></span><span class="lane-prompt">A wide shot of Iris, a young woman with long red hair and a green coat, standing on a hill next to a lone tree and looking into the distance. Rolling hills, open sky.</span></figcaption></figure>
+          <figure class="lane"><canvas width="810" height="540" aria-hidden="true"></canvas><figcaption><span class="lane-head"><b>Illustrious</b><span>Draft</span></span><span class="lane-prompt">1girl, solo, long hair, red hair, green coat, standing, hill, grass, tree, sky, scenery, wide shot</span></figcaption></figure>
+          <figure class="lane"><canvas width="810" height="540" aria-hidden="true"></canvas><figcaption><span class="lane-head"><b>FLUX.1 dev</b><span>Draft</span></span><span class="lane-prompt">A young woman with long red hair in a green coat stands on a grassy hill beside a single tree, seen from a distance, the hills fading into soft light behind her.</span></figcaption></figure>
+        </div>
+        <div class="lane-bar">
+          <p class="lane-seed">All four on seed <b class="lane-seed-n">731905</b>.</p>
+          <button class="key cream js-only lane-again" type="button">Another seed for all four</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="check" aria-labelledby="check-h">
+      <div class="sheet-in check">
+        <header class="s-head">
+          <p class="sec">AI check</p>
+          <h2 id="check-h">A second pair of eyes. <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Switch on AI check for a job and every finished picture it renders is looked at by a vision model you pick. The checklist comes from the job itself: the cast, the outfit, the frame, the scene. Green eyes where you asked for blue is a miss, and a miss is rendered again on a new seed, up to three times. Nothing is deleted: a rejected picture stays, with the verdict in words and Keep anyway beside it.</p>
+        </header>
+        <div class="contact" aria-hidden="true">
+          <div class="strip">
+            <div class="frame"><canvas width="300" height="200"></canvas><svg class="mark" viewBox="0 0 100 62"><path class="ok" d="M28 34l12 12 30-30" /><path class="no" d="M30 14l40 34M70 14L30 48" /></svg><span class="fno">1</span></div>
+            <div class="frame"><canvas width="300" height="200"></canvas><svg class="mark" viewBox="0 0 100 62"><path class="ok" d="M28 34l12 12 30-30" /><path class="no" d="M30 14l40 34M70 14L30 48" /></svg><span class="fno">2</span></div>
+            <div class="frame"><canvas width="300" height="200"></canvas><svg class="mark" viewBox="0 0 100 62"><path class="ok" d="M28 34l12 12 30-30" /><path class="no" d="M30 14l40 34M70 14L30 48" /></svg><span class="fno">3</span></div>
+            <div class="frame"><canvas width="300" height="200"></canvas><svg class="mark" viewBox="0 0 100 62"><path class="ok" d="M28 34l12 12 30-30" /><path class="no" d="M30 14l40 34M70 14L30 48" /></svg><span class="fno">4</span></div>
+            <div class="frame"><canvas width="300" height="200"></canvas><svg class="mark" viewBox="0 0 100 62"><path class="ok" d="M28 34l12 12 30-30" /><path class="no" d="M30 14l40 34M70 14L30 48" /></svg><span class="fno">5</span></div>
+          </div>
+          <div class="loupe"><i></i></div>
+        </div>
+        <p class="check-note"><span class="check-read" aria-live="polite">The check reads the Prompt Builder's pictures. It has opinions, but only about the pictures you asked about.</span></p>
+        <p class="note">Paid targets ask once per job before the first picture is rendered again.</p>
+      </div>
+    </section>
+
+
+    <section class="sheet" id="services" aria-labelledby="svc-h">
+      <div class="sheet-in svc">
+        <figure class="app-shot svc-shot">
+          <a class="app-shot-a" href="assets/shots/builder-main.jpg"><img src="assets/shots/builder-main.jpg" width="1800" height="1125" alt="The Prompt Builder with Iris and Sora in the cast, the stage rail on the left and the last render of the two on a hill on the right" loading="lazy" decoding="async" /></a>
+          <figcaption>An Image service job uses the same Builder: the service and its model sit in the job's header. Demo characters, no real ones were harmed.</figcaption>
+        </figure>
+        <div class="svc-copy">
+          <p class="sec">Image services</p>
+          <h2 id="svc-h">No graphics card? Bring a key.</h2>
+          <p>An Image service job renders on Higgsfield, Wavespeed, Mage or Venice, on your own account. Provider and model can be switched inside the job. A ComfyUI job's prompt can be sent over too, rewritten for the service by the AI.</p>
+          <p>Or rent a cloud PC for an evening. <a class="more" href="machines.html">The machine room</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="shelves" aria-labelledby="sh-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Operator's notes</p>
+          <h2 id="sh-h">On the shelves beside it.</h2>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Poses.</span> A wall of poses for one, two or three people, each written with its people as roles. Drop in a photo and it becomes a pose, checked against that photo.</p>
+          <p><span class="runin">Backgrounds.</span> A wall of places, each written in two forms, sentences and tags, so it suits whichever model reads it, with a Moment for night, rain and the like.</p>
+          <p><span class="runin">Styles.</span> A style library with packs you can share as a ZIP, delivered the way each model wants it, and a style taken from a picture you like.</p>
+          <p><span class="runin">LoRAs.</span> Conditions on every LoRA: when none of them holds, the LoRA stays out of the picture.</p>
+          <p><span class="runin">Layout boxes.</span> For MOSS Image and FLUX 3, regional prompting puts each person in their own box.</p>
+          <p><span class="runin">The Recent trail.</span> Your last six jobs: get a prompt or the settings back, start a new job from one, or render the setup on another model.</p>
+          <p><span class="runin">Open in ComfyUI.</span> Sends the exact graph Render would queue to your own ComfyUI, to look at or to tinker with.</p>
+          <p><span class="runin">And more.</span> <a href="wildcards.html">Wildcards</a>, the floating HUD and Claude over MCP are on <a href="index.html#manual-h">Home's list</a>.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="characters.html"><span class="arrow">←</span> Characters</a>
+          <a class="key cream" href="canvas.html">Finish it on the Canvas <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-try-models.html">How-to: try on other models <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-ai-analysis.html#step-7">How-to: the AI check <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

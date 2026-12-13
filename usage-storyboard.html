@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Storyboard: from a story to a film — Octarine</title>
+  <meta name="description" content="Turn a story into a film: scenes, a picture for each, approval, clips, the Timeplan, the cut and the export. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-storyboard.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-storyboard.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Storyboard: from a story to a film" />
+  <meta property="og:description" content="Turn a story into a film: scenes, a picture for each, approval, clips, the Timeplan, the cut and the export. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Storyboard: from a story to a film" />
+  <meta name="twitter:description" content="Turn a story into a film: scenes, a picture for each, approval, clips, the Timeplan, the cut and the export. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 3 of 3</p>
+        <h1 id="a-h">Storyboard</h1>
+        <p class="u-dek">From a story to a cut.</p>
+        <p class="u-lede">A storyboard holds the story, the cast and one locked style, and walks you through the rest: scenes, a picture for each, clips, a timeline, a cut. Each scene is a real Prompt Builder setup, so every picture gets the Builder's full care. Nine steps.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 20 minutes to set up, then as long as your renders take</li><li>Film <span data-film-len>1:20</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="storyboard" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/storyboard/poster.jpg" alt="The film: Storyboard" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Story, scenes, pictures, clips, cut.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Storyboard: from a story to a film.</li>
+            <li><time>0:05</time>A storyboard runs in eight stages, left to right. Start in the Story Bible: the story, the cast, and one style every scene keeps.</li>
+            <li><time>0:16</time>Break into scenes lets the AI cut the story into pieces. They arrive as drafts, and never overwrite yours. Polite, for an AI.</li>
+            <li><time>0:26</time>Each scene gets its prompt, built with the Builder's own panels. Polish it, then save it as a version.</li>
+            <li><time>0:33</time>Render the scene in the Builder, and tick the picture you like. That one is approved.</li>
+            <li><time>0:39</time>Handoff makes a clip card for every scene. Send it to Wavespeed on your own key, or keep it Manual.</li>
+            <li><time>0:46</time>The Timeplan lays the clips out in time. A song, if you have one, comes back here.</li>
+            <li><time>0:52</time>Cut is the full editor, filled in from the Timeplan. Change a scene later, and Refill keeps your edits.</li>
+            <li><time>1:00</time>The Checklist says what still blocks the film, and what is only a warning. It nags, so you don't have to.</li>
+            <li><time>1:07</time>Export storyboard writes the approved pictures, clips and prompts into a folder.</li>
+            <li><time>1:13</time>Story, scenes, pictures, clips, cut. Done.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Eight stages, one row</a></li>
+            <li><a href="#step-2"><span>2</span>Break the story into scenes</a></li>
+            <li><a href="#step-3"><span>3</span>One prompt for each scene</a></li>
+            <li><a href="#step-4"><span>4</span>Render, choose the picture</a></li>
+            <li><a href="#step-5"><span>5</span>Handoff</a></li>
+            <li><a href="#step-6"><span>6</span>Timeplan</a></li>
+            <li><a href="#step-7"><span>7</span>Cut</a></li>
+            <li><a href="#step-8"><span>8</span>Checklist</a></li>
+            <li><a href="#step-9"><span>9</span>Export storyboard</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) that renders: <a href="usage-first-render.html">Your first render</a> shows how to get there.</li>
+              <li>A chat model for Break into scenes and the prompt polish.</li>
+              <li>A Wavespeed key only if clips go there; otherwise set them to Manual.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Eight stages, one row</h2></header>
+            <p>Open <span class="ui">Storyboard</span> in the sidebar and start a new storyboard. The row of stages along the top is the whole job: <span class="ui">Story Bible</span>, <span class="ui">Scenes</span>, <span class="ui">Song</span>, <span class="ui">Handoff</span>, <span class="ui">Timeplan</span>, <span class="ui">Cut</span>, <span class="ui">Checklist</span> and <span class="ui">Export</span>. Each one says where it stands, so you can see the state of the film before you click anything.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/01-rail.webp"><img src="assets/usage/storyboard/01-rail.webp" width="1800" height="216" alt="The row of eight stages with the strip of scenes under it, each scene with its state and length" loading="lazy" decoding="async" /></a><figcaption>The rail, and under it the strip of scenes.</figcaption></figure>
+            <p>Start in the <span class="ui">Story Bible</span>. Give it a title and the story. Then the lock every scene keeps: one checkpoint, the ruleset the prompts are written for, the LoRAs. Add the cast, each with the look they wear by default, and the places the story happens in. Decide once here, and no scene has to repeat it.</p>
+            <aside class="callout"><p><span class="runin">Not a story?</span> The same stages also make a deck of cards (Deck, Cards, Export) and a series of pictures (Story, Images, Plan, Runs, Export). This article follows a story.</p></aside>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Break the story into scenes</h2></header>
+            <p>Press <span class="ui">Break into scenes</span> beside the story, say how many scenes you want if you care, and the AI proposes the beats. Read them in the window: <span class="ui">Add 3 scenes</span> takes them, <span class="ui">Discard</span> throws them away. They arrive as drafts at the end of the strip and never touch the scenes you already have.</p>
+            <figure class="shot half"><a href="assets/usage/storyboard/02-breakdown.webp"><img src="assets/usage/storyboard/02-breakdown.webp" width="960" height="401" alt="The window Break story into scenes with three proposed beats and the buttons Discard and Add 3 scenes" loading="lazy" decoding="async" /></a><figcaption>Proposals first, scenes only when you say so.</figcaption></figure>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">One prompt for each scene</h2></header>
+            <p>Click a scene in the strip. It holds its beat, its place and its cast, each person with the outfit, expression and pose of that scene. <span class="ui">Compose the prompt</span> carries the Builder's own panels for this scene: Background, Shot &amp; Lighting, wildcards, boosters (ready-made quality, light, camera, style and background tags that fit the output mode). The prompt is composed from those panels; <span class="ui">Use current composition</span> pulls the latest into the text box. Then <span class="ui">Polish</span>, <span class="ui">Shorten</span>, <span class="ui">Add emotion</span> or <span class="ui">More vivid detail</span> let the AI rework it.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/03-scene.webp"><img src="assets/usage/storyboard/03-scene.webp" width="1800" height="604" alt="One scene open: its beat, environment and cast on the left, the approved picture and the composer in the middle, the image prompt with Polish, Shorten, Add emotion and More vivid detail on the right" loading="lazy" decoding="async" /></a><figcaption>A scene: beat, place and cast on the left, the prompt on the right.</figcaption></figure>
+            <aside class="callout warn"><p><span class="runin">The text box is a draft.</span> The Builder renders the saved prompt, so press <span class="ui">Save as new version</span> after you change it.</p></aside>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Render in the Builder, choose the picture</h2></header>
+            <p>Rendering happens in the Builder you already know, so every scene gets the same care as a single picture. Open <span class="ui">Current Job</span> in the sidebar, click <span class="ui">Start a plan</span> in the row under the Builder's head and pick your storyboard. The Builder loads the first scene without an approved picture: its prompt, its cast, its settings. The row now reads <i>PLAN</i> with the step, and the list shows every scene and what is left.</p>
+            <figure class="shot half"><a href="assets/usage/storyboard/04-plan.webp"><img src="assets/usage/storyboard/04-plan.webp" width="977" height="948" alt="The plan list in the Builder: the storyboard, four of six approved, each scene with a mark, the open scene with Re-hydrate and Skip, and Next open step" loading="lazy" decoding="async" /></a><figcaption>The plan walks you through the scenes.</figcaption></figure>
+            <p>Render as usual. When a picture is the one, hover it and click the tick in its corner: <span class="ui">Choose this render for SC5</span>. That scene is approved, and <span class="ui">Next open step</span> takes you to the next.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/05-render.webp"><img src="assets/usage/storyboard/05-render.webp" width="1446" height="565" alt="The live preview for scene SC5 with two renders under it and the tooltip Choose this render for SC5 over the tick" loading="lazy" decoding="async" /></a><figcaption>The tick on a render approves it for the scene.</figcaption></figure>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Handoff: a clip card for each scene</h2></header>
+            <p><span class="ui">Handoff</span> lists one clip card for every placed scene, with its picture, its video prompt and its length. Each clip goes one of two ways. <span class="ui">Wavespeed</span> sends it from inside the app on your own key, and the cost shows before you send. <span class="ui">Manual</span> keeps it with you: <span class="ui">Export clip list</span>, make the clip wherever you like, and drop the file back in. <span class="ui">Set all clips to Wavespeed</span> and <span class="ui">Set all clips to Manual</span> do it for the lot.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/06-handoff.webp"><img src="assets/usage/storyboard/06-handoff.webp" width="1766" height="845" alt="The Handoff bar with Wavespeed and Manual, the model and size, the running cost, Copy clip list, Export clip list and Send 1 clip, and the first clip card" loading="lazy" decoding="async" /></a><figcaption>The default way for all clips, and the card for CL01.</figcaption></figure>
+            <p><span class="ui">Send 1 clip</span> (the number is however many are ready) starts the ones set to Wavespeed. A clip that is not right can go again with <span class="ui">Redo</span>; <span class="ui">Open scene</span> jumps back to its scene.</p>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Timeplan: the clips in time</h2></header>
+            <p><span class="ui">Timeplan</span> lays the clips out on a ruler. Drag and trim them, link the ones that touch, set a target length and add markers. <span class="ui">Pack sequentially</span> and <span class="ui">Close gaps</span> tidy a row you have pushed around. <span class="ui">Import audio</span> puts a finished song under them so you can set the clips against it.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/07-timeplan.webp"><img src="assets/usage/storyboard/07-timeplan.webp" width="1800" height="393" alt="The Timeplan: toolbar with Add marker, Pack sequentially and Close gaps, a ruler with a marker and the target, four clips in a row and Import audio" loading="lazy" decoding="async" /></a><figcaption>Four clips against a thirty second target.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">The Song stage makes no sound.</span> It writes the concept, lyrics and a style prompt, and you copy the brief into the music tool you use. The finished song comes back here, on the Timeplan.</p></aside>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Cut: the clips, edited</h2></header>
+            <p><span class="ui">Cut</span> is the same editor as in Video, filled in from the Timeplan the first time you open it. Change a scene later and <span class="ui">Refill from the Timeplan</span> brings the new clips in and keeps what you edited. Add text, extra sound, look at a preview, and press <span class="ui">Render video</span> when it is done.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/08-cut.webp"><img src="assets/usage/storyboard/08-cut.webp" width="1800" height="516" alt="The top bar of Cut with Refill from the Timeplan and Render video, and below it the timeline with the four scenes laid out on Video 1" loading="lazy" decoding="async" /></a><figcaption>The bar above the editor, and the timeline it fills in.</figcaption></figure>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Checklist: what still stops the film</h2></header>
+            <p><span class="ui">Checklist</span> counts what is <i>blocking</i>, what is only a warning, and what passes. A scene without an approved picture blocks; a film that runs shorter than its target only warns. Under <span class="ui">Before you export</span> each item names the stage where you fix it, and beside them every clip comes with its files to reveal, copy or drag out.</p>
+            <figure class="shot half"><a href="assets/usage/storyboard/09-checklist.webp"><img src="assets/usage/storyboard/09-checklist.webp" width="1083" height="334" alt="The Checklist: zero blocking, one warning, eight of nine passing, and the warning that the film runs ten seconds short of the target" loading="lazy" decoding="async" /></a><figcaption>One warning, nothing blocking.</figcaption></figure>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Export storyboard</h2></header>
+            <p><span class="ui">Export</span> writes the work into a folder, with file names you set from <span class="ui">{index}</span>, <span class="ui">{slug}</span>, <span class="ui">{kind}</span> and <span class="ui">{title}</span>. Under <span class="ui">What goes out</span> tick the approved images, the approved clips and the prompts as JSON, then press <span class="ui">Export storyboard</span>. <span class="ui">Final Assembly</span> further down writes the numbered clips with a manifest, an ffmpeg script and an EDL for another editor. A clip that is not approved yet is left out, and the window names it.</p>
+            <figure class="shot narrow"><a href="assets/usage/storyboard/10-export.webp"><img src="assets/usage/storyboard/10-export.webp" width="613" height="905" alt="The Export panel: file name pattern, What goes out with approved images, approved clips and prompts as JSON, and the Export storyboard button" loading="lazy" decoding="async" /></a><figcaption>Choose what goes out, then export.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">What it costs.</span> The storyboard itself is free. A clip sent to Wavespeed is billed by them to your own account, and Handoff shows the cost before you send. Pictures cost what your renders cost.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-video-editor.html"><span class="lab">Before this</span><b>The cut editor</b></a>
+            <a class="nx" href="usage-texts.html"><span class="lab">Next</span><b>Writing an article in your own voice</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

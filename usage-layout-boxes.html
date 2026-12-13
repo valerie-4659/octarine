@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Layout boxes: where each person stands, for MOSS Image, FLUX 3 and Ming Image — Octarine</title>
+  <meta name="description" content="Tell MOSS Image, FLUX 3 and Ming Image where each person stands: boxes from the Description's position words, drawn by hand, imported, or drafted from a sentence." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-layout-boxes.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-layout-boxes.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Layout boxes: where each person stands, for MOSS Image, FLUX 3 and Ming Image" />
+  <meta property="og:description" content="Tell MOSS Image, FLUX 3 and Ming Image where each person stands: boxes from the Description's position words, drawn by hand, imported, or drafted from a sentence." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Layout boxes: where each person stands, for MOSS Image, FLUX 3 and Ming Image" />
+  <meta name="twitter:description" content="Tell MOSS Image, FLUX 3 and Ming Image where each person stands: boxes from the Description's position words, drawn by hand, imported, or drafted from a sentence." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Picture craft, 6 of 7</p>
+        <h1 id="a-h">Layout boxes <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Where each person stands, said in the model's own form.</p>
+        <p class="u-lede">MOSS Image, FLUX 3 and Ming Image read boxes in the prompt: a place on the canvas and a caption for each person or thing. The app writes them for you from the Description, lets you draw them by hand, and puts them around the prompt as it is sent, in each model's exact form. Six steps.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:14</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="layout-boxes" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/layout-boxes/poster.jpg" alt="The film: Layout boxes" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Say where, draw if you must, look at what is sent.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol data-transcript>
+            <li><time>0:00</time>Layout boxes. MOSS Image, FLUX 3 and Ming Image read where each person stands as boxes in the prompt.</li>
+            <li><time>0:10</time>On a job with one of them, the Cast stage has a module of its own. MOSS regional prompting. Switch it on.</li>
+            <li><time>0:19</time>Then say where they stand in the Description. On the left, on the right, and each person gets a box. Nobody placed, no box.</li>
+            <li><time>0:29</time>The prompt field stays readable. Sent to the model shows the exact string the model gets, boxes and all.</li>
+            <li><time>0:36</time>Edit boxes opens the editor over the picture. Take over a box, drag it, draw new ones for things and text, and write their captions.</li>
+            <li><time>0:47</time>Import reads a layout you already have. Describe in words lets the text AI draft one, and nothing changes until you press Replace my boxes, or Add to my boxes.</li>
+            <li><time>0:59</time>Whether each model keeps every box has not been tried on a real render yet. Treat them as a request, not a fence.</li>
+            <li><time>1:08</time>Say where. Draw if you must. Look at what is sent.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Switch the boxes on</a></li>
+            <li><a href="#step-2"><span>2</span>Say where they stand</a></li>
+            <li><a href="#step-3"><span>3</span>Look at what is sent</a></li>
+            <li><a href="#step-4"><span>4</span>Draw boxes by hand</a></li>
+            <li><a href="#step-5"><span>5</span>Import, or describe it</a></li>
+            <li><a href="#step-6"><span>6</span>Read the checks</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job on MOSS Image, FLUX 3 or Ming Image. On other base models the module does not appear.</li>
+              <li>The people in the cast, each played by a character. <a href="usage-character.html">A character that stays the same</a> shows how.</li>
+              <li>For Describe in words in step 5: an AI service with your own key. Everything else costs nothing.</li>
+            </ul>
+            <p><b>Untested so far:</b> whether the models keep the boxes has not been tried on a real render, and the drafting from words has never run against a real model.</p>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Switch the boxes on</h2></header>
+            <p>Open the Cast stage of the Prompt Builder. On a job with one of the three models it has a module of its own: <span class="ui">MOSS regional prompting</span>, <span class="ui">FLUX 3 regional prompting</span> or <span class="ui">Ming regional prompting</span>. It is off by default; the switch in its head turns it on.</p>
+            <figure class="shot"><a href="assets/usage/layout-boxes/01-module.webp"><img src="assets/usage/layout-boxes/01-module.webp" width="1400" height="456" alt="The MOSS regional prompting module in the Cast stage, switched On, 2 boxes: Person Iris left, Person Sora right, with Edit boxes and what the boxes do" loading="lazy" decoding="async" /></a><figcaption>The module on a MOSS Image job, with a box for each person.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Say where they stand</h2></header>
+            <p>The boxes come from words you already write. When the Description says <i>@char1 stands on the left, @char2 on the right</i>, each of them gets a box: a band on her side, narrower with more people, smaller and higher for someone in the background. Without words, the reading of the main picture places them.</p>
+            <ul>
+              <li>Nobody placed, no box, and the prompt goes as it is.</li>
+              <li>The box's caption is her name and a few of the words that tell her apart, or <i>the person on the left</i> for someone nobody plays.</li>
+              <li>A person with a box is described in her box: her paragraph moves out of the whole picture's caption and into hers when the prompt is sent (step 3 shows it).</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Look at what is sent</h2></header>
+            <p>The prompt field shows the text without the boxes, so it stays readable. The boxes are put around it at the one place the prompt is sent, whether it is live, edited by hand or frozen. To see the whole thing, open <span class="ui">Sent to the model</span> under the prompt.</p>
+            <figure class="shot narrow"><a href="assets/usage/layout-boxes/02-sent.webp"><img src="assets/usage/layout-boxes/02-sent.webp" width="1420" height="1130" alt="Sent to the model, open under the prompt: MOSS layout JSON, 2 boxes, 432 characters, shown Readable, with the caption and a character box for Iris and one for Sora, and Copy as sent" loading="lazy" decoding="async" /></a><figcaption>Sent to the model, shown Readable: what MOSS Image gets.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Readable</span> sets the same values on lines of their own; <span class="ui">Exact</span> shows the string as it goes out. <span class="ui">Copy as sent</span> copies the exact string.</li>
+              <li>MOSS Image gets its layout JSON, FLUX 3 the prompt followed by a table of boxes, Ming Image its canvas settings and layers. No workflow needs a node for it.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Draw boxes by hand</h2></header>
+            <p><span class="ui">Edit boxes</span> opens the editor over the main picture or the reference. The boxes made from the Description are dashed; <span class="ui">Take over</span> turns one into a box of yours, solid, which you can drag and resize.</p>
+            <figure class="shot"><a href="assets/usage/layout-boxes/03-editor.webp"><img src="assets/usage/layout-boxes/03-editor.webp" width="1800" height="1125" alt="The Layout boxes editor over the reference of Iris and Sora: two person boxes taken over, the list Your boxes with Kind, Who, Caption, Outfit, Pose, Tags and Colours, The whole picture, and Apply" loading="lazy" decoding="async" /></a><figcaption>The editor over the reference, with both boxes taken over. The line at its foot says what is untested.</figcaption></figure>
+            <ul>
+              <li>Draw a <b>person</b>, an <b>object</b> or a <b>text</b> box. A text box carries the exact letters it should show.</li>
+              <li>Each box has a caption (a double-click on the box writes it), and a person box its own <b>Outfit</b> and <b>Pose</b>. The same person may have several boxes, for panels or a grid.</li>
+              <li>Select several boxes to move, align and size them together; lock one so it is sent but never moved. Ctrl+D duplicates.</li>
+              <li>A box you draw replaces her band, and her side in the Description is rewritten to match it. A hidden box takes her out.</li>
+              <li>On MOSS Image and Ming Image, <span class="ui">The whole picture</span> sets the medium and the colours of the whole picture.</li>
+            </ul>
+            <p>Nothing changes in the job until <span class="ui">Apply</span>. Layouts you like can be saved and used in another job.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Import, or describe it</h2></header>
+            <p><span class="ui">Describe or import…</span> in the editor's toolbar opens two ways in.</p>
+            <ul>
+              <li><b>Describe in words</b>: write who and what goes where (<i>Iris on the left, standing by the tree; Sora on the right, sitting on a rock</i>, or <i>a 2×2 grid, one scene each</i>) and press <span class="ui">Make the boxes</span>. The text AI drafts them for this canvas and these people. With boxes already there the button says <span class="ui">Change the boxes</span>, and your words change them.</li>
+              <li><b>Import</b>: paste a layout you already have, or <span class="ui">Open a file…</span>: MOSS JSON (also OpenMOSS's drafts), a FLUX 3 prompt with its box table, or Ming's layers. It is read while you type, the line under it says what it found, and a person box is matched to the person whose name opens its caption. Its scene caption goes into the Description only if you tick it.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/layout-boxes/04-import.webp"><img src="assets/usage/layout-boxes/04-import.webp" width="1800" height="1125" alt="Describe or import a layout over the box editor: a sentence under Describe in words with Change the boxes, a pasted MOSS layout below it read as 2 boxes matched by name, and Cancel, Add to my boxes and Replace my boxes" loading="lazy" decoding="async" /></a><figcaption>Describe or import a layout.</figcaption></figure>
+            <p><span class="ui">Replace my boxes</span> or <span class="ui">Add to my boxes</span> brings them in, as one undo step. Nothing is applied before you press one of them.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Read the checks</h2></header>
+            <p>Under the list the editor names what may not work, and never blocks you: a text box with no text, letters too small to read, an object or text box without a caption, more than about twelve boxes, text boxes that overlap, and on MOSS Image a size outside what it likes.</p>
+            <aside class="callout"><p><span class="runin">A request, not a fence.</span> The boxes ask the model to put people there. Whether each model keeps every box has not been tried on a real render yet. A test render at one seed tells you more than any box.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-img2img.html"><span class="lab">Before this</span><b>img2img and the depth map</b></a>
+            <a class="nx" href="usage-blender.html"><span class="lab">Next</span><b>Build a scene in Blender</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

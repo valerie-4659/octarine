@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Backgrounds: places for every model — Octarine</title>
+  <meta name="description" content="Write a place once as sentences and once as tags, give it moments like night or rain, render preview pictures, and pick it in the Builder for any base model." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-backgrounds.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-backgrounds.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Backgrounds: places for every model" />
+  <meta property="og:description" content="Write a place once as sentences and once as tags, give it moments like night or rain, render preview pictures, and pick it in the Builder for any base model." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Backgrounds: places for every model" />
+  <meta name="twitter:description" content="Write a place once as sentences and once as tags, give it moments like night or rain, render preview pictures, and pick it in the Builder for any base model." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>.shot-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; align-items: start; margin: 1.6rem 0; } .shot-pair .shot { margin: 0; max-width: none; } @media (max-width: 640px) { .shot-pair { grid-template-columns: 1fr; } }</style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Ingredients, 5 of 5</p>
+        <h1 id="a-h">Backgrounds: places for every model</h1>
+        <p class="u-dek">A place in sentences and in tags, its moments, its preview pictures.</p>
+        <p class="u-lede">Some base models read sentences, some read tags. A background keeps the place in both, so each model gets it in the words it reads, and any place can be used with any model. Time and weather are not part of the place; they are its moments. Seven steps; step 6 needs your ComfyUI.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="backgrounds" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/backgrounds/poster.jpg" alt="The film: Backgrounds: places for every model" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>One place, every model.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Backgrounds. A place, written twice, so every base model reads it in its own words.</li>
+            <li><time>0:07</time>Open Backgrounds. Places come in nine groups, with stars, favourites and a search. A place without a picture gets a tile drawn from its words.</li>
+            <li><time>0:17</time>Describe a place, and press Write this background. Or drop up to three photos of it; the people in them are left out.</li>
+            <li><time>0:26</time>The sheet keeps the place in sentences and as tags. Krea 2 gets the sentences, Illustrious the tags, and a model can have a wording of its own.</li>
+            <li><time>0:36</time>What the model gets shows it, per base model, exactly as it is sent.</li>
+            <li><time>0:41</time>The place has no time and no weather. Night, rain or golden hour are moments, and Write this moment adds your own.</li>
+            <li><time>0:50</time>Render a preview picture: an empty scene, with nobody in it. Render missing previews works through the rest, one at a time, and a failure never stops the run.</li>
+            <li><time>1:01</time>In the Builder, Browse picks the place, Moment picks the hour, and Sent as lets you choose the form yourself.</li>
+            <li><time>1:09</time>One place. Every model. Any weather.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The wall of places</a></li>
+            <li><a href="#step-2"><span>2</span>A new place</a></li>
+            <li><a href="#step-3"><span>3</span>Sentences and tags</a></li>
+            <li><a href="#step-4"><span>4</span>What the model gets</a></li>
+            <li><a href="#step-5"><span>5</span>Moments</a></li>
+            <li><a href="#step-6"><span>6</span>Preview pictures</a></li>
+            <li><a href="#step-7"><span>7</span>In the Builder</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Nothing, to browse: about six hundred places come with the app.</li>
+              <li>For writing a place from words or photos: an AI service on your own key. The model that writes is picked where you write.</li>
+              <li>For preview pictures in step 6: your ComfyUI and a checkpoint of the base model you preview on. The app brings the preview workflows with it.</li>
+              <li>For step 7: a job in the Builder. <a href="usage-first-render.html">Your first render</a> gets you to one.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">The wall of places</h2></header>
+            <p>Backgrounds is in the sidebar under <b>Ingredients</b>. On the left, the places in nine groups (Home, City and street, Going out, Work, school, public, Nature, Travel and vehicles, Fantasy and history, Sci-fi and space, Everything else); a group opens to its categories, each with a count.</p>
+            <figure class="shot"><a href="assets/usage/backgrounds/01-wall.webp"><img src="assets/usage/backgrounds/01-wall.webp" width="1800" height="1125" alt="The Backgrounds wall: the groups on the left with City and street open, two places with pictures and many generated tiles marked No picture yet, the filters Show, Picture, Whose and Sort above them" loading="lazy" decoding="async" /></a><figcaption>City and street, newest first: two places of your own with pictures, then places that came with the app.</figcaption></figure>
+            <ul>
+              <li>A place without a picture still has a face: a tile drawn from its words. A room corner when it is indoors, a horizon when it is outdoors, its colours from the words, a sun or a moon only when the text names a time. It says <i>No picture yet</i>.</li>
+              <li>Search the names, texts and tags; <b>Show</b> All, Favourites or Recently used; <b>Picture</b>, <b>Whose</b>, and <b>Sort</b> by Name, Newest first or Last used. The stars on a tile are yours to set.</li>
+              <li>Rest the pointer on a tile: <span class="ui">Open</span>, <span class="ui">Duplicate</span>, <span class="ui">Delete</span>. Delete asks first; a place that came with the app is hidden, not destroyed.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">A new place</h2></header>
+            <p>The bar over the wall is the way in. Describe a place, pick the model it is written <b>for</b>, and press <span class="ui">Write this background</span>. Or drop or paste one to three photos of the place; people in them are left out. <span class="ui">Load a photo</span>, <span class="ui">Paste</span> and <span class="ui">Pick from Images</span> do the same.</p>
+            <figure class="shot"><a href="assets/usage/backgrounds/02-intake.webp"><img src="assets/usage/backgrounds/02-intake.webp" width="1780" height="75" alt="The bar: Describe a place with the words a lighthouse on a rocky point above a grey sea, for Krea 2, Anima or Illustrious, Write this background, and the drop zone Drop or paste a photo of a place, One to three, people in it are left out, with Load a photo, Paste and Pick from Images" loading="lazy" decoding="async" /></a><figcaption>Words on the left, photos on the right.</figcaption></figure>
+            <p>Either way opens the New background dialog. From the Images page, a picture's menu has <span class="ui">Make a background from this picture</span>.</p>
+            <aside class="callout"><p><span class="runin">The AI never writes over your words.</span> A change to words you already have comes as a proposal, with the changed part marked: <span class="ui">Use this text</span>, <span class="ui">Keep mine</span>, <span class="ui">Try again</span>, or <span class="ui">Keep as a new background</span>. Only an empty form is filled straight away.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Sentences and tags</h2></header>
+            <p>Open a place and its sheet shows the moments on top, then three columns: the picture, the words, and what the model gets.</p>
+            <figure class="shot"><a href="assets/usage/backgrounds/03-sheet.webp"><img src="assets/usage/backgrounds/03-sheet.webp" width="1800" height="1125" alt="The sheet of Old-town street: the moments The place, Night and Rain on top, the picture with Render a preview picture on the left, The place in words in the middle, and What the model gets on the right" loading="lazy" decoding="async" /></a><figcaption>The sheet of “Old-town street”.</figcaption></figure>
+            <p><b>The place in words</b> has a tab per form. <span class="ui">In sentences</span> is read by Krea 2, Anima and Flux; <span class="ui">As tags</span> by Illustrious, NoobAI and Pony. <span class="ui">Add an own wording for one model</span> writes a third form for one model only.</p>
+            <figure class="shot"><a href="assets/usage/backgrounds/04-forms.webp"><img src="assets/usage/backgrounds/04-forms.webp" width="744" height="326" alt="The place in words: the tabs In sentences, read by Krea 2, Anima and Flux, As tags, read by Illustrious, NoobAI and Pony, and Own wording for Anima, with the sentences of the place below" loading="lazy" decoding="async" /></a><figcaption>Three forms of one place. This one has its own wording for Anima.</figcaption></figure>
+            <ul>
+              <li>Write the place without time and weather: “a narrow old-town street”, not “at night”. Those are moments (step 5).</li>
+              <li><b>Refine with AI</b> offers <span class="ui">More atmosphere</span>, <span class="ui">Shorter</span>, set dressing, <span class="ui">Three variations of this place</span> and <span class="ui">Write the tags from the sentences</span>, or your own words and <span class="ui">Rewrite the text</span>.</li>
+              <li>A place that came with the app becomes yours the moment you change it. Some of them are read-only and offer <span class="ui">Duplicate to edit</span>.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">What the model gets</h2></header>
+            <p>The right column is written by the same function that writes a job's prompt, with one stand-in figure (dimmed) for whoever you will cast. Pick the base model on top; the other form is shown under it.</p>
+            <div class="shot-pair">
+              <figure class="shot narrow"><a href="assets/usage/backgrounds/05-readout-krea.webp"><img src="assets/usage/backgrounds/05-readout-krea.webp" width="403" height="650" alt="What the model gets on Krea 2: The setting is a narrow old-town street of tall stone houses, and under it what Illustrious gets as tags" loading="lazy" decoding="async" /></a><figcaption>Krea 2: the sentences, in its scene line.</figcaption></figure>
+              <figure class="shot narrow"><a href="assets/usage/backgrounds/05b-readout-illustrious.webp"><img src="assets/usage/backgrounds/05b-readout-illustrious.webp" width="403" height="650" alt="What the model gets on Illustrious: the tags old town, narrow street, cobblestones, stone houses, shuttered windows, iron lanterns" loading="lazy" decoding="async" /></a><figcaption>Illustrious: the tags.</figcaption></figure>
+            </div>
+            <p>A place with only tags sends its tags to every model, as places always did. <span class="ui">Copy what Krea 2 gets</span> copies the line.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Moments</h2></header>
+            <p>The strip on top of the sheet starts with <b>The place</b>, written without time or weather, then the place's moments. <b>Another moment</b> takes Dawn, Golden hour, Night, Rain, Fog, Snow, Storm or your own words; <span class="ui">Write this moment</span> writes it.</p>
+            <figure class="shot"><a href="assets/usage/backgrounds/06-moment.webp"><img src="assets/usage/backgrounds/06-moment.webp" width="1800" height="1125" alt="The sheet with the moment Night picked: The moment, Night, at night, the lanterns lit, a dark blue sky above the roofs, its tags, and on the right With the moment Night, the place's words followed by the moment's" loading="lazy" decoding="async" /></a><figcaption>Night, picked: its words and tags, and on the right the place with the moment behind it.</figcaption></figure>
+            <p>A moment is a few words added behind the place, only when it is picked: here, or in the Builder. The place itself is never copied, so a change to the street reaches all its moments.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Preview pictures</h2></header>
+            <p><span class="ui">Render a preview picture</span>, under the picture, renders an empty scene with nobody in it, through your ComfyUI. The line under the button says with what: the base model, the checkpoint, Draft or Quality; <span class="ui">Change</span> picks another.</p>
+            <div class="shot-pair">
+              <figure class="shot narrow"><a href="assets/usage/backgrounds/07-render.webp"><img src="assets/usage/backgrounds/07-render.webp" width="398" height="700" alt="The picture column: the place's picture, Render a preview picture, the line Krea 2, the checkpoint, Draft, and Change, Load a picture, Paste and the pictures of this place" loading="lazy" decoding="async" /></a><figcaption>One preview, from the sheet.</figcaption></figure>
+              <figure class="shot narrow"><a href="assets/usage/backgrounds/08-queue.webp"><img src="assets/usage/backgrounds/08-queue.webp" width="388" height="560" alt="Missing previews: Which, City and street, 138 without a picture; the base model, checkpoint, workflow, where and mode; 138 pictures, no charge, renders on this computer; Render 138 pictures" loading="lazy" decoding="async" /></a><figcaption>Render missing previews, planned for one group.</figcaption></figure>
+            </div>
+            <ul>
+              <li>The picture joins the strip and becomes the place's picture when it has none. With a moment picked, it is filed under that moment.</li>
+              <li><span class="ui">Render missing previews</span>, in the head of the wall, opens the queue. <b>Which</b>: the places the wall shows, the tiles you selected (Ctrl or Cmd and click), or everything with no picture. The settings are set once for the run.</li>
+              <li>It renders one at a time. A failure never stops the run; you can stop after this picture, stop now, skip, or try again. After a restart it offers <span class="ui">Continue the run</span>.</li>
+              <li>The app brings a <i>Background preview</i> workflow for Krea 2, Anima and Illustrious, a base render only, on this computer. Steps, CFG and sampler come from the checkpoint.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">In the Builder</h2></header>
+            <p>In the Builder's Scene stage, the <b>Background</b> rack shows the chosen place as a card with its picture. <span class="ui">Browse</span> opens the background library, the same wall as the page; a click chooses the place and closes it. <span class="ui">No background</span> takes it off.</p>
+            <figure class="shot"><a href="assets/usage/backgrounds/10-builder-rack.webp"><img src="assets/usage/backgrounds/10-builder-rack.webp" width="884" height="329" alt="The Background rack: Random off, the card Old-town street with Browse, the rows Favourites and Recently used, Moment with None, Night and Rain, Night picked, and Sent as: Follows the job, Standard, the tags" loading="lazy" decoding="async" /></a><figcaption>Old-town street, at night, sent as the job's model reads it.</figcaption></figure>
+            <ul>
+              <li><b>Moment</b>: None, or one of the place's moments. Choosing another place clears it.</li>
+              <li><b>Sent as</b>: <span class="ui">Follows the job</span> sends the form the job's model reads. <span class="ui">The sentences</span>, <span class="ui">The tags</span> or <span class="ui">The wording written for</span> a model send that form instead, on any model, without a warning. Choosing another place puts it back to Follows the job.</li>
+              <li><span class="ui">Favourites</span> and <span class="ui">Recently used</span> choose in one click. <b>Random</b> picks a place on each render, from the categories you tick while it is on.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/backgrounds/11-builder-dialog.webp"><img src="assets/usage/backgrounds/11-builder-dialog.webp" width="1800" height="1125" alt="The Background library over the Builder: the groups, the filters Show, Picture, Whose and Sort, the stars, and generated tiles of places that came with the app, with No background in the head" loading="lazy" decoding="async" /></a><figcaption>Browse: every place, the same wall as the page.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Any place, any model.</span> A place may carry a wording written for one model, and every place can still be chosen with every model. Nothing is filtered away; only the form it is sent in changes.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-poses.html"><span class="lab">Before this</span><b>Poses: a pose from a photo</b></a>
+            <a class="nx" href="usage-lineup.html"><span class="lab">Next</span><b>Using the Lineup</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

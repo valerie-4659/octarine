@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>On your phone: the Builder in your hand — Octarine</title>
+  <meta name="description" content="The Builder, your characters, your pictures and your writing on your phone, over your home network. No app to install: a PIN, a code to scan, and it renders through your desktop's machines." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/phone.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/phone.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="On your phone: the Builder in your hand" />
+  <meta property="og:description" content="The Builder, your characters, your pictures and your writing on your phone, over your home network. No app to install: a PIN, a code to scan, and it renders through your desktop's machines." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="On your phone: the Builder in your hand" />
+  <meta name="twitter:description" content="The Builder, your characters, your pictures and your writing on your phone, over your home network. No app to install: a PIN, a code to scan, and it renders through your desktop's machines." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/phone.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/phone.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="phone-page">
+  <a class="skip" href="#route">Skip the phone dock</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a aria-current="page" href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="ph-sec" id="dock" aria-labelledby="ph-h">
+      <div class="ph-wrap">
+        <div class="ph-words">
+          <h1 id="ph-h">On your phone<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+          <p class="ph-sub">The Builder in your hand.</p>
+          <p class="ph-lede">Take the Builder to the sofa. Your phone opens a page that your desktop serves over the home network, with nothing to install, and gets the desktop's own Builder: your jobs, your characters, your pictures and your writing. Press Render and the desktop renders on the same machines it always uses.</p>
+          <p class="ph-hint js-only">Press a key on the dock to change the screen, or swipe across it.</p>
+          <p class="ph-hint nojs-only">Scroll across the screen to see the other tabs.</p>
+        </div>
+
+        <div class="dock-stage">
+          <div class="handset">
+            <div class="h-screen" tabindex="0" role="region" aria-label="The phone's screen: five real screens of the phone client, side by side">
+              <figure class="h-shot" id="sc-builder" data-key="0"><img src="assets/shots/phone-builder.jpg" width="780" height="1688" alt="The phone's Builder with the job Iris on the hill open on its Cast stage: the six stages from Base to Polish, Iris in the cast, and the dock with Draft, Prod and Render above the six tabs" decoding="async" /></figure>
+              <figure class="h-shot" id="sc-characters" data-key="1"><img src="assets/shots/phone-characters.jpg" width="780" height="1688" alt="The phone's Characters tab: Iris, in the picture, and Sora with their portraits, a search field and New" loading="lazy" decoding="async" /></figure>
+              <figure class="h-shot" id="sc-results" data-key="2"><img src="assets/shots/phone-viewer.jpg" width="780" height="1688" alt="A picture of Iris on the hill opened from Results, with the job's other pictures under it and what to do next: Keep as final, Reuse seed, Render again, Enlarge, Repair, To Canvas and more" loading="lazy" decoding="async" /></figure>
+              <figure class="h-shot" id="sc-write" data-key="3"><img src="assets/shots/phone-write.jpg" width="780" height="1688" alt="The phone's Write tab on Songs: a song open on its Lyrics, Saved on the desktop" loading="lazy" decoding="async" /></figure>
+              <figure class="h-shot" id="sc-jobs" data-key="4"><img src="assets/shots/phone-jobs.jpg" width="780" height="1688" alt="The phone's job list with the tabs Recent, All, Pinned and Temporary: Iris in the rain and Iris on the hill, and Work without a job" loading="lazy" decoding="async" /></figure>
+            </div>
+          </div>
+          <div class="cradle">
+            <div class="c-top" aria-hidden="true"></div>
+            <div class="c-front">
+              <span class="legend" aria-hidden="true">Screen</span>
+              <div class="c-keys js-only" role="group" aria-label="Show a screen of the phone">
+                <button type="button" class="ck" data-i="0" aria-pressed="true">Builder</button>
+                <button type="button" class="ck" data-i="1" aria-pressed="false">Characters</button>
+                <button type="button" class="ck" data-i="2" aria-pressed="false">Results</button>
+                <button type="button" class="ck" data-i="3" aria-pressed="false">Write</button>
+                <button type="button" class="ck" data-i="4" aria-pressed="false">Jobs</button>
+              </div>
+              <p class="c-read" aria-live="polite">Builder: the job's stages, the cast and the description, with Render in the dock at the bottom. The desktop's own Builder, on a phone screen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="route" aria-labelledby="rt-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The route of a render</p>
+          <h2 id="rt-h">The phone asks. The desktop renders.</h2>
+          <p>The phone holds no render path of its own. Your desktop writes the prompt with the same function its Builder uses, sends it to your machines, and files the picture under the phone's job. What the phone sends is what the desktop would send.</p>
+        </header>
+
+        <div class="route">
+          <article class="rp rp-phone">
+            <p class="rp-k">01</p>
+            <h3>Your phone</h3>
+            <p>A page in the phone's browser, on your home network.</p>
+            <div class="rp-mini" aria-hidden="true">
+              <span class="rp-win"><img src="assets/img/s/hill-painted-a.webp" width="560" height="376" alt="" decoding="async" loading="lazy" /><span class="grain"></span></span>
+            </div>
+            <button class="rk js-only" type="button">Render</button>
+            <p class="rp-toast" aria-hidden="true"><span>Render done — 1 picture.</span><b>Open picture</b></p>
+          </article>
+          <span class="wire w1" aria-hidden="true"><i></i></span>
+          <article class="rp rp-desk">
+            <p class="rp-k">02</p>
+            <h3>Octarine on your desktop</h3>
+            <p>Writes the prompt, runs the launcher, files the picture under the phone's job.</p>
+            <p class="rp-slip" aria-hidden="true"><b>Iris on the hill</b>Krea 2 · Final<code>Iris stands on a hilltop at dusk beside a wind-bent tree…</code></p>
+            <p class="rp-lamp"><i class="lamp" aria-hidden="true"></i><span>Waiting for the phone</span></p>
+          </article>
+          <span class="wire w2" aria-hidden="true"><i></i></span>
+          <article class="rp rp-mach">
+            <p class="rp-k">03</p>
+            <h3>Your machines</h3>
+            <ul class="rp-list">
+              <li data-m="0"><i class="lamp" aria-hidden="true"></i>This computer</li>
+              <li data-m="1"><i class="lamp" aria-hidden="true"></i>A PC in your network</li>
+              <li data-m="2"><i class="lamp" aria-hidden="true"></i>A cloud PC</li>
+              <li data-m="3"><i class="lamp" aria-hidden="true"></i>Comfy Cloud</li>
+            </ul>
+          </article>
+        </div>
+        <p class="rt-read" aria-live="polite">Press Render on the phone: the order goes to the desktop, the desktop sends it to the first free machine, and the picture comes back to the phone.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="connect" aria-labelledby="cn-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Letting the phone in</p>
+          <h2 id="cn-h">Three settings and a PIN.</h2>
+          <p>Everything is in Settings › Phone &amp; other apps, under Mobile Access. The phone has to be on the same home network as the desktop.</p>
+        </header>
+        <div class="cn">
+          <div class="cn-left">
+          <ol class="steps">
+            <li><b>Phone access</b><span>Switch it on. From then on a phone on your home network may open the address and, after the PIN, render through Octarine.</span></li>
+            <li><b>Phone PIN</b><span>Pick one only for this. The phone asks for it once; after a restart of the desktop it asks again, and then opens the job you had open last.</span></li>
+            <li><b>Address for your phone</b><span>Open it in the phone's browser, or point the phone's camera at the code beside it.</span></li>
+          </ol>
+          <figure class="app-shot narrow pin-shot">
+            <a class="app-shot-a" href="assets/shots/phone-pin.jpg"><img src="assets/shots/phone-pin.jpg" width="780" height="640" alt="The phone's first screen: Enter the PIN shown on the desktop in Settings, Phone and other apps, Mobile Access; a PIN field and Connect" loading="lazy" decoding="async" /></a>
+            <figcaption>On the phone, the first time: the PIN, then Connect.</figcaption>
+          </figure>
+        </div>
+        <div class="cn-right">
+          <figure class="app-shot cn-shot">
+            <a class="app-shot-a" href="assets/shots/phone-settings.jpg"><img src="assets/shots/phone-settings.jpg" width="1280" height="1040" alt="Octarine's Settings, Phone and other apps: Mobile Access with Phone access on, the Phone PIN, the address for your phone and its code to scan" loading="lazy" decoding="async" /></a>
+            <figcaption>Settings › Phone &amp; other apps on the desktop, as it actually looks. The address and the PIN here are examples.</figcaption>
+          </figure>
+        </div>
+        </div>
+        <div class="m-cols cn-notes">
+          <p><span class="runin">HTTPS, once.</span> The address is HTTPS, which is what lets Copy and Share work on the phone. A phone that has not trusted Octarine's certificate yet calls the connection insecure; a one-time setup below the address fixes that for good.</p>
+          <p><span class="runin">Away from home.</span> With Tailscale on the desktop and on the phone, signed in to the same account, the phone works from anywhere. Octarine only notices Tailscale; it never installs it.</p>
+          <p><span class="runin">On the home screen.</span> The page can be added to the phone's home screen and opens like an app. It still needs the desktop to be on.</p>
+          <p><span class="runin">Who may.</span> Anyone with the PIN can start renders, so give it only to people who may.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="does" aria-labelledby="ds-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">What it does</p>
+          <h2 id="ds-h">The desktop's Builder, not a copy of it.</h2>
+          <p>The phone runs the desktop's own Builder logic on its own copy of the job. A field on the phone changes the job the same way the field on the desktop does.</p>
+        </header>
+        <div class="ds">
+        <figure class="app-shot narrow done-shot">
+          <a class="app-shot-a" href="assets/shots/phone-done.jpg"><img src="assets/shots/phone-done.jpg" width="780" height="1688" alt="The phone's Builder with the line Render done, 1 picture, for Iris on the hill, and Open picture" loading="lazy" decoding="async" /></a>
+          <figcaption>A render finished while you were in the Builder.</figcaption>
+        </figure>
+        <div class="m-cols">
+          <p><span class="runin">Jobs.</span> Recent, All, Pinned and Temporary, and the job you had open last comes back when you return. Add a level, approve one, or reset to level 1 from the phone.</p>
+          <p><span class="runin">The Builder.</span> The stages, the cast, the description, the reference picture and img2img. Draft and Prod sit in a row above Render where the render path has them, as on the desktop.</p>
+          <p><span class="runin">While it renders.</span> The dock says how far it is, in words: "Rendering 42% - KSampler". When it is done the phone says so, "Render done", with a button to open the picture without leaving the Builder.</p>
+          <p><span class="runin">Results.</span> Every picture of the job, in a viewer that zooms with two fingers or a double tap and swipes to the next picture.</p>
+          <p><span class="runin">Characters, Images, Ideas.</span> Your characters with their persona, your example pictures, and the Ideas page, on the same libraries as the desktop.</p>
+          <p><span class="runin">Write.</span> Songs and Stories, saved straight into the desktop's own copy: the line under them says "Saved on the desktop".</p>
+          <p><span class="runin">Its own copy.</span> The phone never moves the Builder that is open on your desktop. If both changed the same job, the desktop asks first, "Saved from the phone", with Load it and Keep mine, and saves nothing from its side until you choose.</p>
+          <p><span class="runin">Stays on the desktop.</span> A few things need the desktop itself, among them the search for a look, which needs a large model. On the phone they say "That only works on the desktop".</p>
+          <p class="note">The phone client is built and checked in a browser at phone sizes. It has not yet been used on a real phone. The screens on this page are the real phone client in that browser, with the demo character Iris; her pictures were made for the website with AI image models, see the <a href="credits.html">credits</a>.</p>
+        </div>
+        </div>
+        <div class="next">
+          <a class="key cream" href="usage-phone.html">How-to: connect your phone <span class="arrow">&rarr;</span></a>
+          <a class="key cream" href="hud.html">The Floating HUD <span class="arrow">&rarr;</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

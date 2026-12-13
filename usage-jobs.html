@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Jobs: a setup you fire again — Octarine</title>
+  <meta name="description" content="Make a job once, fire it from its card, take from another job through the Recent trail, keep blockouts with Process images, and watch the queue and Activity." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-jobs.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-jobs.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Jobs: a setup you fire again" />
+  <meta property="og:description" content="Make a job once, fire it from its card, take from another job through the Recent trail, keep blockouts with Process images, and watch the queue and Activity." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jobs: a setup you fire again" />
+  <meta name="twitter:description" content="Make a job once, fire it from its card, take from another job through the Recent trail, keep blockouts with Process images, and watch the queue and Activity." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Keep track, 3 of 5</p>
+        <h1 id="a-h">Jobs: a setup you fire again</h1>
+        <p class="u-dek">Make it once, render it whenever you like.</p>
+        <p class="u-lede">A job is one picture&#39;s setup: the people, the words, the base model, the workflow and the checkpoint. This article makes one, fires it from its card, takes things from another job without breaking yours, and shows where you see what runs. Eight steps.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:24</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="jobs" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/jobs/poster.jpg" alt="The film: Jobs: a setup you fire again" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Make it once. Fire it again.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Jobs. One picture&#39;s setup, made once and fired again whenever you like.</li>
+            <li><time>0:06</time>New setup asks where the job renders and, on ComfyUI, which base model. Every base model is offered, even one without a workflow yet.</li>
+            <li><time>0:17</time>From then on the job is fixed. Its head names the base model, and only that family&#39;s workflows and checkpoints are offered.</li>
+            <li><time>0:25</time>On the Job Deck every card is a job, and Render fires it. Small cards give the overview; Large shows where each job can run.</li>
+            <li><time>0:34</time>The Recent trail keeps your last six jobs. Point at one, and its card offers four things: Render this setup with, Get prompt, Get settings, and New job from this.</li>
+            <li><time>0:46</time>Get settings asks first. Its Undo waits in the Recent row until you open another job.</li>
+            <li><time>0:52</time>Process turns every render into a blockout for another job. In Images, Process images, Use in hands it over.</li>
+            <li><time>1:01</time>The queue cell in the status bar opens the Render queue. Cancel what waits, stop what renders.</li>
+            <li><time>1:08</time>Activity sits in the footer and says what runs. A click slides it up, with Pictures, Videos, Downloads and AI. Opening it counts as looking.</li>
+            <li><time>1:18</time>Make it once. Fire it again.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Make a job</a></li>
+            <li><a href="#step-2"><span>2</span>Fixed to its base model</a></li>
+            <li><a href="#step-3"><span>3</span>Fire it from its card</a></li>
+            <li><a href="#step-4"><span>4</span>Take from another job</a></li>
+            <li><a href="#step-5"><span>5</span>Get settings, and Undo</a></li>
+            <li><a href="#step-6"><span>6</span>Process images</a></li>
+            <li><a href="#step-7"><span>7</span>The render queue</a></li>
+            <li><a href="#step-8"><span>8</span>Activity</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Somewhere to render: your own ComfyUI, a cloud PC, Comfy Cloud or an image service. <a href="usage-first-setup.html">First setup</a> gets you there. Without one, a job can still be a reusable prompt and setup.</li>
+              <li>A first picture helps you see what a job holds. <a href="usage-first-render.html">Your first render</a> makes one.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Make a job</h2></header>
+            <p>On the Job Deck, <span class="ui">New setup</span> opens the dialog. First, where the job renders, in three groups:</p>
+            <ul>
+              <li><b>1 · ComfyUI</b>: <span class="ui">ComfyUI API (local)</span>, your own ComfyUI over its API; <span class="ui">Cloud PC (RunPod)</span>, a rented PC of yours; <span class="ui">Comfy Cloud</span>, its own world, kept apart. Only what you have set up is shown.</li>
+              <li><b>2 · Image service</b>: one tile for Higgsfield, Wavespeed, Mage and Venice; the provider and model are chosen inside the job.</li>
+              <li><b>3 · Without a service</b>: <span class="ui">Free</span>, a reusable prompt and setup you can copy anywhere.</li>
+            </ul>
+            <p>On a ComfyUI, the dialog then asks for the <b>Base model</b>. Every base model is in the list; one your library has no workflow for yet says <i>no workflow yet</i>. <b>Runs on</b> lists the machines that can take its renders, the first free one in that order. <span class="ui">Create &amp; open</span> opens the new job in the Prompt Builder.</p>
+            <figure class="shot narrow"><a href="assets/usage/jobs/01-new-setup.webp"><img src="assets/usage/jobs/01-new-setup.webp" width="1768" height="1728" alt="The New setup dialog with the groups 1 · ComfyUI, 2 · Image service and 3 · Without a service, the line that Video, Topaz and Magnific are not jobs, the Base model select on Krea 2, Runs on, and Create &amp; open" loading="lazy" decoding="async" /></a><figcaption>New setup, with ComfyUI API (local) picked and Krea 2 as the base model.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Not jobs.</span> Video, Topaz and Magnific are not jobs: they live on the Video page and in Enlarge. The dialog says so in its last line.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Fixed to its base model</h2></header>
+            <p>A job on ComfyUI keeps its base model for good. The Builder&#39;s head names the job, its service and the base model as a badge, then the workflow. Everything that depends on the model follows from that one choice: only workflows and checkpoints of that family are offered, characters use their tags and LoRAs for it, and the output mode is a statement instead of a choice, with its options still there.</p>
+            <figure class="shot"><a href="assets/usage/jobs/04-head.webp"><img src="assets/usage/jobs/04-head.webp" width="1800" height="183" alt="The head of the Prompt Builder: the job Iris on the hill, ComfyUI API (local), the badge Krea 2 and the workflow Krea 2 — Character Preview, the Process button and the Recent row" loading="lazy" decoding="async" /></a><figcaption>The job, its service, its base model, its workflow.</figcaption></figure>
+            <p>If a workflow of another family ever reaches the job, saving refuses it and says so; the job on disk keeps what it had. A job on an image service is the exception: its provider can change inside the job.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Fire it from its card</h2></header>
+            <p>Every job is a card on the Job Deck, with its last picture whole in a dark frame. <span class="ui">Render</span> fires it; the number beside it is how many pictures. The head filters by <b>Service</b> and <b>Runs on</b>, sorts, and switches between <span class="ui">Small</span> and <span class="ui">Large</span>. A green pill counts what renders now and filters to it.</p>
+            <figure class="shot"><a href="assets/usage/jobs/02-deck.webp"><img src="assets/usage/jobs/02-deck.webp" width="1800" height="1125" alt="The Job Deck with three small job cards, each with its picture, base model, Runs on and a Render button, and the head with the filters and the Small and Large switch" loading="lazy" decoding="async" /></a><figcaption>The deck at Small.</figcaption></figure>
+            <p>At <b>Large</b> a card shows where the job can run as chips: green is ready, yellow needs a stand-in or a choice, grey dashed cannot run. A yellow line offers the choice right there.</p>
+            <figure class="shot narrow"><a href="assets/usage/jobs/03-card.webp"><img src="assets/usage/jobs/03-card.webp" width="820" height="631" alt="A large job card: Iris on the hill, the badge Krea2, Runs on This computer and Cloud PC 1, Last renders and the Render button" loading="lazy" decoding="async" /></a><figcaption>A card at Large.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Take from another job</h2></header>
+            <p>Under the Builder&#39;s head, <b>Recent</b> lists the last six jobs you worked in, in the order you first opened them. Point at one and its card opens after a moment: its picture, service and base model, workflow, checkpoint and LoRAs. The other job is only read.</p>
+            <figure class="shot narrow"><a href="assets/usage/jobs/05-recent.webp"><img src="assets/usage/jobs/05-recent.webp" width="1040" height="824" alt="The Recent row with the card of the job Rainy street: its picture, ComfyUI API (local) · Illustrious · Working, the workflow, Render this setup with …, Get prompt, Get settings and New job from this" loading="lazy" decoding="async" /></a><figcaption>The card of another job.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Render this setup with …</span> opens Try on other models with that job laid as a lane beside yours. Nothing renders until you say so.</li>
+              <li><span class="ui">Get prompt</span> takes the prompt that job last sent, frozen, with its reference selection.</li>
+              <li><span class="ui">Get settings</span> takes its Builder half (step 5).</li>
+              <li><span class="ui">New job from this</span> makes a new job with its Builder half and a fresh machine stage. You pick the base model on the card, then <span class="ui">Create &amp; open</span>.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">On the phone.</span> The phone shares this list. Its card has <span class="ui">Render my picture with this setup</span>, which renders straight away with that job&#39;s setup.</p></aside>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Get settings, and Undo</h2></header>
+            <p>Get settings asks first, because it replaces things: this job&#39;s prompt, cast, description, style, output mode and boosters become the other job&#39;s. The Machine stage, workflow, checkpoint, LoRAs, bypasses, parameters and seed, stays yours. <span class="ui">Replace settings</span> does it.</p>
+            <figure class="shot narrow"><a href="assets/usage/jobs/06-undo-a.webp"><img src="assets/usage/jobs/06-undo-a.webp" width="1040" height="1000" alt="The warning on the card before Get settings, with Cancel and Replace settings" loading="lazy" decoding="async" /></a><figcaption>The warning, on the card.</figcaption></figure>
+            <p>Afterwards the Recent row carries <span class="ui">Undo settings from …</span>, named after the job you took from. It stays until you open another job.</p>
+            <figure class="shot"><a href="assets/usage/jobs/06-undo-b.webp"><img src="assets/usage/jobs/06-undo-b.webp" width="1800" height="43" alt="The Recent row with the Undo button after Get settings" loading="lazy" decoding="async" /></a><figcaption>Undo, in the Recent row.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Process images</h2></header>
+            <p>Some models find a pose, others finish a face. <span class="ui">Process</span>, beside Quality, Final and Custom, makes every render of this job a blockout for another one. While it is on, the head says <i>Process images · not saved</i>: renders go out at Quality at most, with no upscale, never into the output folder, and are parked with everything they were sent with. Opening another job ends it.</p>
+            <figure class="shot"><a href="assets/usage/jobs/07-process.webp"><img src="assets/usage/jobs/07-process.webp" width="1800" height="87" alt="The Builder's head with Process images · not saved and the Process button switched on beside Quality, Final and Custom" loading="lazy" decoding="async" /></a><figcaption>Process on.</figcaption></figure>
+            <p>The parked pictures are in <b>Images › Process images</b>. <span class="ui">Use in</span>, named after the job you have open, hands one over: it becomes that job&#39;s reference for img2img, the source of its Description and the main picture of its Mix Board. That job keeps its own machine settings, and Undo waits in the Recent row.</p>
+            <figure class="shot"><a href="assets/usage/jobs/08-process-library.webp"><img src="assets/usage/jobs/08-process-library.webp" width="1800" height="619" alt="Images with the Process images tab open: two parked pictures, each with Use in Iris on the hill" loading="lazy" decoding="async" /></a><figcaption>Parked pictures, ready for another job.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">The render queue</h2></header>
+            <p>The status bar&#39;s <b>Queue</b> cell counts what renders and what waits. A click opens the <b>Render queue</b>: one block per service, because each service is a queue of its own, what was sent first, then what waits, in the order it will go.</p>
+            <figure class="shot narrow"><a href="assets/usage/jobs/09-queue.webp"><img src="assets/usage/jobs/09-queue.webp" width="812" height="878" alt="The Render queue popover above the status bar: blocks per service, each line with what it renders, Rendering or Waiting, and Stop or Cancel" loading="lazy" decoding="async" /></a><figcaption>The Render queue, with demo renders.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Cancel</span> takes back a render that has not been sent. <span class="ui">Stop</span> stops one that renders.</li>
+              <li><span class="ui">Cancel all waiting</span> appears once two or more renders wait.</li>
+              <li>A Comfy Cloud render can be stopped while it runs. A few services cannot stop a render once it is sent; that line finishes on its own.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Activity</h2></header>
+            <p>Activity lives in the footer as one line: what runs and for how long, else the newest finished thing you have not looked at, else <i>Nothing running</i>.</p>
+            <figure class="shot"><a href="assets/usage/jobs/12-footer.webp"><img src="assets/usage/jobs/12-footer.webp" width="1120" height="56" alt="The footer segment: Activity, 12 running, the newest render's name, its seed and how long it has run" loading="lazy" decoding="async" /></a><figcaption>The footer line.</figcaption></figure>
+            <p>A click slides the panel up over the page; the menu and footer stay. <b>Pictures</b>, <b>Videos</b>, <b>Downloads</b> and <b>AI</b> each say how many run and how many are new, and the panel opens on the tab where the newest thing happened. Running renders are grouped by machine; what finished in the last day comes as tiles, the picture whole. A tile opens the job card it came from, on that picture.</p>
+            <figure class="shot"><a href="assets/usage/jobs/10-activity.webp"><img src="assets/usage/jobs/10-activity.webp" width="1800" height="1125" alt="The Activity panel slid up over the Job Deck: the four tabs, renders running per machine and on services with Cancel, and finished pictures as tiles" loading="lazy" decoding="async" /></a><figcaption>Activity, open on Pictures.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Opening is looking.</span> What is new keeps its New mark while the panel is open, then counts as seen. Esc, a click on the page behind or Close puts the panel away.</p></aside>
+            <aside class="callout"><p><span class="runin">Not here.</span> Work that renders right where you are, the Canvas, Enlarge, an Explore cell, is not a background job and never shows in Activity.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-images.html"><span class="lab">Before this</span><b>Images: learn from your pictures</b></a>
+            <a class="nx" href="usage-dashboard.html"><span class="lab">Next</span><b>Reading the Dashboard</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

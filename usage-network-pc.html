@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A PC in your network: render on another computer — Octarine</title>
+  <meta name="description" content="Add a second computer at home as a render machine: its address, the app’s add-on, a six-digit code to pair them, then workflows and models sent over. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-network-pc.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-network-pc.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A PC in your network: render on another computer" />
+  <meta property="og:description" content="Add a second computer at home as a render machine: its address, the app’s add-on, a six-digit code to pair them, then workflows and models sent over. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A PC in your network: render on another computer" />
+  <meta name="twitter:description" content="Add a second computer at home as a render machine: its address, the app’s add-on, a six-digit code to pair them, then workflows and models sent over. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>The engine room, 4 of 6</p>
+        <h1 id="a-h">A PC in your network <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Render on the computer in the next room.</p>
+        <p class="u-lede">Another computer at home, with a bigger graphics card, can do the rendering while you work here. The app controls its ComfyUI through a small add-on, paired by a code, so it can install workflows and send models there. Six steps.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:03</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="network-pc" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/network-pc/poster.jpg" alt="The film: A PC in your network" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>The whole way, from the address to “Your models”.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>A PC in your network. Render on the computer in the next room.</li>
+            <li><time>0:04</time>On that PC, start ComfyUI with the listen option, so it answers in your network. Then, on the Machines page, press Add a machine, choose A PC in your network, type its address and press Test.</li>
+            <li><time>0:18</time>Octarine then puts its add-on into that ComfyUI. Save it as a ZIP, unpack it into custom nodes, restart ComfyUI, and the add-on answers with its version.</li>
+            <li><time>0:28</time>Now the pairing. The same six digits appear on both computers. If they match, press Allow, on that PC, and nowhere else. Nobody else on the network can press it for you.</li>
+            <li><time>0:40</time>The app reads what that PC can run, then offers the workflows to install there. Nothing is installed until you tick it.</li>
+            <li><time>0:47</time>Later, Your models sends checkpoints and LoRAs across. What has a source, that PC downloads itself. The rest travels from this computer.</li>
+            <li><time>0:57</time>Only on a network you trust. Next: a cloud PC.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Get ComfyUI ready on the other PC</a></li>
+            <li><a href="#step-2"><span>2</span>Add the machine and test the address</a></li>
+            <li><a href="#step-3"><span>3</span>Put the add-on in</a></li>
+            <li><a href="#step-4"><span>4</span>Pair the two: Allow on that PC</a></li>
+            <li><a href="#step-5"><span>5</span>Choose what it can run</a></li>
+            <li><a href="#step-6"><span>6</span>Send models, restart, open</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>The app on this computer, and ComfyUI already installed on the other PC (<a href="usage-first-setup.html">First setup</a> shows the installer; it works the same on the other PC).</li>
+              <li>Both computers in the same home network, and a few minutes at the other PC: it has to say Allow once.</li>
+              <li>Nothing is charged for any of this: the other PC is yours.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Get ComfyUI ready on the other PC</h2></header>
+            <p>The PC you want to render on needs its own ComfyUI, started with the <code>--listen</code> option, so it answers in your network and not only on that PC. Allow ComfyUI when the Windows firewall asks. You also need that PC’s address: on Windows it is under Settings › Network &amp; internet › Properties › IPv4 address, something like <code>192.168.1.40</code>.</p>
+            <aside class="callout"><p><span class="runin">A home network you trust.</span> A ComfyUI started with <code>--listen</code> has no login of its own: anyone in the same network could queue a workflow on it. That is ComfyUI’s own exposure, and this feature does not close it. Use it at home, not on a shared or public network.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Add the machine and test the address</h2></header>
+            <p>Open the <span class="ui">Machines</span> page, press <span class="ui">Add a machine</span> and choose <span class="ui">A PC in your network</span>. Type the address and the port (8188 unless you changed it) and press <span class="ui">Test</span>. The app reads the PC’s system stats and answers, for example <i>ComfyUI answers. Windows · NVIDIA GeForce RTX 4070, 12 GB.</i> Nothing is changed on that PC. If it does not answer, the page lists the usual reasons under <i>If it does not answer</i>.</p>
+<figure class="shot"><a href="assets/usage/network-pc/02-address.webp"><img src="assets/usage/network-pc/02-address.webp" width="1800" height="830" alt="The address step of A PC in your network: address, port, Test, and the answer ComfyUI answers with the graphics card found" loading="lazy" decoding="async" /></a><figcaption>Address and port, then Test. The names in the screens are demo data.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Put the add-on in</h2></header>
+            <p>Next the app puts its add-on into that ComfyUI, because the add-on is what lets the app install workflows and send models there. <span class="ui">Save the add-on as a ZIP</span>, unpack it on the other PC into <code>ComfyUI › custom_nodes</code> and restart ComfyUI. The page checks and says <i>The add-on answers. Version 10.</i> before <span class="ui">Next: Pair</span> turns on.</p>
+<figure class="shot"><a href="assets/usage/network-pc/03-addon.webp"><img src="assets/usage/network-pc/03-addon.webp" width="1800" height="830" alt="The add-on step: Save the add-on as a ZIP, and the line The add-on answers. Version 10" loading="lazy" decoding="async" /></a><figcaption>The add-on, unpacked into custom_nodes.</figcaption></figure>
+            <p><span class="ui">Go on without it</span> saves a render-only machine: the app can send it renders but cannot see its models or install anything there.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Pair the two: Allow on that PC</h2></header>
+            <p>Now the pairing. The app shows six digits, and the same six digits appear in a dialog inside ComfyUI on the other PC. If they match, press <span class="ui">Allow</span> <b>on that PC</b>. The code is good for two minutes; <span class="ui">Show a new code</span> asks for another. No question there? Open ComfyUI on that PC in its browser; it shows while the page is open.</p>
+<figure class="shot"><a href="assets/usage/network-pc/04-pair.webp"><img src="assets/usage/network-pc/04-pair.webp" width="1800" height="980" alt="The Pair step: the code on this computer, and the question in ComfyUI on the other PC with Deny and Allow" loading="lazy" decoding="async" /></a><figcaption>The same code on both sides. The question on that PC still carries the app’s former name, Prompting Helper.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Why only on that PC.</span> The add-on accepts “Allow” only from the PC itself, so another web page open in its browser cannot press it for you. After Allow, the pairing key stays in this computer’s keychain, and the add-on refuses every request that is not signed with it.</p></aside>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Choose what it can run</h2></header>
+            <p>After Allow the machine is saved (named “Windows PC”, and you can <span class="ui">Rename</span> it). The next step reads what that PC can run: each base model is <i>Ready</i> or lists what is missing.</p>
+<figure class="shot"><a href="assets/usage/network-pc/05-can-run.webp"><img src="assets/usage/network-pc/05-can-run.webp" width="1800" height="1000" alt="What the Windows PC can run: the base models with Ready lamps" loading="lazy" decoding="async" /></a><figcaption>Checked just now: what is ready on that PC.</figcaption></figure>
+            <p><span class="ui">Next: Workflows</span> lists the core pipelines and your own workflows. Tick what that PC should render; the app installs their node packs and files there through the add-on, and ComfyUI restarts once at the end. Nothing is ticked for you.</p>
+<figure class="shot"><a href="assets/usage/network-pc/06-workflows.webp"><img src="assets/usage/network-pc/06-workflows.webp" width="1800" height="1000" alt="Workflows for the Windows PC: core pipelines grouped by base model with checkboxes" loading="lazy" decoding="async" /></a><figcaption>Tick what the PC should render.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Send models, restart, open</h2></header>
+            <p>On the <span class="ui">Machines</span> page the PC has its own rack: <span class="ui">Your models</span>, <span class="ui">Restart ComfyUI</span>, <span class="ui">Open ComfyUI</span>, and what it can run, with <span class="ui">Show all</span>.</p>
+<figure class="shot half"><a href="assets/usage/network-pc/07-rack.webp"><img src="assets/usage/network-pc/07-rack.webp" width="1228" height="480" alt="The rack of a paired Windows PC on the Machines page" loading="lazy" decoding="async" /></a><figcaption>The PC’s rack. “Free” is the price of your own computer.</figcaption></figure>
+            <p><span class="ui">Your models</span> sends your own checkpoints and LoRAs there. What the library knows a source for (Civitai or Hugging Face), that PC downloads itself; the rest goes from this computer over your network in pieces, and an interrupted send resumes where it stopped. The dialog first shows how each file would get there, and <span class="ui">Stop</span> ends a send in the middle.</p>
+<figure class="shot half"><a href="assets/usage/network-pc/08-models.webp"><img src="assets/usage/network-pc/08-models.webp" width="1344" height="800" alt="The Your models dialog for the Windows PC with search, filters and Check how 0 go" loading="lazy" decoding="async" /></a><figcaption>Pick what goes. The demo library is empty here.</figcaption></figure>
+            <p>A render that was refused for a missing model offers the same road: <i>Send it there</i>. How a render chooses between machines: <a href="machines.html#rules">Machines</a>.</p>
+          </section>
+
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-conditions.html"><span class="lab">Before this</span><b>LoRA conditions</b></a>
+            <a class="nx" href="usage-cloud.html"><span class="lab">Next</span><b>A cloud PC</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

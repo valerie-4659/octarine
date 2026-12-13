@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Machines: your own PC first, then the cloud — Octarine</title>
+  <meta name="description" content="Render on this PC, a PC in your network, a rented cloud PC on RunPod or Comfy Cloud. Each render goes to the first free machine, your own before the paid ones." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/machines.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/machines.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Machines: your own PC first, then the cloud" />
+  <meta property="og:description" content="Render on this PC, a PC in your network, a rented cloud PC on RunPod or Comfy Cloud. Each render goes to the first free machine, your own before the paid ones." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Machines: your own PC first, then the cloud" />
+  <meta name="twitter:description" content="Render on this PC, a PC in your network, a rented cloud PC on RunPod or Comfy Cloud. Each render goes to the first free machine, your own before the paid ones." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/machines.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/machines.js" defer></script>
+</head>
+<body class="machines">
+  <a class="skip" href="#kinds">Skip the dispatch console</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a aria-current="page" href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="disp-sec" id="dispatch" aria-labelledby="m-h">
+      <div class="disp-wrap">
+        <div class="disp-words">
+          <h1 id="m-h">Machines</h1>
+          <p class="disp-sub">Your own PC first. The paid ones only when it is busy.</p>
+          <p class="disp-lede">Every ComfyUI Octarine can use is a machine: this computer, a PC in your network, a cloud PC you rent on RunPod, a Comfy Cloud account. A render goes to the first free machine that can run it. A paid machine that is stopped is never started for you; it is simply passed by.</p>
+          <p class="disp-hint js-only">Press Render a few times. Untick a machine, or start the cloud PC. Click a finished picture to redo it.</p>
+        </div>
+
+        <div class="console">
+          <div class="crown">
+            <span class="legend">Render dispatch</span>
+            <span class="leds" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="worlds">
+            <!-- world 1: your own ComfyUIs share their jobs -->
+            <div class="world w-own" data-world="own">
+              <div class="w-head">
+                <p class="w-name">Your ComfyUIs <span>one job, any of them</span></p>
+                <button class="rk js-only" type="button" data-world="own">Render</button>
+              </div>
+              <div class="queue" aria-hidden="true"><span class="q-label">Waiting</span><span class="q-slots"></span></div>
+              <div class="bays">
+                <article class="bay" data-id="pc" data-ms="4200">
+                  <div class="win"><img src="assets/img/s/hill-painted-a.webp" alt="" width="560" height="376" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="w-state">Rendering</span><span class="bar" aria-hidden="true"><i></i></span></div>
+                  <div class="b-foot">
+                    <i class="lamp" aria-hidden="true"></i>
+                    <p class="b-name"><b>This computer</b><span>Yours</span></p>
+                    <label class="tick js-only"><input type="checkbox" checked /><span>Use for renders</span></label>
+                  </div>
+                </article>
+                <article class="bay" data-id="net" data-ms="5200">
+                  <div class="win"><img src="assets/img/s/hill-painted-d.webp" alt="" width="560" height="374" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="w-state">Rendering</span><span class="bar" aria-hidden="true"><i></i></span></div>
+                  <div class="b-foot">
+                    <i class="lamp" aria-hidden="true"></i>
+                    <p class="b-name"><b>A PC in your network</b><span>Yours</span></p>
+                    <label class="tick js-only"><input type="checkbox" checked /><span>Use for renders</span></label>
+                  </div>
+                </article>
+                <article class="bay paid stopped" data-id="pod" data-ms="3000">
+                  <div class="win empty"><img src="assets/img/s/hill-painted-c.webp" alt="" width="560" height="374" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="w-state">Stopped · costs only storage</span><span class="bar" aria-hidden="true"><i></i></span></div>
+                  <div class="b-foot">
+                    <i class="lamp" aria-hidden="true"></i>
+                    <p class="b-name"><b>Cloud PC 1</b><span class="paid-l">RunPod · paid</span></p>
+                    <button class="pod-k js-only" type="button" aria-pressed="false">Start</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- world 2: Comfy Cloud jobs stay on Comfy Cloud accounts -->
+            <div class="world w-cc" data-world="cc">
+              <div class="w-head">
+                <p class="w-name">Comfy Cloud <span>its jobs stay on your accounts</span></p>
+                <button class="rk js-only" type="button" data-world="cc">Render</button>
+              </div>
+              <div class="queue" aria-hidden="true"><span class="q-label">Waiting</span><span class="q-slots"></span></div>
+              <div class="bays">
+                <article class="bay paid" data-id="cc1" data-ms="3400">
+                  <div class="win"><img src="assets/img/s/hill-anima-a.webp" alt="" width="560" height="376" loading="lazy" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="w-state">Rendering</span><span class="bar" aria-hidden="true"><i></i></span></div>
+                  <div class="b-foot">
+                    <i class="lamp" aria-hidden="true"></i>
+                    <p class="b-name"><b>Comfy Cloud — private</b><span class="paid-l">Your account · paid</span></p>
+                    <label class="tick js-only"><input type="checkbox" checked /><span>Use for renders</span></label>
+                  </div>
+                </article>
+                <article class="bay paid" data-id="cc2" data-ms="3800">
+                  <div class="win empty"><img src="assets/img/s/hill-flux-b.webp" alt="" width="560" height="376" loading="lazy" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="w-state">Free</span><span class="bar" aria-hidden="true"><i></i></span></div>
+                  <div class="b-foot">
+                    <i class="lamp" aria-hidden="true"></i>
+                    <p class="b-name"><b>Comfy Cloud — studio</b><span class="paid-l">A second account · paid</span></p>
+                    <label class="tick js-only"><input type="checkbox" checked /><span>Use for renders</span></label>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="out">
+            <p class="out-l">Finished</p>
+            <ol class="mc-done" aria-label="Finished pictures">
+              <li><img src="assets/img/s/hill-painted-b.webp" alt="" width="560" height="376" loading="lazy" decoding="async" /></li>
+              <li><img src="assets/img/s/hill-painted-e.webp" alt="" width="560" height="374" loading="lazy" decoding="async" /></li>
+              <li><img src="assets/img/s/cast-wide.webp" alt="" width="560" height="419" loading="lazy" decoding="async" /></li>
+            </ol>
+            <p class="readout" aria-live="polite">The cloud PC is stopped, so it is passed by. Nothing starts it but you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet kinds-sheet" id="kinds" aria-labelledby="kinds-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Four kinds of machine</p>
+          <h2 id="kinds-h">Wherever the graphics card is.</h2>
+          <p>Add a machine on the Machines page: this computer, a PC in your network, a cloud PC to rent, or a Comfy Cloud account. Each one gets a rack of its own, and you can have as many as you like.</p>
+        </header>
+
+        <div class="kinds">
+          <!-- 1. This computer -->
+          <article class="kind k-pc" aria-labelledby="k1">
+            <div class="panel" data-panel="server">
+              <div class="p-top"><span class="legend">ComfyUI on this computer</span><span class="srv"><i class="lamp on" aria-hidden="true"></i><span class="srv-t">ready</span></span></div>
+              <p class="cline" aria-hidden="true"><span class="cl-t">To see the GUI go to: http://127.0.0.1:8188</span></p>
+              <div class="p-keys js-only">
+                <button class="pk" type="button" data-act="stop">Stop</button>
+                <button class="pk" type="button" data-act="restart">Restart</button>
+                <button class="pk" type="button" data-act="free">Free VRAM</button>
+                <button class="pk strong" type="button" data-act="render">Render</button>
+              </div>
+              <p class="p-read" aria-live="polite">Started by the app: no console window, no browser tab.</p>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">01</p>
+              <h3 id="k1">This computer</h3>
+              <p>The setup assistant installs ComfyUI, the node packs, the core workflows and the files for the base models you picked, on Windows, on macOS with Apple silicon and on Linux. Octarine starts ComfyUI itself, with no console window and no browser tab, and stops it when you quit. Render while it is off and it offers to start it and render.</p>
+              <p class="k-more"><a class="more" href="setup.html#assistant">The setup assistant</a></p>
+            </div>
+          </article>
+
+          <!-- 2. A PC in your network -->
+          <article class="kind k-net" aria-labelledby="k2">
+            <div class="panel" data-panel="send">
+              <div class="p-top"><span class="legend">Your models · to the PC in the other room</span><span class="srv"><i class="lamp on" aria-hidden="true"></i><span>paired</span></span></div>
+              <div class="xfer">
+                <p class="x-file"><b>my-anima-checkpoint.safetensors</b><span class="x-num">0 of 4.2 GB</span></p>
+                <div class="x-bar" aria-hidden="true"><i></i></div>
+              </div>
+              <div class="p-keys js-only">
+                <button class="pk strong" type="button" data-act="send">Send it there</button>
+                <button class="pk" type="button" data-act="halt" disabled>Stop</button>
+              </div>
+              <p class="p-read" aria-live="polite">Sent in pieces of 16 MiB. A stopped upload goes on where it stopped.</p>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">02</p>
+              <h3 id="k2">A PC in your network <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3>
+              <p>The PC with the big graphics card can stay in the other room. Octarine puts its add-on into that PC's ComfyUI, and you pair the two with a six-digit code and Allow on that PC. After that the app installs workflows there and sends your checkpoints and LoRAs over. For a home network you trust: ComfyUI listening on the network has no login of its own.</p>
+              <p class="k-more"><a class="more" href="setup.html#network">Pairing, step by step</a></p>
+            </div>
+          </article>
+
+          <!-- 3. A cloud PC on RunPod -->
+          <article class="kind k-pod" aria-labelledby="k3">
+            <div class="panel" data-panel="pod">
+              <div class="p-top"><span class="legend">Cloud PC 1</span><span class="srv"><i class="lamp on" aria-hidden="true"></i><span class="pod-t">Running · ready to render</span></span></div>
+              <div class="pod-meters">
+                <div class="idle">
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-bg" cx="60" cy="60" r="50" /><circle class="ring" cx="60" cy="60" r="50" pathLength="100" /></svg>
+                  <p class="idle-n"><b class="idle-m">0</b><span>of 20 minutes without a render</span></p>
+                </div>
+                <div class="limit">
+                  <p class="lim-l">Today <b class="lim-v">40 %</b></p>
+                  <div class="lim-bar" aria-hidden="true"><i></i><span class="lim-80"></span></div>
+                  <p class="lim-s">of your daily limit</p>
+                </div>
+              </div>
+              <div class="p-keys js-only">
+                <button class="pk strong" type="button" data-act="podrender">Render on it</button>
+                <button class="pk" type="button" data-act="keep" hidden>Keep going for today</button>
+              </div>
+              <p class="p-read" aria-live="polite">Stop after 20 minutes without a render: change the number, or 0 for never.</p>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">03</p>
+              <h3 id="k3">A cloud PC on RunPod <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3>
+              <p>No graphics card? Rent one for an evening on your own RunPod account. A wizard walks through the account, the key, the workflows and a daily limit, then rents and sets it up. It stops itself after twenty idle minutes unless you change that, and a stopped cloud PC costs only its storage. At the daily limit, renders to it are refused until midnight, or until you say Keep going for today.</p>
+              <p class="k-more"><a class="more" href="setup.html#runpod">The rent wizard</a></p>
+            </div>
+          </article>
+
+          <!-- 4. Comfy Cloud -->
+          <article class="kind k-cc" aria-labelledby="k4">
+            <div class="panel" data-panel="twins">
+              <div class="p-top"><span class="legend">Core workflows</span>
+                <span class="seg js-only" role="group" aria-label="Show the workflows for"><button type="button" aria-pressed="true" data-w="own">Your ComfyUI</button><button type="button" aria-pressed="false" data-w="cc">Comfy Cloud</button></span>
+              </div>
+              <ul class="twins">
+                <li><i class="lamp on" aria-hidden="true"></i><span class="tw-n">Anima — Pipeline v1<span class="tw-s"> · Comfy Cloud</span></span></li>
+                <li><i class="lamp on" aria-hidden="true"></i><span class="tw-n">Illustrious — Pipeline v2<span class="tw-s"> · Comfy Cloud</span></span></li>
+                <li><i class="lamp on" aria-hidden="true"></i><span class="tw-n">Krea 2 — Characters v2<span class="tw-s"> · Comfy Cloud</span></span></li>
+                <li><i class="lamp on" aria-hidden="true"></i><span class="tw-n">FLUX 3 Image — Pipeline v1<span class="tw-s"> · Comfy Cloud</span></span></li>
+                <li><i class="lamp on" aria-hidden="true"></i><span class="tw-n">Qwen Image 2.1 — Pipeline v1<span class="tw-s"> · Comfy Cloud</span></span></li>
+              </ul>
+              <p class="p-read" aria-live="polite">Each twin is made from its local workflow, so a change to one reaches the other.</p>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">04</p>
+              <h3 id="k4">Comfy Cloud</h3>
+              <p>Your own Comfy Cloud account, one key per account, and several accounts if you have them. Comfy Cloud installs nothing and has its own list of models, so ten of the picture pipelines (Anima, Illustrious, Krea 2, FLUX, Qwen Image and more) come with Comfy Cloud twins: the same workflow, rebuilt from what Comfy Cloud has.</p>
+              <p class="k-more"><a class="more" href="setup.html#comfy-cloud">Adding an account</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet rules-sheet" id="rules" aria-labelledby="mr-h">
+      <div class="sheet-in rules-in">
+        <header class="rules-head">
+          <p class="sec">Operator's notes</p>
+          <h2 id="mr-h">Who renders what.</h2>
+          <p>Five rules the dispatcher keeps, so a render never lands where it should not.</p>
+        </header>
+        <ol class="rules">
+          <li><span class="r-n" aria-hidden="true">1</span><div><h3>What it can run</h3><p>Every machine shows what it can run: ready, something missing, or not on this card. It checks a new machine once, and after that when you ask; never on a timer. Wan 2.2 video at home, for one, needs a 24 GB graphics card.</p></div></li>
+          <li><span class="r-n" aria-hidden="true">2</span><div><h3>The seed stays home</h3><p>Another graphics card gives a slightly different picture for the same seed, so Redo, variants and a seed search go back to the machine that made the picture. Pick another machine by hand at Render and it tells you so.</p></div></li>
+          <li><span class="r-n" aria-hidden="true">3</span><div><h3>Two worlds</h3><p>Your own ComfyUIs (this computer, a PC in your network, a cloud PC) share their jobs; the same workflow runs on all of them. A Comfy Cloud job goes only to your Comfy Cloud accounts, and a job for your own ComfyUI never falls back to Comfy Cloud.</p></div></li>
+          <li><span class="r-n" aria-hidden="true">4</span><div><h3>Waiting</h3><p>When every machine is busy, the render waits for a free one and says so. It does not go shopping.</p></div></li>
+          <li><span class="r-n" aria-hidden="true">5</span><div><h3>Image services</h3><p>Higgsfield, Wavespeed, Mage and Venice are not machines; an Image service job goes to them directly, on your own key. <a class="more" href="builder.html#services">Pictures</a> <a class="more" href="services.html">Every service</a></p></div></li>
+        </ol>
+        <div class="next">
+          <a class="key cream" href="workflows.html"><span class="arrow">←</span> Workflows</a>
+          <a class="key cream" href="usage-network-pc.html">How-to: a PC in your network <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-cloud.html">How-to: a cloud PC <span class="arrow">→</span></a>
+          <a class="key cream" href="setup.html">Setup <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

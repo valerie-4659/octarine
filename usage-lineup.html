@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Using the Lineup: many setups, one seed — Octarine</title>
+  <meta name="description" content="Put one picture to many setups at once, compare them on the same seed, open the winner as a temporary job, and carry its setup back with the seed locked." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-lineup.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-lineup.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Using the Lineup: many setups, one seed" />
+  <meta property="og:description" content="Put one picture to many setups at once, compare them on the same seed, open the winner as a temporary job, and carry its setup back with the seed locked." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Using the Lineup: many setups, one seed" />
+  <meta name="twitter:description" content="Put one picture to many setups at once, compare them on the same seed, open the winner as a temporary job, and carry its setup back with the seed locked." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Picture craft, 1 of 7</p>
+        <h1 id="a-h">Using the Lineup</h1>
+        <p class="u-dek">One picture, many setups, one winner.</p>
+        <p class="u-lede">The Lineup puts one picture to many setups at once, so you can see which one deserves your afternoon. Two boards: Jobs compares whole jobs (one picture's setup: base model, workflow, checkpoint, people and words) on one seed, Seeds tunes one setup across seeds. Seven steps.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="lineup" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/lineup/poster.jpg" alt="The film: Using the Lineup" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>From one picture to the setup worth keeping.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Lineup. One picture, put to many setups at once, so you can see which one deserves your afternoon.</li>
+            <li><time>0:08</time>Open it with the Lineup button in the Builder head. It opens on Jobs, and nothing renders until you say so.</li>
+            <li><time>0:15</time>Press Jobs and tick the jobs to compare. Each tick is a row, with the checkpoint you chose.</li>
+            <li><time>0:22</time>Press Render. Every row draws your picture on the same seed. Quick is the cheap check: does this checkpoint fit at all.</li>
+            <li><time>0:31</time>Click a cell and it wipes against row one. Fullscreen lays every picture side by side, which is the honest way to argue.</li>
+            <li><time>0:39</time>Found the winner? Open as temporary job. Your prompt, that job's machine, the seed kept. Then Keep as job, or Discard.</li>
+            <li><time>0:49</time>Seeds is the other board. Candidates down the side, seeds across the top, and a thumb for each.</li>
+            <li><time>0:55</time>Candidate adds a row: from the Builder, a duplicate, a phrase dropped, or the same words on other setups.</li>
+            <li><time>1:03</time>Use this setup carries the winner into the Builder, seed locked. Closing the board is not throwing it away.</li>
+            <li><time>1:10</time>Compare. Pick. Tune.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open the Lineup</a></li>
+            <li><a href="#step-2"><span>2</span>Pick the jobs to compare</a></li>
+            <li><a href="#step-3"><span>3</span>Render, compare, go fullscreen</a></li>
+            <li><a href="#step-4"><span>4</span>Found the winner?</a></li>
+            <li><a href="#step-5"><span>5</span>Seeds is the other board</a></li>
+            <li><a href="#step-6"><span>6</span>Add a candidate</a></li>
+            <li><a href="#step-7"><span>7</span>Use this setup</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job that renders: <a href="usage-first-render.html">Your first render</a> shows how to get there.</li>
+              <li>A character in the picture, if you want one: <a href="usage-character.html">A character that stays the same</a>.</li>
+              <li>More than one checkpoint to compare, set up as in <a href="usage-models.html">Models</a>. A checkpoint is fixed to its job's base model.</li>
+              <li>Draft and Prod (the finished picture on the Draft's seed), if you want to take a winner on: <a href="usage-draft-to-final.html">From Draft to final</a>. Another way to try one prompt on several models is <a href="usage-try-models.html">Try on other models</a>.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the Lineup</h2></header>
+            <p>In the Builder head, next to <span class="ui">Repair</span> and <span class="ui">Process</span>, press <span class="ui">Lineup</span>. The board opens on <span class="ui">Jobs</span> and nothing renders until you say so. The Lineup borrows your Builder for the length of the visit; closing it does not throw your work away.</p>
+            <figure class="shot"><a href="assets/usage/lineup/01-door.webp"><img src="assets/usage/lineup/01-door.webp" width="1800" height="144" alt="The Builder head with the Lineup button highlighted next to Repair" loading="lazy" decoding="async" /></a><figcaption>The Lineup button sits in the Builder head.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Same picture, many setups.</span> The Lineup holds the prompt and the seed still and changes the setup. That is the difference to <a href="usage-try-models.html">Try on other models</a>: there, lanes (the columns of the sheet, one per base model, checkpoint or hosted service) are not jobs and the sheet starts from the Recent row; here every row is a job you already have.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Pick the jobs to compare</h2></header>
+            <p>Press <span class="ui">Jobs</span> at the foot of the board. <span class="ui">Compare with jobs</span> lists your jobs, each with the checkpoint it uses. Tick the ones you want; each tick becomes a row. Rows on another base model carry a note that their noise differs, so compare rows, not single cells.</p>
+            <figure class="shot"><a href="assets/usage/lineup/02-picker.webp"><img src="assets/usage/lineup/02-picker.webp" width="1800" height="1104" alt="The Lineup with the Compare with jobs panel open, listing Anima studio and Krea 2 portraits, each with a ticked checkpoint" loading="lazy" decoding="async" /></a><figcaption>Each ticked checkpoint becomes a row on the board.</figcaption></figure>
+            <p>The first row is always the job you came from. Its picture is the reference the others are compared against.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Render, compare, go fullscreen</h2></header>
+            <p><span class="ui">Render</span> sends every row out on the same seed, as a Draft at each row's own steps. <span class="ui">Quick</span> is the cheap check: one base pass at the count in the <span class="ui">Quick steps</span> field, ten by default, to tell whether a checkpoint fits at all. For how Draft and Prod work, see <a href="usage-draft-to-final.html">From Draft to final</a>.</p>
+            <p>Click a cell and it goes onto the stage, wiped against row one. <span class="ui">Fullscreen</span> lays every picture side by side, which is the honest way to argue. The stage has the thumbs and keys for judging: up for a thumbs up, down for a thumbs down, left and right to walk the seeds. <span class="ui">Judge all in stage</span> does it for the whole board.</p>
+            <figure class="shot"><a href="assets/usage/lineup/03-board.webp"><img src="assets/usage/lineup/03-board.webp" width="1800" height="1104" alt="The Lineup Jobs board with three rows, Illustrious, Anima and Krea 2, one picture each, and the Anima cell wiped against the first row on the stage" loading="lazy" decoding="async" /></a><figcaption>The stage wipes the clicked cell against row one.</figcaption></figure>
+            <figure class="shot"><a href="assets/usage/lineup/04-grid.webp"><img src="assets/usage/lineup/04-grid.webp" width="1800" height="1126" alt="The fullscreen grid showing the three jobs side by side on the same seed, titled All jobs, same seed" loading="lazy" decoding="async" /></a><figcaption>Fullscreen: every job, same seed, side by side.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Found the winner? Open it as a temporary job</h2></header>
+            <p><span class="ui">Open as temporary job</span> makes a real job out of the selected row, with your prompt, that job's machine and the seed kept. The Builder head then shows a <span class="ui">Temporary</span> chip with three buttons: <span class="ui">Keep as job</span> turns it into an ordinary job, <span class="ui">Back to …</span> returns to the job you came from and leaves the temporary one waiting, <span class="ui">Discard</span> deletes it after one confirmation. The pictures it saved stay.</p>
+            <figure class="shot"><a href="assets/usage/lineup/05-tempjob.webp"><img src="assets/usage/lineup/05-tempjob.webp" width="1590" height="156" alt="The Builder head of a temporary job: the Temporary chip, Keep as job, Back to Night street, and Discard" loading="lazy" decoding="async" /></a><figcaption>A temporary job, with its three ways out.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Seeds is the other board</h2></header>
+            <p>Press <span class="ui">Seeds</span> at the top. Candidates run down the side, seeds across the top, and every cell has a thumb. The footer sets how many seeds a new board lays out, from two to six, and how far apart they are. This is the board for tuning one setup: same words, other seeds, and several variants of the setup at once.</p>
+            <figure class="shot"><a href="assets/usage/lineup/06-seeds.webp"><img src="assets/usage/lineup/06-seeds.webp" width="1800" height="1104" alt="The Lineup Seeds board: three candidate rows and four seed columns, with thumbs up and down marked on the thumbnails" loading="lazy" decoding="async" /></a><figcaption>Candidates down the side, seeds across the top.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Add a candidate</h2></header>
+            <p><span class="ui">Candidate</span> adds a row. <span class="ui">From builder</span> takes the current prompt, <span class="ui">Duplicate row</span> copies a row, <span class="ui">Vary one stage</span> swaps one section, <span class="ui">Drop a phrase</span> removes a word, and <span class="ui">Ask AI with picture</span> lets a model rewrite the prompt after looking at the picture. <span class="ui">Spread across setups</span> puts the same words on other setups, and <span class="ui">From deck</span> takes a saved job card.</p>
+            <figure class="shot"><a href="assets/usage/lineup/07-candidate.webp"><img src="assets/usage/lineup/07-candidate.webp" width="1800" height="1104" alt="The Candidate menu open over the Seeds board with the entries From builder, Duplicate row, Vary one stage, Drop a phrase, Ask AI with picture, Spread across setups and From deck" loading="lazy" decoding="async" /></a><figcaption>The Candidate menu.</figcaption></figure>
+            <p>A good cell can be kept: the <span class="ui">Shelf</span> holds what you kept, and it survives <span class="ui">Discard &amp; keep setup</span> and <span class="ui">Discard &amp; restore builder</span>.</p>
+            <figure class="shot half"><a href="assets/usage/lineup/08-shelf.webp"><img src="assets/usage/lineup/08-shelf.webp" width="1800" height="1104" alt="The Shelf panel with two kept ideas, each with a picture, its checkpoint, a prompt and a Use this button" loading="lazy" decoding="async" /></a><figcaption>The Shelf: kept setups, one click from the Builder.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Use this setup</h2></header>
+            <p><span class="ui">Use this setup</span> carries the winning row into the Builder with the seed locked. After that you are back in the ordinary Builder, where the Draft and Prod buttons take over. <span class="ui">Discard &amp; restore builder</span> gives the Builder back exactly as it was before the visit; <span class="ui">Discard &amp; keep setup</span> keeps what you changed.</p>
+            <figure class="shot"><a href="assets/usage/lineup/09-builder.webp"><img src="assets/usage/lineup/09-builder.webp" width="1800" height="144" alt="The Builder head after Use this setup: the checkpoint of the winning row and the locked seed" loading="lazy" decoding="async" /></a><figcaption>The Builder with the winner's checkpoint and its seed locked.</figcaption></figure>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-backgrounds.html"><span class="lab">Before this</span><b>Backgrounds: places for every model</b></a>
+            <a class="nx" href="usage-try-models.html"><span class="lab">Next</span><b>Try on other models</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

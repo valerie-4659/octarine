@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Octarine">
+  <title>Octarine</title>
+  <defs>
+    <linearGradient id="m-g" gradientUnits="userSpaceOnUse" x1="31" y1="10" x2="54" y2="33">
+      <stop offset="0" stop-color="#d2fc4a"/>
+      <stop offset=".55" stop-color="#f7fe94"/>
+      <stop offset="1" stop-color="#d2fc4a"/>
+    </linearGradient>
+    <filter id="m-glow" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.68"/>
+    </filter>
+    <filter id="m-halo" x="-150%" y="-150%" width="400%" height="400%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8.83"/>
+    </filter>
+    <filter id="m-bloom" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.66"/>
+    </filter>
+  </defs>
+  <path d="M42.24 10.28L53.72 21.76L44.79 25.46L38.54 19.21Z" fill="#ab4afb" opacity="0.9" filter="url(#m-halo)"/>
+    <path d="M42.24 10.28L53.72 21.76L44.79 25.46L38.54 19.21Z" fill="#ab4afb" opacity="0.9" filter="url(#m-glow)"/>
+    <path d="M42.24 10.28L53.72 21.76L44.79 25.46L38.54 19.21Z" fill="#d2fc4a" opacity=".55" filter="url(#m-bloom)"/>
+    <path d="M52.25 24.88L52.25 41.12L43.32 37.42L43.32 28.58Z" fill="#e6857e"/>
+    <path d="M51.77 42.29L40.29 53.77L36.59 44.84L42.84 38.59Z" fill="#de8f57"/>
+    <path d="M39.12 54.25L22.88 54.25L26.58 45.32L35.42 45.32Z" fill="#bca341"/>
+    <path d="M21.71 53.77L10.23 42.29L19.16 38.59L25.41 44.84Z" fill="#69ba7c"/>
+    <path d="M9.75 41.12L9.75 24.88L18.68 28.58L18.68 37.42Z" fill="#14bbc2"/>
+    <path d="M10.23 23.71L21.71 12.23L25.41 21.16L19.16 27.41Z" fill="#6fa7ee"/>
+    <path d="M22.88 11.75L39.12 11.75L35.42 20.68L26.58 20.68Z" fill="#b093e5"/>
+    <path d="M42.24 10.28L53.72 21.76L44.79 25.46L38.54 19.21Z" fill="url(#m-g)"/>
+</svg>

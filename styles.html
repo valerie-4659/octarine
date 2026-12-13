@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Styles: one look, in every model's words — Octarine</title>
+  <meta name="description" content="Style Blocks for every model: a shelf of named looks, each sent in the form its model reads, made from a picture, refined with AI, shared as a pack." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/styles.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/styles.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Styles: one look, in every model's words" />
+  <meta property="og:description" content="Style Blocks for every model: a shelf of named looks, each sent in the form its model reads, made from a picture, refined with AI, shared as a pack." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Styles: one look, in every model's words" />
+  <meta name="twitter:description" content="Style Blocks for every model: a shelf of named looks, each sent in the form its model reads, made from a picture, refined with AI, shared as a pack." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/styles.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="styles-page">
+  <a class="skip" href="#library">Skip the style press</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a aria-current="page" href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="st-sec" id="press" aria-labelledby="st-h">
+      <div class="st-wrap">
+        <div class="st-words">
+          <h1 id="st-h">Styles</h1>
+          <p class="st-sub">One look. Every model's words.</p>
+          <p class="st-lede">A Style Block is one named look for the whole picture: gouache, a frame of TV anime, 35mm film. Choose one for a job, and Octarine hands it to each model in the form that model reads: a paragraph after the scene, tags in the header, or a STYLE block. Same choice, four dialects.</p>
+          <div class="ctl js-only" role="group" aria-label="The job's model">
+            <span class="ctl-l">Model</span>
+            <button class="mk" type="button" data-m="krea" aria-pressed="true">Krea 2</button>
+            <button class="mk" type="button" data-m="anima" aria-pressed="false">Anima</button>
+            <button class="mk" type="button" data-m="illu" aria-pressed="false">Illustrious</button>
+            <button class="mk" type="button" data-m="gpt" aria-pressed="false">GPT Image</button>
+          </div>
+          <div class="ctl js-only" role="group" aria-label="Sent as">
+            <span class="ctl-l">Sent as</span>
+            <button class="fm" type="button" data-f="auto" aria-pressed="true">Follows the job (Krea 2 — the paragraph)</button>
+            <button class="fm" type="button" data-f="paragraph" aria-pressed="false">The paragraph</button>
+            <button class="fm" type="button" data-f="tags" aria-pressed="false">The tags</button>
+            <button class="fm" type="button" data-f="both" aria-pressed="false">The tags and the paragraph</button>
+          </div>
+        </div>
+
+        <div class="press">
+          <div class="crown"><span class="legend">Style block · Iris on the hill</span><span class="leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="pr-body">
+            <div class="well">
+              <img class="w-img on" src="assets/img/hill-painted-a.webp" width="1600" height="1074" alt="Iris on a grassy hill beside a lone old oak, painted in gouache" />
+              <img class="w-img" data-k="anime" src="assets/img/hill-anima-a.webp" width="1000" height="671" alt="The same hill as a clean anime frame, soft cel shading" loading="lazy" decoding="async" />
+              <img class="w-img" data-k="line" src="assets/img/hill-illu-a.webp" width="1000" height="671" alt="The same hill with bold outlines and saturated flat colour" loading="lazy" decoding="async" />
+              <img class="w-img" data-k="film" src="assets/img/hill-flux-a.webp" width="1000" height="671" alt="The same hill as a 35mm photograph at golden hour" loading="lazy" decoding="async" />
+            </div>
+            <ul class="slides js-only" role="radiogroup" aria-label="Style Block">
+              <li><button type="button" role="radio" aria-checked="true" data-s="gouache"><img src="assets/img/s/hill-painted-a.webp" alt="" width="560" height="376" /><b>Gouache Illustration</b><span>Written for Krea 2</span></button></li>
+              <li><button type="button" role="radio" aria-checked="false" data-s="anime"><img src="assets/img/s/hill-anima-a.webp" alt="" width="560" height="376" /><b>Anime Screenshot (tags)</b><span>Illustrious · NoobAI · Anima</span></button></li>
+              <li><button type="button" role="radio" aria-checked="false" data-s="line"><img src="assets/img/hill-illu-a.webp" alt="" width="1000" height="671" /><b>Thick Lineart (tags)</b><span>Illustrious · NoobAI · Anima</span></button></li>
+              <li><button type="button" role="radio" aria-checked="false" data-s="film"><img src="assets/img/s/hill-flux-a.webp" alt="" width="560" height="376" /><b>35mm Photography</b><span>Written for Krea 2</span></button></li>
+            </ul>
+            <div class="rcpt" aria-live="polite">
+              <p class="rc-h">What <span class="rc-model">Krea 2</span> is sent of <span class="rc-style">Gouache Illustration</span></p>
+              <div class="lane ln-head" hidden><b>Header</b><p><i class="ph">the job's header</i><span class="rc-tags"></span></p></div>
+              <div class="lane ln-scene"><b class="ln-scene-l">Scene</b><p><i class="ph">Iris on the hill, as this model reads a scene</i></p></div>
+              <div class="lane ln-style"><b class="ln-style-l">Style</b><p class="rc-para">An opaque gouache painting style built on flat, velvety matte areas of colour laid side by side, crisp edges where one shape meets the next, soft dry-brush passages and slight streaks where the paint thins, a chalky, slightly pastel palette with bold accents, simplified forms that keep the brush visible, and the warm, handmade charm of mid-century book and poster illustration. Influenced by: Mary Blair, mid-century Disney concept art, Gyo Fujikawa, contemporary gouache illustration.</p></div>
+              <p class="rc-note">Sent in Krea2 mode as a paragraph after the scene, word for word.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="st-foot">The four pictures were made for the website with AI image models to show the idea; they are not renders of these Style Blocks. The words on the receipt are the styles' own, as the app sends them.</p>
+    </section>
+
+    <section class="sheet" id="library" aria-labelledby="lb-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The style library</p>
+          <h2 id="lb-h">Hundreds of looks, each with a name a model knows.</h2>
+          <p>A style ships only when it names a tradition, a medium or a process a model has learned. Adjective soups that change nothing sit on the Archive shelf, kept but out of the way.</p>
+        </header>
+        <dl class="plate">
+          <div><dt>The Krea 2 pack</dt><dd><b>285</b> styles in eight groups, artists and studios included, plus thirty more for photo, paint and sketch: instant film, cyanotype, gouache, red chalk.</dd></div>
+          <div><dt>The tag pack</dt><dd><b>54</b> styles written for Illustrious, NoobAI and Anima: medium tags and artist tags, every one checked against Danbooru.</dd></div>
+          <div><dt>GPT Image</dt><dd><b>50</b> styles, each a STYLE paragraph of its own.</dd></div>
+          <div><dt>Artists</dt><dd>The old Artist transformer's artists and styles, read-only; Duplicate to edit makes one yours.</dd></div>
+        </dl>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/styles-page.jpg"><img src="assets/shots/styles-page.jpg" width="1800" height="1125" alt="The Styles page in the app: Write a style, Export styles and Import styles in the head, the Look pills, the Written for select, the shelves and a grid of style tiles" loading="lazy" decoding="async" /></a>
+          <figcaption>The Styles page: the same library the Builder opens, with its own place in the sidebar.</figcaption>
+        </figure>
+        <div class="m-cols">
+          <p><span class="runin">Written for.</span> Every style says which model it was written for, and the library opens on the job's model. That only narrows what is offered: any style goes with any model.</p>
+          <p><span class="runin">Look.</span> Each tile carries a Look label: Realistic, Semi-real, Painterly, Stylised, Comic &amp; anime or Abstract, so a shelf can be read at a glance.</p>
+          <p><span class="runin">Stars.</span> One to three stars on any tile, a Favourites shelf with the most stars first, Recently used, and a star filter on every shelf.</p>
+          <p><span class="runin">Yours to change.</span> Every style is editable. A shipped one you change becomes your version, with Reset to original beside it; Hide takes one off the shelves without deleting it.</p>
+          <p><span class="runin">The Styles page.</span> Browsing chooses nothing: a click opens the editor, and the arrow keys step through the shelf as it is shown. Choosing a style for a job stays in the Builder's Style block.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="models" aria-labelledby="md-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Who gets what</p>
+          <h2 id="md-h">Each model in the form its encoder reads.</h2>
+          <p>A paragraph means nothing to a model trained on tags, and a tag list says little to one trained on sentences. So the job's model decides where the style goes, and you can overrule it.</p>
+        </header>
+        <table class="who">
+          <caption class="sr">What a Style Block becomes, by model</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">What it gets</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Krea 2, FLUX, Qwen, Z, Wan</th><td>The paragraph word for word, after the scene and before any trigger words. The subject reads first.</td></tr>
+            <tr><th scope="row">Anima</th><td>The style's tags in the header, where its tag training looks for style, and the paragraph after the scene.</td></tr>
+            <tr><th scope="row">Illustrious, NoobAI, Pony</th><td>The tags only. An artist tag goes in as the bare name.</td></tr>
+            <tr><th scope="row">GPT Image</th><td>The paragraph under its own STYLE heading.</td></tr>
+            <tr><th scope="row">Standard</th><td>Nothing: the prompt goes out exactly as written.</td></tr>
+          </tbody>
+        </table>
+        <figure class="app-shot">
+          <a class="app-shot-a" href="assets/usage/styles/06-panel.webp"><img src="assets/usage/styles/06-panel.webp" width="1422" height="657" alt="The Style block rack in the Builder's Polish stage with a chosen style, its Sent as select and the line that says what is sent" loading="lazy" decoding="async" /></a>
+          <figcaption>The Style block in the Builder: the chosen style, Sent as, and one line saying what the model gets.</figcaption>
+        </figure>
+        <div class="m-cols">
+          <p><span class="runin">Sent as.</span> Follows the job, The paragraph, The tags, The tags and the paragraph, or a wording written for one model. The job's model only picks the default, and the panel says in words what goes out.</p>
+          <p><span class="runin">An own wording per model.</span> A style can hold a long paragraph for Krea 2 and a one-line wording for Anima side by side. That model gets its own wording; every other model keeps the paragraph.</p>
+          <p><span class="runin">The style wins.</span> While a Style Block is chosen, the style words of the Description are left out of what is sent, and the panel names them. One switch keeps them.</p>
+          <p><span class="runin">Never through a cleaner.</span> A style goes out word for word. "No cel shading" stays "no cel shading".</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="picture" aria-labelledby="pc-h">
+      <div class="sheet-in pc">
+        <div class="pc-pic">
+          <div class="crop" style="--x:28%">
+            <img src="assets/img/wf-studio.webp" width="2000" height="1342" alt="A painted picture of Iris in a sunlit painter's studio, a fine brush in her hand, beside an easel" loading="lazy" decoding="async" />
+            <span class="crop-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <input class="crop-range js-only" type="range" min="0" max="100" value="38" aria-label="Move the 4:3 frame across the picture" />
+          </div>
+          <p class="pc-hint js-only">Drag across the picture, or Tab to it and use the arrow keys: the tile keeps the part inside the 4:3 frame.</p>
+        </div>
+        <div class="pc-copy">
+          <p class="sec">Out of a picture</p>
+          <h2 id="pc-h">Like that one? Make it a style.</h2>
+          <p>Open a picture in Images, then Outfit &amp; style, then Extract › Art style. Three ways in, all into the same fields you can still edit:</p>
+          <ol class="ways">
+            <li><b>Read art style</b><span>The picture and its prompt are read for the style. Keep background effect, on by default, keeps a device behind any subject, such as a scene split into four glowing panels.</span></li>
+            <li><b>AI picks from prompt</b><span>The passages of the prompt that are style, word for word, each checked to stand in the prompt.</span></li>
+            <li><b>Mark it yourself</b><span>Select the words in the prompt and press Use marked text. Free.</span></li>
+          </ol>
+          <p>Save cuts the picture to the tile's 4:3, where you drag and zoom it, and stores it as the style's picture.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="ai" aria-labelledby="ai-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Refine with AI</p>
+          <h2 id="ai-h">The AI proposes. You choose.</h2>
+          <p>Under the editor's fields, one AI of your choice reworks the style on request. Every answer comes back as a proposal with the changed part marked; nothing is written over your words.</p>
+        </header>
+        <ul class="asks" aria-label="Quick asks in the editor">
+          <li>Stronger</li><li>Softer</li><li>More painterly</li><li>Closer to a photo</li><li>Keep faces intact</li><li>Fill the eight fields</li><li>No mood words</li><li>Shorter</li>
+        </ul>
+        <figure class="app-shot">
+          <a class="app-shot-a" href="assets/usage/styles/05-refine.webp"><img src="assets/usage/styles/05-refine.webp" width="1800" height="1245" alt="Refine with AI in the style editor: the quick asks, a free line for your own request, and a proposal with the buttons Use paragraph and tags, Only the paragraph, Only the tags, Keep mine, Try again and Keep as a new style" loading="lazy" decoding="async" /></a>
+          <figcaption>A proposal in the style editor: take all of it, a part of it, or none.</figcaption>
+        </figure>
+        <div class="m-cols">
+          <p><span class="runin">For other models.</span> Write the tags from the paragraph, write the paragraph from the tags, or write an own wording for one model.</p>
+          <p><span class="runin">Three variations.</span> Up to three whole styles of the same family; use one, keep one as a new style, or discard them.</p>
+          <p><span class="runin">It sees the picture.</span> With "Show the AI the style's picture" on, only models that can see are offered. Off, the words go alone.</p>
+          <p><span class="runin">Known tags only.</span> A tag the library does not know is left out and named, each one a button to add it anyway.</p>
+          <p><span class="runin">A whole shelf.</span> Write the missing tags fills in tags for every style on screen that has a paragraph and none, one at a time, after saying how many and with which model.</p>
+          <p><span class="runin">Proposals stay.</span> They survive closing the editor and stepping on to the next style.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="share" aria-labelledby="sh-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Previews, packs, the Atlas</p>
+          <h2 id="sh-h">See it, share it, and a world to put it in.</h2>
+        </header>
+        <div class="three">
+          <div>
+            <h3>Render a preview</h3>
+            <p>Any style without a picture can render one through a single fixed preview setup: the same café scene for every style, so the pictures compare. Model, checkpoint and Draft or Quality are chosen once. Render previews works through a whole shelf, one picture at a time. A render over a picture of your own comes back as a choice, Use this picture or Keep mine.</p>
+          </div>
+          <div>
+            <h3>Style packs</h3>
+            <p>Export styles writes your own styles, and shipped ones you changed, into a ZIP with their pictures. Import styles skips a style it already has word for word and brings one with other words in as "Name (imported)". Nothing is overwritten.</p>
+          </div>
+          <div>
+            <h3>The Style Atlas</h3>
+            <p>502 places ship in the Builder's Background list, by group, and 40 lights among the Shot setups, as Lighting Setup and Lighting Mood. Each place is a long, ready prompt.</p>
+          </div>
+        </div>
+
+        <div class="atlas">
+          <div class="at-tabs js-only" role="tablist" aria-label="Style Atlas index">
+            <button type="button" role="tab" aria-selected="true" data-t="city">City <i>109</i></button>
+            <button type="button" role="tab" aria-selected="false" data-t="library">Library <i>15</i></button>
+            <button type="button" role="tab" aria-selected="false" data-t="forest">Forest <i>9</i></button>
+            <button type="button" role="tab" aria-selected="false" data-t="coast">Coast <i>7</i></button>
+            <button type="button" role="tab" aria-selected="false" data-t="magic">Magic Places <i>6</i></button>
+            <button type="button" role="tab" aria-selected="false" data-t="light">Lights <i>40</i></button>
+          </div>
+          <div class="at-card" role="tabpanel" aria-live="polite">
+            <p class="at-group">City</p>
+            <ul class="at-names"><li>Cuban City</li><li class="on">Havana Seafront</li><li>Mexican Colonial Town</li><li>Mexico City Historic Center</li><li>Cartagena Walled City</li></ul>
+            <p class="at-prompt"><b>Havana Seafront</b> Havana Malecón seafront, long low sea wall, pastel colonial facades facing the ocean, salt-worn arcades, with waves breaking against the sea wall, salt-stained columns and a wide open horizon over the water</p>
+          </div>
+        </div>
+        <p class="note">The places and lights come from Style Atlas (github.com/atlasimp/Style_Atlas) and ship with the app; the names and prompts above are theirs, as the app lists them.</p>
+
+        <div class="next">
+          <a class="key cream" href="wildcards.html"><span class="arrow">←</span> Wildcards</a>
+          <a class="key cream" href="usage-styles.html">How-to: a style from a picture <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

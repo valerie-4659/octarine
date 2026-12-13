@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://valerie-4659.github.io/octarine/sitemap.xml

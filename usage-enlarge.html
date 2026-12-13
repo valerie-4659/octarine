@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Enlarging a picture — Octarine</title>
+  <meta name="description" content="Make a finished picture bigger and keep it itself: pick an engine from faithful to inventive, paint regions with their own settings, render them one after the other and keep the result." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-enlarge.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-enlarge.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Enlarging a picture" />
+  <meta property="og:description" content="Make a finished picture bigger and keep it itself: pick an engine from faithful to inventive, paint regions with their own settings, render them one after the other and keep the result." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Enlarging a picture" />
+  <meta name="twitter:description" content="Make a finished picture bigger and keep it itself: pick an engine from faithful to inventive, paint regions with their own settings, render them one after the other and keep the result." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    .u-tip { margin: 1rem 0 1.2rem 3.6rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--ink-3); font-family: var(--display); font-size: .88rem; line-height: 1.5; color: var(--ink-2); }
+    @media (max-width: 760px) { .u-tip { margin-left: 0; } }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Finishing, 3 of 3</p>
+        <h1 id="a-h">Enlarging a picture</h1>
+        <p class="u-dek">Bigger, and still itself: engines, painted regions, the Stack.</p>
+        <p class="u-lede">A finished picture is the size the model made it. The Enlarge station makes it bigger, and lets you decide how much of it an engine may invent: nothing, a little, or a lot, and where in the picture. Six steps from the start page to the kept version.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 8 minutes</li><li>Film <span data-film-len>1:06</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="enlarge" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/enlarge/poster.jpg" alt="The film: Enlarging a picture" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Paint first. Then render.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Enlarge. Bigger, and still itself.</li>
+            <li><time>0:03</time>The start page takes a picture by import, paste or drop, and lists your latest pictures to pick from.</li>
+            <li><time>0:10</time>One list of engines, from keeping it as it is to adding detail. Each says where it runs: on this computer, on your ComfyUI, or a service on your own key.</li>
+            <li><time>0:20</time>Pick an engine and its settings show. Kandinsky has a creativity knob. The size is one for the whole picture: two, three or four times.</li>
+            <li><time>0:30</time>Regions. Paint the picture in up to six colours, and give each colour its own engine and its own settings.</li>
+            <li><time>0:36</time>Render all makes the base first, then each colour, one after the other. A row that fails says why, and offers Try again.</li>
+            <li><time>0:45</time>Every run lands in the Stack as a layer. A region arrives already masked, in its own place. Compare, match the colour, paint the mask.</li>
+            <li><time>0:54</time>Keep writes the combined picture as a new version beside your render. Or open it in the Canvas, and go on.</li>
+            <li><time>1:01</time>Paint first. Then render.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>A picture in</a></li>
+            <li><a href="#step-2"><span>2</span>The station, and one size</a></li>
+            <li><a href="#step-3"><span>3</span>Engines, from faithful to inventive</a></li>
+            <li><a href="#step-4"><span>4</span>Regions: paint first, then render</a></li>
+            <li><a href="#step-5"><span>5</span>Render all, one after the other</a></li>
+            <li><a href="#step-6"><span>6</span>The Stack, and Keep</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A picture: any file, or one of your latest, or one sent from the Canvas.</li>
+              <li>The free engines run on this PC (Plain resize, Real-ESRGAN) or on your ComfyUI (SeedVR2, Kandinsky ImageSR). Topaz and Magnific are paid services on your own key; the station says which an engine is before you press.</li>
+              <li>For the overview of the feature, the <a href="enlarge.html">Enlarge</a> page.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">A picture in</h2></header>
+            <p><span class="ui">Enlarge</span> is in the sidebar, under <span class="ui">Finish</span>. With nothing on the station it is a start page: <span class="ui">Import a picture</span>, <span class="ui">Paste picture</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>V</kbd>), or drop a file on the frame, and a door to <span class="ui">From Images</span>. Under them are your latest pictures, ten at a time, with a button for the older ones. A pick opens it at full size.</p>
+            <p>The Canvas's <span class="ui">Send to</span> menu and the Gallery open the station with a picture already on it.</p>
+            <figure class="shot"><a href="assets/usage/enlarge/01-start.webp"><img src="assets/usage/enlarge/01-start.webp" width="2490" height="1800" alt="The Enlarge start page: a frame saying Bring a picture to enlarge, with Import a picture and Paste picture, and a From Images button below it" loading="lazy" decoding="async" /></a><figcaption>The start page: import, paste or drop a picture.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The station, and one size</h2></header>
+            <p>The head names the picture and its size, and carries the four views: <span class="ui">Runs</span>, <span class="ui">Regions</span>, <span class="ui">Compare</span> and <span class="ui">Stack</span>, then <span class="ui">Keep</span>. Under the head is the size row, <span class="ui">1×</span> to <span class="ui">4×</span>. The size is one for the whole picture: once a whole run exists, every run of this picture is made at that size, and the row says so; discard the whole runs and it is free again.</p>
+            <p>On the right is the engine list; the picture, as it was, is in the middle. <span class="ui">Pick an area to try</span> tests an engine on a part before you spend a whole run.</p>
+            <figure class="shot"><a href="assets/usage/enlarge/02-station.webp"><img src="assets/usage/enlarge/02-station.webp" width="2490" height="1800" alt="The Enlarge station with the hill picture at 2x: the size row, the tabs Runs, Regions, Compare, Stack and Keep, and the engine list on the right" loading="lazy" decoding="async" /></a><figcaption>The station: size row, views, and the engines on the right.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Engines, from faithful to inventive</h2></header>
+            <p>One list, in two groups, each engine saying where it runs. <span class="ui">Keep it as it is</span> holds <span class="ui">Plain resize</span> and <span class="ui">Real-ESRGAN</span>, both on this computer, and <span class="ui">SeedVR2</span> on your ComfyUI. <span class="ui">Add detail</span> holds <span class="ui">Kandinsky ImageSR</span> and <span class="ui">Workflow · creative</span> on your ComfyUI, and <span class="ui">Topaz</span> and <span class="ui">Magnific</span>, which are services on your own key and say <span class="ui">service · paid</span>. Pick by how much you want the picture to change.</p>
+            <p>An engine shows its own settings under the list. Kandinsky has a <span class="ui">Creativity</span> scale from 0 to 8 and the presets <span class="ui">As saved</span>, <span class="ui">Faithful</span>, <span class="ui">Balanced</span> and <span class="ui">More detail</span>. Topaz offers its models, creativity per model, faces and variations; each variation is a separate paid job, and the run button counts them (<span class="ui">3 paid runs</span>) before you press it. When you have a cloud PC, an <span class="ui">Enlarge on</span> choice appears and the run goes there.</p>
+            <figure class="shot"><a href="assets/usage/enlarge/03-engine.webp"><img src="assets/usage/enlarge/03-engine.webp" width="2490" height="1800" alt="Kandinsky ImageSR picked in the engine list, with its workflow name, the settings As saved, Faithful, Balanced and More detail, a Creativity scale from 0 to 8 at 4, and the Kernels choice" loading="lazy" decoding="async" /></a><figcaption>Kandinsky ImageSR: a creativity scale, from faithful to inventive.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Regions: paint first, then render</h2></header>
+            <p>One engine over the whole picture is a compromise: a setting that makes faces good can make a large smooth skin look mottled. <span class="ui">Regions</span> lets you paint before you render. Paint the picture in up to six colours; each colour is a container with its own engine and settings, and everything unpainted is the <span class="ui">Base</span>. Pick a colour's row and its upscaler and settings open.</p>
+            <p>The rail on the left has <span class="ui">Paint</span> (<kbd>B</kbd>), <span class="ui">Erase</span> (<kbd>E</kbd>), <span class="ui">Object by click</span> (<kbd>O</kbd>) and <span class="ui">Clear this colour</span>. A pixel belongs to one colour: painting over another replaces it. <span class="ui">Size</span>, <span class="ui">Blend edge</span> and <span class="ui">Colour visibility</span> sit above the stage; the blend edge is how softly a region melts into its surroundings, and the eye on a row hides it on the stage only. Drag a row by its grip to change which colour lies on top.</p>
+            <figure class="shot"><a href="assets/usage/enlarge/04-regions.webp"><img src="assets/usage/enlarge/04-regions.webp" width="2490" height="1800" alt="The Regions view with three painted colours, Hair, Body and Faces, each with its own upscaler such as Kandinsky ImageSR at creativity 6 or SeedVR2, the Base row, the paint tools on the left and Render all, 4 runs at the foot" loading="lazy" decoding="async" /></a><figcaption>Regions: a colour per container, an upscaler per colour. (The picture is the app's own demo drawing.)</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Render all, one after the other</h2></header>
+            <p><span class="ui">Render all</span> names what it will do (<span class="ui">Render all — 4 runs</span>, with a line under it: <i>one after the other, all on ComfyUI, none paid</i>). It renders the base first, only if the stack has none, then each painted colour in the list's order, one job at a time. Each region is made as a crop with context, so the engine sees enough around it, and its soft edge ends inside the crop. A row shows <span class="ui">waiting</span>, a progress figure, then <span class="ui">done</span> with its time. A row that fails says why and offers <span class="ui">Try again</span>; the others go on. <span class="ui">Stop</span> ends the current job and drops the waiting rows.</p>
+            <p>While it runs you can switch between <span class="ui">The picture with colours</span> and <span class="ui">What has landed</span>. These are working images: they are not saved to your output folder or the Gallery until you keep the result.</p>
+            <figure class="shot"><a href="assets/usage/enlarge/05-queue.webp"><img src="assets/usage/enlarge/05-queue.webp" width="2490" height="1800" alt="Render all in progress: the base and Faces are done with their times, Body is rendering at 60 percent, Hair is waiting; a dashed frame shows the crop with context on the picture and the runs sit on a strip below it" loading="lazy" decoding="async" /></a><figcaption>Render all: done, rendering, waiting. The dashed frame is the crop the engine sees.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">The Stack, and Keep</h2></header>
+            <p>Every whole run joins the <span class="ui">Stack</span> from its chip, <span class="ui">+ Add to the stack</span>; the first in is the base. A region run arrives on its own, placed in its own spot and masked, because it only has pixels there. Each layer has an eye, a mask and a name; this layer has <span class="ui">Opacity</span>, <span class="ui">Compare with the base</span>, <span class="ui">Match colour to the base</span> (done for you on region runs, a button otherwise), <span class="ui">Make this the base</span> and <span class="ui">Re-render this region</span>. Paint the mask with <span class="ui">Mask in</span> and <span class="ui">Mask out</span>, and see it in its colour with <span class="ui">Show mask</span>.</p>
+            <p><span class="ui">Compare</span> puts any two runs, or the combined stack against the base, side by side or as a wipe. <span class="ui">Keep the combined picture</span> writes the result as a new version of your render, <code>&lt;render name&gt;_v1.png</code> and so on, beside it and never over it; <span class="ui">Open in Canvas</span> hands the base and layers, with your masks baked in, to the Canvas to go on from there.</p>
+            <figure class="shot"><a href="assets/usage/enlarge/06-stack.webp"><img src="assets/usage/enlarge/06-stack.webp" width="2490" height="1800" alt="The Stack with four layers, Hair, Body, Faces and the Kandinsky base, the Mask in and Mask out tools, the views The combined picture, This layer's mask and This layer alone, the settings of the Faces layer, and the buttons Open in Canvas and Keep the combined picture" loading="lazy" decoding="async" /></a><figcaption>The Stack: layers, masks, and Keep. (The picture is the app's own demo drawing.)</figcaption></figure>
+
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-repair.html"><span class="lab">Before this</span><b>Repairing one place</b></a>
+            <a class="nx" href="usage-workflows.html"><span class="lab">Next</span><b>Workflows per base model</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

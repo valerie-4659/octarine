@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Finishing a picture in the Canvas — Octarine</title>
+  <meta name="description" content="Layers, select by a click or a word, crop, text, a colour palette, a black and white mixer, and saving a new version beside the render." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-canvas.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-canvas.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Finishing a picture in the Canvas" />
+  <meta property="og:description" content="Layers, select by a click or a word, crop, text, a colour palette, a black and white mixer, and saving a new version beside the render." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Finishing a picture in the Canvas" />
+  <meta name="twitter:description" content="Layers, select by a click or a word, crop, text, a colour palette, a black and white mixer, and saving a new version beside the render." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    .u-tip { margin: 1rem 0 1.2rem 3.6rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--ink-3); font-family: var(--display); font-size: .88rem; line-height: 1.5; color: var(--ink-2); }
+    @media (max-width: 760px) { .u-tip { margin-left: 0; } }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Finishing, 1 of 3</p>
+        <h1 id="a-h">Finishing a picture in the Canvas</h1>
+        <p class="u-dek">Layers, select, crop, text, colour, black and white, then a new version.</p>
+        <p class="u-lede">The Canvas is where a finished render gets its last touches: a mask around the person, a crop to the shape the place wants, a line of text, a grade, black and white. Seven steps. None of them renders a new picture, and none of them writes over your render.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 8 minutes</li><li>Film <span data-film-len>1:14</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="canvas" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/canvas/poster.jpg" alt="The film: Finishing a picture in the Canvas" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Open it. Mark it. Finish it.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The Canvas. Layers, selections, crop, text, colour, black and white: finishing a picture you already have.</li>
+            <li><time>0:09</time>Open a picture and it is a layer. Tools on the left, tabs on the right, the layers panel below them.</li>
+            <li><time>0:16</time>Select takes a click or a word. Pick the Object tool and click what you mean, or type a part, like hair. The models download once, and only when you press.</li>
+            <li><time>0:27</time>Crop takes any ratio. Pick one, drag an edge, and the ratio holds. Or type your own, five to two, if that is what the place wants.</li>
+            <li><time>0:36</time>Text stays text. Click, type, and a bar at the words sets the font, the size and the colour. Drag the box, and the size follows.</li>
+            <li><time>0:42</time>The colour in hand sits in the options bar. Keep the ones you like in a palette, and it is there next time.</li>
+            <li><time>0:52</time>Black and white has its own mixer: a colour filter, as in front of a lens, ready looks, and a toning bath.</li>
+            <li><time>0:58</time>Save writes a new version beside your render, never over it. Send to takes the picture on: Reference, Enlarge, Video, Post.</li>
+            <li><time>1:08</time>Open it. Mark it. Finish it.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The picture is a layer</a></li>
+            <li><a href="#step-2"><span>2</span>Select by a click or a word</a></li>
+            <li><a href="#step-3"><span>3</span>Crop, rotate, mirror</a></li>
+            <li><a href="#step-4"><span>4</span>Text stays text</a></li>
+            <li><a href="#step-5"><span>5</span>The colour in hand, and a palette</a></li>
+            <li><a href="#step-6"><span>6</span>A mixer for black and white</a></li>
+            <li><a href="#step-7"><span>7</span>Save a version, send it on</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A picture to work on: a render from the Builder (<a href="usage-first-render.html">Your first render</a>), or any file through <span class="ui">From a file</span>.</li>
+              <li>A repair, which does render, has its own article: <a href="usage-repair.html">Repairing one place</a>. Making a picture bigger is <a href="usage-enlarge.html">Enlarging a picture</a>.</li>
+              <li>For the overview of what the Canvas can do, the <a href="canvas.html">Canvas</a> page.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">The picture is a layer</h2></header>
+            <p>Open the Canvas from the sidebar, under <span class="ui">Finish</span>. Its start page has three doors, <span class="ui">From Images</span>, <span class="ui">From a file</span> and <span class="ui">New canvas</span>, and under them your latest pictures, ten at a time. A picture also arrives through <span class="ui">To Canvas</span> in the Builder's lightbox and in the Gallery.</p>
+            <p>Whatever you open becomes the bottom layer, <span class="ui">Picture</span>, with the file's size beside it. The tools are a rail on the left (Arrange, Picture, Select, Mask, Retouch, Paint, Lens), the tabs on the right are <span class="ui">Tool</span>, <span class="ui">Repair</span>, <span class="ui">Adjust</span> and <span class="ui">Lens</span>, and the layers panel sits below them with <span class="ui">+ Layer</span> and <span class="ui">Adjustment</span>. Zoom with <kbd>Ctrl</kbd>&#8202;+&#8202;wheel (on a Mac <kbd>⌘</kbd>); the pointer is the centre of the zoom, and the Navigator in the corner shows where you are.</p>
+            <figure class="shot"><a href="assets/usage/canvas/01-canvas.webp"><img src="assets/usage/canvas/01-canvas.webp" width="2490" height="1800" alt="The Canvas with a painted hill and Iris open: head with Undo, Redo, History, Send to, Copy and Save, the tool rail, rulers, the Navigator, the tabs Tool, Repair, Adjust and Lens, and the Layers panel with one layer, Picture" loading="lazy" decoding="async" /></a><figcaption>The Canvas, with one layer: the picture as you opened it.</figcaption></figure>
+
+            <aside class="callout"><p><span class="runin">Layers do what you expect.</span> Eye, lock, blend mode and opacity per layer; a layer can be a picture, painted pixels, text or an adjustment. A repair you keep lands as a layer above the picture, so nothing is baked until you save.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Select by a click or a word</h2></header>
+            <p>The Select group holds the rectangle, the lasso and the AI tool. <span class="ui">Select subject</span> puts a mask around the person in the picture. The <span class="ui">Object</span> tool takes a <span class="ui">Click</span> or a <span class="ui">Box</span>: click what you mean, and a single click offers three sizes, <span class="ui">Small</span>, <span class="ui">Medium</span> and <span class="ui">Large</span>, so a click on the hair need not take the ears with it. <span class="ui">Highlight on hover</span> shows what a click would take, and <span class="ui">Into</span> says where the selection goes: a <span class="ui">Repair mask</span> or a <span class="ui">Layer mask</span>.</p>
+            <p>Beside it is one field, <span class="ui">What to select</span>. Type a part, such as hair, eyes or a skirt, and the button reads <span class="ui">Select “hair”</span>; leave it empty and it is the whole subject. A word that is not in the picture selects nothing and says so.</p>
+            <figure class="shot"><a href="assets/usage/canvas/02-select.webp"><img src="assets/usage/canvas/02-select.webp" width="2490" height="1800" alt="The Object tool's options bar: Prompt Click or Box, Highlight on hover, Into Repair mask or Layer mask, the What to select field, and a button to download the subject model, 214 MB" loading="lazy" decoding="async" /></a><figcaption>The Object tool. The models are not part of the app; the first press asks to download.</figcaption></figure>
+
+            <aside class="callout"><p><span class="runin">Downloaded on a press, never before.</span> The subject model is about 214 MB, the word model about 1.1 GB. Selecting by words runs on Windows and Linux, not in the Mac build, and says so when you ask for it there.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Crop, rotate, mirror</h2></header>
+            <p><span class="ui">Crop</span> (<kbd>C</kbd>) offers the ratios <span class="ui">Free</span>, <span class="ui">Original</span>, <span class="ui">1:1</span>, <span class="ui">4:5</span>, <span class="ui">3:2</span>, <span class="ui">2:3</span>, <span class="ui">16:9</span>, <span class="ui">9:16</span>, <span class="ui">5:2</span> and <span class="ui">More ratios</span>. Pick one and drag an edge: the ratio holds, and only <span class="ui">Free</span> drags freely. <span class="ui">Own</span> takes <code>5:2</code>, <code>16/9</code> or a size such as <code>600px*2000px</code>; a size gives its ratio only. The part that goes is shown as <span class="ui">cut away</span>. <span class="ui">Apply crop</span> or <span class="ui">Cancel</span>.</p>
+            <p><span class="ui">Rotate</span> (<kbd>A</kbd>) and <span class="ui">Mirror</span> (<kbd>F</kbd>) are one press each; a free angle cuts nothing until you save. On a layer they turn the selected layer, or several together about their middle.</p>
+            <figure class="shot"><a href="assets/usage/canvas/03-crop.webp"><img src="assets/usage/canvas/03-crop.webp" width="2490" height="1800" alt="The Crop tool with the 16:9 ratio picked: the ratio buttons, the Own field, Swap sides, the cut-away area shaded and a third guide over the picture" loading="lazy" decoding="async" /></a><figcaption>Crop at 16:9: the frame holds its ratio while you drag.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Text stays text</h2></header>
+            <p><span class="ui">Text</span> (<kbd>T</kbd>): click for words at a point, or drag a side for a box that wraps. A bar sits at the words with <span class="ui">Font</span>, weight, size, colour, <span class="ui">Left</span>, <span class="ui">Centre</span>, <span class="ui">Right</span>, <span class="ui">Caps</span>, <span class="ui">Effects</span> and <span class="ui">Done</span>. Step through the fonts with the arrow keys and see each on the picture at once. Drag a corner and the font size follows; nothing is turned into pixels, the layer stays editable text.</p>
+            <p><span class="ui">Effects</span> opens the Tool tab's Text card: tracking, line height, a solid or gradient fill, outline, shadow and six ready looks. A look keeps your words, the font and the size.</p>
+            <figure class="shot"><a href="assets/usage/canvas/04-text.webp"><img src="assets/usage/canvas/04-text.webp" width="2490" height="1800" alt="A text layer, Iris, late light, on the sky of the picture with its box and handles, and the bar below it: font, weight, size, colour, alignment, Caps, Effects and Done" loading="lazy" decoding="async" /></a><figcaption>The words are a layer of their own, with their bar beside them.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">The colour in hand, and a palette</h2></header>
+            <p>With Brush, Fill, Gradient, Noise, the colour brush or the eyedropper in hand, the options bar names the colour right after the tool, as a <span class="ui">Colour</span> chip. A click opens the picker: hue, a field, a hex value. The cursor shows the colour too.</p>
+            <p>Under the picker is a palette. <span class="ui">press + to keep the colour in hand</span> puts it there; the palette is kept between sessions, up to 40 colours. Right-click a swatch to move it earlier or later or to remove it, or drag it. <span class="ui">From the picture</span> offers colours the picture already has, and <span class="ui">Neutral</span> the greys.</p>
+            <figure class="shot"><a href="assets/usage/canvas/05-colour.webp"><img src="assets/usage/canvas/05-colour.webp" width="2490" height="760" alt="The colour chip of the Brush in the options bar opened: a colour field, the hue bar, the hex value, the Palette with a plus button, colours from the picture and neutral greys" loading="lazy" decoding="async" /></a><figcaption>The colour in hand, and a palette that is there next time.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">A mixer for black and white</h2></header>
+            <p>Colour work lives in the <span class="ui">Adjust</span> tab: <span class="ui">White balance</span>, <span class="ui">Light</span>, <span class="ui">Colour</span>, <span class="ui">Curve</span>, <span class="ui">Colour wheels</span> and the <span class="ui">Colour mixer</span>. Its <span class="ui">B&amp;W</span> tab turns the picture grey the way a darkroom would: <span class="ui">Black &amp; white</span> sets how far, <span class="ui">Preset</span> has <span class="ui">Neutral</span>, <span class="ui">High contrast</span>, <span class="ui">Infrared</span>, <span class="ui">Max white</span>, <span class="ui">Max black</span> and <span class="ui">Auto from the picture</span>, and a <span class="ui">Colour filter</span> row offers Red, Orange, Yellow, Green and Blue filters, as glass in front of a lens would. Under them the eight colour sliders and a toning: Sepia, Selenium, Cyanotype, Platinum or Split, with a strength.</p>
+            <p><span class="ui">Make it a layer</span> keeps the grade as an adjustment layer you can switch off, mask or reopen later. A grade on the picture itself is applied when you save.</p>
+            <figure class="shot"><a href="assets/usage/canvas/06-bw.webp"><img src="assets/usage/canvas/06-bw.webp" width="2490" height="1800" alt="The Adjust tab with the Colour mixer on its B&amp;W tab at plus 100 percent, the presets Neutral, High contrast, Infrared, Max white, Max black and Auto from the picture, and the picture in black and white with a red filter" loading="lazy" decoding="async" /></a><figcaption>Black and white with a red filter: skies go dark, the grass goes light.</figcaption></figure>
+
+            <aside class="callout"><p><span class="runin">Recolour a selection.</span> Wrong eye colour, a wrong coat: select it and press <span class="ui">Recolour</span>. It becomes a layer that keeps the picture's own light and shadow, so folds and highlights survive. Black, white and grey cannot be reached this way, because brightness stays the picture's; a repair can do those.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Save a version, send it on</h2></header>
+            <p><span class="ui">Save</span> writes the picture as it looks, every layer and the grade, as a new file beside its render: <code>&lt;render name&gt;_v1.png</code>, then <code>_v2</code>, and so on. The render itself is never written over from here. Each version is a finished picture of its own in the Gallery, marked <span class="ui">Canvas · v2</span>, and carries the prompt and settings of the render it came from. In the Gallery's viewer, <span class="ui">Mark as final</span> picks the one that counts, and <span class="ui">Delete other versions</span> moves the rest to the bin.</p>
+            <p><span class="ui">Copy</span> puts the picture on the clipboard without writing a file. <span class="ui">Send to</span> takes it on: <span class="ui">Reference</span>, <span class="ui">Enlarge</span>, <span class="ui">Video</span> and <span class="ui">Post</span>.</p>
+            <figure class="shot half"><a href="assets/usage/canvas/07-sendto.webp"><img src="assets/usage/canvas/07-sendto.webp" width="1180" height="520" alt="The Canvas head: Send to opened with Reference, Enlarge, Video and Post, then Copy, Bake and Save" loading="lazy" decoding="async" /></a><figcaption>Send to, opened. Save is the key at the right.</figcaption></figure>
+
+            <aside class="callout"><p><span class="runin">A Draft has no file.</span> A render that was never saved (a Draft or Quality look, an Enlarge run) has no file to number from, so saving it makes a new <span class="ui">Canvas · name</span> picture instead. Repairing a picture is the other way round: see <a href="usage-repair.html">Repairing one place</a>.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-blender.html"><span class="lab">Before this</span><b>Build a scene in Blender</b></a>
+            <a class="nx" href="usage-repair.html"><span class="lab">Next</span><b>Repairing one place</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Try on other models, side by side — Octarine</title>
+  <meta name="description" content="The same picture on other base models, checkpoints and services, side by side on one seed: what each is sent, a reference per lane, Compare, Make it a job." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-try-models.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-try-models.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Try on other models, side by side" />
+  <meta property="og:description" content="The same picture on other base models, checkpoints and services, side by side on one seed: what each is sent, a reference per lane, Compare, Make it a job." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Try on other models, side by side" />
+  <meta name="twitter:description" content="The same picture on other base models, checkpoints and services, side by side on one seed: what each is sent, a reference per lane, Compare, Make it a job." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Picture craft, 2 of 7</p>
+        <h1 id="a-h">Try on other models <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">The same picture on other models, side by side, on one seed.</p>
+        <p class="u-lede">A picture that is almost right on one base model may be right on another. The Try on other models sheet lays your picture out in lanes, one per base model, checkpoint or hosted service, on the same seed, and shows what each one is sent. Your job (one picture's setup: base model, workflow, checkpoint, people and words) stays as it is until you say so. Nine steps.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:19</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="try-models" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/try-models/poster.jpg" alt="The film: Try on other models" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>One picture, other models, and nothing written into your job.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Try on other models. The same picture, the same seed, other base models side by side, and your own job stays out of it.</li>
+            <li><time>0:09</time>The door sits at the right edge of the Recent row. Open it, then press Render this setup with, and add a lane.</li>
+            <li><time>0:18</time>A lane can be a base model with your usual setup, another job's setup, a checkpoint from your history, or a hosted service.</li>
+            <li><time>0:26</time>Every lane shares one seed. Pick Draft or Quality, then press Render. Nothing starts until you say so.</li>
+            <li><time>0:35</time>Model and LoRAs is where a lane changes. Use this checkpoint in my job is the one button that touches your job.</li>
+            <li><time>0:43</time>What is sent shows what the model really receives. Rewrite with AI comes back as a proposal: Use this, or Keep mine.</li>
+            <li><time>0:52</time>Give a lane its own reference if you like. Compare lines every picture up, and Copy or Save this picture takes the good one.</li>
+            <li><time>1:00</time>Found a winner? Make it a job. It becomes an ordinary job, fixed to that base model.</li>
+            <li><time>1:07</time>Hosted lanes run on a service with your own key, and the sheet names the paid ones before you press Render.</li>
+            <li><time>1:14</time>Try. Compare. Keep.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open the door</a></li>
+            <li><a href="#step-2"><span>2</span>Add a lane</a></li>
+            <li><a href="#step-3"><span>3</span>One seed, Draft or Quality</a></li>
+            <li><a href="#step-4"><span>4</span>Change what a lane uses</a></li>
+            <li><a href="#step-5"><span>5</span>See what is sent</a></li>
+            <li><a href="#step-6"><span>6</span>A reference of its own</a></li>
+            <li><a href="#step-7"><span>7</span>Compare, copy, save</a></li>
+            <li><a href="#step-8"><span>8</span>Keep a lane: Make it a job</a></li>
+            <li><a href="#step-9"><span>9</span>Hosted lanes</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job that renders, open in the Prompt Builder, with a picture to start from: <a href="usage-first-render.html">Your first render</a> shows how to get there.</li>
+              <li>A workflow for each base model you want to try. <a href="usage-models.html">Getting models</a> shows where checkpoints come from; a base model with no workflow yet says so in the sheet.</li>
+              <li>For hosted lanes, your own key at that service. Without one the service is simply not offered.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the door</h2></header>
+            <p>The door is a button at the right edge of the Recent row, under the head of the Prompt Builder: <span class="ui">Try on other models</span>. It is there on every Builder that renders: ComfyUI on your machine or on Comfy Cloud, and the hosted services you have set up. Press it and a sheet opens over the Builder.</p>
+            <figure class="shot"><a href="assets/usage/try-models/01-door.webp"><img src="assets/usage/try-models/01-door.webp" width="1480" height="600" alt="The Recent row under the Prompt Builder head, with the button Try on other models at its right edge" loading="lazy" decoding="async" /></a><figcaption>The door, at the right edge of the Recent row.</figcaption></figure>
+            <p>The sheet works on the job you have open. Its first column, <b>Yours</b>, is that job as it stands, with its latest render. Nothing you do in the sheet is written into the job, with one exception you will meet in step 4. A lane is not a job; the <a href="usage-lineup.html">Lineup</a> is where whole jobs are laid side by side, and this sheet is for trying the picture on other setups without touching yours.</p>
+            <aside class="callout"><p><span class="runin">What is a base model?</span> The family a checkpoint belongs to, such as Illustrious, Anima or FLUX. Every checkpoint and workflow is made for one, which is why trying another base model means another setup, not just another file.</p></aside>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Add a lane</h2></header>
+            <p>The dashed card at the end of the row, <span class="ui">Render this setup with …</span>, opens the list of places a lane can come from. Each choice makes a lane: a copy that lives only in this sheet.</p>
+            <figure class="shot"><a href="assets/usage/try-models/02-starter.webp"><img src="assets/usage/try-models/02-starter.webp" width="1800" height="503" alt="The window Render this setup with … with the base models Anima, FLUX, FLUX 3 Image, Ideogram 4.6 and Krea 2 on the left, each with Add as lane, and a job list and hosted services on the right" loading="lazy" decoding="async" /></a><figcaption>Base models on the left, jobs and hosted services on the right.</figcaption></figure>
+            <ul><li><b>A base model</b>, with your usual setup there: the newest job of that base model lends its workflow and LoRAs, and the checkpoint is the one you last used in it. <span class="ui">Add as lane</span> takes it. A base model with no workflow yet says so, and offers to open Workflows.</li><li><b>A job's setup</b>, recent on top: <span class="ui">Add</span> copies that job's workflow, checkpoint and LoRAs. <span class="ui">Find any job</span> opens the whole deck.</li><li><b>A hosted service</b> from the ones you have set up. Step 9.</li><li><b>A checkpoint from your history</b>: <span class="ui">Open the checkpoint picker</span> offers every base model.</li></ul>
+            <p><span class="ui">Compare checkpoints of Illustrious</span> (the name follows your job's base model) adds your own setup with only the checkpoint swapped, several at once. <span class="ui">Lay my three most used models</span> adds three lanes in one go.</p>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">One seed, Draft or Quality</h2></header>
+            <p>Every lane renders on the same seed, shown in the head of the sheet. That is the point: the picture differs because the model differs. <span class="ui">New seed for all</span> picks another seed for every lane; the pictures on the old one stay in their Tries.</p>
+            <figure class="shot"><a href="assets/usage/try-models/03-lanes.webp"><img src="assets/usage/try-models/03-lanes.webp" width="1800" height="1069" alt="The sheet Try on other models with the column Yours, two lanes Anima and Krea 2, a lane for adding more and the settings of the picked lane on the right; the head shows Lanes, Compare, Draft, Quality and Render 1 new" loading="lazy" decoding="async" /></a><figcaption>Yours, then a lane per base model. Anima has a picture; Krea 2 is waiting.</figcaption></figure>
+            <p><span class="ui">Draft</span> renders at the lane's own steps, <span class="ui">Quality</span> at the workflow's Quality rung (how far a render goes: Quick, Draft, Quality, Final). Neither saves anything by itself. <span class="ui">Render 1 new</span> (the number is how many) sends only the lanes that have no picture on this seed and rung yet. Nothing renders until you press it, and renders go on after <span class="ui">Close</span>: the door counts them while they run. Lanes on the same checkpoint go one after another.</p>
+            <aside class="callout"><p><span class="runin">No self-refining sampler.</span> In the sheet it is always off, Draft and Quality, lanes and Yours, so a lane shows the model and not a trick. The switch in the Builder is not touched.</p></aside>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Change what a lane uses</h2></header>
+            <p>The picked lane has its settings on the right, on three tabs. <span class="ui">Model &amp; LoRAs</span> holds the checkpoint, the LoRAs, the workflow and where it renders. A change here changes this lane only.</p>
+            <figure class="shot narrow"><a href="assets/usage/try-models/04-checkpoint.webp"><img src="assets/usage/try-models/04-checkpoint.webp" width="860" height="1200" alt="The tab Model and LoRAs of a lane with a checkpoint, its sampling values, the buttons Change checkpoint, Try several checkpoints and Use this checkpoint in my job, two LoRAs and the workflow" loading="lazy" decoding="async" /></a><figcaption>The checkpoint, its values, two LoRAs and the workflow, all for this lane.</figcaption></figure>
+            <p><span class="ui">Change checkpoint</span> opens the real checkpoint picker; <span class="ui">Try several checkpoints</span> makes a lane per pick. When a lane has another checkpoint of your job's own base model, one more button appears: <span class="ui">Use this checkpoint in my job</span>. It is the one control in the sheet that changes your job, through the job's own checkpoint pick, and only when you click it.</p>
+            <p>A lane's checkpoint of another base model brings that model's usual setup along: a Krea 2 workflow cannot load an Anima checkpoint. <span class="ui">Duplicate this lane</span> copies a lane to vary it; <span class="ui">Remove</span> takes it out.</p>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">See what is sent</h2></header>
+            <p>The second tab, <span class="ui">What is sent</span>, is the honest one. It lists what goes into the prompt for this model: <span class="ui">Cast</span>, <span class="ui">Characters</span>, <span class="ui">Style Block</span> (one named style for the whole picture), <span class="ui">Description</span>, <span class="ui">Essential LoRAs</span> and <span class="ui">Size</span>. A lane of another base model follows that model, with the cast written where the Description names her; a choice of yours is marked as yours, with a way back to "Follows the model".</p>
+            <figure class="shot narrow"><a href="assets/usage/try-models/05-sent.webp"><img src="assets/usage/try-models/05-sent.webp" width="860" height="524" alt="The What is sent tab showing Characters with Change, Style Block, Description with the choice Yours by the rules, Essential LoRAs and Size" loading="lazy" decoding="async" /></a><figcaption>Characters, Style, Description, LoRAs and Size, each with its choice.</figcaption></figure>
+            <p>Under the rows, <b>The prompt as sent</b> shows the text exactly as it goes out, trigger words included, with the real token count where the model has a budget. The tab and the render use the same function, so what you read is what is sent. A person with no variant for this model keeps her own tags, and <span class="ui">Write an Anima variant with AI</span> opens her in Character Studio.</p>
+            <h3>An AI rewrite is a proposal</h3><p><span class="ui">Rewrite with AI for</span> the lane's model asks your chat model to put the text in that model's words; <span class="ui">Bring out colour and light</span> asks for more of both. The answer is kept with the lane as a proposal, with the AI's additions marked in green. <span class="ui">Use this</span> takes it, <span class="ui">Keep mine</span> lets it go, <span class="ui">Try again</span> asks once more. Nothing is rewritten at render time.</p>
+            <figure class="shot narrow"><a href="assets/usage/try-models/06-proposal.webp"><img src="assets/usage/try-models/06-proposal.webp" width="860" height="917" alt="A proposal from the AI: the prompt with the added words a warm haze in the valley, long soft shadows across the grass marked in green, the buttons Use this, Keep mine and Try again, and below it The prompt as sent" loading="lazy" decoding="async" /></a><figcaption>The AI's words are green. Under the proposal stands what renders now.</figcaption></figure>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">A reference of its own</h2></header>
+            <p>The third tab, <span class="ui">Reference</span>, gives a lane its own picture to start from. Left alone it follows the job's img2img exactly. Pick <span class="ui">Job's reference</span>, <span class="ui">Job's render</span> or <span class="ui">Another picture</span>; <span class="ui">Image</span> sends the picture itself, and <span class="ui">Depth map</span> is offered where that model has a depth road. <span class="ui">Flip</span> mirrors it for this lane only.</p>
+            <figure class="shot narrow"><a href="assets/usage/try-models/07-reference.webp"><img src="assets/usage/try-models/07-reference.webp" width="860" height="1376" alt="The Reference tab of a lane with the picture choice Job's render, the Flip switch, Takes it as Image and Depth map, and the picture as sent" loading="lazy" decoding="async" /></a><figcaption>Job's render as the lane's reference, with the picture as it will be sent.</figcaption></figure>
+            <p>The job's own reference and its slider are never written. <span class="ui">Use a reference in this lane</span> switches it on or off for the lane; a lane that renders from text alone says so.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Compare, copy, save</h2></header>
+            <p><span class="ui">Compare</span> in the head swaps the lanes for a row of pictures, Yours first, each whole. Under each, two lines say how that lane differs: another checkpoint, how many LoRAs, which reference. Click a picture to look at it alone and wipe it against yours.</p>
+            <figure class="shot"><a href="assets/usage/try-models/08-compare.webp"><img src="assets/usage/try-models/08-compare.webp" width="1800" height="542" alt="Compare view: five pictures of the same hill scene side by side, Yours and four lanes, each with Copy and Save, and a line saying what differs" loading="lazy" decoding="async" /></a><figcaption>The same seed on five setups. The Illustrious lane says what it changes.</figcaption></figure>
+            <p>Every picture in the sheet has <span class="ui">Copy</span> and <span class="ui">Save this picture</span>, and it can be dragged out of the app as a file. Saving writes a file to your output folder like any render; a try you do not save is not kept in the Gallery. The large view adds <span class="ui">Enlarge</span> and <span class="ui">To Canvas</span>.</p>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Keep a lane: Make it a job</h2></header>
+            <p>A lane that earned its place can become a job. <span class="ui">Make it a job</span> sits under a lane's picture and in the large view, and opens <b>Make this try a job</b>.</p>
+            <figure class="shot half"><a href="assets/usage/try-models/09-make-job.webp"><img src="assets/usage/try-models/09-make-job.webp" width="1200" height="821" alt="The window Make this try a job with the picture, the name, Renders on ComfyUI API (local) or Comfy Cloud, what comes from the open job and what from this try, and the buttons Cancel, Make the job, stay here and Make the job and open it" loading="lazy" decoding="async" /></a><figcaption>The window lists what comes from your job and what from the try.</figcaption></figure>
+            <p>Give it a name, choose where it renders, and press <span class="ui">Make the job, stay here</span> or <span class="ui">Make the job and open it</span>. It is a normal job, fixed to that base model, with the lane's checkpoint, LoRAs and size and the seed of the try. Your open job is saved first and otherwise left as it is. The lane stays in the sheet, marked as made into that job, so the comparison stays.</p>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Hosted lanes</h2></header>
+            <p>A lane can be a hosted service and a model instead of a checkpoint: the starter lists the services you have set up, such as Wavespeed or Venice.ai, each with what you used last. A hosted lane works with your own key at that service, so every render on it is paid there, and the sheet says so: <span class="ui">Render 1 new</span> is followed by how many of them are paid and with which service.</p>
+            <figure class="shot narrow"><a href="assets/usage/try-models/10-service.webp"><img src="assets/usage/try-models/10-service.webp" width="860" height="1330" alt="The Service and model tab of a Wavespeed lane marked PAID with the model FLUX Dev, output size, sampling, and how it renders" loading="lazy" decoding="async" /></a><figcaption>A hosted lane has the service's own panel, the same one the service uses.</figcaption></figure>
+            <p>It shows the service's own panel for the model, not a lookalike. A hosted lane renders one picture at the service's own settings, so Draft and Quality do not apply, and it does not send a checkpoint, LoRAs or a depth map. It also carries a content level that decides how the prompt is written for it; <span class="ui">What is sent</span> shows it.</p>
+            <aside class="callout warn"><p><span class="runin">Check before you press Render.</span> A hosted render is billed by the service to your own account. The sheet names the paid lanes beside the Render button. Lanes on your own machines cost nothing but time.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-lineup.html"><span class="lab">Before this</span><b>Using the Lineup</b></a>
+            <a class="nx" href="usage-mix-board.html"><span class="lab">Next</span><b>Mix Board: mixing reference pictures</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

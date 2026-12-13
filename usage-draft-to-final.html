@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>From Draft to the final picture — Octarine</title>
+  <meta name="description" content="Draft until the picture sits, Prod finishes it on the same seed, Enlarge takes it to print size, and Keep saves the run you like. With a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-draft-to-final.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-draft-to-final.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="From Draft to the final picture" />
+  <meta property="og:description" content="Draft until the picture sits, Prod finishes it on the same seed, Enlarge takes it to print size, and Keep saves the run you like. With a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="From Draft to the final picture" />
+  <meta name="twitter:description" content="Draft until the picture sits, Prod finishes it on the same seed, Enlarge takes it to print size, and Keep saves the run you like. With a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 4 of 5</p>
+        <h1 id="a-h">From Draft to final</h1>
+        <p class="u-dek">Find the picture, finish it, take it to print size.</p>
+        <p class="u-lede">Two buttons carry most of the work: Draft shows a picture without saving it, Prod finishes the last Draft on its seed. Then Enlarge makes the finished picture bigger, as faithfully or as inventively as you like, and keeps the result beside the render. Seven steps.</p>
+        <ul class="u-meta"><li>7 steps</li><li>As long as your renders take</li><li>Film <span data-film-len>1:02</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="draft-to-final" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/draft-to-final/poster.jpg" alt="The film: From Draft to final" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Draft, Prod, Enlarge, Keep.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>From Draft to final. Find the picture, finish it, take it to print size.</li>
+            <li><time>0:06</time>Two buttons do most of the work: Draft, and Prod.</li>
+            <li><time>0:11</time>Draft is a quick look at one seed, and it saves nothing. Press it until the picture sits.</li>
+            <li><time>0:17</time>Prod finishes the last Draft, so stop on the one you like. With a batch, it first asks which pictures go on.</li>
+            <li><time>0:26</time>Prod gives you the same picture, finished: the same seed, every pass.</li>
+            <li><time>0:31</time>Open the final, and press Enlarge.</li>
+            <li><time>0:35</time>Pick an engine. Faithful at the top, inventive further down. Start faithful: invention is easier to add than to take away.</li>
+            <li><time>0:44</time>Every run is kept. Compare two side by side, or under a wipe.</li>
+            <li><time>0:49</time>Press Keep, and the run is saved as a new version. Beside the render, never over it.</li>
+            <li><time>0:56</time>Draft. Prod. Enlarge. Keep.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Draft until it sits</a></li>
+            <li><a href="#step-2"><span>2</span>The seed you keep</a></li>
+            <li><a href="#step-3"><span>3</span>Prod</a></li>
+            <li><a href="#step-4"><span>4</span>Open Enlarge</a></li>
+            <li><a href="#step-5"><span>5</span>Pick an engine</a></li>
+            <li><a href="#step-6"><span>6</span>Run and compare</a></li>
+            <li><a href="#step-7"><span>7</span>Keep</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) that renders, with a Description: <a href="usage-first-render.html">Your first render</a> shows how to get there.</li>
+              <li>For Enlarge: nothing for the engines that run in the app; ComfyUI for the workflow engines; your own key for Topaz or Magnific.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Draft until the picture sits</h2></header>
+            <p>Press <span class="ui">Draft</span> in the Builder's head row (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>1</kbd>, on a Mac <kbd>⌘</kbd>&#8202;+&#8202;<kbd>1</kbd>). A Draft renders the first pass at the checkpoint's own steps, enough to judge the picture, and saves nothing. After each Draft the seed moves on, so every press is a new picture.</p>
+            <figure class="shot half"><a href="assets/usage/draft-to-final/01-draft-card.webp"><img src="assets/usage/draft-to-final/01-draft-card.webp" width="867" height="371" alt="The hover card of the Draft button: one render to judge the seed, and the seed moves on afterwards unless you locked it" loading="lazy" decoding="async" /></a><figcaption>Draft's card says what it does.</figcaption></figure>
+            <p>Change the words between Drafts until the composition is what you meant. With a batch above one, each press gives you several pictures to choose from.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The seed you keep</h2></header>
+            <p>There is nothing to click to keep a seed: the app remembers the last Draft, and Prod finishes that one. So stop on the Draft you like, and do not press Draft once more to check.</p>
+            <p>The padlock beside the seed is for something else: <span class="ui">Lock the seed</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>L</kbd>) holds the seed still, so every Draft shows the same picture and you can try other words on it. Draft and Prod never open or close the lock.</p>
+            <figure class="shot narrow"><a href="assets/usage/draft-to-final/02-lock.webp"><img src="assets/usage/draft-to-final/02-lock.webp" width="522" height="80" alt="The seed padlock in the head row, locked" loading="lazy" decoding="async" /></a><figcaption>Locked: the same seed for every Draft.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Prod: the same picture, finished</h2></header>
+            <p>Press <span class="ui">Prod</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>Shift</kbd>&#8202;+&#8202;<kbd>1</kbd>). It renders a Final on the last Draft's seed, with every pass the workflow has. On your own ComfyUI over its API it picks up the Draft where it stopped and runs only the later passes, on the same machine; if you changed something before them, it renders the whole picture again on that seed. The card on the button says which of the two it will do.</p>
+            <p>With a batch above one, Prod first asks: <i>Your Draft — which pictures go on?</i> Pick the ones worth finishing, then <span class="ui">Go on with 2</span> (or however many you picked). <span class="ui">Go on with all</span> takes every one, <span class="ui">Stop here</span> none.</p>
+            <figure class="shot"><a href="assets/usage/draft-to-final/03-pick.webp"><img src="assets/usage/draft-to-final/03-pick.webp" width="1800" height="1108" alt="The window Pick which pictures go on, with the batch's pictures and the buttons to go on or stop" loading="lazy" decoding="async" /></a><figcaption>Only the pictures you pick go through the later passes.</figcaption></figure>
+            <p>The Final is saved to your renders folder and appears in the Gallery.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Open it in Enlarge</h2></header>
+            <p>Click the finished picture to open it large, then <span class="ui">Enlarge</span> in its row of actions. The picture arrives in the Enlarge station. The Gallery and the Canvas have the same door, and the Enlarge page itself takes a dropped picture or one of the last ten you made.</p>
+            <figure class="shot"><a href="assets/usage/draft-to-final/04-lightbox.webp"><img src="assets/usage/draft-to-final/04-lightbox.webp" width="1800" height="1364" alt="A finished picture opened large, with Enlarge among its actions" loading="lazy" decoding="async" /></a><figcaption>From the picture to the Enlarge station in one click.</figcaption></figure>
+            <p>Enlarge never touches the render itself; everything it makes is new.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Pick an engine</h2></header>
+            <p>The engines come in two groups. <span class="ui">Keep it as it is</span> makes the picture bigger and nothing else: <span class="ui">Plain resize</span>, <span class="ui">Real-ESRGAN</span> and the workflow <span class="ui">SeedVR2 Enlarge</span>. <span class="ui">Add detail</span> lets the engine invent what a small picture never had: <span class="ui">Kandinsky ImageSR</span> with its creativity setting, and the services Topaz and Magnific on your own key. Each engine says where it runs: in the app, on your ComfyUI, or at a paid service.</p>
+            <figure class="shot"><a href="assets/usage/draft-to-final/06-engines.webp"><img src="assets/usage/draft-to-final/06-engines.webp" width="1800" height="1271" alt="The Enlarge station with a picture loaded: the engines in the groups Keep it as it is and Add detail, the size, and the run button" loading="lazy" decoding="async" /></a><figcaption>Faithful at the top, inventive further down. In this picture the app's workflows are not installed yet, so they show as Workflow · pixel and Workflow · creative; installed, they are listed by name.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Start faithful.</span> Begin with an engine that keeps the picture, and raise the creativity only if the result looks soft. High creativity can invent texture where the skin should be smooth; painted regions, each with its own engine, solve that. The <a href="enlarge.html">Enlarge</a> page shows them.</p></aside>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Run, then compare</h2></header>
+            <p>The run button names the engine, for example <span class="ui">Enlarge · Real-ESRGAN</span>. Every run stays as a chip in a strip under the picture, named by what ran, so you can try a second engine without losing the first. <span class="ui">Compare</span> puts two runs side by side or under a wipe.</p>
+            <figure class="shot"><a href="assets/usage/draft-to-final/07-compare.webp"><img src="assets/usage/draft-to-final/07-compare.webp" width="1690" height="1756" alt="Two runs compared with a wipe across the picture, and the strip of runs below" loading="lazy" decoding="async" /></a><figcaption>Two runs under one wipe.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Keep</h2></header>
+            <p>A run is not saved until you press <span class="ui">Keep</span>. Keep writes the run as a new version beside the render, with <code>_v2</code>, <code>_v3</code> and so on in its name, and never over the render. The message says the size and where it went.</p>
+            <figure class="shot half"><a href="assets/usage/draft-to-final/08-keep.webp"><img src="assets/usage/draft-to-final/08-keep.webp" width="1360" height="88" alt="The head of the Enlarge station with the Keep button" loading="lazy" decoding="async" /></a><figcaption>Keep: a new version, beside the render.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">What it costs.</span> Plain resize and Real-ESRGAN run in the app; Real-ESRGAN downloads its model once. SeedVR2 and Kandinsky run on your ComfyUI, on this PC or a cloud PC. Topaz and Magnific are billed by those services to your own account, and the run button says how many paid runs it will start.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-models.html"><span class="lab">Before this</span><b>Getting models</b></a>
+            <a class="nx" href="usage-flows.html"><span class="lab">Next</span><b>Using Flows</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

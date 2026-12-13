@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Jobs: a setup you fire again — Octarine</title>
+  <meta name="description" content="A job is one picture's setup, fixed to where it renders and to its base model, fired again from its card. The Recent trail, Process images, the render queue and Activity." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/jobs.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/jobs.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Jobs: a setup you fire again" />
+  <meta property="og:description" content="A job is one picture's setup, fixed to where it renders and to its base model, fired again from its card. The Recent trail, Process images, the render queue and Activity." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jobs: a setup you fire again" />
+  <meta name="twitter:description" content="A job is one picture's setup, fixed to where it renders and to its base model, fired again from its card. The Recent trail, Process images, the render queue and Activity." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/jobs.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/jobs.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="jobs-page">
+  <a class="skip" href="#fixed">Skip the job rack</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a aria-current="page" href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="jb-sec" id="rack" aria-labelledby="jb-h">
+      <div class="jb-wrap">
+        <div class="jb-words">
+          <h1 id="jb-h">Jobs</h1>
+          <p class="jb-sub">A setup you fire again.</p>
+          <p class="jb-lede">A job is one picture&#39;s setup: the people, the words, the base model, the workflow and the checkpoint. You make it once, it stays fixed to where it renders and to its base model, and its card fires it again whenever you like. Whatever runs in the background shows in the footer, one line, one click away.</p>
+          <p class="jb-hint js-only">Press Render on a card, or on two. Watch the footer, then click it.</p>
+        </div>
+
+        <div class="rack">
+          <div class="rack-crown">
+            <span class="legend">Job Deck</span>
+            <span class="rack-leds" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="cards">
+            <article class="jcard" data-ms="4600" data-title="Krea 2 — Characters v3">
+              <div class="jc-win"><img src="assets/img/iris-outfit-rain.webp" width="900" height="1342" alt="Iris in a yellow raincoat on a rainy street, the job's last picture" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="jc-state" aria-hidden="true"></span><span class="bar" aria-hidden="true"><i></i></span></div>
+              <div class="jc-body">
+                <p class="jc-t">Iris in the rain</p>
+                <p class="jc-svc">ComfyUI API (local) <b>Krea 2</b></p>
+                <p class="jc-runs"><span class="lab">Runs on</span><span class="chip ok">This computer</span><span class="chip sub">Cloud PC 1</span></p>
+              </div>
+              <button class="rk js-only" type="button">Render</button>
+            </article>
+            <article class="jcard" data-ms="6200" data-title="Illustrious — Pipeline v2">
+              <div class="jc-win"><img src="assets/img/iris-outfit-painter.webp" width="900" height="1342" alt="Iris in a painter's smock in her studio, the job's last picture" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="jc-state" aria-hidden="true"></span><span class="bar" aria-hidden="true"><i></i></span></div>
+              <div class="jc-body">
+                <p class="jc-t">The painter</p>
+                <p class="jc-svc">ComfyUI API (local) <b>Illustrious</b></p>
+                <p class="jc-runs"><span class="lab">Runs on</span><span class="chip ok">This computer</span><span class="chip ok">Cloud PC 1</span></p>
+              </div>
+              <button class="rk js-only" type="button">Render</button>
+            </article>
+            <article class="jcard" data-ms="5400" data-title="Anima — Pipeline v1">
+              <div class="jc-win"><img src="assets/img/iris-outfit-snow.webp" width="900" height="1342" alt="Iris in a winter coat in the snow, the job's last picture" decoding="async" /><span class="grain" aria-hidden="true"></span><span class="jc-state" aria-hidden="true"></span><span class="bar" aria-hidden="true"><i></i></span></div>
+              <div class="jc-body">
+                <p class="jc-t">First snow</p>
+                <p class="jc-svc">Comfy Cloud <b>Anima</b></p>
+                <p class="jc-runs"><span class="lab">Runs on</span><span class="chip ok">Comfy Cloud</span></p>
+              </div>
+              <button class="rk js-only" type="button">Render</button>
+            </article>
+          </div>
+
+          <div class="act">
+            <div class="act-panel" id="act-panel" aria-label="Activity">
+              <div class="ap-tabs" role="tablist" aria-label="Activity tabs">
+                <button type="button" role="tab" aria-selected="true" class="ap-tab"><b>Pictures</b><span data-tab-words>Nothing running</span></button>
+                <button type="button" role="tab" aria-selected="false" class="ap-tab" tabindex="-1"><b>Videos</b><span>Nothing running</span></button>
+                <button type="button" role="tab" aria-selected="false" class="ap-tab" tabindex="-1"><b>Downloads</b><span>1 running</span></button>
+                <button type="button" role="tab" aria-selected="false" class="ap-tab" tabindex="-1"><b>AI</b><span>Nothing running</span></button>
+              </div>
+              <div class="ap-body">
+                <p class="ap-h">Running</p>
+                <ul class="ap-running"><li class="ap-empty">Nothing rendering.</li></ul>
+                <p class="ap-h">Finished in the last day</p>
+                <ul class="ap-tiles">
+                  <li class="ap-tile"><span class="ap-pic"><img src="assets/img/s/hill-painted-a.webp" width="560" height="376" alt="" loading="lazy" decoding="async" /></span><b>4 pictures · Krea 2 — Landscape / Abstract v2</b><span>Krea 2 · 2 hours ago</span></li>
+                </ul>
+              </div>
+            </div>
+            <button class="act-seg" type="button" aria-expanded="false" aria-controls="act-panel"><i class="act-led" aria-hidden="true"></i><span class="act-text" aria-live="polite">Nothing running</span><span class="act-tag" aria-hidden="true">Activity</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="fixed" aria-labelledby="fx-h">
+      <div class="sheet-in fx">
+        <div class="fx-copy">
+          <p class="sec">New setup</p>
+          <h2 id="fx-h">Fixed to where it renders, and to its base model.</h2>
+          <p>New setup asks two things. Where the job renders: your own ComfyUI over its API, a cloud PC you rent, Comfy Cloud, an image service, or no service at all. And, on a ComfyUI, which base model. Every base model is offered, also those your library has no workflow for yet.</p>
+          <p>From then on the job is that. It offers only the workflows and checkpoints of its family, the output mode follows from it, and a workflow of another family is refused when the job is saved. A job on an image service is the exception: its provider is chosen inside the job and can change.</p>
+          <p class="fx-read" aria-live="polite">Pick a tile, then a base model.</p>
+        </div>
+        <div class="setup">
+          <p class="setup-legend">New setup</p>
+          <div class="sg">
+            <p class="sg-h">1 · ComfyUI</p>
+            <div class="tiles t4">
+              <button class="tile" type="button" data-kind="comfy" aria-pressed="true"><b>ComfyUI API (local)</b><span>Your own ComfyUI, over its API</span></button>
+              <button class="tile" type="button" data-kind="comfy"><b>Cloud PC (RunPod)</b><span>A rented PC of yours</span></button>
+              <button class="tile" type="button" data-kind="comfy"><b>Comfy Cloud</b><span>Its own world, kept apart</span></button>
+            </div>
+          </div>
+          <div class="sg">
+            <p class="sg-h">2 · Image service</p>
+            <div class="tiles"><button class="tile" type="button" data-kind="image"><b>Image service</b><span>Higgsfield, Wavespeed, Mage, Venice — provider and model chosen in the job</span></button></div>
+          </div>
+          <div class="sg">
+            <p class="sg-h">3 · Without a service</p>
+            <div class="tiles"><button class="tile" type="button" data-kind="free"><b>Free</b><span>No service — a reusable prompt and setup</span></button></div>
+          </div>
+          <p class="sg-line">Video, Topaz and Magnific are not jobs — find them on the Video page and in Enlarge.</p>
+          <div class="bm" data-for="comfy">
+            <p class="sg-h">Base model</p>
+            <ul class="bm-list">
+              <li><button type="button" data-bm="Krea 2" data-wf="Krea 2 — Characters v3|Krea 2 — Landscape / Abstract v2">Krea 2</button></li>
+              <li><button type="button" data-bm="Illustrious" data-wf="Illustrious — Pipeline v2">Illustrious</button></li>
+              <li><button type="button" data-bm="Anima" data-wf="Anima — Pipeline v1">Anima</button></li>
+              <li><button type="button" data-bm="Qwen Image 2.1" data-wf="Qwen Image 2.1 — Pipeline v1">Qwen Image 2.1</button></li>
+              <li><button type="button" data-bm="Pony" data-wf="">Pony <i>— no workflow yet</i></button></li>
+            </ul>
+          </div>
+          <div class="stamp-plate" aria-hidden="true"><span class="stamp">Fixed</span><span class="sp-bm">Krea 2</span><span class="sp-wf">Offers: Krea 2 — Characters v3 · Krea 2 — Landscape / Abstract v2</span></div>
+        </div>
+      </div>
+      <div class="sheet-in">
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/jobs-deck.jpg"><img src="assets/shots/jobs-deck.jpg" width="1800" height="1125" alt="The Job Deck in the app: job cards with their last picture, the service and base model, where each can run, and a Render button" loading="lazy" decoding="async" /></a>
+          <figcaption>The Job Deck, as it actually looks. Small cards by default; Large shows where each job runs as a row of chips.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="recent" aria-labelledby="rc-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The Recent trail</p>
+          <h2 id="rc-h">Take from another job.</h2>
+          <p>The Prompt Builder keeps the last six jobs you worked in as a row of chips. Point at one and its card opens: what that job is, and four ways to take from it without leaving the job you are in. The other job is only read.</p>
+        </header>
+        <div class="trail-desk">
+          <div class="trail" role="group" aria-label="Recent jobs">
+            <span class="trail-lab">Recent</span>
+            <button type="button" class="tchip on" aria-pressed="true" data-i="0">Iris in the rain <i>Krea 2</i></button>
+            <button type="button" class="tchip" aria-pressed="false" data-i="1">The painter <i>Illustrious</i></button>
+            <button type="button" class="tchip" aria-pressed="false" data-i="2">First snow <i>Anima</i></button>
+            <button type="button" class="tchip" aria-pressed="false" data-i="3">Gala night <i>Krea 2</i></button>
+            <span class="tchip ghost" aria-hidden="true">Hill at dusk</span>
+            <span class="tchip ghost" aria-hidden="true">On the trail</span>
+            <button type="button" class="undo js-only" hidden>Undo</button>
+          </div>
+          <div class="tcard">
+            <span class="tc-pic"><img data-tc="pic" src="assets/img/iris-outfit-painter.webp" width="900" height="1342" alt="" loading="lazy" decoding="async" /></span>
+            <p class="tc-name"><b data-tc="name">The painter</b><span data-tc="meta">ComfyUI API (local) · Illustrious · Working</span></p>
+            <dl class="tc-setup">
+              <dt>Workflow</dt><dd data-tc="wf">Illustrious — Pipeline v2</dd>
+              <dt>Checkpoint</dt><dd>the workflow&#39;s own</dd>
+              <dt>LoRAs</dt><dd>none</dd>
+            </dl>
+            <button type="button" class="tk prime" data-act="try">Render this setup with …</button>
+            <div class="tc-keys">
+              <button type="button" class="tk" data-act="prompt">Get prompt</button>
+              <button type="button" class="tk" data-act="settings">Get settings</button>
+              <button type="button" class="tk wide" data-act="branch">New job from this</button>
+            </div>
+            <p class="tc-read" aria-live="polite">Pick one of the four.</p>
+          </div>
+        </div>
+        <dl class="four">
+          <div><dt>Get prompt</dt><dd>The prompt that job last sent, frozen into your Builder, with its reference selection.</dd></div>
+          <div><dt>Get settings</dt><dd>After a warning: that job&#39;s Builder half, the cast, the Description, the style, the resolution. Never its machine settings. Undo waits in the Recent row until you open another job.</dd></div>
+          <div><dt>New job from this</dt><dd>A new job with that job&#39;s Builder half and a fresh machine stage, fixed to a base model you pick on the card, opened at once.</dd></div>
+          <div><dt>Render this setup with …</dt><dd>Opens Try on other models with that job laid beside yours as a lane. Nothing renders until you say so. On the phone the card renders straight away: Render my picture with this setup.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="sheet" id="process" aria-labelledby="pr-h">
+      <div class="sheet-in pr">
+        <div class="pr-copy">
+          <p class="sec">Process images</p>
+          <h2 id="pr-h">A blockout in one model, finished in another.</h2>
+          <p>Some models are good at a pose, others at a face. <span class="ui">Process</span> sits beside Draft · Quality · Final: while it is on, every render of the job is a throwaway for another job. It goes out at Quality at most, with no upscale, never into the output folder, and is parked with everything it was sent with.</p>
+          <p>In Images › Process images, <span class="ui">Use in</span> hands the picture to another job: it becomes that job&#39;s reference for img2img, the source of its Description and the main picture of its Mix Board. The other job keeps its own machine settings. Opening another job ends the session.</p>
+        </div>
+        <div class="pr-bench" aria-hidden="true">
+          <div class="pr-rungs"><span>Draft</span><span>Quality</span><span>Final</span><span class="on">Process</span></div>
+          <div class="pr-flow">
+            <figure class="pr-pic"><img src="assets/img/s/hill-anima-a.webp" alt="" width="560" height="376" loading="lazy" decoding="async" /><figcaption><b>Blockout</b>Process images · not saved</figcaption></figure>
+            <span class="pr-arrow">Use in The painter</span>
+            <figure class="pr-pic"><img src="assets/img/s/hill-painted-a.webp" alt="" width="560" height="376" loading="lazy" decoding="async" /><figcaption><b>Finished</b>Illustrious, img2img</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="queue" aria-labelledby="qu-h">
+      <div class="sheet-in qu">
+        <div class="qu-copy">
+          <p class="sec">The render queue</p>
+          <h2 id="qu-h">Every queue in sight, every line stoppable.</h2>
+          <p>The status bar counts what renders and what waits. A click opens the Render queue: one block per service, because each service is a queue of its own, what was sent first, then what waits in the order it will go. Cancel a line that has not been sent, Stop one that renders, or <span class="ui">Cancel all waiting</span>.</p>
+          <p>A Comfy Cloud render that is already running can be stopped too. A few services cannot stop a render once it is sent; there the line simply finishes.</p>
+        </div>
+        <div class="qpop">
+          <p class="q-cell"><span class="q-k">Queue</span><span class="q-v" data-q="cell">1 rendering · 2 waiting</span></p>
+          <div class="q-card">
+            <p class="q-head"><b>Render queue</b><button type="button" class="q-all js-only">Cancel all waiting</button></p>
+            <p class="q-svc">ComfyUI API (local)</p>
+            <ul class="q-lines">
+              <li data-st="run"><span class="q-n">Iris in the rain<i>Rendering · Krea 2</i></span><button type="button" class="q-x js-only">Stop</button></li>
+              <li data-st="wait"><span class="q-n">The painter<i>Waiting · 1 · Illustrious</i></span><button type="button" class="q-x js-only">Cancel</button></li>
+            </ul>
+            <p class="q-svc">Comfy Cloud</p>
+            <ul class="q-lines">
+              <li data-st="wait"><span class="q-n">First snow<i>Waiting · 1 · Anima</i></span><button type="button" class="q-x js-only">Cancel</button></li>
+            </ul>
+            <p class="q-empty" hidden>Nothing is rendering or waiting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="activity" aria-labelledby="ac-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Activity</p>
+          <h2 id="ac-h">What runs beside the work.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Activity is not a page. It is a line in the app&#39;s footer that says the newest thing: what is running and for how long, else the newest finished thing you have not looked at, else Nothing running. A click slides the panel up over the page you are on; the menu and the footer stay where they are.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Four tabs.</span> Pictures, Videos, Downloads and AI, each saying how many run and how many are new. The panel opens on the tab where the newest thing happened.</p>
+          <p><span class="runin">Running on top.</span> Renders grouped by the machine they run on, hosted services with their own Cancel, downloads and trainings with their bars.</p>
+          <p><span class="runin">Finished as pictures.</span> What finished in the last day comes as tiles, the picture whole. A click on one opens the job card it came from, on that very picture.</p>
+          <p><span class="runin">Opening is looking.</span> Whatever is new keeps a New mark for this opening, then it counts as seen.</p>
+          <p><span class="runin">Only background work.</span> What renders right where you work, the Canvas, Enlarge, an Explore cell, is not a background job and never shows here.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/jobs-activity.jpg"><img src="assets/shots/jobs-activity.jpg" width="1800" height="1125" alt="The Activity panel slid up from the app's footer: the tabs Pictures, Videos, Downloads and AI, renders running per machine, and finished pictures as tiles" loading="lazy" decoding="async" /></a>
+          <figcaption>Activity, slid up from the footer, with demo renders.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Around the deck</p>
+          <h2 id="mo-h">Small things that keep a deck usable.</h2>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Small and Large.</span> Small cards by default, for an overview; Large shows where each job can run as chips. The deck remembers which.</p>
+          <p><span class="runin">Runs on.</span> Filter the deck by a machine, or by Rendering now. A card whose job needs a stand-in on a machine says so in yellow and offers the choice.</p>
+          <p><span class="runin">Every job has a picture.</span> Its last one, shown whole in a dark frame, never cropped.</p>
+          <p><span class="runin">Temporary jobs.</span> A job made from a Lineup cell lives in its own Temporary tab until you keep it or let it go. Its saved pictures stay either way.</p>
+          <p><span class="runin">AI check.</span> Per job, a switch decides whether its Final pictures are looked at by an AI. Another job&#39;s settings never bring it along.</p>
+          <p><span class="runin">On the phone.</span> The phone shares the Recent trail with the desktop, and its card renders with the other job&#39;s setup in one tap.</p>
+          <p class="note">The job names, workflows and pictures on this page are demo examples. The pictures were made with AI image models for the website; see the <a href="credits.html">credits</a>.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="usage-jobs.html">How-to: jobs, the trail and Activity <span class="arrow">→</span></a>
+          <a class="key cream" href="dashboard.html">The Dashboard <span class="arrow">→</span></a>
+          <a class="key cream" href="machines.html">Machines <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

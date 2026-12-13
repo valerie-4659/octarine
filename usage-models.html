@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Getting models: checkpoints and LoRAs — Octarine</title>
+  <meta name="description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, and keep each model's details. With a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-models.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-models.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Getting models: checkpoints and LoRAs" />
+  <meta property="og:description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, and keep each model's details. With a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Getting models: checkpoints and LoRAs" />
+  <meta name="twitter:description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, and keep each model's details. With a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 3 of 5</p>
+        <h1 id="a-h">Getting models</h1>
+        <p class="u-dek">Checkpoints and LoRAs, with what they need to know.</p>
+        <p class="u-lede">A checkpoint is the model that draws; a LoRA teaches it one more thing, a style or a face. Octarine finds both on Civitai without leaving the app, fetches them from Civitai and Hugging Face pages through its own browser extension, takes files you bring, and keeps with each one what a render needs from it. Nine steps.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 10 minutes, plus the download</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="models" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/models/poster.jpg" alt="The film: Getting models" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>From the search to a model that is ready to render.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Getting models. Checkpoints and LoRAs, with what they need to know.</li>
+            <li><time>0:05</time>Open the Model Library. Your checkpoints and LoRAs live here, and the Civitai tab finds more.</li>
+            <li><time>0:12</time>Pick the base model first, then search. A model only works with its own base model, however charming it looks.</li>
+            <li><time>0:20</time>Open one to see the version, the size and its trigger words. Press Download, and it carries on in the background.</li>
+            <li><time>0:27</time>Browsing in Chrome instead? The app's own extension adds a download button to model pages on Civitai and Hugging Face. Setting it up takes four steps, once.</li>
+            <li><time>0:37</time>One click, and the file goes straight to the app: into the right folder for its base model, with its details.</li>
+            <li><time>0:44</time>Files you copy in by hand are found too. That's what Check library is for.</li>
+            <li><time>0:49</time>Keys are optional. A Civitai key brings the models behind its login.</li>
+            <li><time>0:54</time>Steps, CFG and sampler belong to the checkpoint. Set them once in Edit Checkpoint, and every job reads them.</li>
+            <li><time>1:03</time>On a LoRA, set the trigger words and the weight range: how strong it may go before it spoils the picture.</li>
+            <li><time>1:10</time>Next: from Draft to final.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The Model Library</a></li>
+            <li><a href="#step-2"><span>2</span>Search Civitai</a></li>
+            <li><a href="#step-3"><span>3</span>Look, then download</a></li>
+            <li><a href="#step-4"><span>4</span>Or download while you browse</a></li>
+            <li><a href="#step-5"><span>5</span>What comes along</a></li>
+            <li><a href="#step-6"><span>6</span>Files you bring</a></li>
+            <li><a href="#step-7"><span>7</span>Keys, if you want them</a></li>
+            <li><a href="#step-8"><span>8</span>A checkpoint's details</a></li>
+            <li><a href="#step-9"><span>9</span>A LoRA's details</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Your model folders are known: the setup assistant sets them, and Settings › ComfyUI &amp; folders › <span class="ui">Where your models are</span> shows them. <a href="usage-first-setup.html">First setup</a> covers this.</li>
+              <li>Room on the drive: a checkpoint is 4 to 20 GB, a LoRA usually well under one.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the Model Library</h2></header>
+            <p>Open <span class="ui">Model Library</span> in the sidebar. Four tabs run along its top: <span class="ui">01 LoRAs</span>, <span class="ui">02 Checkpoints</span>, <span class="ui">03 Recipes</span> and <span class="ui">04 Civitai</span>. The first two hold what you have; the fourth finds more.</p>
+            <figure class="shot"><a href="assets/usage/models/01-library.webp"><img src="assets/usage/models/01-library.webp" width="1800" height="996" alt="The Model Library on its Checkpoints tab, with the four tabs and the bar above the cards" loading="lazy" decoding="async" /></a><figcaption>The library: what you have, and the Civitai tab for more.</figcaption></figure>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Search Civitai from the app</h2></header>
+            <p>Open <span class="ui">04 Civitai</span>. Choose <span class="ui">LoRAs</span> or <span class="ui">Checkpoints</span>, then the base model: it starts on the one you work with, because a model only works with its own base model. Search by word and sort by rating, downloads or date; <span class="ui">Load more</span> at the bottom goes further.</p>
+            <figure class="shot"><a href="assets/usage/models/02-civitai.webp"><img src="assets/usage/models/02-civitai.webp" width="1800" height="951" alt="The 04 Civitai tab: the LoRAs and Checkpoints switch, the base model select, the search field, the sort, and the first rows of models with their Download buttons" loading="lazy" decoding="async" /></a><figcaption>The base model first, then the search.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Not listed?</span> A model whose base model the app does not know is not offered here, because no job (one picture's setup: base model, workflow, checkpoint, people and words) could use it.</p></aside>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Look at it, then download</h2></header>
+            <p>Click a model to see it in full: its pictures, the <span class="ui">Version</span>, the file and its size, the <span class="ui">Trigger words</span> with a button to copy them, and the description. The download button says the size: <span class="ui">Download · 107 MB</span>.</p>
+            <figure class="shot half"><a href="assets/usage/models/03-detail.webp"><img src="assets/usage/models/03-detail.webp" width="1800" height="1559" alt="A model's details: version, file name and size, trigger words with a copy button, and the download button" loading="lazy" decoding="async" /></a><figcaption>Everything a download brings, before you start it.</figcaption></figure>
+            <p>The download runs in the background, also when you leave the tab, and picks up where it stopped if the connection drops. When it is done the model says <span class="ui">In library</span>.</p>
+            <figure class="shot half"><a href="assets/usage/models/04-downloading.webp"><img src="assets/usage/models/04-downloading.webp" width="920" height="620" alt="A model downloading, with its percentage and a Cancel button" loading="lazy" decoding="async" /></a><figcaption>A download in progress.</figcaption></figure>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Or download while you browse</h2></header>
+            <p>If you would rather look for models in Chrome, the app's own browser extension does the fetching. On a model page on Civitai it puts a download button, and on Hugging Face one on every model file of a repository. One click sends the file to the app, which puts it into the folder for its base model and files it in the Model Library with its details, as if you had pressed Download inside the app.</p>
+            <p>It comes with the app, not from a web store, and is added in four steps. The setup assistant shows them in its <i>First model</i> step, under <i>Or browse civitai.com in Chrome</i>: <span class="ui">Open folder</span>, switch on Developer mode in <code>chrome://extensions</code>, <span class="ui">Load unpacked</span>, and paste the pairing token. The same steps and the token are in Settings › Phone &amp; other apps, under <span class="ui">Browser Extension</span>. It works in Chrome, Edge and Brave.</p>
+            <figure class="shot half"><a href="assets/usage/models/10-extension-setup.webp"><img src="assets/usage/models/10-extension-setup.webp" width="1208" height="1791" alt="The setup assistant's First model step with the four steps to add the browser extension: Open folder, Developer mode, Load unpacked and the pairing token" loading="lazy" decoding="async" /></a><figcaption>Four steps, once. The token is hidden here.</figcaption></figure>
+            <p>The extension's button in the toolbar opens its own small window: the download that is running, with its size, speed and the folder it goes to, and what finished today.</p>
+            <figure class="shot narrow"><a href="assets/usage/models/12-extension-popup.webp"><img src="assets/usage/models/12-extension-popup.webp" width="720" height="892" alt="The extension's window: a LoRA called Watercolor Wash downloading into the Illustrious style folder, with its progress and time left, and one download finished today" loading="lazy" decoding="async" /></a><figcaption>The extension's window: what is downloading, and where to.</figcaption></figure>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">What comes along, and where it goes</h2></header>
+            <p>With the file come its title, author, base model, category, tags, the link to where it came from, a preview picture and, for a LoRA, the trigger words. The file goes into your models folder, under its base model and category, so it is in the right place for ComfyUI at once.</p>
+            <aside class="callout warn"><p><span class="runin">What does not come along.</span> A checkpoint's steps, CFG and sampler, and a LoRA's weight range, are not part of a download. Steps 8 and 9 show where they go.</p></aside>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Files you bring yourself</h2></header>
+            <p>A model from anywhere else you download yourself and put into your models folder. At the next start, or with <span class="ui">Tools</span> › <span class="ui">Check library</span>, new files catalog themselves: the app looks them up online and, failing that, reads the base model from the checkpoint file itself.</p>
+            <figure class="shot half"><a href="assets/usage/models/09-check.webp"><img src="assets/usage/models/09-check.webp" width="1120" height="1130" alt="The Tools menu of the Model Library with Check library" loading="lazy" decoding="async" /></a><figcaption>Check library finds what you copied in.</figcaption></figure>
+            <p>The bar above the cards says how many files are new, and <span class="ui">Catalog all</span> takes a whole folder at once. For a rented cloud PC, a link from Civitai or Hugging Face can be pasted on the Machines page; the cloud PC fetches the file itself.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Keys, if you want them</h2></header>
+            <p>The Model Library browses and downloads without a key. With a Civitai key, models behind that site's login and the prompts of their pictures come through as well. A Hugging Face token is only for repositories that ask you to log in, and it raises the download limit. Both go into Settings › <span class="ui">Services &amp; keys</span>.</p>
+            <figure class="shot"><a href="assets/usage/models/05-keys.webp"><img src="assets/usage/models/05-keys.webp" width="1800" height="882" alt="Settings, Services and keys: the empty Civitai and Hugging Face fields" loading="lazy" decoding="async" /></a><figcaption>Both keys are optional.</figcaption></figure>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">A checkpoint's details</h2></header>
+            <p>Click a checkpoint card to open <span class="ui">Edit Checkpoint</span>. Its <span class="ui">Base model</span> decides which jobs can use it. With a Civitai link in <span class="ui">Source URL</span>, <span class="ui">Extract</span> reads that model's page: description, recommended settings, example prompts, for you to review before anything is applied.</p>
+            <figure class="shot"><a href="assets/usage/models/06-ck-details.webp"><img src="assets/usage/models/06-ck-details.webp" width="1800" height="835" alt="Edit Checkpoint: the Source URL field with Extract, and the Base model" loading="lazy" decoding="async" /></a><figcaption>Edit Checkpoint: where it came from, and what it is.</figcaption></figure>
+            <p>Further down, the <i>Tune</i> section holds <span class="ui">Steps</span>, <span class="ui">CFG</span>, <span class="ui">Sampler</span> and <span class="ui">Scheduler</span>. They belong to the checkpoint, not to a workflow: every job that renders with it reads them from here.</p>
+            <figure class="shot"><a href="assets/usage/models/07-ck-tune.webp"><img src="assets/usage/models/07-ck-tune.webp" width="1800" height="333" alt="The Tune section of a checkpoint with Steps, CFG, Sampler and Scheduler" loading="lazy" decoding="async" /></a><figcaption>Set once, used by every job.</figcaption></figure>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">A LoRA's details</h2></header>
+            <p>A LoRA opens as <span class="ui">Edit LoRA</span>. Its <span class="ui">Trigger Words</span> are added to the prompt whenever the LoRA is switched on. The <span class="ui">Weight range</span> is the one thing only you can answer: how strong it may go before it spoils the picture. Every weight slider keeps to it.</p>
+            <figure class="shot"><a href="assets/usage/models/08-lora.webp"><img src="assets/usage/models/08-lora.webp" width="1660" height="195" alt="Edit LoRA with its trigger words and its weight range" loading="lazy" decoding="async" /></a><figcaption>Trigger words and a weight range, set once.</figcaption></figure>
+            <p>From here the model is ready: pick the checkpoint in a job's <span class="ui">05 Machine</span>, as in <a href="usage-first-render.html">Your first render</a>, and switch the LoRA on in the job.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-character-settings.html"><span class="lab">Before this</span><b>What the picture shows of her</b></a>
+            <a class="nx" href="usage-draft-to-final.html"><span class="lab">Next</span><b>From Draft to final</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

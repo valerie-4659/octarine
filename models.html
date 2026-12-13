@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Model Library: checkpoints and LoRAs with what they need — Octarine</title>
+  <meta name="description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/models.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/models.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Model Library: checkpoints and LoRAs with what they need" />
+  <meta property="og:description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Model Library: checkpoints and LoRAs with what they need" />
+  <meta name="twitter:description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/models.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/models.js" defer></script>
+</head>
+<body class="models">
+  <a class="skip" href="#civitai">Skip to the Civitai shelf</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a aria-current="page" href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="md-sec" aria-labelledby="md-h">
+      <div class="md-wrap">
+        <div class="md-words">
+          <h1 id="md-h">Model Library</h1>
+          <p class="md-sub">Every model, with what it needs.</p>
+          <p class="md-lede">A model file on its own is a name like <i>hillsIllustriousXL_v15</i>. The Model Library turns it into an entry with a title, a picture, its base model and the numbers that make it look good. The Prompt Builder reads them, so you set them once instead of every day.</p>
+          <p class="md-hint js-only">The entry fills in from the model's page on its own. Then press Tune.</p>
+          <p class="md-say" aria-live="polite"><span class="js-only">Nothing read yet. The file is in the library by its name, and that is all.</span></p>
+        </div>
+
+        <div class="spec-console" aria-label="A checkpoint entry being filled in">
+          <div class="sc-crown"><span class="sc-legend">Edit checkpoint</span><span class="sc-file">hillsIllustriousXL_v15.safetensors</span></div>
+          <div class="sc-url">
+            <span class="sc-url-f"><span class="sc-url-l">Source URL</span><span class="sc-url-v">civitai.com/models/&hellip;</span></span>
+            <button class="sc-k sc-extract js-only" type="button">Extract</button>
+          </div>
+          <div class="sc-main">
+            <figure class="sc-prev">
+              <div class="sc-frame"><img src="assets/img/hill-illu-a.webp" alt="The checkpoint's preview picture: a bold, saturated anime illustration of a woman on a hill by a tree" width="1000" height="671" /></div>
+              <ol class="rungs" aria-label="How far the entry is">
+                <li class="rung lit"><i></i><span>In library</span></li>
+                <li class="rung" data-r="1"><i></i><span>Identified</span></li>
+                <li class="rung" data-r="2"><i></i><span>Preview</span></li>
+                <li class="rung" data-r="3"><i></i><span>Sweet spots</span></li>
+              </ol>
+            </figure>
+            <dl class="sc-fields">
+              <div class="f" data-f="0"><dt>Title</dt><dd><span class="v">Hills Illustrious</span><em class="src">From Civitai</em></dd></div>
+              <div class="f" data-f="1"><dt>Base model</dt><dd><span class="v">Illustrious</span><em class="src">From Civitai</em></dd></div>
+              <div class="f" data-f="2"><dt>Category</dt><dd><span class="v">Anime</span><em class="src">From Civitai</em></dd></div>
+              <div class="f" data-f="3"><dt>ComfyUI path</dt><dd><span class="v">Illustrious/anime/hillsIllustriousXL_v15</span><em class="src">Matched on disk</em></dd></div>
+              <div class="f" data-f="4"><dt>Base prompt</dt><dd><span class="v">masterpiece, best quality</span><em class="src">From Civitai</em></dd></div>
+            </dl>
+          </div>
+          <div class="sc-tune">
+            <div class="range" data-k="steps"><span class="r-l">Steps</span><span class="r-track"><i class="r-fill"></i><b class="r-dot"></b></span><span class="r-v"><span>20</span><b>28</b><span>40</span></span></div>
+            <div class="range" data-k="cfg"><span class="r-l">CFG</span><span class="r-track"><i class="r-fill"></i><b class="r-dot"></b></span><span class="r-v"><span>4</span><b>5.5</b><span>7</span></span></div>
+            <div class="pair"><span class="r-l">Sampler</span><span class="pv">&#9733; euler_ancestral</span><span class="r-l">Scheduler</span><span class="pv">&#9733; karras</span></div>
+            <button class="sc-k sc-tune-k js-only" type="button" disabled>Tune</button>
+          </div>
+          <p class="sc-cap">A demo entry; the model and its numbers are made up for the website, the labels are the app's.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="civitai" aria-labelledby="cv-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Find and download</p>
+          <h2 id="cv-h">Civitai, inside the app. Base model first.</h2>
+          <p>The Civitai tab searches LoRAs and checkpoints for the base model you are working with, down to the versions offered per model. Download puts the file into your folder under its base model and category, and makes it a complete library entry.</p>
+        </header>
+        <div class="shop">
+          <div class="shop-bar">
+            <div class="seg" role="group" aria-label="Kind"><button type="button" class="seg-b" data-kind="loras" aria-pressed="true">LoRAs</button><button type="button" class="seg-b" data-kind="checkpoints" aria-pressed="false">Checkpoints</button></div>
+            <div class="seg bm" role="group" aria-label="Base model"><button type="button" class="seg-b" data-bm="Illustrious" aria-pressed="true">Illustrious</button><button type="button" class="seg-b" data-bm="Anima" aria-pressed="false">Anima</button><button type="button" class="seg-b" data-bm="Krea 2" aria-pressed="false">Krea 2</button><button type="button" class="seg-b" data-bm="FLUX.1" aria-pressed="false">FLUX.1</button></div>
+          </div>
+          <ul class="tiles">
+            <li class="tile"><div class="t-pic"><img src="assets/img/m-lora-inkwash.webp" alt="Preview: an ink-wash landscape with a red sun" width="900" height="675" loading="lazy" /></div><div class="t-meta"><b class="t-name">Ink Wash</b><span class="t-kind" data-cat="style">Style</span><button type="button" class="t-dl js-only">Download <small>144 MB</small></button><span class="t-path"></span></div><i class="t-bar"></i></li>
+            <li class="tile"><div class="t-pic"><img src="assets/img/m-lora-lanterns.webp" alt="Preview: paper lanterns over an old-town lane at dusk" width="900" height="675" loading="lazy" /></div><div class="t-meta"><b class="t-name">Lantern Dusk</b><span class="t-kind" data-cat="concept">Concept</span><button type="button" class="t-dl js-only">Download <small>218 MB</small></button><span class="t-path"></span></div><i class="t-bar"></i></li>
+            <li class="tile"><div class="t-pic"><img src="assets/img/iris-outfit-snow.webp" alt="Preview: a woman in a cream cable-knit sweater and a plaid skirt" width="900" height="1342" loading="lazy" /></div><div class="t-meta"><b class="t-name">Cozy Knit Sweater</b><span class="t-kind" data-cat="clothing">Clothing</span><button type="button" class="t-dl js-only">Download <small>72 MB</small></button><span class="t-path"></span></div><i class="t-bar"></i></li>
+            <li class="tile owned"><div class="t-pic"><img src="assets/img/hill-painted-e.webp" alt="Preview: a woman on a windy autumn hill, painted in gouache" width="900" height="600" loading="lazy" /></div><div class="t-meta"><b class="t-name">Gouache Brush</b><span class="t-kind" data-cat="style">Style</span><span class="t-have">In library</span><span class="t-path"></span></div><i class="t-bar"></i></li>
+          </ul>
+          <p class="shop-note">The tiles are demo stand-ins made for the website. In the app they are the models Civitai offers for the base model you picked.</p>
+        </div>
+        <div class="m-cols facts-cols">
+          <p><span class="runin">Into the right folder.</span> A LoRA goes to your LoRA folder, a checkpoint to your checkpoint folder, each under <i>&lt;base model&gt;\&lt;category&gt;</i>, hashed like every other file.</p>
+          <p><span class="runin">Big files get there.</span> A dropped connection is picked up where it stopped instead of starting over, so a checkpoint of many gigabytes arrives too. A download keeps running when you leave the tab.</p>
+          <p><span class="runin">Already have it?</span> The tile says <i>In library</i>, matched by the file's fingerprint, else by its Civitai version.</p>
+          <p><span class="runin">From the website too.</span> On a Civitai model page, the browser extension offers the download into the same folders, and shows what you already have.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="meta" aria-labelledby="mt-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">What an entry knows</p>
+          <h2 id="mt-h">The numbers that make it look good.</h2>
+          <p>Paste a model's page into Source URL and press Extract: title, author, version, base model, category, recommended settings and prompts come in, each with a note saying where it came from. Where the page leaves numbers out, AI Enhance proposes them.</p>
+        </header>
+        <div class="two-plates">
+          <div class="plate-c">
+            <h3>A checkpoint</h3>
+            <dl class="kv">
+              <dt>Steps and CFG</dt><dd>the lowest, the sweet spot and the highest value that works; a job starts on the sweet spot</dd>
+              <dt>Sampler and scheduler</dt><dd>the ones the model likes, with pairings suggested for its base model and what to avoid</dd>
+              <dt>Base prompt</dt><dd>words it always needs, put in front of your prompt</dd>
+              <dt>Negative prompt</dt><dd>becomes the job's negative</dd>
+              <dt>Quick render</dt><dd>the most steps the Quick button uses with it; lower for fast models</dd>
+              <dt>Upscale pass</dt><dd>its own steps, CFG, sampler and scheduler for a workflow's upscale step</dd>
+              <dt>Your renders</dt><dd>what you actually used; <i>Take these</i> copies them into the form</dd>
+            </dl>
+          </div>
+          <div class="plate-c">
+            <h3>A LoRA</h3>
+            <dl class="kv">
+              <dt>Weight range</dt><dd>the lowest and highest weight that makes sense; every slider in the app keeps exactly this range</dd>
+              <dt>Trigger words</dt><dd>added to the prompt when the LoRA is on; each can be on or off by default</dd>
+              <dt>Conditions</dt><dd>what the picture has to show for it to be sent (next section)</dd>
+              <dt>Short title</dt><dd>the name it is listed by everywhere</dd>
+              <dt>Recipes</dt><dd>LoRAs with their weights, switched on together in one click</dd>
+            </dl>
+          </div>
+        </div>
+        <p class="note">Steps, CFG and sampler come from the checkpoint: pick another one and its own numbers come along. A checkpoint you never set up leaves the workflow's own sampling alone.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="context" aria-labelledby="cx-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">LoRAs that come with the picture</p>
+          <h2 id="cx-h">The right LoRAs go out. The others stay home.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Some LoRAs belong to a model rather than to a picture. They go on the base model's Essential list once, and every job of that model sends them first. A LoRA can say what the picture has to show; when none of it holds, it is left out, trigger words and all.</p>
+        </header>
+        <div class="ctx">
+          <div class="ctx-cast">
+            <p class="ctx-l" id="cast-l">Who is in the picture</p>
+            <div class="seg" role="group" aria-labelledby="cast-l">
+              <button type="button" class="seg-b" data-cast="none" aria-pressed="false">Nobody</button>
+              <button type="button" class="seg-b" data-cast="iris" aria-pressed="true">Iris</button>
+              <button type="button" class="seg-b" data-cast="two" aria-pressed="false">Iris and Sora</button>
+            </div>
+            <figure class="ctx-pic">
+              <img class="cp cp-none" src="assets/img/ref-meadow.webp" alt="Nobody: a wildflower meadow" width="800" height="534" loading="lazy" />
+              <img class="cp cp-iris on" src="assets/img/hill-painted-c.webp" alt="Iris on a misty hill path" width="900" height="600" loading="lazy" />
+              <img class="cp cp-two" src="assets/img/cast-wide.webp" alt="Iris and Sora talking by a tree" width="1200" height="896" loading="lazy" />
+            </figure>
+          </div>
+          <div class="ctx-panel">
+            <p class="ctx-head"><span>Essential · Illustrious</span><span class="ctx-count" aria-live="polite">3 of 4 sent</span></p>
+            <ul class="lrows">
+              <li class="lrow" data-needs=""><b>Detail Tweaker</b><span class="needs">no conditions</span><span class="st">Sent now</span></li>
+              <li class="lrow" data-needs="cast"><b>Real Skin Texture</b><span class="needs">needs: somebody is cast</span><span class="st">Sent now</span></li>
+              <li class="lrow" data-needs="clothes"><b>Cozy Knit Sweater</b><span class="needs">needs: somebody wears clothes</span><span class="st">Sent now</span></li>
+              <li class="lrow off" data-needs="two"><b>Group Composition</b><span class="needs">needs: two or more are cast</span><span class="st">Not sent — doesn't fit · only one is cast</span></li>
+              <li class="lsep" aria-hidden="true">From the cast</li>
+              <li class="lrow own" data-needs="iris"><b>Iris</b><span class="needs">her own LoRA, goes with her</span><span class="st">Sent now</span></li>
+            </ul>
+            <p class="ctx-foot">Demo LoRAs. Decided before the job goes out, from the cast: who is in the picture and what they wear, never the words of the description.</p>
+          </div>
+        </div>
+        <div class="m-cols facts-cols">
+          <p><span class="runin">One list per base model.</span> Every job of that model uses it. A job keeps its own switches and weights, and the row says when one differs, with <i>Follow the list</i> and <i>Use for every job</i>.</p>
+          <p><span class="runin">Never twice.</span> A LoRA on the Essential list is sent first and only once, even if the job or the workflow loads it as well.</p>
+          <p><span class="runin">Can't tell is sent.</span> When the app cannot know, say for a passing figure, the LoRA goes out: a wrong guess never takes one away. <i>Ignore conditions</i> sends it anyway, on purpose.</p>
+          <p><span class="runin">Check against the picture.</span> One click switches every LoRA with conditions on where one holds and off where none does, in both tabs, and Undo switches exactly those back.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The rest of the housekeeping</p>
+          <h2 id="mo-h">It mostly keeps itself.</h2>
+          <p>No watcher runs in the background. New files are taken in when the app starts and when you press Check library.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">New files catalog themselves.</span> Put a checkpoint or a LoRA into one of your model folders: at the next start, or on Check library, it gets an entry, looked up online by its fingerprint, up to twenty files at a time. If Civitai does not know a checkpoint, its base model is read from the file itself.</p>
+          <p><span class="runin">Hugging Face.</span> The files the Core workflows need besides your checkpoints and LoRAs download from Hugging Face in one click, in the setup. A gated model says where to accept its licence; your Hugging Face token goes along. A cloud PC or a PC in your network takes a Civitai or Hugging Face link and downloads the file itself.</p>
+          <p><span class="runin">Where a model lies.</span> With more than one machine, every card says which machines hold the file, and a render only goes to a machine that has the checkpoint and every LoRA it needs.</p>
+          <p><span class="runin">Tidy up.</span> Repair paths re-links a moved file; Review duplicates and Cleanup find older versions; Check for updates asks Civitai for a newer one; rarely used models move to another drive.</p>
+          <p><span class="runin">Base models the app knows.</span> SD 1.5, SDXL, Pony, Illustrious, NoobAI, Anima, FLUX, FLUX 3, Krea 2, Qwen-Image, Qwen Image 2.1, Z-Image Turbo, MOSS Image, Ming Image, MiniMax H3 Image, Ideogram 4.6 and the video models. The base model decides how the Builder writes the prompt and which workflows and LoRAs a job offers.</p>
+          <p><span class="runin">Model lists for services.</span> Image, video, music and text models of the services you use come from one <i>Update model lists</i>, in Settings › Services &amp; keys › Model lists; a new model can be used right after it, without a new version of the app.</p>
+        </div>
+        <p class="note"><span class="new-mark">New</span> marks what is built but has not yet run in everyday use. The pictures on this page were made for the website with AI image models, to show the idea; see the credits.</p>
+        <div class="next">
+          <a class="key cream" href="features.html"><span class="arrow">&larr;</span> All features</a>
+          <a class="key cream" href="workflows.html">Workflows <span class="arrow">&rarr;</span></a>
+          <a class="key cream" href="usage-models.html">How-to: getting models <span class="arrow">&rarr;</span></a>
+          <a class="key cream" href="usage-conditions.html">How-to: LoRA conditions <span class="arrow">&rarr;</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Workflows: a Core pipeline for every base model — Octarine</title>
+  <meta name="description" content="A tuned ComfyUI pipeline for each base model: hires, upscale, face and hand passes, a SeedVR2 clean-up. Draft runs the quick part; the final picture runs it all." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/workflows.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/workflows.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Workflows: a Core pipeline for every base model" />
+  <meta property="og:description" content="A tuned ComfyUI pipeline for each base model: hires, upscale, face and hand passes, a SeedVR2 clean-up. Draft runs the quick part; the final picture runs it all." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Workflows: a Core pipeline for every base model" />
+  <meta name="twitter:description" content="A tuned ComfyUI pipeline for each base model: hires, upscale, face and hand passes, a SeedVR2 clean-up. Draft runs the quick part; the final picture runs it all." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/workflows.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/workflows.js" defer></script>
+</head>
+<body class="workflows">
+  <a class="skip" href="#rack">Skip to the pipeline rack</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a aria-current="page" href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="wf-sec" id="rack" aria-labelledby="wf-h">
+      <div class="wf-wrap">
+        <div class="wf-words">
+          <h1 id="wf-h">Workflows</h1>
+          <p class="wf-sub">Each model gets the pipeline it deserves.</p>
+        </div>
+        <p class="wf-lede">Octarine renders through ComfyUI workflows, and it brings its own: a Core pipeline for each base model, rebuilt from hand-tuned graphs — hires, upscale, face, eye and hand passes, a SeedVR2 clean-up where the model has one, presets that say when to take which. A Draft runs the quick part; the expensive passes wait for the final picture.</p>
+
+        <div class="rack">
+          <div class="crown" aria-hidden="true"><span class="legend">Pipeline rack</span><span class="leds"><i></i><i></i><i></i></span></div>
+          <div class="rk-body">
+            <div class="rk-pic">
+              <figure class="stage" id="stage">
+                <img id="stage-img" src="assets/img/wf-studio-1000.webp" srcset="assets/img/wf-studio-1000.webp 1000w, assets/img/wf-studio.webp 2000w" sizes="(max-width: 1000px) 94vw, 56vw" fetchpriority="high" width="2000" height="1342" alt="Iris, a woman with long red hair, sits on a wooden stool in a painter's studio beside an easel, a paint-spattered apron over her jumper." decoding="async" />
+                <canvas id="stage-cv" class="stage-cv" aria-hidden="true"></canvas>
+                <span class="ring" id="ring" aria-hidden="true"></span>
+                <span class="plate-lb" id="plate-lb" aria-hidden="true">Final picture</span>
+              </figure>
+            </div>
+
+            <div class="rk-ctl">
+              <p class="ctl-h" id="pl-h">Core pipeline</p>
+              <div class="pls js-only" role="group" aria-labelledby="pl-h" id="pls"></div>
+              <p class="pl-static">Krea 2 — Characters v2</p>
+              <div class="rk-go">
+                <div class="rk-rung">
+                  <p class="ctl-h js-only" id="rung-h">Rung</p>
+                  <div class="seg js-only" role="group" aria-labelledby="rung-h">
+                    <button type="button" class="seg-b" id="r-draft" aria-pressed="false">Draft</button>
+                    <button type="button" class="seg-b" id="r-final" aria-pressed="true">Final</button>
+                  </div>
+                </div>
+                <div class="runrow js-only">
+                  <button type="button" class="key run-k" id="run-k">Run</button>
+                  <p class="rk-hint">Press Run, then click a lit stage to see the picture after it.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rk-foot">
+            <ol class="rail" id="rail" aria-label="Stages of the chosen pipeline">
+              <li class="mod ran"><span class="mb"><i class="lamp"></i><b>Base</b></span></li>
+              <li class="mod ran"><span class="mb"><i class="lamp"></i><b>Upscale</b><small>gentle, keeps the expression</small></span></li>
+              <li class="mod ran"><span class="mb"><i class="lamp"></i><b>Face pass</b></span></li>
+              <li class="mod ran"><span class="mb"><i class="lamp"></i><b>Eye pass</b></span></li>
+              <li class="mod off"><span class="mb"><i class="lamp"></i><b>Hand pass</b><small>off until you have tried it</small></span></li>
+              <li class="mod off"><span class="mb"><i class="lamp"></i><b>SeedVR2 clean-up</b><small>off until its models are installed</small></span></li>
+            </ol>
+            <p class="rk-keep">In the app every Core pipeline shows a picture after each stage that changes the whole picture. In the lightbox the stage buttons walk through them, and <em>Keep as final</em> writes that stage over the render.</p>
+            <p class="rk-read" id="rk-read" aria-live="polite"><span class="rk-nojs">Krea 2 — Characters v2 at Final: Base, Upscale, Face pass and Eye pass run; Hand pass and SeedVR2 clean-up stay off.</span></p>
+          </div>
+        </div>
+        <p class="rk-cap">The picture was made for the website with an AI image model; the stages are shown roughly.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="which" aria-labelledby="which-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The Core pipelines</p>
+          <h2 id="which-h">Which Core pipeline is which</h2>
+          <p>A Core pipeline is named by model, purpose and version, and a newer generation gets a higher number beside the old one, so a picture you made last month can still be remade the way it was.</p>
+        </header>
+        <p class="note wf-free">You do not need this page to render. A job is fixed to its base model and only offers workflows of that family, and the Core pipeline is one of them; look at the name in the Machine stage to be sure it is the one you want.</p>
+        <table class="spec wf-spec">
+          <caption>Take it for</caption>
+          <tbody>
+            <tr data-stages="Base:base:d|Upscale model + repaint:up|Detail pass:detail:: one light pass over the whole picture|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Krea 2 — Landscape / Abstract v1</th><td>Scenes without people. Its upscale prompt is always the scene text.</td></tr>
+            <tr data-stages="Base:base:d|Upscale model + repaint:up::with Detail Daemon, local test|Detail pass:detail::with Detail Daemon|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Krea 2 — Landscape / Abstract v2</th><td>The same, with Detail Daemon on the upscale and the detail pass. A test generation beside v1, local only, with no Comfy Cloud twin.</td></tr>
+            <tr data-stages="Base:base:d|Upscale:up::gentle, keeps the expression|Face pass:face|Eye pass:eye|Hand pass:hand:off:off until you have tried it|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Krea 2 — Characters v2</th><td>Figures. A gentle upscale that keeps the expression, then a face pass and an eye pass at Final.</td></tr>
+            <tr data-stages="Base:base:d|Upscale:up::with Detail Daemon, local test|Face pass:face|Eye pass:eye|Hand pass:hand:off:off until you have tried it|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Krea 2 — Characters v3</th><td>As v2, with Detail Daemon on the repaint and the detail passes. A test generation beside v2, local only, with no Comfy Cloud twin.</td></tr>
+            <tr data-stages="Base:base:d|Refine:hires:d|Tiled upscale:up|Face detailer:face|Second tiled refine:repaint|Hand detailer:hand|Colour correction:color|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Anima — Pipeline v1</th><td>Refine, a tiled upscale, face and hand detailers, colour correction and a SeedVR2 clean-up.</td></tr>
+            <tr data-stages="Base:base:d|Hires:hires:d|Upscale polish:up|Face:face|Tiled blend:repaint|Eye:eye|Hand:hand|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Illustrious — Pipeline v2</th><td>Hires, upscale, and face, eye and hand detailers.</td></tr>
+            <tr data-stages="Base:base:d:optional skip-layer guidance|Hires:hires:d|Upscale:up|Tiled repaint:repaint|Face pass:face|Hand pass:hand:off:off until you have tried it|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">MOSS Image — Pipeline v1</th><td>MOSS Image's own template as the base pass, then hires, upscale, a tiled repaint, a face pass, a hand pass and SeedVR2.</td></tr>
+            <tr data-stages="Base:base:d|Hires:hires:d|Upscale:up|Tiled repaint:repaint|Face pass:face|Hand pass:hand:off:off until you have tried it|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Ming Image — Pipeline v1<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></th><td>Posters, layouts and lettering, with a "Design / poster — keep the lettering" preset.</td></tr>
+            <tr data-stages="Base:base:d|Hires:hires:d|Upscale:up|Tiled repaint:repaint|Face pass:face|Hand pass:hand:off:in the graph, switched off|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Qwen Image 2.1 — Pipeline v1<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></th><td>Picture presets, "Native 2K — Builder at 2048", and "Design / poster — keep the lettering".</td></tr>
+            <tr data-stages="Base:base:d|Upscale:up|Tiled repaint:repaint|Face pass:face|Hand pass:hand:off:in the graph, off at every rung"><th scope="row">FLUX 3 Image — Pipeline v1</th><td>ComfyUI's own FLUX templates as the base, then an upscale, a gentle tiled repaint, a face pass and a hand pass. They have no SeedVR2 clean-up.</td></tr>
+            <tr data-stages="Base:base:d|Upscale:up|Tiled repaint:repaint|Face pass:face|Hand pass:hand:off:in the graph, off at every rung"><th scope="row">FLUX.1 dev — Pipeline v1</th><td>ComfyUI's own FLUX templates as the base, then an upscale, a gentle tiled repaint, a face pass and a hand pass. They have no SeedVR2 clean-up.</td></tr>
+            <tr data-stages="Base:base:d|Upscale model:up|Repaint:repaint:off:off at every rung: it made skin blotchy on this fast model|Face pass:face:off:off at every rung: it made skin blotchy on this fast model|Hand pass:hand:off:in the graph, off at every rung"><th scope="row">MiniMax H3 Image — Pipeline v1</th><td>H3's template, then an upscale model. Repaint, face and hand are in the graph but switched off at every rung. No SeedVR2 clean-up.</td></tr>
+            <tr data-stages="Magic prompt:prompt:d:writes the caption first|Base:base:d|Upscale model:up|Repaint:repaint:off:off at every rung: it would redraw the lettering|Face pass:face:off:off at every rung|Hand pass:hand:off:off at every rung|SeedVR2 clean-up:clean:off:off until its models are installed"><th scope="row">Ideogram 4.6 — Pipeline v1<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></th><td>Posters, signs and lettering: Ideogram's magic prompt, the base pass, an upscale model and SeedVR2. Repaint, face and hand are in the graph but switched off at every rung. Local only, with no Comfy Cloud twin.</td></tr>
+            <tr><th scope="row">Edit workflows</th><td>Krea 2 — Edit v1, Krea 2 — Two pictures v1, Qwen Image 2.1 — Edit v1, FLUX 3 Klein — Edit v1, MiniMax H3 Image — Edit v1 and Ideogram 4.6 — Edit v1. "Edit with instruction" on the Canvas uses them.</td></tr>
+            <tr><th scope="row">Enlarge engines</th><td>SeedVR2 — Enlarge v1 and Kandinsky ImageSR — Enlarge v1 are the free local engines of the <a class="wf-a" href="enlarge.html">Enlarge page</a>.</td></tr>
+          </tbody>
+        </table>
+        <p class="note wf-note">A card that has not rendered yet says "Never run" in the app until it has; Octarine does not claim more than it knows.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="presets" aria-labelledby="pre-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Presets</p>
+          <h2 id="pre-h">Presets that say when to take which</h2>
+          <p>A picture preset sets values for the kind of picture. A Shot preset lays over it for the kind of frame. A preset sets only what it names, so the two stack and nothing else is touched.</p>
+        </header>
+        <div class="pre">
+          <div class="pre-pick">
+            <p class="ctl-h" id="pp-h">Picture preset <span class="pp-on">Krea 2 — Characters v2</span></p>
+            <div class="pp-list js-only" role="group" aria-labelledby="pp-h" id="pp-pic"></div>
+            <p class="ctl-h" id="ps-h">Shot preset, laid over</p>
+            <div class="pp-list js-only" role="group" aria-labelledby="ps-h" id="pp-shot"></div>
+            <p class="pre-read" id="pre-read" aria-live="polite">Pick a picture preset, then lay a Shot preset over it.</p>
+            <p class="pre-legend"><b>Set by.</b> <em>Checkpoint:</em> steps, CFG and sampler come from the checkpoint's details, never from the workflow. <em>Job:</em> the picture size is the job's. <em>Preset:</em> the picture preset you pick. <em>Shot:</em> only what a laid-over Shot preset names. The numbers here are invented for the demo.</p>
+          </div>
+          <div class="sheets" aria-label="What the presets set">
+            <table class="vt" id="vt">
+              <thead><tr><th scope="col">Value</th><th scope="col">Now</th><th scope="col">Set by</th></tr></thead>
+              <tbody>
+                <tr data-row="steps"><th scope="row">Steps</th><td>28</td><td>Checkpoint</td></tr>
+                <tr data-row="cfg"><th scope="row">CFG</th><td>5</td><td>Checkpoint</td></tr>
+                <tr data-row="jsize"><th scope="row">Picture size</th><td>832 × 1216</td><td>Job</td></tr>
+                <tr data-row="size"><th scope="row">Upscale size</th><td>1.5×</td><td>Preset</td></tr>
+                <tr data-row="umodel"><th scope="row">Upscale model</th><td>Fine-detail</td><td>Preset</td></tr>
+                <tr data-row="uden"><th scope="row">Upscale denoise</th><td>0.25</td><td>Preset</td></tr>
+                <tr data-row="face"><th scope="row">Face pass</th><td>0.25</td><td>Preset</td></tr>
+                <tr data-row="eye"><th scope="row">Eye pass</th><td>0.25</td><td>Preset</td></tr>
+                <tr data-row="hand"><th scope="row">Hand pass</th><td>0.2</td><td>Preset</td></tr>
+                <tr data-row="svr"><th scope="row">SeedVR2 share</th><td>0.5</td><td>Preset</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="m-cols pre-cols">
+          <p><span class="runin">Shot — group (3+ figures).</span> Upscales 2×, and makes the face pass (0.3) and the eye pass (0.35) stronger, so a small eye is redrawn. Renders take longer.</p>
+          <p><span class="runin">Shot — gentle passes.</span> Face 0.15, eyes 0.2, hands 0.15, for when a higher detail pass brings blemishes on skin.</p>
+          <p><span class="runin">Values only.</span> A preset holds numbers, selects and switches. Never prompt text, and never which stages run: that is the pipeline's and the rung's business.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="draft" aria-labelledby="dr-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Modes</p>
+          <h2 id="dr-h">Draft runs the quick part</h2>
+          <p>Per stage, two columns. An empty cell means the stage runs there; a marked cell is OFF. Core pipelines come marked this way, and you can change any cell.</p>
+        </header>
+        <div class="mx-wrap">
+          <table class="mx" id="mx">
+            <caption class="vh">Which stages run in Draft, Explore and Lineup, and in Quality</caption>
+            <thead><tr><th scope="col">Stage</th><th scope="col">Draft · Explore · Lineup</th><th scope="col">Quality</th><th scope="col" class="mx-fin">The final picture</th></tr></thead>
+            <tbody>
+              <tr data-s="Base"><th scope="row">Base</th><td data-c="0"></td><td data-c="1"></td><td class="mx-fin"></td></tr>
+              <tr data-s="Hires / refine"><th scope="row">Hires or refine</th><td data-c="0"></td><td data-c="1"></td><td class="mx-fin"></td></tr>
+              <tr data-s="Upscale"><th scope="row">Upscale</th><td data-c="0" data-off="1"></td><td data-c="1" data-off="1"></td><td class="mx-fin"></td></tr>
+              <tr data-s="Face pass"><th scope="row">Face pass</th><td data-c="0" data-off="1"></td><td data-c="1" data-off="1"></td><td class="mx-fin"></td></tr>
+              <tr data-s="Eye pass"><th scope="row">Eye pass</th><td data-c="0" data-off="1"></td><td data-c="1" data-off="1"></td><td class="mx-fin"></td></tr>
+              <tr data-s="Hand pass"><th scope="row">Hand pass</th><td data-c="0" data-off="1"></td><td data-c="1" data-off="1"></td><td class="mx-fin"></td></tr>
+              <tr data-s="SeedVR2 clean-up"><th scope="row">SeedVR2 clean-up</th><td data-c="0" data-off="1"></td><td data-c="1" data-off="1"></td><td class="mx-fin"></td></tr>
+            </tbody>
+          </table>
+          <div class="mx-side">
+            <p class="mx-read" id="mx-read" aria-live="polite">Draft and Quality run the base and the hires or refine pass. Upscales and detailers run at the final picture only.</p>
+            <button type="button" class="key cream mx-reset js-only" id="mx-reset">Back to the Core marks</button>
+          </div>
+        </div>
+        <div class="m-cols">
+          <p><span class="runin">In the Prompt Builder,</span> Draft renders at the checkpoint's own steps until a seed looks right. Prod then renders the final picture on that same seed. On your own ComfyUI it picks up the Draft's base and runs only the later passes.</p>
+          <p><span class="runin">No character, no detailers.</span> The face, hand and eye passes are skipped on Auto while no character is in the picture, so a landscape does not pay for detailers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="own" aria-labelledby="own-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Your own</p>
+          <h2 id="own-h">Bring your own</h2>
+          <p>Already have a ComfyUI workflow you trust? Octarine can run it like a Core pipeline, once it knows what is what in it.</p>
+        </header>
+        <ol class="proc">
+          <li><b>Imported</b><span>Export it in API format, or paste a normal save: it is converted while ComfyUI runs.</span></li>
+          <li><b>Described</b><span>A name, a base model and a tag, so you can find it again.</span></li>
+          <li><b>Bound</b><span>Its inputs get names. Guess finds the checkpoint loader, the prompts, the sampler and the latent.</span></li>
+          <li><b>Proven</b><span>Run it once. The card tracks these four steps and says which one is missing.</span></li>
+        </ol>
+        <div class="own-cols">
+          <figure class="dia">
+            <svg viewBox="0 0 760 130" role="img" aria-labelledby="dia-t dia-d" class="dia-svg">
+              <title id="dia-t">A workflow drawn in stage colours</title>
+              <desc id="dia-d">Five node groups in a row, coloured by stage marker: the loader, BASE, HR, US and a save node.</desc>
+              <g class="dl"><path d="M126 65H148M276 65H298M426 65H448M576 65H598"/></g>
+              <g><rect class="dn dn-l" x="6" y="22" width="120" height="86" rx="12"/><text x="66" y="62" text-anchor="middle">Loader</text><text x="66" y="88" text-anchor="middle" class="dt">checkpoint</text></g>
+              <g><rect class="dn dn-b" x="148" y="22" width="128" height="86" rx="12"/><text x="212" y="62" text-anchor="middle">BASE:</text><text x="212" y="88" text-anchor="middle" class="dt">sampler</text></g>
+              <g><rect class="dn dn-h" x="298" y="22" width="128" height="86" rx="12"/><text x="362" y="62" text-anchor="middle">HR:</text><text x="362" y="88" text-anchor="middle" class="dt">refine</text></g>
+              <g><rect class="dn dn-u" x="448" y="22" width="128" height="86" rx="12"/><text x="512" y="62" text-anchor="middle">US:</text><text x="512" y="88" text-anchor="middle" class="dt">upscale</text></g>
+              <g><rect class="dn dn-l" x="598" y="22" width="156" height="86" rx="12"/><text x="676" y="62" text-anchor="middle">Save</text><text x="676" y="88" text-anchor="middle" class="dt">picture</text></g>
+            </svg>
+            <figcaption>The diagram draws your workflow coloured by stage. Schematic.</figcaption>
+          </figure>
+          <div class="own-copy">
+            <p><span class="runin">Stages you can switch.</span> Give a node a title with a stage marker, such as "BASE:", "HR:" or "US:", and those nodes become bypass groups: the rung and the modes matrix above can switch them on and off.</p>
+            <p><span class="runin">With an AI key,</span> Build with AI makes a workflow from a description, Extend with AI adds a stage to one you have, and Describe fills in the card for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="cloud" aria-labelledby="cl-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Comfy Cloud</p>
+          <h2 id="cl-h">On Comfy Cloud too</h2>
+          <p>Comfy Cloud installs no custom nodes, so a pipeline that needs them cannot run there as it is.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">A twin, made from the original.</span> A Comfy Cloud twin is named after its local pipeline plus "· Comfy Cloud", for example <em>Illustrious — Pipeline v2 · Comfy Cloud</em>. What Cloud lacks is taken out or swapped, and because the twin is made from the local pipeline, a change to the local pipeline reaches the twin.</p>
+          <p><span class="runin">Ten pipelines have a twin.</span> What it gives up is named on its card: the Krea 2 Characters twin has no eye pass, and the Anima twin has no Detail Daemon and no colour correct. The two Krea 2 test generations and Ideogram 4.6 have none.</p>
+          <p><span class="runin">The plain one</span> is for your own ComfyUI or a rented cloud PC.</p>
+          <p><span class="runin">Everything it needs</span> comes with the one-click <a class="wf-a" href="setup.html">Setup</a>: every node pack and model file the Core pipelines need. Which machine renders what is on <a class="wf-a" href="machines.html">Machines</a>.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="models.html"><span class="arrow">←</span> Model Library</a>
+          <a class="key cream" href="machines.html">Machines <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-workflows.html">How-to: workflows per base model <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-rungs.html">How-to: the render rungs <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

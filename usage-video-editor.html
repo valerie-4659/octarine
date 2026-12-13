@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>The cut editor — Octarine</title>
+  <meta name="description" content="The cut editor of the Video page: a new cut with its shape, clips at their real length, the Transition tag on a join, the render frame, looks and LUT files, Ask the AI for a cut, Save and Render video." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-video-editor.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-video-editor.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="The cut editor" />
+  <meta property="og:description" content="The cut editor of the Video page: a new cut with its shape, clips at their real length, the Transition tag on a join, the render frame, looks and LUT files, Ask the AI for a cut, Save and Render video." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The cut editor" />
+  <meta name="twitter:description" content="The cut editor of the Video page: a new cut with its shape, clips at their real length, the Transition tag on a join, the render frame, looks and LUT files, Ask the AI for a cut, Save and Render video." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+    <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 2 of 3</p>
+        <h1 id="a-h">The cut editor <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Clips, a song and text on tracks, cut into one video.</p>
+        <p class="u-lede">The Video page ends in a cut editor: a pool of clips, a monitor, tracks for video, pictures, text, a song and a voice-over, and an inspector. A cut is a file you can save and come back to, and what it renders is the shape you chose. Nine steps. You do not need the AI, a song or a LUT to cut two clips together.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 12 minutes</li><li>Film <span data-film-len>1:17</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="video-editor" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/video-editor/poster.jpg" alt="The film: The cut editor" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Open. Cut. Join. Render.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The cut editor. Clips, a song and some text on tracks, cut together into one video.</li><li><time>0:07</time>Start a cut from All cuts and New cut. Give it a name and a shape: a preset, a size you type, or Like a clip, which takes that clip&#8217;s size and frame rate.</li><li><time>0:17</time>Fill the pool with Add files or From Clips, and drag clips onto the tracks. They come in at their measured length.</li><li><time>0:25</time>Edit is for cutting: split, trim, delete. Arrange is for moving things, with the Dragging switch set to Push, Swap or Free.</li><li><time>0:34</time>Where two clips touch, a Transition tag sits on the join. Click it, and pick Crossfade, Dip, Wipe, Zoom or another.</li><li><time>0:42</time>The monitor draws the frame your video will have, with its size beside it, so you see exactly where the picture ends.</li><li><time>0:49</time>Colour is the Canvas&#8217;s grade. Looks has presets, and the LUT files you added once in Settings.</li><li><time>0:56</time>Ask the AI for a cut: say what it is for. It proposes an order, and nothing changes until you press Keep.</li><li><time>1:03</time>Render video asks for the shape, the quality and the loudness. Save keeps the cut, so you can come back to it.</li><li><time>1:10</time>Open. Cut. Join. Render.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>A new cut: a name and a shape</a></li><li><a href="#step-2"><span>2</span>Fill the pool, drag clips onto tracks</a></li><li><a href="#step-3"><span>3</span>Cut with Edit, move with Arrange</a></li><li><a href="#step-4"><span>4</span>Join two clips: the Transition tag</a></li><li><a href="#step-5"><span>5</span>The frame the video will have</a></li><li><a href="#step-6"><span>6</span>Colour and looks, and your LUT files</a></li><li><a href="#step-7"><span>7</span>Ask the AI for a cut</a></li><li><a href="#step-8"><span>8</span>Save, and come back to it</a></li><li><a href="#step-9"><span>9</span>Render the video</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Some clips: <a href="usage-video-make.html">Making clips</a> shows how they are made and kept. The editor also takes pictures, a song and a voice-over.</li>
+              <li>A video folder (Start station), for the rendered file.</li>
+              <li>For <i>Ask the AI</i>: a text AI chosen in Settings. For a bridge clip: an engine that makes video.</li>
+              <li>The screens come from the app with demo clips; the monitor shows no picture because those clips are placeholders. Nothing here was rendered on a real machine yet, which is why this article carries the New mark.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">A new cut: a name and a shape</h2></header>
+            <p>On the Video page, open the <span class="ui">Edit</span> station. <span class="ui">All cuts</span> lists the cuts you have, the one you worked on last first, and <span class="ui">New cut…</span> at its foot opens a small window. Give the cut a name, and choose the shape of the video it makes: <span class="ui">16:9</span>, <span class="ui">9:16</span>, <span class="ui">1:1</span>, <span class="ui">4:3</span> or <span class="ui">Custom</span>, with a <span class="ui">Size</span> and a frame rate beside them. <span class="ui">Create cut</span> writes the file at once, so the cut is in All cuts even before the first edit.</p>
+            <figure class="shot half"><a href="assets/usage/video-editor/01-new-cut.webp"><img src="assets/usage/video-editor/01-new-cut.webp" width="520" height="415" alt="The New cut window: a Name field, Output format with the keys 16:9, 9:16, 1:1, 4:3 and Custom, Size 1920 by 1080, 24 fps, the button Like a clip, and Cancel and Create cut" loading="lazy" decoding="async" /></a><figcaption>Name it, choose the shape. Both can change later.</figcaption></figure>
+            <p><span class="ui">Custom</span> takes a width and a height you type, both even. The other way is <span class="ui">Like a clip…</span>: pick a clip and the cut takes its width, height and frame rate. A clip of exactly 1280 × 720 becomes the 16:9 preset at 720; any other size stays a custom size, rounded down to even numbers. A frame rate of 23.976 becomes 24, 29.97 becomes 30, and a real odd rate such as 16 for a Wan clip stays as it is.</p>
+            <figure class="shot half"><a href="assets/usage/video-editor/02-like-a-clip.webp"><img src="assets/usage/video-editor/02-like-a-clip.webp" width="600" height="245" alt="The window Take the format from a clip: In this cut, No clips in this cut yet, and the button From Clips" loading="lazy" decoding="async" /></a><figcaption>Like a clip looks at the clips in this cut, or at the ones you pick From Clips.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Changing the frame rate later</span> does not play the cut faster. The cut is re-timed, so every clip keeps its seconds. When you make a new cut from <i>Add to cut</i> in Make or Clips, it takes its format from that first clip by itself.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Fill the pool, drag clips onto tracks</h2></header>
+            <p>The pool on the left holds what the cut can use. <span class="ui">Add files</span> brings in clips, pictures, a song or a voice-over from the Gallery, Example Images or your disk. <span class="ui">From Clips</span> opens the Clips station as a grid of posters to pick several from. Its tabs are <span class="ui">Clips</span>, <span class="ui">Pictures</span>, <span class="ui">Audio</span> and <span class="ui">Titles</span>. Drag an item onto a track, or press <span class="ui">Add to timeline</span>.</p>
+            <p>A clip comes in at its real length. The editor measures a clip when you drop it in and sets its length to the whole clip, never into the next one, instead of cutting it short to a guess. The tracks are <span class="ui">Text</span>, <span class="ui">Video 2</span>, <span class="ui">Video 1</span>, <span class="ui">Pictures</span>, <span class="ui">Song</span> and <span class="ui">Voice-over</span>, and <span class="ui">Add track</span> adds more. What you put in the pool by hand is kept on the cut when you reopen it.</p>
+            <figure class="shot"><a href="assets/usage/video-editor/03-editor.webp"><img src="assets/usage/video-editor/03-editor.webp" width="1800" height="1125" alt="The Edit station: the pool of clips on the left, the monitor with the render frame in the middle, the clip settings on the right, and the tracks Text, Video 2, Video 1, Pictures, Song and Voice-over under a ruler with the sections Verse 1, Chorus and Verse 2" loading="lazy" decoding="async" /></a><figcaption>The whole editor with a demo cut. The picture area is empty because the demo clips are placeholders.</figcaption></figure>
+            <p>A song on the <span class="ui">Song</span> track brings its beat grid: with <span class="ui">Beat grid</span> on, edges and transitions snap to the beats, and the ruler shows the song's sections. The beats are found once, on your own machine, and kept beside the song.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Cut with Edit, move with Arrange</h2></header>
+            <p>The row above the tracks has a switch, <span class="ui">Edit</span> and <span class="ui">Arrange</span>. Edit is the cutting row: <span class="ui">Trim start</span>, <span class="ui">Trim end</span>, <span class="ui">Split</span> and <span class="ui">Delete</span>, which closes the gap it leaves. Arrange is the row for moving things: <span class="ui">Insert between</span>, <span class="ui">Link</span>, <span class="ui">Close gaps</span>, and the <span class="ui">Dragging</span> switch with <span class="ui">Push</span>, <span class="ui">Swap</span> and <span class="ui">Free</span>.</p>
+            <figure class="shot"><a href="assets/usage/video-editor/04-arrange.webp"><img src="assets/usage/video-editor/04-arrange.webp" width="1180" height="380" alt="The Arrange row: Insert between, Link, Close gaps, Split, Delete, the Dragging switch with Push, Swap and Free, Snap on and Beat grid on, above the tracks with a Cuts row of Cut, Fade 0.5 s and Dip tags" loading="lazy" decoding="async" /></a><figcaption>Arrange, with the Cuts row of every join on Video 1.</figcaption></figure>
+            <p>Dragging decides what a trim does. In Push and Swap, trimming a clip moves the clips after it along, so there is no gap and no overlap; in Free only the edge moves. The thin line on a join between two clips rolls the cut: the clip before ends where the clip after starts, and nothing else moves.</p>
+            <p>Keys work when no text field has the focus, and the <span class="ui">Keys</span> button at the end of the row lists them:</p>
+            <ul>
+              <li><kbd>Space</kbd> plays or stops; <kbd>L</kbd> plays, again for twice the speed; <kbd>K</kbd> stops; <kbd>J</kbd> goes one frame back (the monitor cannot play backwards)</li>
+              <li><kbd>S</kbd> splits at the playhead; <kbd>Q</kbd> and <kbd>W</kbd> trim the start or the end to it; <kbd>Delete</kbd> deletes and closes the gap</li>
+              <li><kbd>I</kbd> and <kbd>O</kbd> mark a range for a preview render; <kbd>M</kbd> adds a marker at the playhead, a flag on the ruler that clips snap to</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Undo.</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>Z</kbd> takes back any edit, one step at a time. On a Mac, read Ctrl as <kbd>⌘</kbd>.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Join two clips: the Transition tag</h2></header>
+            <p>Where two clips on a video or picture track touch, the join carries a small tag. While it is a plain cut it reads <span class="ui">Transition</span> in dashes; once it has one, it shows the transition's name. Click the tag and the inspector on the right shows the join: <span class="ui">Cut</span>, <span class="ui">Crossfade</span>, <span class="ui">Dip</span>, <span class="ui">Wipe</span>, <span class="ui">Zoom</span>, <span class="ui">Whip</span>, <span class="ui">Morph</span> and <span class="ui">Bridge</span>. Choosing one gives it 12 frames, and <span class="ui">Length</span> changes that.</p>
+            <figure class="shot narrow"><a href="assets/usage/video-editor/05-transition.webp"><img src="assets/usage/video-editor/05-transition.webp" width="370" height="400" alt="The inspector for a selected join, Cut 1 of 6 on Video 1: the Transition choices Cut, Crossfade, Dip, Wipe, Zoom, Whip, Morph and Bridge, a Length slider, and Centre it on the beat" loading="lazy" decoding="async" /></a><figcaption>The join selected: eight kinds, a length, and Centre it on the beat.</figcaption></figure>
+            <p>A <span class="ui">Dip</span> goes through black or, with <span class="ui">Through white</span>, through white: a flash between two clips. <span class="ui">Centre it on the beat</span> puts the middle of the transition on the nearest beat of the song. <span class="ui">Sound at this cut</span> lets the next clip's sound start before the picture changes, or the last one run on after it. <span class="ui">Use this transition on</span> applies your choice to this cut, to the section you are in, or to all cuts.</p>
+            <p>Under <span class="ui">Smart</span> the same card has two helpers: <span class="ui">Make a bridge clip</span> renders a short clip that starts on the last frame of one clip and ends on the first frame of the next, and <span class="ui">Find a match cut</span> looks for the frames where the two clips line up best and moves the cut there. The bridge needs an engine that makes video; the card says which is missing.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">The frame the video will have</h2></header>
+            <p>The monitor is the output frame. Beside it a caption reads <span class="ui">Render frame 832 × 1216</span> for the cut in the picture, a custom size, and the frame has a thin outline. Whatever lies outside the outline is hatched: it is not rendered. So the black bars of a tall clip inside a wide cut are no longer mistaken for an empty monitor, and a clip you moved partly out of the frame is cut off exactly where the file will cut it.</p>
+            <figure class="shot"><a href="assets/usage/video-editor/06-frame.webp"><img src="assets/usage/video-editor/06-frame.webp" width="890" height="690" alt="The monitor of a cut with the custom size 832 by 1216: a tall frame outlined in white with the caption Render frame 832 × 1216, a hatched grey surround, and a wide clip inside it with black bars above and below" loading="lazy" decoding="async" /></a><figcaption>A tall frame with a wide clip in it. The hatched part is outside the file.</figcaption></figure>
+            <p>The shape is in the status line too: <span class="ui">SHAPE</span> with the size and the frame rate. Zoom the monitor with <kbd>Ctrl</kbd>&#8202;+&#8202;wheel or a pinch; <span class="ui">Fit</span> brings the whole frame back.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Colour and looks, and your LUT files</h2></header>
+            <p>Select a clip and open the <span class="ui">Color</span> tab: the grade is the Canvas's grade, with white balance, light, colour, curves and the rest, and <span class="ui">Match color to previous</span> to take the look of the clip before. Its switch <span class="ui">Correct</span> · <span class="ui">Looks</span> is shared with the Canvas. <span class="ui">Looks</span> shows presets as tiles of the current frame, with <span class="ui">Strength</span> for the one you pick; a click puts a look on the whole cut. <span class="ui">LUT looks</span> lists colour tables.</p>
+            <figure class="shot narrow"><a href="assets/usage/video-editor/07-looks.webp"><img src="assets/usage/video-editor/07-looks.webp" width="362" height="1040" alt="The Color tab of the inspector on Looks: Presets as tiles Now, Auto, Warm film, Cool clean and the Mono looks, Bring in .cube LUTs, the strength of Warm film at 70, Preset on the cut, and a LUT file row with Choose" loading="lazy" decoding="async" /></a><figcaption>Presets as tiles of the frame you are on; a LUT file row under them.</figcaption></figure>
+            <p>The LUT files are brought in once, for the Canvas and the editor together: <span class="ui">Settings</span> › <span class="ui">App, data &amp; help</span> › <span class="ui">LUT files</span>. <span class="ui">Import LUT files…</span> takes <code>.cube</code> files, or drop them on the section; <span class="ui">Remove</span> takes one out, and <span class="ui">Show folder</span> opens the folder. The editor and the Canvas read the folder again when their Looks open, so there is no restart.</p>
+            <figure class="shot half"><a href="assets/usage/video-editor/10-lut-files.webp"><img src="assets/usage/video-editor/10-lut-files.webp" width="1255" height="290" alt="Settings, App, data and help, LUT files: three files listed, Kodak Portra 400.cube, Teal and Orange.cube and Bleach Bypass.cube, each with Remove, and the buttons Import LUT files and Show folder" loading="lazy" decoding="async" /></a><figcaption>The one library of LUTs. The names are demo names.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Same grade in the file.</span> The monitor, the preview render and the rendered video use the same code for colour, so a look you see is the look you get. A look that cannot be drawn stops the render with a message instead of leaving it out.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Ask the AI for a cut</h2></header>
+            <p>Pick some clips in the pool, or put some on the timeline, and press <span class="ui">Ask the AI for a cut</span> in the head. A bar opens. Say what the cut is for, for example &#8220;slow start, fast chorus&#8221;, choose a <span class="ui">Length</span> (the whole song, or seconds), and press <span class="ui">Ask the AI for a cut</span> in the bar. The line under it says what will be sent: clip prompts, lengths, characters, the beats and the sections, as text only. <span class="ui">Show what will be sent</span> prints it. Switch <span class="ui">Poster frames</span> on and one still per clip is described by a vision model, and only those descriptions go to the cut model.</p>
+            <figure class="shot"><a href="assets/usage/video-editor/08-ai-bar.webp"><img src="assets/usage/video-editor/08-ai-bar.webp" width="1555" height="80" alt="The AI cut bar: a field What should it be, Length Whole song, Cut by with the AI chosen in Settings, the button Ask the AI for a cut, Close, and the line Will send: text only with Show what will be sent and the switch Poster frames" loading="lazy" decoding="async" /></a><figcaption>The bar. The two AI choices are the ones made in Settings › AI.</figcaption></figure>
+            <p>The answer arrives as a proposal drawn dashed on the timeline. Nothing is changed until you press <span class="ui">Keep</span>, or <span class="ui">Keep this section</span> for the section you picked on the ruler; <span class="ui">Discard</span> drops it, and <span class="ui">Ask again</span> asks again from your cut as it was before the question. Each is one undo step.</p>
+            <aside class="callout"><p><span class="runin">Which AI?</span> Your own pick, per cut: Settings › AI lets you choose a text model and, for poster frames, a vision model. Nothing is wired in, and nothing goes out without your key.</p></aside>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Save, and come back to it</h2></header>
+            <p>A cut saves itself a moment after every edit. <span class="ui">Save</span> in the head writes now; it reads <span class="ui">Saving…</span> while it writes and <span class="ui">Saved</span> when nothing waits, and the status line says <span class="ui">SAVED at 14:32</span> or that changes are waiting. The name field in the head is the cut's name. <span class="ui">All cuts</span> lists every cut with its length and when you last touched it, the open one marked <span class="ui">Open now</span>, and the Start station lists them too.</p>
+            <p>A reopened cut has everything on it: the tracks with their transitions, keyframes, masks and colour, the song with its beat grid, sections and lyrics, the look over the cut, the marked range, and the pool. The playhead, the zoom and the selection are not kept. Closing the window saves a waiting change first.</p>
+          </section>
+
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Render the video</h2></header>
+            <p><span class="ui">Render video</span> opens the window. <span class="ui">Shape</span> offers the four presets, and a fifth tile for a custom size; for clips of another shape, <span class="ui">Fit</span> keeps the whole picture with bars and <span class="ui">Fill</span> lets the edges fall away. <span class="ui">Quality</span> is <span class="ui">Draft</span>, <span class="ui">Standard</span> or <span class="ui">High</span>, an H.264 mp4, with the size and a rough file size written under it. <span class="ui">Loudness</span> is <span class="ui">As mixed</span>, <span class="ui">−16 LUFS</span> or <span class="ui">−14 LUFS · streaming</span>. <span class="ui">What is rendered</span> is the whole cut or the range you marked with <kbd>I</kbd> and <kbd>O</kbd>.</p>
+            <figure class="shot"><a href="assets/usage/video-editor/09-render.webp"><img src="assets/usage/video-editor/09-render.webp" width="1130" height="590" alt="The Render video window: Shape tiles 16:9, 9:16, 1:1 and 4:3, Clips in another shape Fit or Fill, Quality Draft, Standard, High, Loudness As mixed, minus 16 LUFS, minus 14 LUFS streaming, What is rendered, Where the file goes, and the buttons Send the result to an upscaler and Render video" loading="lazy" decoding="async" /></a><figcaption>The render window. The file goes into your video folder.</figcaption></figure>
+            <p>The picture is drawn by the same code as the monitor, so the file cannot drift from what you saw. <span class="ui">Preview render</span> in the head renders a 720p draft of the range or the whole cut and plays it in the monitor; it is not kept in Clips and is deleted when you go back to the cut. When the render is done, the file lands in your video folder and in Clips, and <span class="ui">Send the result to an upscaler</span> opens.</p>
+            <aside class="callout"><p><span class="runin">Needs a video folder.</span> Render video waits until the video folder is set, on the Start station. The window says so.</p></aside>
+          </section>
+
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-video-make.html"><span class="lab">Before this</span><b>Making clips</b></a>
+            <a class="nx" href="usage-storyboard.html"><span class="lab">Next</span><b>Storyboard</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

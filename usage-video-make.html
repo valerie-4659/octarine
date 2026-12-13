@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Making clips — Octarine</title>
+  <meta name="description" content="Making clips on the Video page: Start, Make with your own ComfyUI or a service on your key, Finalize in HD, Clips that keep the prompt and seed of every video, and the video folder." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-video-make.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-video-make.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Making clips" />
+  <meta property="og:description" content="Making clips on the Video page: Start, Make with your own ComfyUI or a service on your key, Finalize in HD, Clips that keep the prompt and seed of every video, and the video folder." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Making clips" />
+  <meta name="twitter:description" content="Making clips on the Video page: Start, Make with your own ComfyUI or a service on your key, Finalize in HD, Clips that keep the prompt and seed of every video, and the video folder." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+    <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 1 of 3</p>
+        <h1 id="a-h">Making clips <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">From a picture to a clip that remembers its settings.</p>
+        <p class="u-lede">The Video page makes a clip from a picture and keeps it. You start from a picture, choose who makes it, send it, and the clip lands in Clips with the prompt, the model and the seed it was made with. Eight steps. You do not need the editor to make clips; the editor is the <a href="usage-video-editor.html">next article</a>.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:06</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="video-make" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/video-make/poster.jpg" alt="The film: Making clips" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>A picture in, a clip out, and the clip knows how.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Making clips. A picture goes in, a moving clip comes out, and the app remembers how.</li><li><time>0:06</time>Start gives you three doors: Images, the video folder and the Gallery. Or drop a picture on the page.</li><li><time>0:14</time>Make shows the source picture. Change picture keeps your settings and clears the prompt.</li><li><time>0:19</time>Under Clip, pick who makes it: your own ComfyUI, or a service on your own key. The cost shows before anything is sent.</li><li><time>0:27</time>On MiniMax H3 there are three ways to send: Full render, Preview, and Finalize in HD, which sharpens the preview you chose.</li><li><time>0:36</time>Go on works on a finished video: Render variant, Continue from last frame, Extend, and Swap.</li><li><time>0:44</time>Every video lands in Clips with an ID of its own, and keeps its prompt, its model and its seed.</li><li><time>0:50</time>The lineage shows what came from what: a preview, its HD finish, an upscale. Send to upscaler makes a clip bigger and smoother on your own ComfyUI.</li><li><time>1:00</time>Pick. Make. Keep.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Start: three doors</a></li><li><a href="#step-2"><span>2</span>Make: the picture you start from</a></li><li><a href="#step-3"><span>3</span>Made by: your own ComfyUI, or a service on your key</a></li><li><a href="#step-4"><span>4</span>MiniMax H3: Full render, Preview, Finalize in HD</a></li><li><a href="#step-5"><span>5</span>Go on: variant, continue, extend, swap</a></li><li><a href="#step-6"><span>6</span>Clips: every video, with its settings</a></li><li><a href="#step-7"><span>7</span>Lineage, and Send to upscaler</a></li><li><a href="#step-8"><span>8</span>The video folder and the IDs</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A picture to start from: from <a href="usage-first-render.html">Your first render</a>, or any picture you drop on the page.</li>
+              <li>For a clip on your own ComfyUI: the video models installed (Settings › ComfyUI &amp; folders). For a service: its key in Settings › Services &amp; keys.</li>
+              <li>The screens come from the app with demo clips and no pictures on disk, so thumbnails are black. No clip was rendered on a real machine yet, which is why this article carries the New mark.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start: three doors</h2></header>
+            <p>Open <span class="ui">Video</span> in the sidebar. The page has four stations in a row: <span class="ui">Start</span>, <span class="ui">Make</span>, <span class="ui">Clips</span> and <span class="ui">Edit</span>. Start gives three doors to a first picture: <span class="ui">Images</span> (your Images and My pictures, <span class="ui">Open Images</span>), the <span class="ui">Video folder</span> (every video you made, to continue, finalize or cut, <span class="ui">Browse videos</span>) and the <span class="ui">Gallery</span> (your renders, newest first, <span class="ui">Browse Gallery</span>). Or drop a picture or a video anywhere on the page, press <span class="ui">Choose a file…</span> or <span class="ui">Paste picture</span>.</p>
+            <figure class="shot"><a href="assets/usage/video-make/01-start.webp"><img src="assets/usage/video-make/01-start.webp" width="1555" height="566" alt="The Start station: three doors, Images, Video folder and Gallery, a drop row with Choose a file and Paste picture, then Latest videos with the badges Finished HD, Preview, Service and Full render, and Latest pictures and Open cuts with a New cut button" loading="lazy" decoding="async" /></a><figcaption>Start: three doors, a drop row, and the latest videos.</figcaption></figure>
+            <p>Under the doors, <span class="ui">Latest videos</span> shows the last few clips; a click opens one in Clips. <span class="ui">Latest pictures</span> shows the last ten you made, and a click makes a video from one. <span class="ui">Open cuts</span> lists the timelines you are working on, with <span class="ui">New cut</span>, which is the editor's <a href="usage-video-editor.html">own article</a>.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Make: the picture you start from</h2></header>
+            <p>Picking a picture opens <span class="ui">Make</span>. At the top left sits the <span class="ui">Source picture</span> with <span class="ui">Change picture</span>. Changing the picture keeps your settings (the instructions and the options) and clears the prompt, because the words belong to the picture. Under it, <span class="ui">Frame</span> holds one text that holds a series of clips together, and <span class="ui">Next clip</span> lets the next clip start on the last frame of this one, once there is one.</p>
+            <figure class="shot half"><a href="assets/usage/video-make/02-make-left.webp"><img src="assets/usage/video-make/02-make-left.webp" width="615" height="470" alt="The left column of Make: Source picture iris-hill.png with a Change picture button, Frame with Add a frame, Next clip, and Clip with the Made by choice" loading="lazy" decoding="async" /></a><figcaption>The left column of Make. The demo has no picture on disk, so the thumbnail is black.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Made by: your own ComfyUI, or a service on your key</h2></header>
+            <p>Under <span class="ui">Clip</span>, <span class="ui">Made by</span> lists who makes the video. On your own ComfyUI that is one entry for every machine that can run the video workflow: this computer, a PC in your network, a pod, or a Comfy Cloud account. Or a service on your own key: Wavespeed, Higgsfield, Venice, Grok Imagine or reAPI. The key goes into <span class="ui">Settings</span> › <span class="ui">Services &amp; keys</span>; a service without one is listed with &#8220;no key in Settings&#8221;.</p>
+            <p>Each service brings its own models, and their lengths and sizes are the models' own. <span class="ui">Update model lists</span> asks the services for their lists when you press it, and never on its own. The price line shows what the clip will cost before anything is sent, and says &#8220;Price not known until the first job&#8221; for a model it has only the description of.</p>
+            <p>Then the clip itself: model, resolution, length and sound, the <span class="ui">Direction</span> for the AI that writes the prompt, and the <span class="ui">Prompt</span>. Make begins with a start picture, and for some models a last one to end on; other models take references instead of a start picture, and some start from words alone.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">MiniMax H3: Full render, Preview, Finalize in HD</h2></header>
+            <p>On your own ComfyUI, MiniMax H3 (video with sound) has a switch of three ways to send, and the foot shows only the button of the one you chose. <span class="ui">Full render</span> makes the clip as it is meant to be. <span class="ui">Preview</span> is a quick look at the motion, with sound, without upscale or smoothing. <span class="ui">Finalize in HD</span> makes the preview you chose sharp: the same motion, the same sound and the same seed, at a target size you set. When a preview has finished, the switch moves to Finalize in HD by itself.</p>
+            <p>Wan 2.2 runs high noise, then low noise, smoothed to 32 frames a second, with LoRAs. On your own PC it needs a graphics card with 24 GB; it also runs on Comfy Cloud. Both ComfyUI models need their own files installed, under <span class="ui">Settings</span> › <span class="ui">ComfyUI &amp; folders</span>.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Go on: variant, continue, extend, swap</h2></header>
+            <p>The stage on the right shows the video of this picture, and under it two groups of buttons. <span class="ui">This file</span> has <span class="ui">Download</span> and <span class="ui">Show in folder</span>. <span class="ui">Go on</span> works on a finished video: <span class="ui">Render variant</span> sends the same settings again, <span class="ui">Continue from last frame</span> starts the next clip on the last frame of this one, <span class="ui">Extend</span> continues a clip where the model offers it, and <span class="ui">Swap</span> changes a person in it, again where the model offers it. <span class="ui">Send to upscaler</span>, <span class="ui">Add to cut</span> and <span class="ui">Open in Clips</span> finish the row.</p>
+            <figure class="shot"><a href="assets/usage/video-make/03-go-on.webp"><img src="assets/usage/video-make/03-go-on.webp" width="920" height="150" alt="The buttons under the stage: This file with Download and Show in folder, Go on with Render variant, Continue from last frame, Extend and Swap, and Send to upscaler, Add to cut and Open in Clips" loading="lazy" decoding="async" /></a><figcaption>Every button is always there; a dimmed one says why on the line under the row.</figcaption></figure>
+            <p>Nothing is hidden in a menu. A button that cannot work yet is dimmed, and one line under the row says why.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Clips: every video, with its settings</h2></header>
+            <p>Every video the app makes lands in <span class="ui">Clips</span>, with an ID of its own in its file name. The station is a grid of cards with a badge on each: <span class="ui">Preview</span>, <span class="ui">Finished HD</span>, <span class="ui">Upscaled</span>, <span class="ui">Service</span> or <span class="ui">Full render</span>. Filter by <span class="ui">Engine</span>, by state, by <span class="ui">Character</span>, or with <span class="ui">Unused in any cut</span>, search by name or prompt, and sort.</p>
+            <figure class="shot"><a href="assets/usage/video-make/04-clips.webp"><img src="assets/usage/video-make/04-clips.webp" width="1555" height="330" alt="The Clips station: search, Engine, the state filters Preview, Finished HD, Upscaled, Service and Full render, Character, Unused in any cut and Sort, and four cards with the badges Finished HD, Service, Settings unknown and File missing" loading="lazy" decoding="async" /></a><figcaption>The drawer of clips, with its filters. The badges are the states a clip can be in.</figcaption></figure>
+            <p>Click a card and the panel on the right shows the clip with its ID, <span class="ui">Prompt — exactly as sent</span> (<span class="ui">Copy prompt</span>), and its <span class="ui">Settings</span>: engine, seed (<span class="ui">Copy seed</span>), picture size, frame rate and length, and the sampling. This is why a clip found months later still knows how it was made.</p>
+            <figure class="shot half"><a href="assets/usage/video-make/05-details.webp"><img src="assets/usage/video-make/05-details.webp" width="520" height="432" alt="The details of a clip: the name celestial_rooftop, the badge Finished HD and its ID, a player, the prompt exactly as sent, and the settings Engine MiniMax H3, Seed 482913, Picture 1920 by 1088 at 24 fps, 5 s with sound, Sampling HD finish" loading="lazy" decoding="async" /></a><figcaption>A clip with the prompt it was sent with, and its seed.</figcaption></figure>
+            <p>An older video the app has no settings for reads <span class="ui">Settings unknown</span>, and one whose file has gone reads <span class="ui">File missing</span>, with <span class="ui">Locate file</span> to point at it again; its prompt and seed are still there.</p>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Lineage, and Send to upscaler</h2></header>
+            <p><span class="ui">Where it comes from — click a step to open it</span> draws the line of descent: the picture, its preview, and this clip. A clip can be the finish of a preview, the upscale of a finish, a continuation, or a variant, and each step opens on a click. Under <span class="ui">With this clip</span> sit the buttons for that clip: <span class="ui">Finalize in HD</span> (it reads that this clip already is the finish of its preview), <span class="ui">Render variant</span>, <span class="ui">Continue</span>, <span class="ui">Add to cut</span>, <span class="ui">Send to upscaler</span>, <span class="ui">Show in folder</span> and <span class="ui">Remove previews</span>, which moves the preview files to the system trash.</p>
+            <figure class="shot half"><a href="assets/usage/video-make/06-lineage.webp"><img src="assets/usage/video-make/06-lineage.webp" width="520" height="560" alt="Where it comes from: Picture, Preview and This clip in a row, and With this clip: Finalize in HD, Render variant, Continue, Add to cut, Send to upscaler, Show in folder and Remove previews (1), with the line Finalize in HD: this clip already is the HD finish of its preview" loading="lazy" decoding="async" /></a><figcaption>The line of descent, and the buttons that go on from this clip.</figcaption></figure>
+            <p><span class="ui">Send to upscaler</span> runs on your own ComfyUI: SeedVR2 makes the clip bigger and RIFE makes it smoother, each one a switch. The upscaled clip lands in Clips as its own card, linked to the clip it came from. Upscaler services are listed but not open yet.</p>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">The video folder and the IDs</h2></header>
+            <p>New videos go into your video folder, in a subfolder for each day, and a file is named like <code>roses_turn__v7mq2k4d9x.mp4</code>: a readable name, then the ID. The settings themselves live in the app's video database, so they survive the job history, which keeps only the last 200 jobs. A small file beside the video, and the ID in the video's own tag, are the backup: <span class="ui">Rebuild video library</span> reads them if the database is lost.</p>
+            <p>You choose the folder on the Start station (<span class="ui">Change</span>), or in <span class="ui">Settings</span> › <span class="ui">ComfyUI &amp; folders</span> › <span class="ui">Where videos go</span>, where you can also add folders to look in. Videos you already have are never renamed or moved: Clips finds them where they are, as <span class="ui">Settings unknown</span> until you render a variant.</p>
+            <aside class="callout"><p><span class="runin">Not on the Crosspost Helper any more.</span> With a video folder set, the app renders on the hosted services itself and files the result; the Crosspost Helper is not needed for video.</p></aside>
+          </section>
+
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-storage.html"><span class="lab">Before this</span><b>Moving in from Prompting Helper</b></a>
+            <a class="nx" href="usage-video-editor.html"><span class="lab">Next</span><b>The cut editor</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

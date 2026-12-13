@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Setup: ComfyUI installed for you — Octarine</title>
+  <meta name="description" content="Octarine installs ComfyUI for you: the node packs, the core workflows and the files your base models need, then checks and repairs them. Wizards add machines." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/setup.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/setup.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Setup: ComfyUI installed for you" />
+  <meta property="og:description" content="Octarine installs ComfyUI for you: the node packs, the core workflows and the files your base models need, then checks and repairs them. Wizards add machines." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Setup: ComfyUI installed for you" />
+  <meta name="twitter:description" content="Octarine installs ComfyUI for you: the node packs, the core workflows and the files your base models need, then checks and repairs them. Wizards add machines." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/machines.css" />
+  <link rel="stylesheet" href="css/setup.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/shot.js" defer></script>
+  <script src="js/setup.js" defer></script>
+</head>
+<body class="setup">
+  <a class="skip" href="#steps">Skip the setup console</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a aria-current="page" href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="disp-sec su-sec" id="assistant" aria-labelledby="s-h">
+      <div class="disp-wrap">
+        <div class="disp-words">
+          <h1 id="s-h">Setup</h1>
+          <p class="disp-sub">One question. Then ComfyUI is running.</p>
+          <p class="disp-lede">You do not install ComfyUI by hand. The setup assistant asks which base models you want to use, then makes the folders, installs ComfyUI, the node packs, the core workflows and the files those base models need, and starts ComfyUI. Your models stay outside ComfyUI, so a new version finds them where they are.</p>
+          <p class="disp-hint js-only">Tick what you want to make, then press Set it all up.</p>
+        </div>
+
+        <div class="console su-console">
+          <div class="crown">
+            <span class="legend">Setup assistant · Set it all up for me <span class="new-mark" title="New: built, not yet used live">New</span></span>
+            <span class="leds" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+          <div class="su-panes">
+            <div class="su-ask">
+              <p class="su-q">Which base models do you want to use?</p>
+              <p class="su-hint">For your configuration Anima, Illustrious and FLUX 3 Image are a good choice <button class="su-tick-these js-only" type="button">Tick these</button></p>
+              <ul class="fams" aria-label="Base models">
+                <li><label><input type="checkbox" value="anima" checked /><span class="f-n">Anima</span><span class="f-p">Anime with natural-language prompts</span></label></li>
+                <li><label><input type="checkbox" value="illustrious" checked /><span class="f-n">Illustrious</span><span class="f-p">Anime and illustration, tag prompts</span></label></li>
+                <li><label><input type="checkbox" value="flux3" /><span class="f-n">FLUX 3 Image</span><span class="f-p">Pictures, and edits for the Canvas</span></label></li>
+                <li><label><input type="checkbox" value="krea2" /><span class="f-n">Krea 2</span><span class="f-p">Photographic and painted pictures</span></label></li>
+                <li><label><input type="checkbox" value="qwen21" /><span class="f-n">Qwen Image 2.1</span><span class="f-p">Text in the picture from one long paragraph</span></label></li>
+                <li><label><input type="checkbox" value="minimaxh3" /><span class="f-n">MiniMax H3 video</span><span class="f-p">A picture becomes a video with sound</span></label></li>
+                <li><label><input type="checkbox" value="wan22" /><span class="f-n">Wan 2.2 video</span><span class="f-p">A picture becomes a video</span></label></li>
+                <li><label><input type="checkbox" value="enlarge" checked /><span class="f-n">SeedVR2 Enlarge</span><span class="f-p">A free local upscaler to 4K</span></label></li>
+                <li><label><input type="checkbox" value="joycaption" /><span class="f-n">JoyCaption</span><span class="f-p">Local eyes that read your pictures</span></label></li>
+                <li><label><input type="checkbox" value="acestep" /><span class="f-n">ACE-Step 1.5</span><span class="f-p">Whole songs with vocals, on your own machine</span></label></li>
+              </ul>
+              <p class="su-more">And seven more: FLUX.1 dev, MOSS Image, Ming Image, Ideogram 4.6, MiniMax H3 Image, Kandinsky ImageSR, MiniMax Music 3.</p>
+            </div>
+
+            <div class="su-run">
+              <div class="su-wf">
+                <p class="su-l">Core workflows that come with them</p>
+                <ul class="wfs" aria-live="polite">
+                  <li>Anima — Pipeline v1</li><li>Anima — Inpaint</li><li>Illustrious — Pipeline v2</li><li>SeedVR2 — Enlarge v1</li>
+                </ul>
+              </div>
+              <div class="su-phases">
+                <p class="su-l su-state" aria-live="polite">Five phases, one click</p>
+                <ol class="phases">
+                  <li data-ph="folders"><i class="lamp" aria-hidden="true"></i><span>Make the two folders</span><small>ComfyUI, and ComfyUI Data for models and pictures, on the drive with the most room</small></li>
+                  <li data-ph="comfy"><i class="lamp" aria-hidden="true"></i><span>Download and unpack ComfyUI</span><small class="os-line">Windows: ComfyUI’s own portable build. macOS and Linux: from source, with a Python of its own; nothing system-wide</small></li>
+                  <li data-ph="files"><i class="lamp" aria-hidden="true"></i><span>Paths file, nodes and the models’ files</span><small>Where your models are, the app’s nodes, the node packs, text encoders, VAEs, upscalers and detectors</small></li>
+                  <li data-ph="start"><i class="lamp" aria-hidden="true"></i><span>Start ComfyUI</span><small>No console window, no browser tab</small></li>
+                  <li data-ph="answer"><i class="lamp" aria-hidden="true"></i><span>Wait until ComfyUI answers</span><small>Up to ten minutes the first time</small></li>
+                </ol>
+                <p class="su-line" aria-hidden="true"><span class="su-line-t">Large files take a while: you can close the window, it goes on.</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="su-foot">
+            <button class="rk su-go js-only" type="button">Set it all up</button>
+            <p class="su-read" aria-live="polite">The checkpoint itself you choose; the assistant does not pick one for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-labelledby="steps-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Or step by step</p>
+          <h2 id="steps-h">Eight steps, one page at a time.</h2>
+          <p>The same assistant, step by step, for when you have a ComfyUI already or want the folders somewhere else. It is offered on the first start and is always there in Settings, under Rendering and under ComfyUI &amp; folders.</p>
+        </header>
+        <div class="stepper">
+          <ol class="st-rail" role="tablist" aria-label="The setup assistant's steps">
+            <li><button type="button" role="tab" aria-selected="true" aria-controls="st-1" id="t-1"><b>1</b>Welcome</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-2" id="t-2"><b>2</b>Folders</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-3" id="t-3"><b>3</b>ComfyUI</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-4" id="t-4"><b>4</b>Graphics card</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-5" id="t-5"><b>5</b>Nodes and models</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-6" id="t-6"><b>6</b>Start</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-7" id="t-7"><b>7</b>First model</button></li>
+            <li><button type="button" role="tab" aria-selected="false" aria-controls="st-8" id="t-8"><b>8</b>AI services</button></li>
+          </ol>
+          <div class="st-pages">
+            <article class="st-page" id="st-1" role="tabpanel" aria-labelledby="t-1">
+              <p class="st-q">Let’s get ComfyUI ready</p>
+              <p>Four ways on: <b>Set it all up for me</b> (the one click above), <b>Step by step</b>, <b>Not now</b>, or <b>Don’t show this again</b>. On the very first start the app asks first whether you want to render with ComfyUI at all; Octarine also works for prompts alone.</p>
+              <div class="st-keys" aria-hidden="true"><span class="fk strong">Set it all up for me</span><span class="fk">Step by step</span><span class="fk">Not now</span></div>
+            </article>
+            <article class="st-page" id="st-2" role="tabpanel" aria-labelledby="t-2">
+              <p class="st-q">Where ComfyUI and your models live</p>
+              <p>Two folders: one for ComfyUI, where every version gets a folder of its own, and ComfyUI Data for models, inputs and pictures. The app writes ComfyUI’s paths file so the models stay outside it; a file that was there before is backed up once.</p>
+              <div class="st-paths" aria-hidden="true"><code>D:\AI\ComfyUI</code><code>D:\AI\ComfyUI Data</code></div>
+            </article>
+            <article class="st-page" id="st-3" role="tabpanel" aria-labelledby="t-3">
+              <p class="st-q">Which ComfyUI should the app use?</p>
+              <p><b>I have ComfyUI</b>: choose its folder. <b>Download ComfyUI for me</b>: on Windows ComfyUI’s own portable build, unpacked by the app for an NVIDIA, AMD or Intel Arc card; on macOS with Apple silicon and on Linux from source, with a Python of its own and PyTorch for your card, nothing installed system-wide.</p>
+              <div class="st-keys" aria-hidden="true"><span class="fk">I have ComfyUI</span><span class="fk strong">Download ComfyUI for me</span></div>
+            </article>
+            <article class="st-page" id="st-4" role="tabpanel" aria-labelledby="t-4">
+              <p class="st-q">How ComfyUI uses your graphics card</p>
+              <p>Four switches, each showing the start parameter it sets, so nothing is hidden.</p>
+              <ul class="st-sw">
+                <li><label><input type="checkbox" checked /><span>Keep models on the graphics card</span></label></li>
+                <li><label><input type="checkbox" /><span>Keep 2 GB of the card free</span></label></li>
+                <li><label><input type="checkbox" /><span>Unload models after each render</span></label></li>
+                <li><label><input type="checkbox" /><span>Reachable from other devices</span></label></li>
+              </ul>
+            </article>
+            <article class="st-page" id="st-5" role="tabpanel" aria-labelledby="t-5">
+              <p class="st-q">Nodes and models for the workflows</p>
+              <p>Tell ComfyUI where your models are, install the app’s own nodes and the node packs the core workflows use, reinstall the packs you had in an earlier ComfyUI, and download the files: text encoders, VAEs, upscalers, detectors. Downloads land as a part file first and are renamed when complete; nothing is overwritten.</p>
+              <p class="st-note">A file without a direct download link is not fetched behind your back: it is listed under “Needs a manual download”, with the folder it belongs in.</p>
+            </article>
+            <article class="st-page" id="st-6" role="tabpanel" aria-labelledby="t-6">
+              <p class="st-q">Start ComfyUI</p>
+              <p>The app starts it, with no console window and no browser tab, and shows its newest console line. The first start takes a minute or two. From then on the lamp in the sidebar says whether ComfyUI is ready, and Start, Stop, Restart and Free VRAM are one click away.</p>
+            </article>
+            <article class="st-page" id="st-7" role="tabpanel" aria-labelledby="t-7">
+              <p class="st-q">Your first checkpoint</p>
+              <p>The assistant doesn’t choose one for you. <b>Browse checkpoints</b> opens the Model Library on Civitai, already filtered to the base model you set up; or collect one with the browser extension.</p>
+              <div class="st-keys" aria-hidden="true"><span class="fk strong">Browse checkpoints</span></div>
+            </article>
+            <article class="st-page" id="st-8" role="tabpanel" aria-labelledby="t-8">
+              <p class="st-q">AI and render services — optional</p>
+              <p>Keys for the AI that writes and reads, and for render services, each on your own account. Like the step before, it needs no ComfyUI and can be skipped. <a class="more" href="services.html">Every service it works with</a></p>
+            </article>
+          </div>
+        </div>
+        <figure class="app-shot narrow">
+          <a class="app-shot-a" href="assets/shots/setup-assistant.jpg"><img src="assets/shots/setup-assistant.jpg" width="1200" height="1660" alt="Step 5 of 8 of the setup assistant, Nodes and models for the workflows: Which base models do you want to use?, with ticked rows such as Pictures with Illustrious, Krea 2, Anima, FLUX 3 Image, Ming Image, Qwen Image 2.1, Ideogram 4.6 and MiniMax H3, each saying its files and node packs are in place and their size" loading="lazy" decoding="async" /></a>
+          <figcaption>And the real thing: step 5, Nodes and models, in the browser preview with demo data. A click opens it large.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="checks" aria-labelledby="checks-h">
+      <div class="sheet-in checks-in">
+        <header class="checks-head">
+          <p class="sec">Checks and repairs</p>
+          <h2 id="checks-h">So the core workflows keep running.</h2>
+          <p>A core workflow is only as good as the last file it needs. Under “What do you want to make?” the app compares what you ticked with what is on the disk, and every gap gets one button.</p>
+        </header>
+
+        <div class="kind chk" aria-label="What the workflows need">
+          <div class="panel" data-panel="needs">
+            <div class="p-top"><span class="legend">What do you want to make?</span><span class="srv"><span class="n-files">2 files to download</span></span></div>
+            <ul class="needs">
+              <li data-s="ok"><i class="lamp on" aria-hidden="true"></i><span class="nd-n">Anima</span><span class="nd-s">Complete</span></li>
+              <li data-s="part" data-f="1"><i class="lamp amber" aria-hidden="true"></i><span class="nd-n">Illustrious</span><span class="nd-s">Partly downloaded</span></li>
+              <li data-s="none" data-f="1"><i class="lamp" aria-hidden="true"></i><span class="nd-n">Wan 2.2 video</span><span class="nd-s">Not downloaded yet</span></li>
+              <li class="packs" data-s="part"><i class="lamp amber" aria-hidden="true"></i><span class="nd-n">Node packs</span><span class="nd-s">12 installed · 1 did not load</span></li>
+            </ul>
+            <div class="p-keys js-only">
+              <button class="pk strong" type="button" data-act="all">Download all</button>
+              <button class="pk" type="button" data-act="repair">Repair</button>
+              <button class="pk" type="button" data-act="look">Look again</button>
+            </div>
+            <p class="p-read" aria-live="polite">A base model you ticked but did not download yet is calm grey, not a warning.</p>
+          </div>
+        </div>
+
+        <ul class="chk-list">
+          <li><h3>A refused render</h3><p>When ComfyUI says a node or a model is missing, “What ComfyUI is missing” names it and offers one button, <b>Install … and restart ComfyUI</b>: it finds the pack or the core file, installs it and restarts.</p></li>
+          <li><h3>A new ComfyUI version</h3><p>It tells you when one is out: <b>Update in place</b>, <b>Install new version beside it</b> (recommended, the old one stays), or <b>Keep this version</b>. Node packs are updated with it only when they are untouched clones; edited ones are left alone and named.</p></li>
+          <li><h3>Remove from disk</h3><p><b>Remove · 17.2 GB</b> on a base model names every file before anything is deleted; files another base model still needs stay.</p></li>
+          <li><h3>Your setup at a glance</h3><p>Settings › Overview has one row per piece (Running, Connected, Not set up, Optional), one sentence and one button each, and <b>Check again</b>.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sheet" id="others" aria-labelledby="others-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The other machines</p>
+          <h2 id="others-h">A wizard for each.</h2>
+          <p>On the Machines page, Add a machine: a PC in your network, a cloud PC to rent, a Comfy Cloud account. Each wizard keeps your place when you close it. How renders are shared between them is on the <a class="more" href="machines.html">Machines page</a></p>
+        </header>
+
+        <div class="kinds">
+          <article class="kind" id="network" aria-labelledby="w1">
+            <div class="panel" data-panel="pair">
+              <div class="p-top"><span class="legend">Pair</span><ol class="wz" aria-label="Steps"><li>Address</li><li>Add-on</li><li class="on">Pair</li><li>What it can run</li><li>Workflows</li></ol></div>
+              <div class="pair">
+                <div class="scr"><p class="scr-l">Octarine</p><p class="code" aria-live="polite">482 913</p><button class="pk js-only" type="button" data-act="new">Show a new code</button></div>
+                <div class="pair-line" aria-hidden="true"><i></i></div>
+                <div class="scr scr-far"><p class="scr-l">ComfyUI on that PC</p><p class="code code-far">482 913</p><p class="pair-ask js-only"><button class="pk strong" type="button" data-act="allow">Allow</button><button class="pk" type="button" data-act="deny">Deny</button></p></div>
+              </div>
+              <p class="p-read" aria-live="polite">The same six digits on both screens means nobody sits in between. Allow works only on that PC itself.</p>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">A PC in your network</p>
+              <h3 id="w1">Address, add-on, a code, Allow. <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3>
+              <p>Type its address and port (its ComfyUI has to listen on the network). Save the add-on as a ZIP, unpack it into that ComfyUI’s custom nodes and restart it; the app notices. Then compare the code and press Allow over there. Install puts the workflows, their node packs and files on that PC, and restarts its ComfyUI once at the end.</p>
+              <p class="k-n warn-n">For a home network you trust. ComfyUI listening on the network has no login of its own, and a paired app can install there.</p>
+            </div>
+          </article>
+
+          <article class="kind" id="runpod" aria-labelledby="w2">
+            <div class="panel" data-panel="wizard">
+              <div class="p-top"><span class="legend">Rent a cloud PC</span></div>
+              <ol class="wz wz-big" role="tablist" aria-label="The rent wizard's steps">
+                <li><button type="button" role="tab" aria-selected="false" data-i="0">Start</button></li>
+                <li><button type="button" role="tab" aria-selected="false" data-i="1">Account</button></li>
+                <li><button type="button" role="tab" aria-selected="false" data-i="2">Key</button></li>
+                <li><button type="button" role="tab" aria-selected="false" data-i="3">Workflows</button></li>
+                <li><button type="button" role="tab" aria-selected="false" data-i="4">Daily limit</button></li>
+                <li><button type="button" role="tab" aria-selected="true" data-i="5">Rent</button></li>
+              </ol>
+              <div class="wz-text" aria-live="polite">
+                <p data-i="0" hidden>What your own graphics card can do, and the facts. No price yet; nothing runs without your click.</p>
+                <p data-i="1" hidden>RunPod’s sign-up and billing pages, opened for you. You tick Done yourself; the app cannot see their pages.</p>
+                <p data-i="2" hidden>Open RunPod’s key page, paste the key, Check the key. It is tested against the account and its balance.</p>
+                <p data-i="3" hidden>Tick the workflows one by one, nothing preselected; the app installs exactly what they need. Or skip: a bare ComfyUI, add workflows later.</p>
+                <p data-i="4" hidden>Dollars a day (five unless you change it) and the idle minutes before it stops itself.</p>
+                <p data-i="5">One receipt: the cheapest free graphics card that fits, the price an hour, storage a month, the first setup, the workflows, the daily limit, the idle stop and your credit. Nothing is charged before you press Rent and set up.</p>
+              </div>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">A cloud PC on RunPod</p>
+              <h3 id="w2">Six steps to a rented card. <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3>
+              <p>Start, Account, Key, Workflows, Daily limit, Rent. The first start takes about two minutes and says how far the downloads are; later starts about half a minute. Your checkpoints and LoRAs go there by link or from this PC.</p>
+            </div>
+          </article>
+
+          <article class="kind" id="comfy-cloud" aria-labelledby="w3">
+            <div class="panel" data-panel="cckey">
+              <div class="p-top"><span class="legend">Comfy Cloud account</span><ol class="wz" aria-label="Steps"><li>Account</li><li class="on">Key</li><li>Name</li><li>Your models there</li></ol></div>
+              <div class="keyrow">
+                <span class="key-f" aria-hidden="true">••••••••••••••••••••••4c1f</span>
+                <button class="pk strong js-only" type="button" data-act="check">Check the key</button>
+              </div>
+              <p class="acc" aria-live="polite"><i class="lamp" aria-hidden="true"></i><span>Comfy Cloud — private</span></p>
+              <p class="p-read" aria-live="polite">The key is tested exactly as you pasted it; a key that fails leaves no account behind.</p>
+            </div>
+            <div class="k-copy">
+              <p class="k-n">Comfy Cloud</p>
+              <h3 id="w3">Account, key, name, models.</h3>
+              <p>Its API needs a paid plan. Your first account is called Comfy Cloud — private; add more, each a machine of its own. Comfy Cloud installs nothing, so the app looks up which of your own models are there.</p>
+            </div>
+          </article>
+
+          <article class="kind leaves" aria-labelledby="w4">
+            <div class="k-copy">
+              <p class="k-n">What it leaves to you</p>
+              <h3 id="w4">Nothing happens behind your back.</h3>
+              <ul class="leave">
+                <li>It never picks a checkpoint or a LoRA for you.</li>
+                <li>It never starts a paid machine for a render.</li>
+                <li>It never deletes a file it has not named first.</li>
+                <li>It checks a machine once, then when you ask; never on a timer.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="next">
+          <a class="key cream" href="machines.html"><span class="arrow">←</span> Machines</a>
+          <a class="key cream" href="usage-first-setup.html">How-to: first setup <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-network-pc.html">How-to: a PC in your network <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-cloud.html">How-to: a cloud PC <span class="arrow">→</span></a>
+          <a class="key cream" href="library.html">The Library <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

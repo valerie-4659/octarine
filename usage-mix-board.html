@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Mix Board: mixing reference pictures — Octarine</title>
+  <meta name="description" content="Mix reference pictures on the Mix Board: pictures in three lanes, cables that say where each part of the prompt comes from, a draft try before Apply." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-mix-board.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-mix-board.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Mix Board: mixing reference pictures" />
+  <meta property="og:description" content="Mix reference pictures on the Mix Board: pictures in three lanes, cables that say where each part of the prompt comes from, a draft try before Apply." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mix Board: mixing reference pictures" />
+  <meta name="twitter:description" content="Mix reference pictures on the Mix Board: pictures in three lanes, cables that say where each part of the prompt comes from, a draft try before Apply." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Picture craft, 3 of 7</p>
+        <h1 id="a-h">Mix Board: mixing reference pictures</h1>
+        <p class="u-dek">The outfit of one picture, the light of another, in one prompt.</p>
+        <p class="u-lede">The Mix Board puts your reference pictures side by side as nodes. Every picture lists what it shows, the prompt lists what it needs, and a cable says where each part comes from. You wire, you try a draft, and only then do you apply it. Eight steps; the last one is optional.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:11</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="mix-board" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/mix-board/poster.jpg" alt="The film: Mix Board: mixing reference pictures" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Wire, try, apply.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The Mix Board. One prompt from several pictures: the outfit of one, the light of another.</li>
+            <li><time>0:08</time>Open it with Mix in the Description bar. Pictures on the left, blends in the middle, the prompt on the right. Cables say where each part comes from.</li>
+            <li><time>0:17</time>Drag a trait onto a slot, or click the slot and press Use. A slot nobody wired keeps the main picture&#39;s words.</li>
+            <li><time>0:26</time>Take is the quick way. Pick one thing from a picture, and it is wired and applied in one click, with one Undo.</li>
+            <li><time>0:34</time>Two sources into one slot make a blend: Join all, Thin by share, Weight by share, or Fuse with AI. The shares always add up to a hundred.</li>
+            <li><time>0:44</time>Not sure yet? Try this mix, Draft render, shows the board as it stands. Nothing is written, which is rare in a committee.</li>
+            <li><time>0:53</time>Then Apply to the job. Every wired slot goes into the Description in one step.</li>
+            <li><time>0:59</time>The Stage puts people from different pictures into one frame. Apply the stage, and the arrangement feeds your render.</li>
+            <li><time>1:06</time>Wire. Try. Apply.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open the board</a></li>
+            <li><a href="#step-2"><span>2</span>Pictures, blends, prompt</a></li>
+            <li><a href="#step-3"><span>3</span>Wire a trait</a></li>
+            <li><a href="#step-4"><span>4</span>Take one thing in one click</a></li>
+            <li><a href="#step-5"><span>5</span>Blend two sources</a></li>
+            <li><a href="#step-6"><span>6</span>Try a draft first</a></li>
+            <li><a href="#step-7"><span>7</span>Apply to the job</a></li>
+            <li><a href="#step-8"><span>8</span>The Stage</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) in the Prompt Builder with a Description, ideally one that came from a picture in Example Images. That picture becomes the board&#39;s main picture. If the job has none, <a href="usage-first-render.html">Your first render</a> gets you to a job, and the board still takes pictures you add to it.</li>
+              <li>A character who plays the person in the Description, if the prompt has one. <a href="usage-character.html">A character that stays the same</a> shows how.</li>
+              <li>For reading a picture, one AI service with your own key. A picture is read when you wire a trait of it, one call per picture. How a picture turns into words is the subject of <a href="usage-ai-analysis.html">AI analysis</a>. Wiring, joining, thinning and Apply cost nothing.</li>
+              <li>For the draft try in step 6: ComfyUI API (local) or Comfy Cloud.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the board</h2></header>
+            <p>The board opens from the job you are working in. The nearest door is <span class="ui">Mix</span> in the head of the Description, next to <span class="ui">Images</span>. The placeholder strip has the same door as <span class="ui">Mix examples</span>, and the Reference image head has <span class="ui">Mix</span> beside <span class="ui">Examples</span>, so it is on screen at every stage of the Builder.</p>
+            <figure class="shot"><a href="assets/usage/mix-board/01-doors.webp"><img src="assets/usage/mix-board/01-doors.webp" width="1400" height="67" alt="The head of the Description in the Prompt Builder with the buttons Exact, Concept, Images and Mix" loading="lazy" decoding="async" /></a><figcaption>Mix, in the head of the Description.</figcaption></figure>
+            <p>The board belongs to the job. Close it and the wires stay; open it again and they are there. Another job has its own board.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Pictures, blends, prompt</h2></header>
+            <p>Three lanes (the columns of the board), always in this order, and none of them pans or zooms, so the whole board fits a small screen.</p>
+            <ul>
+              <li><b>Pictures</b>, on the left. Each picture is shown whole, with its traits as chips you can drag: <span class="ui">Reference image</span>, <span class="ui">Description</span>, <span class="ui">Art style</span>, <span class="ui">Palette</span>, <span class="ui">Lighting</span> and, for the people in it, outfit, hair, pose and the rest. The picture the Description came from is marked <b>MAIN</b>.</li>
+              <li><b>Blends</b>, in the middle. A slot with two wires or more gets a node here.</li>
+              <li><b>Prompt</b>, on the right: the Reference image and the Description, then Picture &amp; scene (art style, palette, lighting, background, framing), then one column per person of the text (outfit, makeup, hair, accessories, pose, expression).</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/mix-board/02-board.webp"><img src="assets/usage/mix-board/02-board.webp" width="1800" height="1125" alt="The Mix Board with three pictures on the left, a blend for Lighting in the middle and the prompt on the right, with cables from the pictures to the slots" loading="lazy" decoding="async" /></a><figcaption>Picture 1 is the main picture. The outfit comes from picture 2, the palette from picture 3, and the lighting is a blend of 1 and 3.</figcaption></figure>
+            <p>Every slot names its source as a chip: <i>main picture</i>, <i>picture 3</i>, a library item, a character&#39;s card, or <i>your words</i>. A slot nobody wired is drawn wired from the main picture, in a fainter cable. It simply keeps the main picture&#39;s words, and nothing is written for it.</p>
+            <p>In the head, <span class="ui">Add picture</span> puts another picture on the board, <span class="ui">Add reference</span> and <span class="ui">From Images</span> bring one from the libraries, <b>S M L</b> sets the picture size, <span class="ui">Only wired</span> hides everything nobody wired, and <span class="ui">View large</span> on a picture shows it whole over the board. <span class="ui">Reset to main picture</span> leaves only the main picture on the board; locks in the Description stay.</p>
+            <aside class="callout"><p><span class="runin">Read once.</span> A picture is read when a trait of it is wired, not when it is added. <span class="ui">Read again</span> on a picture reads it anew. The reading is kept with the picture, so you pay for it once.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Wire a trait</h2></header>
+            <p>Drag a trait chip from a picture onto a slot in the prompt, or double-click the chip to wire it into the slot of the same name. You can also click the slot: a list opens with every picture that can fill it, each with the words it would put there. <span class="ui">Use</span> makes that picture the only source. <span class="ui">Write your own</span>, at the foot of the list, lets you type the words yourself.</p>
+            <figure class="shot"><a href="assets/usage/mix-board/03-pick.webp"><img src="assets/usage/mix-board/03-pick.webp" width="1800" height="1020" alt="The list of the Hair slot of person 1 with the three pictures and the words each would put there, a Use button and a box for your own words" loading="lazy" decoding="async" /></a><figcaption>The Hair slot. Picture 3 says nothing about hair, so it offers none.</figcaption></figure>
+            <ul>
+              <li>A drop <b>replaces</b> the slot&#39;s wire. Hold <b>Shift</b> while dropping to blend instead (step 5).</li>
+              <li>Click a cable to take that wire off. <span class="ui">Clear wires</span> takes all of them off; the pictures stay.</li>
+              <li>A wire from another picture is what stays when you later take a new main picture. Everything else starts fresh with the new one.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">A source need not be a picture.</span> The shelf has <span class="ui">Library</span> and <span class="ui">Cast</span> tabs next to <span class="ui">Pictures</span>: a Background preset, a Style Block (one named style for the whole picture), a pose, a character&#39;s card can feed a slot too. Which source fits which slot is decided for you.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Take one thing in one click</h2></header>
+            <p>For a single thing you do not need to wire anything. <span class="ui">Take</span> sits on every picture of the board, on every tile of the Examples picker the Builder opens for the Description, and in the head of an Example picture you opened from the Builder. Click it and pick one line: the picture is added, that one slot is wired and it is applied, as Apply would. <b>For</b> picks the person of your prompt it goes to, <b>From</b> the person in the picture it comes from.</p>
+            <figure class="shot narrow"><a href="assets/usage/mix-board/04-take.webp"><img src="assets/usage/mix-board/04-take.webp" width="712" height="1152" alt="The Take menu of picture 2 listing for the person Outfit, Makeup, Hair, Accessories, Pose, Expression and Body, for the picture Art style, Palette, Lighting, Background and Framing, and under More than words As reference, Pose as a depth map and Art style as a Style Block, each with what the picture says" loading="lazy" decoding="async" /></a><figcaption>The Take menu, with what the picture says next to every line.</figcaption></figure>
+            <p>A take is fixed for the job, and <b>one Undo</b> takes all of it back: the board, the Description (if you have not changed it since), the figures, the reference and the Style Block. A slot you locked in the Description asks first.</p>
+            <aside class="callout"><p><span class="runin">Beyond words.</span> The last group of the menu hands a picture to the render itself. <span class="ui">As reference</span> selects the picture as the job&#39;s reference for img2img. <span class="ui">Pose as a depth map</span> reads its depth and keeps the body volumes; it is offered only where the job can use a depth map, and greyed out with the reason where it cannot. <span class="ui">Art style as a Style Block</span> saves the picture&#39;s style as a Style Block and chooses it. These are the Builder&#39;s own reference settings, only reached from here; the board does not replace them.</p></aside>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Blend two sources</h2></header>
+            <p>Two wires into one slot make a blend node in the middle lane, with a share per source. The shares always add up to 100%. A text slot has four modes:</p>
+            <ul>
+              <li><span class="ui">Join all</span>: both texts side by side, the larger share first. Free, and where a new blend starts.</li>
+              <li><span class="ui">Thin by share</span>: keeps each source&#39;s pieces in proportion to its share, from the front. Every piece is a chip, kept ones lit and dropped ones struck through; a click pins a piece in, another keeps it out.</li>
+              <li><span class="ui">Weight by share</span>: everything stays, the share becomes the weight. Offered only where the model reads weights; the node says why when it cannot.</li>
+              <li><span class="ui">Fuse with AI</span>: one AI call writes one text from both. The result stands until a text or a share changes.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/mix-board/05-blend.webp"><img src="assets/usage/mix-board/05-blend.webp" width="1400" height="660" alt="The Lighting blend node with a 60 to 40 share between pictures 1 and 3, the mode Thin by share chosen, and the kept and struck-through pieces of each picture" loading="lazy" decoding="async" /></a><figcaption>Lighting blended 60/40 from pictures 1 and 3, thinned by share: one piece of each stays, the others are struck.</figcaption></figure>
+            <p>A single wire can take less than all of a source: the slider under a slot, <i>How much of picture 3</i>, fills the rest with the main picture&#39;s own words. A second wire ends the slider and starts a blend. The Description blends by fuse only.</p>
+            <p>The Reference image blends too, as a picture: <span class="ui">Crossfade</span> mixes light and colour, <span class="ui">Colours only</span> takes the first picture&#39;s shapes with the others&#39; colours, <span class="ui">Layers</span> stacks them (<span class="ui">Edit layers</span> opens the editor with blend modes, opacity and masks), and <span class="ui">Edit with FLUX 3</span> redraws the first picture with what the others show. The result is saved into the Reference Library, tagged <i>mix</i>, and selected when you apply.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Try a draft first</h2></header>
+            <p>The strip at the foot of the board renders the mix as it stands, without writing anything into the job. <span class="ui">Try this mix — Draft render</span> fires one take; <span class="ui">Try three seeds</span> fires three, to tell the mix from the seed. <span class="ui">Same seed for every take</span> is on by default, so two takes differ only by the mix.</p>
+            <figure class="shot"><a href="assets/usage/mix-board/06-draft.webp"><img src="assets/usage/mix-board/06-draft.webp" width="1800" height="224" alt="The takes strip at the foot of the board with the buttons Try this mix, Draft render and Try three seeds, the box Same seed for every take and its seed number" loading="lazy" decoding="async" /></a><figcaption>The takes strip.</figcaption></figure>
+            <ul>
+              <li>A take is composed exactly the way the Builder composes the prompt, with the board&#39;s reference as the img2img picture. It renders at the Draft rung (how far a render goes: Quick, Draft, Quality, Final) and never reaches the Gallery.</li>
+              <li>While it renders, its tile shows the live frames. Afterwards, <span class="ui">Back to this mix</span> puts the board back as it was, <b>Compare</b> sets two takes side by side with what differs in words, and <span class="ui">Use this take</span> puts the board back and applies it.</li>
+              <li>Takes stay until the app closes. The job&#39;s Description, seed and previews are not touched.</li>
+              <li>Takes render through ComfyUI API (local) or Comfy Cloud. On another way of rendering the strip says so, and you apply first and render in the Builder.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Draft, then decide.</span> A mixed prompt is a guess until you see it. A draft writes nothing into the job. Apply does write, so look first.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Apply to the job</h2></header>
+            <p><span class="ui">Apply to the job</span>, at the right of the foot, writes every wired slot into the Description in one edit, and makes a wired reference the job&#39;s selected one. The foot counts what it will change: <i>3 slots changed · 1 blend</i>. <span class="ui">Close</span> leaves the job as it is, with the wires kept.</p>
+            <figure class="shot narrow"><a href="assets/usage/mix-board/07-apply.webp"><img src="assets/usage/mix-board/07-apply.webp" width="1120" height="164" alt="The foot of the board: 3 slots changed, 1 blend, and the buttons Close and Apply to the job" loading="lazy" decoding="async" /></a><figcaption>What Apply will do, then the button.</figcaption></figure>
+            <ul>
+              <li>Words said in the middle of a sentence are lifted out and replaced by a placeholder, never said twice.</li>
+              <li><span class="ui">Undo</span> and <span class="ui">Redo</span> in the head step through the board&#39;s own changes, and the foot names the last one in words.</li>
+              <li>The main picture was read once for the whole board, so Apply never reads it a second time.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">If Claude wires it.</span> With Claude Desktop connected, you can describe a mix in a message (&quot;base A, the outfit from B&quot;) and it wires the board and can fire a draft. It applies only when you say so in the chat.</p></aside>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">The Stage</h2></header>
+            <p>When the people should come from different pictures and stand in one frame, switch the head from <b>Mix</b> to <b>Stage</b>. The Stage arranges cut-outs on a frame, then writes the arrangement into the job.</p>
+            <figure class="shot"><a href="assets/usage/mix-board/08-stage.webp"><img src="assets/usage/mix-board/08-stage.webp" width="1800" height="1125" alt="The Stage: two women cut out of two pictures standing in front of a softened night street, with the list of what is on the stage on the right and what the arrangement sets" loading="lazy" decoding="async" /></a><figcaption>Two people from two pictures, in front of the night street.</figcaption></figure>
+            <ul>
+              <li><b>Frame</b>: a ratio from 2:3 to 16:9, which keeps the job&#39;s pixel count, <span class="ui">The job&#39;s size</span>, or <span class="ui">Custom…</span>.</li>
+              <li><b>Background</b>: a picture of the board, softened or not, or an empty grey stage.</li>
+              <li><span class="ui">Add a person from a picture…</span> cuts her out with the subject model of your ComfyUI, inside her box from the picture. Drag and scale her; the lower her feet, the nearer she is. Where two people overlap in their picture you are told, and the cut is fixed with a brush.</li>
+            </ul>
+            <p>Under <b>This arrangement sets</b> every line is ticked on its own and says whether this job can use it: the collage as the <b>Reference picture</b> for img2img, <b>Position words</b> at the start of each person&#39;s sentence, <b>Layout boxes</b> for the models that take them, and a <b>Coarse depth map</b> made from the silhouettes. <span class="ui">Apply the stage</span> writes them in one step; <span class="ui">Undo the stage</span> takes all of it back. <span class="ui">Try this stage — Draft render</span> renders the stage as a take first.</p>
+            <aside class="callout warn"><p><span class="runin">Needs your ComfyUI.</span> The cut-outs need the subject model of your own ComfyUI.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-try-models.html"><span class="lab">Before this</span><b>Try on other models</b></a>
+            <a class="nx" href="usage-ai-analysis.html"><span class="lab">Next</span><b>AI analysis of your pictures</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

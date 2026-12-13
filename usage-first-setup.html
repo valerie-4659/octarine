@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>First setup: Octarine and ComfyUI, installed — Octarine</title>
+  <meta name="description" content="Install Octarine, answer its first question, and let it set up ComfyUI on this PC, or use a Comfy Cloud key instead. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-first-setup.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-first-setup.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="First setup: Octarine and ComfyUI, installed" />
+  <meta property="og:description" content="Install Octarine, answer its first question, and let it set up ComfyUI on this PC, or use a Comfy Cloud key instead. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="First setup: Octarine and ComfyUI, installed" />
+  <meta name="twitter:description" content="Install Octarine, answer its first question, and let it set up ComfyUI on this PC, or use a Comfy Cloud key instead. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Start here, 1 of 2</p>
+        <h1 id="a-h">First setup</h1>
+        <p class="u-dek">From the download to a ComfyUI that answers.</p>
+        <p class="u-lede">Octarine writes the prompts and runs the renders; the pictures themselves are made by ComfyUI, on this PC or somewhere else. At the first start the app asks one question and then sets ComfyUI up for you. Nine steps, and most of them are a single button.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 15 minutes, plus the downloads</li><li>Film <span data-film-len>1:17</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="first-setup" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/first-setup/poster.jpg" alt="The film: First setup" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>The whole way, from the first start to ready.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>First setup. From the download to a ComfyUI that answers.</li>
+            <li><time>0:06</time>At the first start, Octarine asks one question: do you want to render pictures with ComfyUI? Say yes. Or say no — that's a perfectly respectable answer, and it won't nag you.</li>
+            <li><time>0:18</time>Then: where should ComfyUI run? On this PC, on Comfy Cloud, or both. Each card says what it needs before it asks for anything.</li>
+            <li><time>0:29</time>On this PC, the assistant offers to do the work. Press Set it all up for me. Nothing happens until you press a button.</li>
+            <li><time>0:37</time>Pick the base models you want, and a drive with room. Models are large. Large in the way that elephants are large.</li>
+            <li><time>0:45</time>No graphics card? Paste a Comfy Cloud key, and the app tests it on the spot.</li>
+            <li><time>0:51</time>Other machines live on the Machines page: a PC in your network, or a cloud PC you rent by the hour. Nothing is charged until the last step.</li>
+            <li><time>1:00</time>Keys for other services are optional. Each one is tested the moment you paste it, and it stays on this computer.</li>
+            <li><time>1:08</time>And when the lamp in the sidebar says ready... you're ready.</li>
+            <li><time>1:12</time>Next: your first render.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Download and install</a></li>
+            <li><a href="#step-2"><span>2</span>The first question</a></li>
+            <li><a href="#step-3"><span>3</span>Where ComfyUI runs</a></li>
+            <li><a href="#step-4"><span>4</span>Let it set up ComfyUI</a></li>
+            <li><a href="#step-5"><span>5</span>A drive with room</a></li>
+            <li><a href="#step-6"><span>6</span>Or a Comfy Cloud key</a></li>
+            <li><a href="#step-7"><span>7</span>Other machines</a></li>
+            <li><a href="#step-8"><span>8</span>Keys for services</a></li>
+            <li><a href="#step-9"><span>9</span>Ready</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A computer with Windows, macOS or Linux. Octarine is free; there is no account and no subscription.</li>
+              <li>To render on this computer: the app's own card asks for an NVIDIA graphics card with 8 GB or more and about 10 GB of disk for ComfyUI, plus room for the models. Without one, render on Comfy Cloud or on another machine (steps 6 and 7).</li>
+              <li>A connection good enough for large files: one base model is 10 to 40 GB.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Download and install</h2></header>
+            <p>Take the file for your system from the <a href="download.html">download page</a>: the installer for Windows, the disk image for macOS (Apple silicon and Intel), or the AppImage or <code>.deb</code> for Linux. Install it the usual way. On Windows and with the AppImage the app updates itself later; on macOS and with the <code>.deb</code> it tells you when a new version is out.</p>
+            <aside class="callout"><p><span class="runin">The system asks once.</span> The builds are not signed, so the first start brings a warning. On Windows choose <span class="ui">More info</span>, then <span class="ui">Run anyway</span>. On a Mac open System Settings › Privacy &amp; Security and press <span class="ui">Open Anyway</span>. After that it starts like any app.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Answer the first question</h2></header>
+            <p>The first start opens <span class="ui">Welcome to Octarine</span> with one question: <i>Do you want to render pictures with ComfyUI?</i> Press <span class="ui">Yes, render with ComfyUI</span>. If you only want to write prompts for now, <span class="ui">No, I use it for prompts</span> is a real answer too, and <span class="ui">Ask me later</span> puts the question aside.</p>
+            <figure class="shot half"><a href="assets/usage/first-setup/01-welcome.webp"><img src="assets/usage/first-setup/01-welcome.webp" width="1624" height="749" alt="The first-start dialog Welcome to Octarine, asking whether you want to render pictures with ComfyUI, with the three answers" loading="lazy" decoding="async" /></a><figcaption>One question at the first start.</figcaption></figure>
+            <p>Nothing here is final: the answer can be changed at any time in Settings › Overview.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Say where ComfyUI runs</h2></header>
+            <p>Next: <i>Where should ComfyUI run?</i> Three cards, each saying what it needs.</p>
+            <ul>
+              <li><span class="ui">On this PC</span> sets ComfyUI up on this computer. Its card names the graphics card, disk and time it needs.</li>
+              <li><span class="ui">On Comfy Cloud</span> renders on a Comfy Cloud account with your own key; that service charges per picture.</li>
+              <li><span class="ui">Both</span> sets up Comfy Cloud first, then this PC. Each job (a job is one picture's setup: base model, workflow, checkpoint, people and words) later renders on one of the two.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/first-setup/02-where.webp"><img src="assets/usage/first-setup/02-where.webp" width="1624" height="1030" alt="The question Where should ComfyUI run, with the cards On this PC, On Comfy Cloud and Both, and the strip Render in the cloud instead" loading="lazy" decoding="async" /></a><figcaption>Three ways to render; a rented cloud PC is in the strip below them.</figcaption></figure>
+            <p>Not sure which graphics card you have? The dialog helps you find out. No NVIDIA card: take Comfy Cloud, or <span class="ui">Render in the cloud instead</span> for a cloud PC you rent (step 7).</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Let the assistant set up ComfyUI</h2></header>
+            <p><span class="ui">On this PC</span> opens the ComfyUI setup assistant: <i>Let's get ComfyUI ready</i>. Nothing happens until you press a button. You have two ways through it.</p>
+            <figure class="shot half"><a href="assets/usage/first-setup/03-assistant.webp"><img src="assets/usage/first-setup/03-assistant.webp" width="1200" height="1092" alt="The ComfyUI setup assistant's first page, Let's get ComfyUI ready, with the buttons Not now, Step by step and Set it all up for me" loading="lazy" decoding="async" /></a><figcaption>The assistant waits for a button.</figcaption></figure>
+            <p><span class="ui">Set it all up for me</span> is the short way. It asks which base models you want to use, shows where everything goes and which graphics card it found, and starts with <span class="ui">Set it all up</span>: it fetches ComfyUI, installs what the workflows of those base models need, and starts it. A line under the base models says how much room that takes against what the drive has free.</p>
+            <figure class="shot"><a href="assets/usage/first-setup/04-express.webp"><img src="assets/usage/first-setup/04-express.webp" width="1200" height="1622" alt="The Set it all up for me page: which base models, where it goes, your graphics card, and the Set it all up button" loading="lazy" decoding="async" /></a><figcaption>Pick base models, check the drive, press once.</figcaption></figure>
+            <p>Large files take a while. You can close the window; the setup goes on. When it is done it says <i>Done — ComfyUI is running.</i> and offers <span class="ui">Next: your first checkpoint</span>. <span class="ui">Step by step</span> takes the same road in eight steps, for when you already have a ComfyUI or want to choose each part.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Pick a drive with room</h2></header>
+            <p>Models, ComfyUI's output and your renders go into one folder, <span class="ui">ComfyUI data</span>, which lives outside ComfyUI. A new ComfyUI later finds everything again. Use <span class="ui">Choose a drive or folder…</span> if the suggested drive is small: each base model takes 10 to 40 GB, each further checkpoint 4 to 20 GB.</p>
+            <figure class="shot"><a href="assets/usage/first-setup/05-folders.webp"><img src="assets/usage/first-setup/05-folders.webp" width="1200" height="966" alt="The Folders step of the assistant with the ComfyUI data folder and the buttons Choose a drive or folder and Use these folders" loading="lazy" decoding="async" /></a><figcaption>One data folder for models and pictures, outside ComfyUI.</figcaption></figure>
+            <p>Folders you already have are added later in Settings › ComfyUI &amp; folders › <span class="ui">Where your models are</span>.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Or: a Comfy Cloud key</h2></header>
+            <p>If you chose <span class="ui">On Comfy Cloud</span>, there is one step instead: <i>One key, and you can render.</i> On the Comfy Cloud website, open API Keys, create a key and copy it whole (it is shown only once). Paste it into <span class="ui">Comfy Cloud key</span> and press <span class="ui">Save and test</span>.</p>
+            <figure class="shot half"><a href="assets/usage/first-setup/06-cloud-key.webp"><img src="assets/usage/first-setup/06-cloud-key.webp" width="1624" height="974" alt="Set up Comfy Cloud: where the key comes from, the Comfy Cloud key field and the Save and test button" loading="lazy" decoding="async" /></a><figcaption>Paste the key; the app tests it at once.</figcaption></figure>
+            <p>The app answers <i>Works</i> with the time Comfy Cloud took, or <i>Did not work</i> with the reason. Then it asks where finished pictures are saved. Rendering there costs credits, which you buy from that service.</p>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Other machines</h2></header>
+            <p>Every place that can render is a machine, and the <span class="ui">Machines</span> page in the sidebar lists them. <span class="ui">Add a machine</span> offers four ways: <span class="ui">A ComfyUI on this computer</span>, <span class="ui">A PC in your network</span>, <span class="ui">Rent a cloud PC</span> and a <span class="ui">Comfy Cloud account</span>. Each card says what it costs, and nothing is set up or charged until the last step of each way.</p>
+            <figure class="shot"><a href="assets/usage/first-setup/07-machines-add.webp"><img src="assets/usage/first-setup/07-machines-add.webp" width="1800" height="850" alt="Add a machine: the four ways, a ComfyUI on this computer, a PC in your network, rent a cloud PC, and a Comfy Cloud account" loading="lazy" decoding="async" /></a><figcaption>Four ways to add a machine.</figcaption></figure>
+            <p>A PC in your network needs ComfyUI started there with <code>--listen</code>, the app's add-on in its <code>custom_nodes</code> folder, and a six-digit code to pair the two. It is meant for a home network you trust. More on how renders find a free machine: <a href="machines.html">Machines</a>.</p>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Keys for services, if you want them</h2></header>
+            <p>The last step of the assistant asks whether the app should also read pictures, write prompts or render somewhere else. None of it is needed to render. If you want it, <span class="ui">Set up a service</span> walks through <span class="ui">What for</span>, <span class="ui">Which service</span>, <span class="ui">Account and key</span> and, for AI services, the <span class="ui">Model</span>.</p>
+            <figure class="shot"><a href="assets/usage/first-setup/08-service.webp"><img src="assets/usage/first-setup/08-service.webp" width="690" height="760" alt="The Set up a service wizard at its first step, What for" loading="lazy" decoding="async" /></a><figcaption>Start from what you want done; the wizard names the services that do it.</figcaption></figure>
+            <p>A key is tested as soon as you paste it, and the line under it says whether the test cost anything. It is stored on this computer only. All keys are in Settings › <span class="ui">Services &amp; keys</span> later.</p>
+          </section>
+
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Ready</h2></header>
+            <p>The ComfyUI lamp in the sidebar shows the state of your ComfyUI: starting, ready, stopped. Ready is what you want.</p>
+            <figure class="shot narrow"><a href="assets/usage/first-setup/09-ready-lamp.webp"><img src="assets/usage/first-setup/09-ready-lamp.webp" width="480" height="94" alt="The ComfyUI lamp in the sidebar, showing ready" loading="lazy" decoding="async" /></a><figcaption>The lamp in the sidebar: ready.</figcaption></figure>
+            <p>The <span class="ui">First steps</span> card in the bottom right corner lists what comes next, each with <span class="ui">Show me</span>: a checkpoint, a character, a job, a render.</p>
+            <figure class="shot half"><a href="assets/usage/first-setup/09-first-steps.webp"><img src="assets/usage/first-setup/09-first-steps.webp" width="728" height="656" alt="The First steps card with the next steps and their Show me buttons" loading="lazy" decoding="async" /></a><figcaption>First steps: what to do next.</figcaption></figure>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage.html"><span class="lab">All articles</span><b>Usage</b></a>
+            <a class="nx" href="usage-first-render.html"><span class="lab">Next</span><b>Your first render</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

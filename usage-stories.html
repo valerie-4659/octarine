@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A story with your characters — Octarine</title>
+  <meta name="description" content="A brief, a plan of chapters with beats, and the text written passage by passage, with your characters in it and a lock that keeps explicit passages out of the story writer’s sight." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-stories.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-stories.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A story with your characters" />
+  <meta property="og:description" content="A brief, a plan of chapters with beats, and the text written passage by passage, with your characters in it and a lock that keeps explicit passages out of the story writer’s sight." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A story with your characters" />
+  <meta name="twitter:description" content="A brief, a plan of chapters with beats, and the text written passage by passage, with your characters in it and a lock that keeps explicit passages out of the story writer’s sight." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Words and songs, 2 of 3</p>
+        <h1 id="a-h">A story with your characters <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">A brief, a plan, the text passage by passage, and a lock that keeps its promise.</p>
+        <p class="u-lede">A story in Octarine starts as a brief with a cast from your character library, becomes a plan of chapters and beats, and is then written passage by passage by two writers you choose: one for the story, one for the passages the story writer will not write. Those passages are locked, and the story writer only ever sees a short neutral summary of them. Seven steps, about twelve minutes. The demo story is about Iris, a hill, and a tree that keeps moving.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 12 minutes</li><li>Film <span data-film-len>1:24</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="stories" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/stories/poster.jpg" alt="The film: A story with your characters" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Brief. Plan. Passages. Lock.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>A story with your characters. A brief, a plan, and then the text, passage by passage.</li>
+            <li><time>0:07</time>Start on the Stories tab of Texts with New story.</li>
+            <li><time>0:10</time>The Idea station is the brief: the idea, who is in it, picked from your character library with a role and a want for this story, the place, and what must or must not happen. A character can be in the room, or absent.</li>
+            <li><time>0:24</time>The Plan is chapters with beats, each beat with a heading. The bar says how many characters each beat gets, and whether the whole fits where it is going.</li>
+            <li><time>0:34</time>Write goes passage by passage, never the whole thing blind. The margin names the beat and the model that wrote it, and you can edit, rewrite or continue any passage.</li>
+            <li><time>0:45</time>A passage can be locked. A passage handed to the explicit writer is locked, and one you lock by hand keeps its lock when you edit it. The story writer only ever sees a short neutral summary of it.</li>
+            <li><time>0:57</time>Publish cuts the text into parts that fit where it is posted. Suggested cuts fall at chapter ends, and you can move any of them. Then copy a part, or export a file.</li>
+            <li><time>1:08</time>A sequel knows its series. A new part carries the cast, tone and voice over, and leaves the plot behind.</li>
+            <li><time>1:15</time>Brief, plan, passages, lock. The story stays yours.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Start a story</a></li>
+            <li><a href="#step-2"><span>2</span>Idea: the brief and the cast</a></li>
+            <li><a href="#step-3"><span>3</span>Plan: chapters and beats</a></li>
+            <li><a href="#step-4"><span>4</span>Write, passage by passage</a></li>
+            <li><a href="#step-5"><span>5</span>Locks and the hand-over</a></li>
+            <li><a href="#step-6"><span>6</span>Publish</a></li>
+            <li><a href="#step-7"><span>7</span>A sequel knows its series</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A text service set up under Settings, Services &amp; keys. Each station lets you pick the writer: the story writer and the explicit writer are two separate picks, and can be on different services.</li>
+              <li>At least one character in your library, to be in the story. Characters bring their name, look and persona; the story prompts read them.</li>
+              <li>If you have not met the desk yet, <a href="usage-texts.html">Writing an article in your own voice</a> walks through the same four stations on an article.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start a story</h2></header>
+            <p>In the sidebar under <b>MAKE</b>, <span class="ui">Texts</span>, then the <span class="ui">Stories</span> tab and <span class="ui">New story</span>. A story is its own file with its own cards, and it is worked on four stations that run left to right: <span class="ui">Idea</span>, <span class="ui">Plan</span>, <span class="ui">Write</span> and <span class="ui">Publish</span>. A tab says how far along it is (<i>Idea done</i>, <i>Plan 3 chapters</i>, <i>Write 2 of 3</i>), and a bar at the right counts the written characters against the planned ones.</p>
+            <figure class="shot"><a href="assets/usage/stories/01-home.webp"><img src="assets/usage/stories/01-home.webp" width="2880" height="1800" alt="The Texts page on the Stories tab with one story card, The same hill: three chapters, its length, Iris and Jonas as the cast" loading="lazy" decoding="async" /></a><figcaption>The Stories tab. Each story is a card with its length and its cast.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Idea: the brief and the cast</h2></header>
+            <p>The idea is written in plain words at the left. At the right is <span class="ui">Who is in it</span>: you add characters from your library with <span class="ui">Add character</span>, and for <i>this story only</i> each gets a role and a want (&#8220;Our eyes, the painter&#8221;, &#8220;wants to paint the hill once so that it stays&#8221;). A character can be <span class="ui">In the room</span> or <span class="ui">Absent</span>: a voice in someone&#8217;s head, a message, a photograph. A line between two of them says how they stand to each other, here <i>Iris and Jonas: Neighbours</i>.</p>
+            <figure class="shot"><a href="assets/usage/stories/02-idea.webp"><img src="assets/usage/stories/02-idea.webp" width="2880" height="1800" alt="The Idea station of a story: the idea, Who is in it with Iris and Jonas each with a role and a want and a relationship line, Mood and loose ideas, Place and time, the Voice card, three answer cards under Ask the AI to, and the Frame bar" loading="lazy" decoding="async" /></a><figcaption>Idea. The cast, with a role and a want for this story only; the cards below are answers waiting for a click.</figcaption></figure>
+            <p>Around the cast sit <span class="ui">Mood and loose ideas</span> (chips such as Warm and Dry humour, and notes), <span class="ui">Place and time</span>, the <span class="ui">Voice</span> card with the writer profile in use, and in the bar at the bottom the <span class="ui">Frame</span>: the form (here a story in chapters), a total length in characters, where it goes, and what <i>Must happen</i> and <i>Must not</i>. The row <span class="ui">Ask the AI to</span> has <span class="ui">Find ideas</span>, <span class="ui">Refine this idea</span> and <span class="ui">Challenge it</span>; the answers wait as <i>Kept</i>, <i>Refined</i> and <i>Challenge</i> cards, each with its own click. Nothing writes itself into the brief.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Plan: chapters and beats</h2></header>
+            <p><span class="ui">Open the plan</span> leads to a list of chapters. Each has a line on <span class="ui">What this chapter is for</span> and its <span class="ui">Beats</span>: a heading and a sentence per beat, and a <span class="ui">Written by</span> choice per beat (Auto, or a writer you name). <span class="ui">Who is in this chapter</span> lets you leave someone out for one chapter. <span class="ui">Suggest beats</span>, <span class="ui">Refine this chapter</span> and <span class="ui">Challenge it</span> are the three verbs again, and <span class="ui">Propose the unwritten chapters again</span> redraws only the part you have not written.</p>
+            <figure class="shot"><a href="assets/usage/stories/03-plan.webp"><img src="assets/usage/stories/03-plan.webp" width="2880" height="1800" alt="The Plan station of a story: chapter 1 open with three beats, and at the right the Length panel with 6,000 characters planned, the Target, From the board and the Write the story button" loading="lazy" decoding="async" /></a><figcaption>Plan. The panel at the right does the sums: how long each beat gets, and whether the whole fits where it is going.</figcaption></figure>
+            <p>The <span class="ui">Length</span> panel shows the planned characters against the total and what each beat gets; the <span class="ui">Target</span> tells you in plain words whether the plan fits one post or how many it takes. <span class="ui">Write the story</span> says before you click what it will do: here, one call for all three beats of a chapter, and Stop cannot interrupt a call that is running.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Write, passage by passage</h2></header>
+            <p>The Write station lists the chapters at the left with their state, and the text in the middle, one passage per beat. In the margin stands the beat and the model that wrote it. <span class="ui">Read</span> and <span class="ui">Edit</span> switch the view; in Edit the text is Markdown with a toolbar. <span class="ui">Continue…</span> adds to a chapter, <span class="ui">Mark final</span> closes it, and any passage can be rewritten with an instruction. At the right the cast is listed, and under <span class="ui">Writers</span> two picks: <span class="ui">Story writer</span> and <span class="ui">Explicit passages</span>, each any service and model you have set up.</p>
+            <figure class="shot"><a href="assets/usage/stories/04-write.webp"><img src="assets/usage/stories/04-write.webp" width="2880" height="1800" alt="The Write station of a story, chapter 1 in the Read view: three passages with the beat and model named in the margin, the chapter list at the left and the cast and the two writers at the right" loading="lazy" decoding="async" /></a><figcaption>Write. The margin names the beat and the model that wrote each passage.</figcaption></figure>
+            <p>The story writer reads the cast with their names, looks and personas, the brief and the story so far, all through the one gate that hides locked text (step 5). The <span class="ui">Patterns</span> tab counts the phrases you lean on, with no AI.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">A locked passage keeps its lock</h2></header>
+            <p>When the story writer leaves a moment to the explicit writer, it writes a short hand-over note: who is there, what came before and what comes after, the point of view, the tense and the length. The explicit writer then writes the passage, and it is <b>locked</b>. A locked passage is never overwritten: not by a later rewrite, and not by a translation. The story writer is shown only a neutral one-line summary of it, never its text. You can lock a passage yourself, hand one over by hand, and unlock it with an explicit click.</p>
+            <figure class="shot"><a href="assets/usage/stories/05-locked.webp"><img src="assets/usage/stories/05-locked.webp" width="2880" height="1800" alt="The Edit view of chapter 2 of a story, where the third passage is marked beat 3, you, locked, your edits keep the lock, with a gold rule beside it" loading="lazy" decoding="async" /></a><figcaption>A locked passage in the Edit view: <i>locked — your edits keep the lock</i>. Here you locked it yourself.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Why it works this way.</span> A story is written by two models of two kinds, and the one that writes the story should not meet the passages the other one wrote. The summary is what lets the story go on around them without the text being read again. If a refusal slips through as passage text, it is visible and reversible: Edit, or delete it and hand the beat over.</p></aside>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Publish: cut to fit where it goes</h2></header>
+            <p><span class="ui">Publish</span> counts the text exactly as it will be posted. Pick <span class="ui">Where it goes</span> (<span class="ui">X long post</span>, <span class="ui">X article</span>, <span class="ui">X thread</span>, <span class="ui">Own limit…</span> with a number you type, or files), and a text too long for one post is cut into <span class="ui">The parts</span>. The suggested cuts fall at chapter ends; a cut is never made inside a heading, and a click on a gap moves it. Each gap says first what both parts would be. Here, a limit of 800 characters makes two parts.</p>
+            <figure class="shot"><a href="assets/usage/stories/06-publish.webp"><img src="assets/usage/stories/06-publish.webp" width="2880" height="1800" alt="The Publish station of a story with an own limit of 800 characters: the Where it goes list, The parts listing Part 1 at 789 and Part 2 at 656 characters, and the text with a dashed suggested cut at the end of chapter 1" loading="lazy" decoding="async" /></a><figcaption>Publish. Two parts, cut at the end of chapter 1.</figcaption></figure>
+            <p><span class="ui">Copy part 1</span> puts one part on the clipboard in the form you picked under <span class="ui">Copy as</span>; <span class="ui">Copy all two parts, one by one</span> walks through them. <span class="ui">Export as Markdown or HTML…</span> writes files (PDF and EPUB too). No AI works on this station, because shortening would rewrite locked passages.</p>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">A sequel knows its series</h2></header>
+            <p>In the Frame bar of the Idea station the link <span class="ui">Series</span> opens the series panel. <span class="ui">Continue as a sequel</span> turns a finished story into part 1 of a series; <span class="ui">New part</span> then starts the next one with the cast, tone, language, point of view, tense, length per beat, style sheet, voice samples and glossary taken over, and <i>not</i> the idea, the chapters or the canon. <span class="ui">Leave the series</span> undoes it.</p>
+            <p>The <i>canon sheet</i> holds what is true in the story world (events, relations, places, facts, open threads) one item per line, and you can edit it. It is read on demand, and offered when you mark the story finished, by two readers that both honour the lock. A later part reads the sheet, not the old text.</p>
+            <aside class="callout"><p><span class="runin">Not shown here.</span> Translation into other languages (a glossary, and locked passages stay untouched), picture ideas per passage and mood pictures are on the same desk; they have no step of their own in this article.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-texts.html"><span class="lab">Before this</span><b>Writing an article in your own voice</b></a>
+            <a class="nx" href="usage-songs.html"><span class="lab">Next</span><b>A song, from a concept to music</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

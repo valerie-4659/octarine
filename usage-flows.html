@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Using Flows: one idea to a finished picture — Octarine</title>
+  <meta name="description" content="One idea through branches of setups: Probe, Good or Not this, seeds, the Final bar and Triage, to the finished picture. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-flows.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-flows.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Using Flows: one idea to a finished picture" />
+  <meta property="og:description" content="One idea through branches of setups: Probe, Good or Not this, seeds, the Final bar and Triage, to the finished picture. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Using Flows: one idea to a finished picture" />
+  <meta name="twitter:description" content="One idea through branches of setups: Probe, Good or Not this, seeds, the Final bar and Triage, to the finished picture. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 5 of 5</p>
+        <h1 id="a-h">Using Flows <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">From one idea to the finished picture, with a branch for every try.</p>
+        <p class="u-lede">A Flow carries one idea all the way. The idea becomes prompt ideas; each gets a branch where setups are tried side by side; the good pictures go on through Triage, rework and enlarge to your output folder. Nine steps, and the last two are optional.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 20 minutes</li><li>Film <span data-film-len>1:16</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="flows" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/flows/poster.jpg" alt="The film: Using Flows" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>From idea to Final, and what to do in between.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Flows. From one idea to the finished picture, and nothing expensive runs before the setup is right.</li>
+            <li><time>0:08</time>Start with an idea. The talk turns it into prompt ideas, and you take on the ones you like.</li>
+            <li><time>0:15</time>Every prompt idea gets a branch. Probe tries a setup with fast drafts, so you can judge it cheaply.</li>
+            <li><time>0:22</time>Good, keep it open. Or Not this, and the variant fades out without a fuss.</li>
+            <li><time>0:28</time>Explore a few seeds at full steps, then look at them large and mark the ones that are okay.</li>
+            <li><time>0:35</time>Drop the okay ones into the Final bar, then press Render Final.</li>
+            <li><time>0:40</time>Triage is where each Final gets a verdict: Finished, Enlarge, Rework, or Seed plus one.</li>
+            <li><time>0:48</time>Rework opens the Canvas. Enlarge opens Enlarge, which surprises no one. Finished goes straight to your output folder.</li>
+            <li><time>0:57</time>The Flow assistant can propose setups as cards. Use this takes one; a paid render waits for your click.</li>
+            <li><time>1:04</time>When it is done, Close and archive clears the clutter and keeps your finals.</li>
+            <li><time>1:10</time>Idea. Branches. Final.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Start with an idea</a></li>
+            <li><a href="#step-2"><span>2</span>A branch for every prompt idea</a></li>
+            <li><a href="#step-3"><span>3</span>Good, or not this</a></li>
+            <li><a href="#step-4"><span>4</span>Explore seeds</a></li>
+            <li><a href="#step-5"><span>5</span>The Final bar</a></li>
+            <li><a href="#step-6"><span>6</span>Triage</a></li>
+            <li><a href="#step-7"><span>7</span>Rework, Enlarge, Final</a></li>
+            <li><a href="#step-8"><span>8</span>The Flow assistant</a></li>
+            <li><a href="#step-9"><span>9</span>Close and archive</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) that renders: <a href="usage-first-render.html">Your first render</a> shows how to get there. Every variant is a job, fixed to its base model.</li>
+              <li>A chat model from the services you set up, for the talk about the idea and for the assistant. Without one, <span class="ui">Start with my words as they are</span> still works. The assistant needs one that can call tools.</li>
+              <li>For paid services, your own key. The flow never spends on a service without your click.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start with an idea</h2></header>
+            <p>The Flows page opens on a new idea. Pick what it is for, then type, paste or drop what you have: a sentence, a text, a few pictures. <span class="ui">Talk it through</span> lets a chat model ask back and write the first briefs with you; <span class="ui">Start with my words as they are</span> skips the talk and uses your words as the brief.</p>
+            <p>Out of the idea come <b>prompt ideas</b>: one picture each, in words. A proposed one has three buttons. <span class="ui">Take it on</span> makes it a branch, <span class="ui">Park</span> keeps it in the idea for later, <span class="ui">Drop</span> takes it out.</p>
+            <figure class="shot"><a href="assets/usage/flows/01-idea.webp"><img src="assets/usage/flows/01-idea.webp" width="1470" height="1040" alt="The Flows page with the idea Night market on the left and its prompt ideas: two taken, one proposed with the buttons Take it on, Park and Drop" loading="lazy" decoding="async" /></a><figcaption>The idea on the left, its prompt ideas beside it. The third one is only proposed.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Names stay placeholders.</span> The words name the cast by placeholder, never by a look. Who is in the picture is set on the flow, not typed into every prompt.</p></aside>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">A branch for every prompt idea</h2></header>
+            <p>Every prompt idea you took on gets a branch, and every branch holds <b>variants</b> side by side. A variant is one setup: a job with its base model and its workflow. The ladder is the same on every branch, so nothing expensive runs before you know the setup fits.</p>
+            <p>The first rung of that ladder is <span class="ui">Probe</span>: a few fast Drafts (a probe is a quick Draft of one setup, to see if it works), shown small and dashed, only to judge the setup. <span class="ui">Probe all variants</span> in the head of the Branches column does every variant at once.</p>
+            <figure class="shot"><a href="assets/usage/flows/02-branch-probe.webp"><img src="assets/usage/flows/02-branch-probe.webp" width="1800" height="1400" alt="Branch A with three variants: V1 open with its probes and seeds, V2 greyed out as Not this, and V3 waiting with a Probe button" loading="lazy" decoding="async" /></a><figcaption>Branch A: V1 is open, V2 is greyed out, V3 still waits for its Probe.</figcaption></figure>
+            <p>A variant can use any base model; each is its own job, fixed to its own base model. <span class="ui">Open in Builder</span> opens the variant's job in the Prompt Builder for finer tuning.</p>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Good, or not this</h2></header>
+            <p>When the probe is back, the variant asks one question. <span class="ui">Good — keep it open</span> keeps the setup and lets it explore seeds. <span class="ui">Not this</span> greys the variant out; its setup can still be copied with <span class="ui">Copy setup to a new variant</span>, or the variant reopened.</p>
+            <figure class="shot half"><a href="assets/usage/flows/03-decide.webp"><img src="assets/usage/flows/03-decide.webp" width="680" height="710" alt="A probed variant with its two fast Drafts and the buttons Good — keep it open and Not this" loading="lazy" decoding="async" /></a><figcaption>The probe is back. One click decides.</figcaption></figure>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Explore seeds, mark the okay ones</h2></header>
+            <p>An open variant has a number of seeds to explore. <span class="ui">Explore 1 seed</span> (the number is yours) renders that many new seeds on the kept setup, at full steps, base image only. They show in a Seeds box of their own, under the probes.</p>
+            <figure class="shot"><a href="assets/usage/flows/04-seeds.webp"><img src="assets/usage/flows/04-seeds.webp" width="1280" height="510" alt="An open variant with two seeds marked OK, one of them also marked BAR, the Seeds field, Explore 1 seed and See them large — mark OK" loading="lazy" decoding="async" /></a><figcaption>Seeds marked OK; BAR means one is already in the Final bar.</figcaption></figure>
+            <p><span class="ui">See them large — mark OK</span> opens the seeds in a viewer. There, <kbd>G</kbd> marks the picture <span class="ui">OK · G</span>, and <kbd>F</kbd> puts it <span class="ui">Into the Final bar · F</span>.</p>
+            <figure class="shot half"><a href="assets/usage/flows/05-viewer.webp"><img src="assets/usage/flows/05-viewer.webp" width="1240" height="80" alt="The buttons of the large view: OK · G, Into the Final bar · F, Previous, Next, See them all in a grid and Back to the flow" loading="lazy" decoding="async" /></a><figcaption>The large view has the same keys as its buttons.</figcaption></figure>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">The Final bar</h2></header>
+            <p>The <span class="ui">Final bar</span> runs along the foot of the flow, across every branch. Drag OK seeds into it from any variant, or press <kbd>F</kbd> in the large view. <span class="ui">Render 1 Final</span> (the number follows what is in the bar) renders each one from its stored seed, its words and the Final settings, then empties the bar. <span class="ui">Empty the bar</span> clears it without rendering.</p>
+            <figure class="shot"><a href="assets/usage/flows/06-bar.webp"><img src="assets/usage/flows/06-bar.webp" width="1800" height="151" alt="The Final bar at the foot of the flow with one seed in it, the button Render 1 Final and the button Empty the bar" loading="lazy" decoding="async" /></a><figcaption>One seed in the bar, ready to be rendered Final.</figcaption></figure>
+            <aside class="callout warn"><p><span class="runin">Mind the setup.</span> A render on your own machines costs nothing but time. A render on a paid service is billed by that service to your own account.</p></aside>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Triage</h2></header>
+            <p>Each Final lands in Triage. <span class="ui">Triage · 4</span> in the flow's head opens them large. Every Final gets exactly one of three: <span class="ui">Finished</span> (<kbd>F</kbd>) puts it into the output folder at once, with Undo; <span class="ui">Enlarge</span> (<kbd>E</kbd>) sends it to the Enlarge column; <span class="ui">Rework</span> (<kbd>R</kbd>) sends it to the Canvas column. <span class="ui">Seed +1</span> (<kbd>S</kbd>) renders it again on the next seed and sends it back to its branch.</p>
+            <figure class="shot"><a href="assets/usage/flows/07-triage.webp"><img src="assets/usage/flows/07-triage.webp" width="1800" height="799" alt="The Triage window with four Finals, each with the buttons Finished, Enlarge and Rework and a Seed plus one link" loading="lazy" decoding="async" /></a><figcaption>Four Finals, one decision each.</figcaption></figure>
+            <p>Rework and Enlarge are optional. A picture that needs neither goes straight on.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Rework, Enlarge, Final</h2></header>
+            <p>The columns after Triage are the stations. In 05 Rework the picture waits with <span class="ui">Open in Canvas</span>; the Canvas opens on it inside the flow. <span class="ui">Save</span> puts the reworked picture back, with Finished or Enlarge under it; <span class="ui">Save and enlarge</span> sends it on and opens Enlarge at once. 06 Enlarge has <span class="ui">Open in Enlarge</span>; there, <span class="ui">Keep and write back to the flow</span> makes the kept run the Final.</p>
+            <figure class="shot"><a href="assets/usage/flows/08-after.webp"><img src="assets/usage/flows/08-after.webp" width="1800" height="705" alt="The columns Triage, Rework, Enlarge, Final and Goes to of one flow, with the buttons Open in Canvas, Open in Enlarge and Show in folder" loading="lazy" decoding="async" /></a><figcaption>From Triage to the output folder, left to right.</figcaption></figure>
+            <p>07 Final holds what really went into your output folder, with <span class="ui">Show in folder</span>. Until then every render of the flow stays in the flow's own folder.</p>
+            <p>08 Goes to is a small table: tick which pictures go to which output. <span class="ui">+ Post</span>, <span class="ui">+ X article</span> and <span class="ui">+ Video</span> add the outputs; the flow's start already asked where its pictures should go.</p>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">The Flow assistant, if you want company</h2></header>
+            <p>Each flow has its own conversation, docked beside the graph. Ask it for another setup or another seed, and it answers with cards. A setup card shows the base model, checkpoint and ratio it would use; nothing changes until you press <span class="ui">Use this</span>.</p>
+            <figure class="shot narrow"><a href="assets/usage/flows/09-assistant.webp"><img src="assets/usage/flows/09-assistant.webp" width="764" height="840" alt="A setup card for Anima with the buttons Change and Use this, and a paid render card marked Waits for you with the button Render on Wavespeed" loading="lazy" decoding="async" /></a><figcaption>A setup waits for Use this. A paid render waits for your click.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">It never spends without you.</span> A render on your own machines runs at once. A render on a paid service waits on its card, <span class="ui">Waits for you</span>, until you press <span class="ui">Render on</span> the named service. The assistant needs a chat model that can call tools, from the services you have set up; <span class="ui">Fold away</span> puts the panel aside.</p></aside>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Close and archive</h2></header>
+            <p>When the work is done, <span class="ui">Close and archive…</span> in the flow's head clears the flow's jobs and working pictures. The Finals already in your output folder stay, and so does the idea, ready for another round. The window lists what goes and what stays, and warns first if a Final is not yet in the output folder.</p>
+            <figure class="shot half"><a href="assets/usage/flows/10-close.webp"><img src="assets/usage/flows/10-close.webp" width="960" height="760" alt="The Close and archive the flow window, with a warning that three Finals are not in the output folder yet, what goes, what stays, and the buttons Keep it and Close and archive" loading="lazy" decoding="async" /></a><figcaption>The window says what goes before anything goes.</figcaption></figure>
+            <p>An archived flow shows under Archive on the Flows page. Not ready after all? <span class="ui">Keep it</span> closes the window and nothing happens.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-draft-to-final.html"><span class="lab">Before this</span><b>From Draft to final</b></a>
+            <a class="nx" href="usage-description.html"><span class="lab">Next</span><b>The Description editor</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

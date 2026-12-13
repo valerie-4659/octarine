@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Your files and folders: where everything lives, and moving in without losing anything — Octarine</title>
+  <meta name="description" content="Where Octarine keeps its things, what fills each drive, and how to move in from Prompting Helper or the Crosspost Helper without losing a file: map your folders, or move with a plan first." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/storage.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/storage.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Your files and folders: where everything lives, and moving in without losing anything" />
+  <meta property="og:description" content="Where Octarine keeps its things, what fills each drive, and how to move in from Prompting Helper or the Crosspost Helper without losing a file: map your folders, or move with a plan first." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your files and folders: where everything lives, and moving in without losing anything" />
+  <meta name="twitter:description" content="Where Octarine keeps its things, what fills each drive, and how to move in from Prompting Helper or the Crosspost Helper without losing a file: map your folders, or move with a plan first." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/storage.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="storage-page">
+  <a class="skip" href="#moving-in">Skip the drive console</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a aria-current="page" href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="st-sec" id="drives" aria-labelledby="st-h">
+      <div class="st-wrap">
+        <div class="st-words">
+          <h1 id="st-h">Your files and folders<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+          <p class="st-sub">Everything in its place, nothing lost on the way.</p>
+          <p class="st-lede">Models are big, renders pile up, and a drive fills before you notice. Settings › Storage &amp; folders shows what the app&#39;s own folders take on each drive, lets you move a model to a drive with room or remove one you no longer use, and decides where things go from now on. Nothing downloads, moves or deletes by itself.</p>
+          <p class="st-hint js-only">Click a segment of the ring or a row of the list to open it; the centre goes back up. Pick a model group to see what you can do with it.</p>
+        </div>
+
+        <div class="dconsole">
+          <div class="dc-drives" role="group" aria-label="Drives">
+            <button type="button" class="dcard" aria-pressed="true" data-drive="C"><b>C:</b><span>84.2 GB free of 931.5 GB</span><i class="dc-bar" aria-hidden="true"><i style="--w:48%;--c:#8c7cf0"></i><i style="--w:23%;--c:#4fb06a"></i><i style="--w:4%;--c:#e0a526"></i><i style="--w:2%;--c:#4c8fd6"></i><i style="--w:14%;--c:#7b766b"></i></i></button>
+            <button type="button" class="dcard" aria-pressed="false" data-drive="D"><b>D:</b><span>1.12 TB free of 1.82 TB</span><i class="dc-bar" aria-hidden="true"><i style="--w:13%;--c:#8c7cf0"></i><i style="--w:25%;--c:#7b766b"></i></i></button>
+          </div>
+          <div class="dc-main">
+            <div class="ring-box">
+              <svg class="ring" viewBox="-160 -160 320 320" role="img" aria-label="What the app keeps on the drive, as a ring"></svg>
+              <button type="button" class="ring-centre" aria-label="Up one level"><b data-rc="name">C:</b><span data-rc="used">847.3 GB used</span><span data-rc="sub">of 931.5 GB</span></button>
+            </div>
+            <div class="dc-side">
+              <p class="crumb" data-crumb>C: — what the app keeps</p>
+              <ul class="slist">
+                <li><button type="button"><i style="--c:#8c7cf0"></i><b>Models</b><span>450.4 GB</span></button></li>
+                <li><button type="button"><i style="--c:#4fb06a"></i><b>Renders and output</b><span>214.6 GB</span></button></li>
+                <li><button type="button"><i style="--c:#e0a526"></i><b>ComfyUI installs</b><span>38.7 GB</span></button></li>
+                <li><button type="button"><i style="--c:#4c8fd6"></i><b>App data</b><span>14.4 GB</span></button></li>
+                <li><button type="button"><i style="--c:#7b766b"></i><b>Other files</b><span>129.2 GB</span></button></li>
+                <li><button type="button"><i class="free"></i><b>Free</b><span>84.2 GB</span></button></li>
+              </ul>
+              <div class="detail" aria-live="polite">
+                <p class="dt-name">Only the app&#39;s folders are measured.</p>
+                <p class="dt-sub">Other files is the rest of the drive&#39;s used space, as one block.</p>
+                <div class="dt-keys"></div>
+              </div>
+            </div>
+          </div>
+          <p class="dc-note">Demo drives and sizes. Sizes count the way Explorer does: a 1 TB drive reads 931.5 GB.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="rules" aria-labelledby="ru-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Storage</p>
+          <h2 id="ru-h">Look first. Move or remove only what is safe to.</h2>
+          <p>The scan walks only the app&#39;s folders: your model folders, the render and output folders, ComfyUI installs and the app&#39;s data. It never scans a whole drive; everything else is one grey block, and free space is hatched.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Remove.</span> Only on model files and model groups, never on a whole kind or area, so one click cannot reach hundreds of gigabytes. The dialog lists what goes and what stays and why, and says how much is free afterwards. A file two library entries share stays.</p>
+          <p><span class="runin">Move to another drive.</span> Into a folder ComfyUI reads, under the same name, so ComfyUI and your Model Library still find it and your jobs need no change. A missing folder is offered and registered first. It copies, renames when complete, then deletes the original; if anything fails, it stays where it was.</p>
+          <p><span class="runin">Show in folder.</span> For renders, the app&#39;s data and ComfyUI installs, which are never removed from here.</p>
+          <p><span class="runin">Biggest files.</span> The largest files on a drive across every app folder, each one a click from Move or Remove.</p>
+          <p><span class="runin">When it scans.</span> The last scan shows at once; a new one runs when it is older than a day, or on Scan again. Never on a timer.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/storage.jpg"><img src="assets/shots/storage.jpg" width="1800" height="1125" alt="Settings, Storage and folders, in the app: drive cards for C: and D:, the ring of what the app keeps on C:, the list of areas beside it and the biggest files" loading="lazy" decoding="async" /></a>
+          <figcaption>Settings › Storage &amp; folders, as it actually looks, with demo drives.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="moving-in" aria-labelledby="mi-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Moving in</p>
+          <h2 id="mi-h">From Prompting Helper and the Crosspost Helper, without losing a file.</h2>
+          <p>Octarine keeps its things in a few parts: your data, projects, helper models and tools, working files, and the app&#39;s own settings. Each part can live where you like. Renders and videos are asked about on their own, because they often belong on another drive. If you came from Prompting Helper, your folders are where they always were, and the app asks once how to go on.</p>
+        </header>
+        <div class="mover">
+          <div class="mv-switch" role="group" aria-label="How to go on">
+            <button type="button" class="mvs" aria-pressed="true" data-mode="map">Map my folders</button>
+            <button type="button" class="mvs" aria-pressed="false" data-mode="sug">Suggested folders</button>
+          </div>
+          <div class="mv-parts">
+            <div class="part" data-part="Data"><b>Your data</b><span class="sz">1.2 GB</span><span class="now">…\promptinghelper\store</span><span class="to" hidden>D:\Octarine\Data</span></div>
+            <div class="part" data-part="Projects"><b>Projects</b><span class="sz">3.4 GB</span><span class="now">…\store\inpaint · flows · lora_training</span><span class="to" hidden>D:\Octarine\Projects</span></div>
+            <div class="part" data-part="Models"><b>Helper models and tools</b><span class="sz">5.1 GB</span><span class="now">…\store\sam · models · tools</span><span class="to" hidden>D:\Octarine\Models</span></div>
+            <div class="part" data-part="Working"><b>Working files</b><span class="sz">2.0 GB</span><span class="now">…\store\render_cache · process_images</span><span class="to" hidden>D:\Octarine\Working</span></div>
+            <div class="part" data-part="App"><b>App settings</b><span class="sz">80 MB</span><span class="now">…\Roaming\promptinghelper</span><span class="to" hidden>D:\Octarine\App</span></div>
+            <div class="part own"><b>Renders</b><span class="sz">asked on its own</span><span class="now">E:\Renders</span><span class="to keep">kept</span></div>
+          </div>
+          <div class="mv-run">
+            <ol class="steps" aria-label="What a move does">
+              <li data-s="copy">Copy</li><li data-s="verify">Check every file</li><li data-s="switch">Switch</li><li data-s="old">Old copies kept</li>
+            </ol>
+            <div class="mv-bar" aria-hidden="true"><i></i></div>
+            <p class="mv-read" aria-live="polite">Map my folders: every part stays on Keep where it is. Use an existing folder is used as it is; nothing is copied into it.</p>
+            <div class="mv-keys js-only">
+              <button type="button" class="key cream" data-go>Keep everything where it is</button>
+              <button type="button" class="key cream" data-remove hidden>Remove old copies</button>
+            </div>
+          </div>
+        </div>
+        <div class="m-cols mi-notes">
+          <p><span class="runin">Map my folders.</span> For anyone who already has folders: every part starts on Keep where it is. Use an existing folder points the app at a folder as it is, checked first and never written into. Move it to… copies into an empty folder.</p>
+          <p><span class="runin">Suggested folders.</span> One Octarine folder, each part in a subfolder. The app only suggests a fixed drive, never a USB disk or a network drive, and keeps a renders folder you have already set. The first press only shows the plan: what moves where, sizes, file counts, and warnings, such as a project folder inside a sync tool. The second press moves and restarts once.</p>
+          <p><span class="runin">The move.</span> Before the app opens, a small window copies, checks each file&#39;s size, then switches. If something fails, it rolls back and only removes what the move itself made. Stop keeps everything where it was.</p>
+          <p><span class="runin">Old copies.</span> Your old folders stay complete until you press Remove old copies and confirm. A folder still in use is never removed.</p>
+          <p><span class="runin">The Crosspost Helper.</span> Its picture folders are found and offered (Use it), read from a copy of its database and never written to. If it still watches a folder you moved, the app tells you where to point it, and asks again before removing that copy.</p>
+          <p><span class="runin">ComfyUI stays put.</span> Existing ComfyUI installs are never moved; their Python environments hold fixed paths. The installs folder only decides where a new one goes.</p>
+        </div>
+        <figure class="app-shot narrow">
+          <a class="app-shot-a" href="assets/usage/storage/04-plan.webp"><img src="assets/usage/storage/04-plan.webp" width="1344" height="1654" alt="The Your folders dialog with Suggested folders: the plan with nine folders, 11.8 GB and 61,072 files, each part's old and new folder, a warning about a sync tool, the free space on D: and the Move anyway button" loading="lazy" decoding="async" /></a>
+          <figcaption>Suggested folders shows the plan before anything moves. Demo folders.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="downloads" aria-labelledby="dl-h">
+      <div class="sheet-in dl">
+        <div class="dl-copy">
+          <p class="sec">Where downloads go</p>
+          <h2 id="dl-h">New models land where there is room.</h2>
+          <p>Per kind of model file, checkpoints, LoRAs, diffusion models, text encoders, VAE and upscale models, you choose the folder new downloads land in: the setup&#39;s Download all, the Model Library and Civitai. Every folder offered is one ComfyUI reads, so it finds what lands there.</p>
+          <p>Where a kind fills a nearly full drive and another drive has room, the app suggests adding a folder there. Files already on disk stay where they are; Move to D: is how they follow.</p>
+        </div>
+        <div class="dl-table" role="table" aria-label="Where new downloads go, demo">
+          <div class="dl-row head" role="row"><span role="columnheader">Kind</span><span role="columnheader">New downloads go to</span></div>
+          <div class="dl-row" role="row"><b role="cell">Checkpoints</b><span role="cell">D:\Models\checkpoints <i class="ok">Suggested — D: has the most free space</i></span></div>
+          <div class="dl-row" role="row"><b role="cell">LoRAs</b><span role="cell">D:\Models\loras</span></div>
+          <div class="dl-row" role="row"><b role="cell">Diffusion models</b><span role="cell">C:\ComfyUI-Data\models\diffusion_models <i class="offer">Add D:\Models\diffusion_models and use it</i></span></div>
+          <div class="dl-row" role="row"><b role="cell">Captioning model</b><span role="cell">Stays inside ComfyUI — its node reads a fixed folder</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="luts" aria-labelledby="lu-h">
+      <div class="sheet-in lu">
+        <div class="lu-copy">
+          <p class="sec">LUT files</p>
+          <h2 id="lu-h">One shelf of colour tables for the Canvas and the cut.</h2>
+          <p>Settings › App, data &amp; help › LUT files is one library of <code>.cube</code> colour tables. Import several at once or drop them on the section; they appear in the Canvas Looks and in the video editor&#39;s Looks, without a restart. Remove asks once, Show folder opens where they live, and they travel with your data.</p>
+        </div>
+        <div class="lut-shelf" aria-hidden="true">
+          <span class="lut" style="--a:#c7a27a;--b:#5e7d8c">Warm film</span>
+          <span class="lut" style="--a:#e08a3c;--b:#2b6f7e">Teal and amber</span>
+          <span class="lut" style="--a:#d8d2c2;--b:#3c3a36">Silver bleach</span>
+          <span class="lut add">Import LUT files…</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Good to know</p>
+          <h2 id="mo-h">The small print, in plain words.</h2>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">One app at a time.</span> A second start brings the open window to the front instead of running beside it, so a move in progress is never mistaken for a crashed one.</p>
+          <p><span class="runin">A missing drive.</span> If a part&#39;s folder is not there at start, the app says which and offers Try again, Choose where it is now, or Quit. It never starts empty.</p>
+          <p><span class="runin">Synced folders.</span> Your data is small and may live in a synced folder; models, working files and the app&#39;s own folder are refused there. Close the app on one computer before opening it on another.</p>
+          <p><span class="runin">From the Dashboard.</span> Library &amp; disk opens this page, on the drive you clicked.</p>
+          <p class="note">Drives, folders and sizes on this page are invented for the demo; the colour table names are made up.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="usage-storage.html">How-to: moving in from Prompting Helper <span class="arrow">→</span></a>
+          <a class="key cream" href="dashboard.html">The Dashboard <span class="arrow">→</span></a>
+          <a class="key cream" href="models.html">The Model Library <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

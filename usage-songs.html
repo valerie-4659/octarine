@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A song, from a concept to music — Octarine</title>
+  <meta name="description" content="Song concepts that differ on five axes, lyrics with section labels, a video plan per section, and the music made on your own machine, your own keys, or handed over to Suno." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-songs.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-songs.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A song, from a concept to music" />
+  <meta property="og:description" content="Song concepts that differ on five axes, lyrics with section labels, a video plan per section, and the music made on your own machine, your own keys, or handed over to Suno." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A song, from a concept to music" />
+  <meta name="twitter:description" content="Song concepts that differ on five axes, lyrics with section labels, a video plan per section, and the music made on your own machine, your own keys, or handed over to Suno." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Words and songs, 3 of 3</p>
+        <h1 id="a-h">A song, from a concept to music <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Style, concepts, lyrics, and then the sound, on roads you choose.</p>
+        <p class="u-lede">A song in Octarine starts with a style and a theme, goes through concepts that the app makes differ from each other on purpose, and becomes lyrics with section labels, a video plan with one row per section and, if you want, music: made on your own ComfyUI, on your own service keys, or handed over to Suno. Nothing the AI returns changes your draft until you click Use this. Seven steps, about twelve minutes. The demo song is a quiet walk through a rainy alley, sung by Iris.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 12 minutes</li><li>Film <span data-film-len>1:25</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="songs" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/songs/poster.jpg" alt="The film: A song, from a concept to music" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Concept. Lyrics. Music. You keep the takes.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>A song, from a concept to music. Style, concepts, lyrics, and then the sound.</li>
+            <li><time>0:07</time>Songs live on the Audio page. Each one is its own file, with drafts.</li>
+            <li><time>0:12</time>The style that gets sent is built from chips: genre, mood, instruments, vocals, tempo, and what to avoid. Beside it, the theme, the language, and who sings and who the song is about, from your characters.</li>
+            <li><time>0:26</time>Generate concepts draws a few ideas, and the app makes each one differ on five axes: form, perspective, narrative, rhyme and tempo feel. Pin the axes you like, and only the rest is redrawn.</li>
+            <li><time>0:39</time>Write lyrics writes the full song for a concept. Nothing changes in your draft until you press Use this. The lyrics are one block with section labels, and a video plan sits beside them, one row per section.</li>
+            <li><time>0:51</time>The style and the lyrics copy out for any service: as a style prompt, as lyrics, or as a full brief.</li>
+            <li><time>0:58</time>To make the song here, pick a road: ACE-Step or MiniMax Music on your own ComfyUI, or ElevenLabs Music and MiniMax on your own keys. Every result is a take. Listen, keep it, or use it in a storyboard.</li>
+            <li><time>1:12</time>Suno is only a hand-over: Open in Suno copies your words, and Import song file brings the result back.</li>
+            <li><time>1:19</time>Concept, lyrics, music. You keep the takes.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The Audio page</a></li>
+            <li><a href="#step-2"><span>2</span>The style and the brief</a></li>
+            <li><a href="#step-3"><span>3</span>Concepts and five axes</a></li>
+            <li><a href="#step-4"><span>4</span>Lyrics and the video plan</a></li>
+            <li><a href="#step-5"><span>5</span>Copy it out</a></li>
+            <li><a href="#step-6"><span>6</span>Make the song</a></li>
+            <li><a href="#step-7"><span>7</span>Suno</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A text service set up under Settings, Services &amp; keys for concepts and lyrics. You pick the model on the song&#8217;s panel; content can be NSFW and is never cleaned up.</li>
+              <li>Characters in your library if a song is sung by one, or about one. Both are optional.</li>
+              <li>To make the sound here, at least one road set up (step 6). Copying the words out to any other service needs none.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start a song on the Audio page</h2></header>
+            <p><span class="ui">Audio</span> is in the sidebar under <b>MAKE</b>, under Texts. Its home lists the songs as cards, newest first: title, the theme&#8217;s first line, how many drafts and the estimated sung length, who sings, which storyboard uses it. <span class="ui">New song</span> makes the next one. Every song is its own file, so a storyboard&#8217;s Song tab and the Audio page edit the same song.</p>
+            <figure class="shot"><a href="assets/usage/songs/01-home.webp"><img src="assets/usage/songs/01-home.webp" width="2880" height="1800" alt="The Audio page: the New song button, two song cards, Out of the Rain and Untitled idea, and the Coming later block naming Voiceover, Re-voicing and Sound studio" loading="lazy" decoding="async" /></a><figcaption>The Audio page. The Coming later block says in words what is not there yet.</figcaption></figure>
+            <p>The block <i>Coming later</i> names what the page does not do yet (voiceover, re-voicing, a sound studio). Today it writes and makes songs.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The style that gets sent, and the brief</h2></header>
+            <p>A song has three columns. The left one is the prompting area: <span class="ui">The style that gets sent</span> is built from chips (<i>Genre</i>, <i>Mood</i>, <i>Instruments</i>, <i>Vocals</i>, <i>Tempo</i>, <i>Era</i>, and <i>Avoid</i> in red) and shows the sentence it makes, with a <span class="ui">Copy</span> button. Below it, the brief: <span class="ui">Theme</span>, <span class="ui">Language</span>, <span class="ui">Perspective</span> and <span class="ui">Must include</span>, and then <span class="ui">Sung by</span> (one singer, or two for a duet) and <span class="ui">About</span>, both picked from your character library.</p>
+            <figure class="shot"><a href="assets/usage/songs/02-song.webp"><img src="assets/usage/songs/02-song.webp" width="2880" height="1800" alt="A song open on the Audio page in three columns: the style chips and the brief with Iris as singer and Jonas as subject at the left, the lyrics with section labels and a video plan in the middle, and the Generate with AI panel at the right" loading="lazy" decoding="async" /></a><figcaption>A song in the three columns. The style and brief are at the left.</figcaption></figure>
+            <p>A style you set is a hard constraint, sent as <i>STYLE (required)</i>; a style left untouched is <i>not specified</i>, and the AI is free. The AI reads each singer&#8217;s name and appearance, and their persona when the character has one.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Generate concepts, and pin what you like</h2></header>
+            <p>The right column is <span class="ui">Generate with AI</span>. <span class="ui">New proposals</span> asks how many concepts (3 by default, at most 4), the model to ask, and <span class="ui">Generate concepts</span>. Before the call, the app draws five axes for every concept: <b>form</b>, <b>perspective</b>, <b>narrative</b>, <b>rhyme</b> and <b>tempo feel</b>. Concepts in one draw differ on all five while the pools last, and no two share form and narrative. That is the point: asked to &#8220;make them different&#8221;, a model converges, so the app makes the difference itself.</p>
+            <figure class="shot"><a href="assets/usage/songs/03-concepts.webp"><img src="assets/usage/songs/03-concepts.webp" width="2880" height="1800" alt="The Generate with AI panel with three concept cards: the first, The Tree Moved Again, lists its five axes as chips to pin, a central idea, a hook line, details with twist, point of view and story arc, and a Write lyrics button" loading="lazy" decoding="async" /></a><figcaption>Three concepts, each with its own five axes. Pin a chip and the next draw keeps it.</figcaption></figure>
+            <p>On a concept, <span class="ui">Show details</span> opens its twist, point of view, arc, imagery, energy curve and a suggested style, all editable. A chip pins its value: <i>Pin what you want to keep, the next draw redraws the rest.</i> The pins are listed under <i>Kept on the next draw</i> with <span class="ui">Release</span>, and <span class="ui">Clear all</span> drops everything. Your own <span class="ui">Perspective</span> in the brief always wins over the drawn one.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Write lyrics, and the video plan</h2></header>
+            <p><span class="ui">Write lyrics</span> on a concept writes the whole song for it in one call. The answer comes back as a card with the style, the lyrics and <i>Video plan: N sections</i>, and <b>nothing in your draft changes until you press <span class="ui">Use this</span></b>. Use this replaces the active draft&#8217;s lyrics, style, concept and video plan, so to keep the old text, start a new draft first with the plus beside the draft tabs. <span class="ui">Refine current</span> works on the open draft the same way.</p>
+            <p>The middle column is the draft itself. The lyrics are <b>one block of text with section labels in brackets</b>, such as <i>[Verse 1]</i> and <i>[Chorus]</i>, in the form Suno knows; there is no field per section. Under it the <span class="ui">Video plan</span> has one row per section: what the video shows, the place, which character, and an energy from 0 to 10. If the rows and the sections drift apart, the page says so in a sentence and offers <span class="ui">Match rows to lyrics</span>; it never fixes them silently.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Copy it out, for any service</h2></header>
+            <p>Whatever you plan to do with the song, its words leave the app as plain text. Under the lyrics and the video plan, <span class="ui">Copy style prompt</span>, <span class="ui">Copy lyrics</span> and <span class="ui">Copy full brief</span> put the style, the lyrics or everything on the clipboard; every proposal card has <span class="ui">Copy style</span> and <span class="ui">Copy lyrics</span> too. Octarine does not assume where you take them.</p>
+            <figure class="shot"><a href="assets/usage/songs/04-copy.webp"><img src="assets/usage/songs/04-copy.webp" width="2880" height="1800" alt="The row of three copy buttons under the video plan: Copy style prompt, Copy lyrics and Copy full brief, with the Make the song heading below" loading="lazy" decoding="async" /></a><figcaption>Copy style prompt, Copy lyrics, Copy full brief.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Make the song: pick a road</h2></header>
+            <p>Under the copy row, <span class="ui">Make the song</span> lists the roads. Two run on <b>your own ComfyUI</b> machines with no content filter: <span class="ui">ACE-Step 1.5</span> and <span class="ui">MiniMax Music 3</span>. Two use <b>your own service keys</b>: <span class="ui">ElevenLabs Music</span> directly (it needs a paid ElevenLabs plan, and the app says so), and <span class="ui">MiniMax Music 3.0</span> or <span class="ui">ElevenLabs Music</span> through Wavespeed. A road that is not ready says what is missing in amber and gives you the door: <span class="ui">Add ElevenLabs key</span>, <span class="ui">Set up on Machines</span>. Pick one, set <span class="ui">Length, seconds</span> where the road has it, read <span class="ui">What this road does with your words</span> (each road writes your lyrics in its own form and tells you what it did, for instance dropping the Avoid line when it has no field for it), and press <span class="ui">Generate</span>.</p>
+            <figure class="shot"><a href="assets/usage/songs/05-make.webp"><img src="assets/usage/songs/05-make.webp" width="2880" height="1800" alt="The Make the song section: roads with the note under each, the Generate button, and the takes: one kept and playable, one running with a Stop button, one failed with what ComfyUI is missing, one refused, and one made from older lyrics" loading="lazy" decoding="async" /></a><figcaption>Roads and takes. A take can be playing, running, failed, or refused with an offer.</figcaption></figure>
+            <p>Every result is a <b>take</b>, kept next to the draft it was made from: <span class="ui">Listen</span>, <span class="ui">Keep</span> (kept takes sort first), <span class="ui">Use in storyboard</span> (it asks before replacing) and <span class="ui">Delete</span>. A take made from words you have since changed wears <i>Made from older lyrics</i>. A running take shows its phase and <span class="ui">Stop</span> where a road can stop; a paid service road cannot, and it is sent once, never retried, because a retry could bill twice. When a service refuses, you read the refusal in its own words, with the offer to make it on a road of your own.</p>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Suno: a hand-over</h2></header>
+            <p>Suno gives apps no access, so the app does not pretend: <i>Suno has no app access, make it there and bring the file back.</i> <span class="ui">Open in Suno</span> copies your words and opens Suno; when the song is made, <span class="ui">Import song file</span> brings an mp3, wav or m4a back as a take.</p>
+            <figure class="shot"><a href="assets/usage/songs/06-suno.webp"><img src="assets/usage/songs/06-suno.webp" width="2880" height="1800" alt="The bottom of the Make the song section: a take made from older lyrics, and the Suno row with the buttons Open in Suno and Import song file" loading="lazy" decoding="async" /></a><figcaption>The Suno row: words out, a file back in.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">On your phone.</span> The Write tab of the phone client lists your songs and stories too, and its Make part runs the same roads. Suno, Import song file, Use in storyboard and the key doors stay on the desktop.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-stories.html"><span class="lab">Before this</span><b>A story with your characters</b></a>
+            <a class="nx" href="usage-phone.html"><span class="lab">Next</span><b>Your phone</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

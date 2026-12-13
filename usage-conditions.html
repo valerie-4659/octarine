@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>LoRA conditions: a LoRA only when it fits — Octarine</title>
+  <meta name="description" content="Tell a LoRA what the picture has to show, and it is sent only when the cast fits: Needs, Fits and Doesn't fit, Ignore conditions, and Check against the picture." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-conditions.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-conditions.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="LoRA conditions: a LoRA only when it fits" />
+  <meta property="og:description" content="Tell a LoRA what the picture has to show, and it is sent only when the cast fits: Needs, Fits and Doesn't fit, Ignore conditions, and Check against the picture." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LoRA conditions: a LoRA only when it fits" />
+  <meta name="twitter:description" content="Tell a LoRA what the picture has to show, and it is sent only when the cast fits: Needs, Fits and Doesn't fit, Ignore conditions, and Check against the picture." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>The engine room, 3 of 6</p>
+        <h1 id="a-h">LoRA conditions <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">A LoRA goes out only when the picture fits.</p>
+        <p class="u-lede">Every LoRA can say what the picture has to show: somebody is cast, two or more, nobody, somebody wears clothes. When none of it holds, the render leaves that LoRA out, trigger words and all. The app reads the cast, never the description, and a button checks every LoRA against the picture in one click. Eight short steps.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 8 minutes</li><li>Film <span data-film-len>1:20</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="conditions" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/conditions/poster.jpg" alt="The film: LoRA conditions" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Set the condition, read the row, check the picture.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>LoRA conditions. A LoRA that goes out only when the picture fits.</li>
+            <li><time>0:06</time>Open the LoRAs panel with Control K. Under every LoRA there is a line: Needs.</li>
+            <li><time>0:13</time>Click it, and pick what the picture has to show. Somebody is cast. Two or more. Nobody. Somebody wears clothes. Any one is enough.</li>
+            <li><time>0:23</time>The row answers at once. Fits. Or Doesn't fit, and left out. It reads the cast, never the description.</li>
+            <li><time>0:32</time>A character's own LoRA needs her in the cast. It knows whose it is.</li>
+            <li><time>0:38</time>Want it anyway? Tick Ignore conditions, and it goes out on purpose.</li>
+            <li><time>0:43</time>The Secondary tab works the same, for this job's own LoRAs. Where nothing is set, the app suggests something. Use takes it.</li>
+            <li><time>0:52</time>Check against the picture switches every LoRA with conditions on or off, in both tabs. One line says what changed. Undo puts it back.</li>
+            <li><time>1:02</time>When the cast cannot say, the line says Can't tell, and the LoRA is sent. A wrong guess never takes one away.</li>
+            <li><time>1:10</time>All of it is settled before the job goes, and the Lineup decides per row.</li>
+            <li><time>1:15</time>Set it. Check it. Trust it.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open the LoRAs panel</a></li>
+            <li><a href="#step-2"><span>2</span>Say what the picture has to show</a></li>
+            <li><a href="#step-3"><span>3</span>Read the rows</a></li>
+            <li><a href="#step-4"><span>4</span>Send one anyway</a></li>
+            <li><a href="#step-5"><span>5</span>The Secondary tab</a></li>
+            <li><a href="#step-6"><span>6</span>Check against the picture</a></li>
+            <li><a href="#step-7"><span>7</span>When the cast cannot say</a></li>
+            <li><a href="#step-8"><span>8</span>Where it is checked</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) on a ComfyUI machine, with a base model and a cast: <a href="usage-first-render.html">Your first render</a> shows how to get there, <a href="usage-character.html">Your first character</a> how to make the person.</li>
+              <li>LoRAs in your Model Library: <a href="usage-models.html">Getting models</a>. A LoRA gets its conditions in the library or right in the panel. More on the library on <a href="models.html">Models</a>.</li>
+              <li>Nothing else. The Essential tab is the base model's own LoRA list; it is empty until you add LoRAs to it, and the Secondary tab works without it.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the LoRAs panel</h2></header>
+<p>In the Prompt Builder, open the <span class="ui">LoRAs</span> door on the quick bar, or press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac). The panel has two tabs. <span class="ui">Essential</span> is the base model's own list: every job of that model sends it first. <span class="ui">Secondary</span> is this job's own chain. The <span class="ui">Check against the picture</span> button sits on the tab row because it works on both.</p>
+<p>Under every LoRA there is a line that starts with <span class="ui">Needs</span>. That line is the LoRA's conditions. Both tabs show it the same way.</p>
+<figure class="shot"><a href="assets/usage/conditions/01-panel.webp"><img src="assets/usage/conditions/01-panel.webp" width="1406" height="960" alt="The LoRAs panel on the Essential tab: four LoRAs, each with a Needs line, a Fits or Doesn't fit answer and an Ignore conditions box, and the Check against the picture button on the tab row" loading="lazy" decoding="async" /></a><figcaption>The Essential tab. Each row has its Needs line; the Check button is on the tab row.</figcaption></figure>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Say what the picture has to show</h2></header>
+<p>Click <span class="ui">Needs</span>. The conditions open as chips; switch on the ones that matter. A LoRA fits when <b>any</b> one of them holds. <span class="ui">Clear conditions</span> takes them all away again.</p>
+<p>The conditions belong to the LoRA itself, so setting them here sets them everywhere that LoRA is used. You can also set them in the LoRA's settings: Model Library, <span class="ui">LoRAs</span>, open the LoRA, section <b>Tune</b>, field <span class="ui">Conditions</span>. Same chips, same result.</p>
+<p>These are the ones about the cast: <span class="ui">Somebody is cast</span>, <span class="ui">Two or more are cast</span>, <span class="ui">Nobody is cast</span> and <span class="ui">Somebody wears clothes</span>. The list goes on with further conditions about what the cast's bodies show; this article keeps to the four above.</p>
+<figure class="shot"><a href="assets/usage/conditions/02-chips.webp"><img src="assets/usage/conditions/02-chips.webp" width="1355" height="243" alt="The conditions of Group Composition as chips: Somebody is cast, Two or more are cast (on), Nobody is cast, Somebody wears clothes, and Clear conditions" loading="lazy" decoding="async" /></a><figcaption>The chips under a row. Two or more are cast is on. The list goes on; the shot shows the first four.</figcaption></figure><figure class="shot"><a href="assets/usage/conditions/07-settings.webp"><img src="assets/usage/conditions/07-settings.webp" width="1720" height="440" alt="The Tune section of a LoRA's settings with the Conditions field and the same four chips, Two or more are cast switched on" loading="lazy" decoding="async" /></a><figcaption>The same chips in the LoRA's own settings, field Conditions. The list goes on; the shot shows the first four. The grey hint beside the field says the same as step 8: the conditions are what the picture has to show, any of them, and when none holds the render leaves this LoRA out, unless Ignore conditions is on.</figcaption></figure><aside class="callout"><p><span class="runin">Not set means not checked.</span> A LoRA without conditions is never touched: a style, a light, a detailer keeps going out as before. Where a LoRA has none, the app can suggest some from its name, trigger words and category: <span class="ui">Suggested: …</span> with a <span class="ui">Use</span> button. Nothing is stored until you press it.</p></aside>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Read the rows</h2></header>
+<p>The picture is read off the <b>cast</b>: who is in the Cast stage and what they wear. Never the words of the Description. Each row then says whether its LoRA fits, in colour:</p>
+<ul>
+<li><span class="ui">Fits — …</span> and the reason, with the name of whoever makes it hold.</li>
+<li><span class="ui">Doesn't fit — … · left out</span>: none of its conditions holds, so the render leaves the LoRA out, trigger words and all. On the Essential tab the row below says <span class="ui">Not sent — doesn't fit — …</span>.</li>
+<li><span class="ui">Doesn't fit — … · sent anyway</span>: the same, with <span class="ui">Ignore conditions</span> on (next step).</li>
+</ul>
+<p>A character's own LoRA needs her in the cast. The app finds it on the character, so there is nothing to tag. The row says "Iris's own LoRA" and fits while she is cast, and does not while she is not.</p>
+<figure class="shot"><a href="assets/usage/conditions/03-rows.webp"><img src="assets/usage/conditions/03-rows.webp" width="1406" height="352" alt="Two Essential rows: Cozy Knit Sweater fits because somebody wears clothes, Iris; Group Composition does not fit because fewer than two are cast, and is left out" loading="lazy" decoding="async" /></a><figcaption>Cozy Knit Sweater fits, with the name of who makes it fit. Group Composition does not: it needs two, and only Iris is cast.</figcaption></figure>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Send one anyway</h2></header>
+<p>Sometimes you want the "wrong" LoRA on purpose. While a LoRA has conditions, its row offers <span class="ui">Ignore conditions</span>. Tick it and the LoRA is sent whatever the cast says, for every job; the row then says <span class="ui">· sent anyway</span> and the Essential status goes back to <span class="ui">Sent now</span>.</p>
+<figure class="shot narrow"><a href="assets/usage/conditions/04-ignore.webp"><img src="assets/usage/conditions/04-ignore.webp" width="1355" height="187" alt="The Group Composition row with Ignore conditions ticked: Doesn't fit, fewer than two are cast, sent anyway, and the status Sent now" loading="lazy" decoding="async" /></a><figcaption>Ignore conditions ticked: the row still says it does not fit, and says it is sent anyway.</figcaption></figure>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">The Secondary tab</h2></header>
+<p>The <span class="ui">Secondary</span> tab is this job's own chain, and its rows work exactly like the Essential ones: the same <span class="ui">Needs</span> line, the same answers, the same <span class="ui">Ignore conditions</span>. Here a LoRA for empty places, <span class="ui">Nobody is cast</span>, does not fit a picture with somebody in it. The row below it has no conditions yet and offers its suggestion with <span class="ui">Use</span>.</p>
+<figure class="shot"><a href="assets/usage/conditions/05-secondary.webp"><img src="assets/usage/conditions/05-secondary.webp" width="1406" height="526" alt="The Secondary tab: Rainy Neon City needs nobody to be cast and says Doesn't fit, somebody is cast, left out; Dynamic Camera Angles has Needs nothing set and the suggestion Somebody is cast with a Use button" loading="lazy" decoding="async" /></a><figcaption>Secondary. The first row does not fit and is left out; the second has none yet and offers a suggestion.</figcaption></figure>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Check against the picture</h2></header>
+<p>The rows decide what is sent, but they leave your switches as they are. <span class="ui">Check against the picture</span> sets the switches to match, in one click: every LoRA with conditions goes on when one holds and off when none does, in <b>both</b> tabs, also a LoRA you switched by hand. On the Essential tab it changes this job's switches, never the base model's list.</p>
+<p>One line afterwards says what happened: <span class="ui">Switched on: …</span>, <span class="ui">Switched off: …</span> and <span class="ui">Left as they are: …</span>, with each reason in the tooltip. <span class="ui">Undo</span> switches back exactly those LoRAs, by name, so what you changed since stays. <span class="ui">Close</span> hides the line. LoRAs without conditions, a workflow's own loaders and, on the Secondary tab, LoRAs the Essential list already holds are left alone. Without a cast the button is greyed out.</p>
+<figure class="shot"><a href="assets/usage/conditions/06-check.webp"><img src="assets/usage/conditions/06-check.webp" width="1406" height="1027" alt="The LoRAs panel after the Check: Switched on skinTexture_il, Switched off groupComposition_il and rainyCity_il, with Undo and Close; Group Composition is switched off" loading="lazy" decoding="async" /></a><figcaption>Real Skin Texture was off and goes on; Group Composition and Rainy Neon City go off. The line names the files; Undo is on the right.</figcaption></figure>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">When the cast cannot say</h2></header>
+<p>Some pictures cannot be read: a passing figure added only for this picture, whose clothes nobody knows. Then the row says <span class="ui">Can't tell — … · sent</span>, and the LoRA goes out. A wrong guess never takes a LoRA away. The Check leaves such LoRAs as they are and lists them under <span class="ui">Left as they are</span>.</p>
+<figure class="shot narrow"><a href="assets/usage/conditions/08-cant-tell.webp"><img src="assets/usage/conditions/08-cant-tell.webp" width="1355" height="234" alt="The Cozy Knit Sweater row with a passing guest in the cast: Can't tell, the cast does not say, a temporary figure or an unknown body, sent" loading="lazy" decoding="async" /></a><figcaption>A passing figure is in the cast, so the app cannot tell what she wears.</figcaption></figure>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Where it is checked</h2></header>
+<p>A condition that does not hold <b>leaves the LoRA out of the job</b>. That is decided before the job goes, from the same cast the render takes. If the LoRA library has not loaded yet, the job waits: "The LoRA library is still loading — its conditions cannot be checked yet. Try again in a moment." A workflow's own loader is not touched.</p>
+<p>The <a href="usage-lineup.html">Lineup</a> decides per row, against what that row's picture showed when it was taken, not against the cast as it is now. On the phone, the <span class="ui">Check against the picture</span> button is on the LoRA sheet of a ComfyUI (API) or Comfy Cloud machine: one tap, nothing switches by itself, and <span class="ui">Undo</span> works the same.</p>
+<aside class="callout warn"><p><span class="runin">Not yet seen on a real render.</span> The conditions are built and tested, but they have not been run against a live ComfyUI. The screens here are the app with demo LoRAs; the first real picture may teach us something.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-rungs.html"><span class="lab">Before this</span><b>The render rungs</b></a>
+            <a class="nx" href="usage-network-pc.html"><span class="lab">Next</span><b>A PC in your network</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

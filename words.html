@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Words &amp; Songs: your characters, given something to say — Octarine</title>
+  <meta name="description" content="Stories passage by passage, articles in your own voice, poems in versions side by side, personas on your characters, and songs from a concept to lyrics to music." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/words.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/words.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Words &amp; Songs: your characters, given something to say" />
+  <meta property="og:description" content="Stories passage by passage, articles in your own voice, poems in versions side by side, personas on your characters, and songs from a concept to lyrics to music." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Words &amp; Songs: your characters, given something to say" />
+  <meta name="twitter:description" content="Stories passage by passage, articles in your own voice, poems in versions side by side, personas on your characters, and songs from a concept to lyrics to music." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <link rel="stylesheet" href="css/words.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/shot.js" defer></script>
+  <script src="js/words.js" defer></script>
+</head>
+<body class="words">
+  <a class="skip" href="#desk">Skip the typewriter</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a aria-current="page" href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="tw-sec" id="tw" aria-labelledby="w-h">
+      <div class="tw-wrap">
+        <div class="tw-words">
+          <p class="tw-eyebrow">Also in the box</p>
+          <h1 id="w-h">Words <span>&amp; Songs<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></span></h1>
+          <p class="tw-sub">Your characters, given something to say.</p>
+          <p class="tw-lede">Octarine is for pictures first. But characters this well described tend to want a word in, so Texts writes stories passage by passage, articles in your own voice and poems in versions, and Songs go from a concept to lyrics to music. Both read your characters' personas: who they are, how they talk, who they love.</p>
+          <div class="kinds js-only" role="group" aria-label="What the typewriter types">
+            <button class="kkey" type="button" data-kind="story" aria-pressed="true">Story</button>
+            <button class="kkey" type="button" data-kind="article" aria-pressed="false">Article</button>
+            <button class="kkey" type="button" data-kind="poem" aria-pressed="false">Poem</button>
+          </div>
+          <p class="tw-try js-only">Click the typewriter and type. It does not judge your spelling. Much.</p>
+        </div>
+
+        <div class="typewriter" tabindex="0" aria-label="A typewriter. It types a demo; click it and type to try it yourself." role="group">
+          <div class="paperwin">
+            <div class="carriage">
+              <div class="sheet-p"><div class="typed" aria-live="off">
+                <p class="tl">CHAPTER ONE</p>
+                <p class="tl">&nbsp;</p>
+                <p class="tl">Iris had painted the same hill eleven</p>
+                <p class="tl">times. The tree kept moving. She had</p>
+                <p class="tl">begun to suspect the tree.</p>
+              </div></div>
+              <div class="platen" aria-hidden="true"><i class="knob-l"></i><i class="roll"></i><i class="knob-r"></i><i class="lever"></i></div>
+            </div>
+            <span class="guide" aria-hidden="true"></span>
+          </div>
+          <div class="tw-body" aria-hidden="true">
+            <span class="badge-tw">Octarine</span>
+            <span class="bell"></span>
+            <div class="keys">
+              <div class="row r1"></div>
+              <div class="row r2"></div>
+              <div class="row r3"></div>
+              <div class="row r4"><span class="tkey space" data-k=" "></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="desk" aria-labelledby="desk-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The Texts desk</p>
+          <h2 id="desk-h">Four tab stops.</h2>
+          <p>A story or an article is worked on four stations, the way a carriage jumps from tab stop to tab stop. Articles are written in your own voice, never by a character; poems come in versions side by side. Nothing writes into your text by itself: every change the AI offers is one click, and the click is yours.</p>
+        </header>
+        <div class="rack" id="rack">
+          <div class="bar" aria-hidden="true"><span class="pointer"></span></div>
+          <ol class="stops">
+            <li class="stop" data-i="0">
+              <button class="tab" type="button" aria-controls="st-0">Idea</button>
+              <div class="card-t" id="st-0">
+                <h3>Idea</h3>
+                <p>Start from a spark. Find ideas, Refine this idea, Challenge it: three verbs, the same at the idea and at every part of the plan. An article works on its angle the same way.</p>
+              </div>
+            </li>
+            <li class="stop" data-i="1">
+              <button class="tab" type="button" aria-controls="st-1">Plan</button>
+              <div class="card-t" id="st-1">
+                <h3>Plan</h3>
+                <p>Chapters with beats, each beat with its heading, and a cast sheet that says who is in it. Lengths are counted in characters, so a story fits the place it is going before it is written.</p>
+              </div>
+            </li>
+            <li class="stop" data-i="2">
+              <button class="tab" type="button" aria-controls="st-2">Write</button>
+              <div class="card-t" id="st-2">
+                <h3>Write</h3>
+                <p>Passage by passage. You pick two writers, any service and model: one for the story, one for the explicit passages. Those are locked, and the story writer only ever sees a short neutral summary of them. A pattern and phrase check counts the phrases you lean on, on your own machine, with no AI and nothing sent anywhere.</p>
+              </div>
+            </li>
+            <li class="stop" data-i="3">
+              <button class="tab" type="button" aria-controls="st-3">Publish</button>
+              <div class="card-t" id="st-3">
+                <h3>Publish</h3>
+                <p>Cut into parts that fit where they are posted, and Copy as the form the place wants. Or export Markdown, PDF or EPUB. A sequel knows its series.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <figure class="app-shot wide"><a class="app-shot-a" href="assets/shots/texts.jpg"><img src="assets/shots/texts.jpg" width="1800" height="1125" alt="The Write station of an article in Octarine: sections on the left, the text by points in the middle, the facts sheet and the writer on the right" loading="lazy" decoding="async" /></a><figcaption>An article on the Write station, as it actually looks. Demo text, demo writer profile.</figcaption></figure>
+        <div class="next how">
+          <a class="key cream" href="usage-texts.html">How-to: an article in your own voice <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-stories.html">How-to: a story with your characters <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="sheet" id="stories" aria-labelledby="stories-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Stories</p>
+          <h2 id="stories-h">Two writers, and a lock between them.</h2>
+          <p>A story starts as a brief with a cast from your character library, becomes chapters with beats, and is written passage by passage. You pick two writers, each any service and model you have set up: one for the story, one for the passages the story writer leaves to it. Those passages are locked, and the story writer only ever sees a short neutral summary of them.</p>
+        </header>
+        <figure class="app-shot wide"><a class="app-shot-a" href="assets/usage/stories/05-locked.webp"><img src="assets/usage/stories/05-locked.webp" width="2880" height="1800" alt="A story in Octarine in its Edit view: the third passage of a chapter marked beat 3, you, locked, your edits keep the lock" loading="lazy" decoding="async" /></a><figcaption>A locked passage in a demo story about Iris and a hill: <i>locked, your edits keep the lock</i>.</figcaption></figure>
+        <ul class="lockfacts" role="list">
+          <li><b>The cast</b>Characters bring their name, look and persona (personality, background, speech, relationships). For one story each also gets a role and a want, and can be in the room or absent.</li>
+          <li><b>The lock</b>A locked passage is never overwritten, not by a rewrite and not by a translation. Unlocking is an explicit click.</li>
+          <li><b>Your voice</b>A writer profile you write yourself: how you write, what you lean towards, what you never say. The app ships none.</li>
+          <li><b>Series</b>A sequel knows its series: a new part carries the cast, tone and voice over, and leaves the plot behind.</li>
+        </ul>
+        <div class="next how">
+          <a class="key cream" href="usage-stories.html">How-to: a story with your characters <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="songs" aria-labelledby="songs-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Songs, first the concept</p>
+          <h2 id="songs-h">Pull the lever. Hold what you like.</h2>
+          <p>A song starts as concepts, and every concept in a draw differs on five axes: form, perspective, narrative, rhyme and tempo feel. Hold a value and it is kept on the next draw; the rest is drawn again. Then the lyrics, with the section labels Suno knows, sung by your characters or about them.</p>
+        </header>
+        <div class="bandit">
+          <div class="crown" aria-hidden="true"><span class="legend">Song concept</span><span class="leds"><i></i><i></i><i></i></span></div>
+          <div class="reels" role="group" aria-label="The five axes of a song concept">
+            <div class="reel" data-axis="0"><span class="rl">Form</span><div class="win"><b class="val">Verse–chorus with bridge</b></div><button class="hold" type="button" aria-pressed="false">Hold</button></div>
+            <div class="reel" data-axis="1"><span class="rl">Perspective</span><div class="win"><b class="val">Singing to "you"</b></div><button class="hold" type="button" aria-pressed="false">Hold</button></div>
+            <div class="reel" data-axis="2"><span class="rl">Narrative</span><div class="win"><b class="val">A letter</b></div><button class="hold" type="button" aria-pressed="false">Hold</button></div>
+            <div class="reel" data-axis="3"><span class="rl">Rhyme</span><div class="win"><b class="val">Slant rhyme</b></div><button class="hold" type="button" aria-pressed="false">Hold</button></div>
+            <div class="reel" data-axis="4"><span class="rl">Tempo feel</span><div class="win"><b class="val">In three</b></div><button class="hold" type="button" aria-pressed="false">Hold</button></div>
+          </div>
+          <button class="lever-btn js-only" type="button"><span class="lv-arm" aria-hidden="true"><i></i></span><span class="lv-l">Draw again</span></button>
+          <p class="kept" aria-live="polite">Kept on the next draw: nothing yet.</p>
+        </div>
+                <figure class="app-shot wide"><a class="app-shot-a" href="assets/shots/songs.jpg"><img src="assets/shots/songs.jpg" width="1800" height="1125" alt="A song in Octarine: the style that gets sent, the lyrics in two drafts with section labels, and a video plan per section" loading="lazy" decoding="async" /></a><figcaption>A demo song in the app: the style that gets sent, the lyrics with their section labels, a video plan per section.</figcaption></figure>
+        <div class="next how">
+          <a class="key cream" href="usage-songs.html">How-to: a song, from a concept to music <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="make" aria-labelledby="make-h">
+      <div class="sheet-in make">
+        <div class="deck-t" aria-hidden="true">
+          <div class="plinth">
+            <div class="crown"><span class="legend">Turntable</span><span class="leds"><i></i><i></i><i></i></span></div>
+            <div class="deck-top">
+            <div class="platter">
+              <svg class="disc" viewBox="-200 -200 400 400">
+                <defs><path id="spiral" d="" /></defs>
+                <circle r="196" class="vinyl" />
+                <g class="grooves"></g>
+                <text class="lyric"><textPath href="#spiral" startOffset="0">[Verse 1] I painted the hill again today, the tree had moved a little to the left · [Chorus] Hold still, hold still, the light is going, hold still for me · [Verse 2] You never stay where I left you, and I never leave you where you are · [Chorus] Hold still, hold still · [Outro] the seed is the same, the seed is the same</textPath></text>
+                <circle r="62" class="label" />
+                <text class="lab-t" y="-10">Octarine</text>
+                <text class="lab-r" y="14">ElevenLabs Music</text>
+                <circle r="4" class="spindle" />
+              </svg>
+            </div>
+            <div class="arm"><i class="pivot"></i><i class="tube"></i><i class="head"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="make-copy">
+          <p class="sec">Make the song</p>
+          <h2 id="make-h">Four roads to music, and one hand-over.</h2>
+          <ul class="strips" role="list">
+            <li><button type="button" class="strip-b" data-road="ElevenLabs Music" aria-pressed="true"><b>ElevenLabs Music</b><span>directly, on your own key</span></button></li>
+            <li><button type="button" class="strip-b" data-road="Wavespeed" aria-pressed="false"><b>Wavespeed</b><span>MiniMax Music 3.0 or ElevenLabs Music, on your own key</span></button></li>
+            <li><button type="button" class="strip-b" data-road="ACE-Step 1.5" aria-pressed="false"><b>ACE-Step 1.5</b><span>on your own ComfyUI machines, no content filter</span></button></li>
+            <li><button type="button" class="strip-b" data-road="MiniMax Music 3" aria-pressed="false"><b>MiniMax Music 3</b><span>on your own ComfyUI machines, no content filter</span></button></li>
+            <li><button type="button" class="strip-b" data-road="Suno" aria-pressed="false"><b>Suno</b><span>Open in Suno copies the words and opens Suno; Import song file brings it back</span></button></li>
+          </ul>
+          <p>Every result is a take: listen, keep it, or use it in a storyboard. When a service refuses, you read its refusal in its own words, with the offer to use one of your own roads instead.</p>
+          <p class="note">On your phone, the Write tab has your songs and stories too.</p>
+        </div>
+      </div>
+      <div class="sheet-in next-in">
+        <div class="next">
+          <a class="key cream" href="video.html"><span class="arrow">←</span> Video</a>
+          <a class="key cream" href="index.html">Back to pictures <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

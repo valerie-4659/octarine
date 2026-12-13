@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A character that stays the same in every picture — Octarine</title>
+  <meta name="description" content="One sheet for her look, her words written for every base model, outfits as variants, and how she gets into a picture. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-character.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-character.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A character that stays the same in every picture" />
+  <meta property="og:description" content="One sheet for her look, her words written for every base model, outfits as variants, and how she gets into a picture. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A character that stays the same in every picture" />
+  <meta name="twitter:description" content="One sheet for her look, her words written for every base model, outfits as variants, and how she gets into a picture. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 1 of 5</p>
+        <h1 id="a-h">A character that stays the same</h1>
+        <p class="u-dek">Describe her once. Every picture gets the same words.</p>
+        <p class="u-lede">A character in Octarine is a sheet: her face, her hair, her eyes, the things that make her recognisable. The app writes those same words into every picture she is in, in the form the job's model reads (a job is one picture's setup: base model, workflow, checkpoint, people and words), and leaves out what the frame does not show. Nine steps, with a demo character called Iris.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="character" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/character/poster.jpg" alt="The film: A character that stays the same" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>From an empty sheet to her place in a picture.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>A character that stays the same. Describe her once, and every picture gets the same words.</li>
+            <li><time>0:07</time>Open Characters and press New character. Give her a name.</li>
+            <li><time>0:12</time>Fill the sheet: her face, her hair, her eyes. Quick tags are the fast way in. Type, and the words become chips.</li>
+            <li><time>0:20</time>Have a picture of her? Drop it onto a band. The app reads it, and suggests what to extend, improve or replace. You decide.</li>
+            <li><time>0:29</time>Sheets gather clutter. Tidy tags with AI finds duplicates, contradictions and words in the wrong field, and walks you through them, one field at a time.</li>
+            <li><time>0:39</time>Then Mark essentials: the things without which she simply wouldn't be her.</li>
+            <li><time>0:45</time>Make for three models writes her words once per model, in the form that model reads.</li>
+            <li><time>0:50</time>Another outfit is a variant, not a new person. The star marks the one she starts in.</li>
+            <li><time>0:56</time>In the Prompt Builder, add her in Cast. In the Description, type the at sign, and pick her.</li>
+            <li><time>1:03</time>Her card shows what goes out, and to which model. Words the frame can't see stay at home.</li>
+            <li><time>1:08</time>Same words, every picture. The model still holds the brush.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>A new character</a></li>
+            <li><a href="#step-2"><span>2</span>Her look on the sheet</a></li>
+            <li><a href="#step-3"><span>3</span>Refine from pictures</a></li>
+            <li><a href="#step-4"><span>4</span>Tidy her tags</a></li>
+            <li><a href="#step-5"><span>5</span>Mark the essentials</a></li>
+            <li><a href="#step-6"><span>6</span>Her words per model</a></li>
+            <li><a href="#step-7"><span>7</span>Outfits are variants</a></li>
+            <li><a href="#step-8"><span>8</span>Into the picture</a></li>
+            <li><a href="#step-9"><span>9</span>What is sent</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Nothing for the sheet itself. To see her in a picture you need a job that renders: <a href="usage-first-render.html">Your first render</a>.</li>
+              <li>Three steps use an AI service with your own key: refining her from pictures (step 3), tidying her tags (step 4) and writing her words per model (step 6). All three are optional.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Make a new character</h2></header>
+            <p>Open <span class="ui">Characters</span> in the sidebar. The library shows your cast as cards. Press <span class="ui">New character</span>: she opens in the Studio, a sheet in bands from top to bottom, with an empty name.</p>
+            <figure class="shot"><a href="assets/usage/character/01-library.webp"><img src="assets/usage/character/01-library.webp" width="1800" height="674" alt="The Characters library with the cast as cards and the New character button" loading="lazy" decoding="async" /></a><figcaption>The cast, and New character.</figcaption></figure>
+            <p>In the first band, <i>Who</i>, give her a <span class="ui">Name</span>. The alias beside it is what goes into the prompt instead of the name; keep both short and plain. The same band holds who she is: type, ancestry (which shapes only her face), age.</p>
+            <figure class="shot half"><a href="assets/usage/character/02-who.webp"><img src="assets/usage/character/02-who.webp" width="1268" height="250" alt="The Who band of the Character Studio with the Name and alias rows" loading="lazy" decoding="async" /></a><figcaption>Her name, and the word the prompt uses for her.</figcaption></figure>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Put her look on the sheet</h2></header>
+            <p>The quickest way in is <span class="ui">Quick tags</span>: type what you see, separated by commas, into the head and body fields. When you leave the field the words become chips, and each one can be dragged onto its place on the sheet.</p>
+            <figure class="shot half"><a href="assets/usage/character/03-quick-tags.webp"><img src="assets/usage/character/03-quick-tags.webp" width="1285" height="973" alt="The Quick tags band with typed words turned into chips" loading="lazy" decoding="async" /></a><figcaption>Quick tags: type, and the words become chips.</figcaption></figure>
+            <p>The bands below hold the detail. <span class="ui">Head</span> has her hair, ears, eyes, face and makeup, with the face as rows of choices: face shape, nose, eye shape, lips. Every row says when it is seen, always or only when her face is in the frame.</p>
+            <figure class="shot half"><a href="assets/usage/character/04-head.webp"><img src="assets/usage/character/04-head.webp" width="1282" height="1259" alt="The Head band with hair, eyes and the face rows Face Shape, Nose, Eye Shape and Lips" loading="lazy" decoding="async" /></a><figcaption>The Head band: the face in rows.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Describe her, not the moment.</span> Freckles and grey eyes belong on the sheet; a blush or wet hair belongs in the picture's Description. The sheet is who she is in every picture.</p></aside>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Refine her from pictures</h2></header>
+            <p>If she already exists as pictures, put them under <span class="ui">Her pictures</span> in the Who band and press <span class="ui">Analyze her pictures</span>. An AI service of yours reads her face and hair first, then the rest, and fills the sheet with what most of the pictures agree on. Passing things like a blush stay out.</p>
+            <p>For one part of her at a time, drop a picture onto a band, Head for instance, or paste it there. The app reads the picture into that band only and opens <i>Read a picture into Head</i>, field by field. Each finding says what it would do: <span class="ui">Extend</span> adds a detail she does not have yet, <span class="ui">Improve</span> says one of her words more exactly, <span class="ui">Replace</span> is where the picture disagrees, with hers and the picture's side by side. What already matches says so: <i>Already right — nothing to do.</i></p>
+            <figure class="shot"><a href="assets/usage/character/14-picture-read.webp"><img src="assets/usage/character/14-picture-read.webp" width="1848" height="1304" alt="Read a picture into Head, Iris: the picture beside the field Hair, with one Extend, one Improve and one Replace finding, and a tag the picture confirms" loading="lazy" decoding="async" /></a><figcaption>A picture read into her Head band: extend, improve, replace, or leave alone.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Nothing changes by itself.</span> Untick what you do not want; <span class="ui">Skip field</span> leaves a field as it is. An applied finding is an ordinary edit: Save keeps it, and the sheet's <span class="ui">History</span> can take it back.</p></aside>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Tidy her tags</h2></header>
+            <p>Sheets gather clutter: <i>wavy hair</i> beside <i>thick voluminous waves</i>, a hair word in the wrong field, a word an image model cannot see. At the foot of the Studio, <span class="ui">Tidy tags with AI</span> sends every field to an AI service of yours (pick the model beside the button) and comes back with findings of five kinds: <span class="ui">Duplicate</span>, <span class="ui">Contradiction</span>, <span class="ui">Unclear</span>, <span class="ui">Better wording</span> and <span class="ui">Wrong field</span>.</p>
+            <figure class="shot"><a href="assets/usage/character/12-tidy-findings.webp"><img src="assets/usage/character/12-tidy-findings.webp" width="1848" height="806" alt="Tidy tags with AI for Iris at the Findings station: six findings in three fields, Hair, Eyes and Face, each with a Review button" loading="lazy" decoding="async" /></a><figcaption>Findings: which fields have something to tidy, and what kind.</figcaption></figure>
+            <p><span class="ui">Review fields</span> walks through them one field at a time: what the field says now, and what it would say after. Tick what you want, edit a new word if you like, then <span class="ui">Apply 2 of 3 · next field</span> (the numbers follow your ticks), or <span class="ui">Skip field</span>.</p>
+            <figure class="shot"><a href="assets/usage/character/13-tidy-review.webp"><img src="assets/usage/character/13-tidy-review.webp" width="1848" height="1040" alt="The Review of the field Hair: the tags now and after, a Duplicate, an Unclear and an unticked Better wording finding, and Apply 2 of 3, next field" loading="lazy" decoding="async" /></a><figcaption>Review: now and after, one field at a time.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Judged like an image model.</span> The check asks for one word per thing and only things you can see, so <i>hair down</i> becomes <i>loose hair</i>. Applied findings are unsaved edits until you save.</p></aside>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Mark what makes her recognisable</h2></header>
+            <p>Press <span class="ui">Mark essentials</span> at the top of the page. The chips turn into switches: click the ones without which she would not be her, such as the hair colour, the eyes, the freckles. Then <span class="ui">Done marking</span>.</p>
+            <figure class="shot half"><a href="assets/usage/character/05-essentials.webp"><img src="assets/usage/character/05-essentials.webp" width="1282" height="1432" alt="Mark essentials switched on: the chips of the Head band as switches, and the Done marking button" loading="lazy" decoding="async" /></a><figcaption>Essentials: the words that stay when the prompt gets short.</figcaption></figure>
+            <p>When a prompt has to be shortened, for a far shot or a crowded picture, the essentials are kept and the rest gives way. An essential is still only written when the frame shows it.</p>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Her words, for every model</h2></header>
+            <p>Base models read differently: one wants short tags, another whole sentences. In the <span class="ui">Models</span> band, pick the models she is made for and press <span class="ui">Make for 3 models</span>; the number is how many you picked, and variants with changes of their own are counted in. An AI service writes her description once per model, in that model's form, and the app stores it.</p>
+            <figure class="shot half"><a href="assets/usage/character/06-models.webp"><img src="assets/usage/character/06-models.webp" width="1285" height="1120" alt="The Models band with the models she is made for and the Make for 3 models button" loading="lazy" decoding="async" /></a><figcaption>One sheet, her words in the form of each model.</figcaption></figure>
+            <p>When you change the sheet later, the models whose words are out of date are marked, and the next save rewrites only those. A LoRA per model is possible too; training one needs an NVIDIA card and several GB of room.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Outfits are variants</h2></header>
+            <p>Another outfit is not another character. In the <span class="ui">Variants</span> band, <span class="ui">New variant</span> makes a layer that holds only what changes: the clothes, a different hairstyle. The star marks her default; every new picture starts her in it.</p>
+            <figure class="shot"><a href="assets/usage/character/07-variants.webp"><img src="assets/usage/character/07-variants.webp" width="1285" height="649" alt="The Variants band with two variants, the default one starred, and the New variant button" loading="lazy" decoding="async" /></a><figcaption>Variants: what changes, over the same person.</figcaption></figure>
+            <p>The easier road is often the other way round: change her for one picture on her card in the Builder, and keep the change with <span class="ui">Save as variant…</span>.</p>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Put her into the picture</h2></header>
+            <p>In the Prompt Builder, open <span class="ui">02 Cast</span> and press <span class="ui">Add character</span>. She arrives in her default variant.</p>
+            <figure class="shot half"><a href="assets/usage/character/08-add.webp"><img src="assets/usage/character/08-add.webp" width="1430" height="290" alt="The Characters and Areas panel in stage 02 Cast with the Add character button" loading="lazy" decoding="async" /></a><figcaption>02 Cast: Add character.</figcaption></figure>
+            <p>In the Description of <span class="ui">04 Text</span>, type <kbd>@</kbd> and pick her from the list: she becomes <code>@char1</code>, and the app puts her block in that place. Write what she does, not how she looks: <i>@char1 sits on the stairs with a book</i>. Her look comes from the sheet.</p>
+            <figure class="shot"><a href="assets/usage/character/09-mention.webp"><img src="assets/usage/character/09-mention.webp" width="1345" height="495" alt="The Description with @ typed and the list offering @char1, Iris" loading="lazy" decoding="async" /></a><figcaption>Type @, pick her.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">A small trap.</span> Write <i>the hands of @char1</i>, never <i>@char1's hands</i>: the placeholder is replaced by a whole description, and the possessive would land in the middle of it.</p></aside>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">See what is sent</h2></header>
+            <p>Her card in the Builder says what goes out: the variant she wears, her models (one whose words are out of date says <i>behind</i>), and how many words she sends. Click the count and the list opens: <i>Sends to</i> the job's model, every word that goes out ticked, every word left out struck through with the reason. Words outside the frame are left out on purpose: a portrait does not describe her shoes, and a far figure gets fewer words. How much of her the frame shows, and where she looks, is set in the Character Settings: <a href="usage-character-settings.html">What the picture shows of her</a>.</p>
+            <figure class="shot"><a href="assets/usage/character/10-card.webp"><img src="assets/usage/character/10-card.webp" width="1345" height="132" alt="The head of her card in the Builder: Iris in her variant Everyday, her three models, and 30 words, nothing slips" loading="lazy" decoding="async" /></a><figcaption>The card: what is sent, to which model.</figcaption></figure>
+            <p>To change her for one picture only, edit her on the card. The card counts the changes; <span class="ui">Discard all</span> drops them, <span class="ui">Save as variant…</span> keeps them.</p>
+            <aside class="callout warn"><p><span class="runin">Same words, not the same pixels.</span> The app sends the same stored words every time, so her description never drifts between pictures. The model still draws her, and it can draw her a little differently; a LoRA is the next step when that matters.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-first-render.html"><span class="lab">Before this</span><b>Your first render</b></a>
+            <a class="nx" href="usage-character-settings.html"><span class="lab">Next</span><b>What the picture shows of her</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

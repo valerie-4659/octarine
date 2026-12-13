@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Writing an article in your own voice — Octarine</title>
+  <meta name="description" content="Idea, Plan, Write, Publish: an article written in your own voice, with a facts sheet it is checked against, cut to fit where it is posted." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-texts.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-texts.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Writing an article in your own voice" />
+  <meta property="og:description" content="Idea, Plan, Write, Publish: an article written in your own voice, with a facts sheet it is checked against, cut to fit where it is posted." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Writing an article in your own voice" />
+  <meta name="twitter:description" content="Idea, Plan, Write, Publish: an article written in your own voice, with a facts sheet it is checked against, cut to fit where it is posted." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Words and songs, 1 of 3</p>
+        <h1 id="a-h">Writing an article in your own voice <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Idea, Plan, Write, Publish: four stations, a voice you write once, and a facts sheet the text is checked against.</p>
+        <p class="u-lede">Texts is the page for words. An article there is never written by a character: it is written in your own voice, from a plan of sections and points, and every sentence that states a fact is held against a sheet of the facts you can stand behind. The AI offers; every change is one click, and the click is yours. Six steps, about ten minutes. The demo article here is about building a character before the prompt, with Iris as its example.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:18</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="texts" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/texts/poster.jpg" alt="The film: Writing an article in your own voice" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Idea. Plan. Write. Publish. Your facts, your voice.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Writing an article in your own voice. Idea, Plan, Write, Publish: four stations, and the words stay yours.</li>
+            <li><time>0:08</time>Open Texts in the sidebar, go to the Articles tab, and start a new article. An article is never written by a character.</li>
+            <li><time>0:16</time>The Idea station holds the angle, who reads it, and your facts. Ask the AI to find angles, refine one, or challenge it. Its answers wait as cards, and nothing changes until you click.</li>
+            <li><time>0:28</time>Your voice is a profile you write once: how you write, what you lean towards, and the phrases you never use. Every text can use it.</li>
+            <li><time>0:37</time>The Plan is sections, each with its points, one per line. A number on a point says which fact it stands on.</li>
+            <li><time>0:45</time>Write goes section by section, point by point, in your voice. Afterwards each section is checked against your facts sheet.</li>
+            <li><time>0:52</time>A sentence that states something the sheet does not hold is marked, and you decide: add it as a fact, give a source, rewrite it as an impression, or remove it.</li>
+            <li><time>1:02</time>Publish shows where the text goes. An X article fits in one piece. Copy it as rich text, or export it as a file.</li>
+            <li><time>1:10</time>Idea, Plan, Write, Publish. Your facts, your voice.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Texts, and a new article</a></li>
+            <li><a href="#step-2"><span>2</span>Idea: topic, angle, readers</a></li>
+            <li><a href="#step-3"><span>3</span>Your voice, written once</a></li>
+            <li><a href="#step-4"><span>4</span>Plan: sections and facts</a></li>
+            <li><a href="#step-5"><span>5</span>Write, and the claims check</a></li>
+            <li><a href="#step-6"><span>6</span>Publish</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A text service set up under Settings, Services &amp; keys. The writer, any service and model you have set up, is picked on each station.</li>
+              <li>Only if the article is about someone: a character in your library. The character is a topic. The article is still written in your voice.</li>
+              <li>Stories have their own article, <a href="usage-stories.html">A story with your characters</a>; this one is for articles, with a note on poems at the end of step 1.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open Texts and start an article</h2></header>
+            <p>Texts is in the sidebar, under <b>MAKE</b>. Its head carries three tabs, <span class="ui">Stories</span>, <span class="ui">Articles</span> and <span class="ui">Poems</span>, and the button at the right follows the tab: <span class="ui">New story</span>, <span class="ui">New article</span>, <span class="ui">New poem</span>. Every text is a card with its length, who it is about and when it changed. Open a card, or start a new one, and you land on the first of four stations.</p>
+            <figure class="shot"><a href="assets/usage/texts/01-home.webp"><img src="assets/usage/texts/01-home.webp" width="2880" height="1800" alt="The Texts page on the Articles tab: Stories, Articles and Poems tabs, and one article card, One character, then the picture, with its four sections, its length and Iris as the character it is about" loading="lazy" decoding="async" /></a><figcaption>The Articles tab, with one article. The button at the top right starts the next.</figcaption></figure>
+            <p>An article is written in your own voice, never by a character. Its chapters are <i>sections</i>, and the beats inside a section are its <i>points</i>. Lengths everywhere are counted in characters, so an article fits the place it is going before it is written.</p>
+            <aside class="callout"><p><span class="runin">Poems</span> come in versions side by side, each written for its own drawn form, metre, voice, imagery and length. You choose the one in use. Stories are the next article.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Idea: the topic, the angle, and who reads it</h2></header>
+            <p>The Idea station is one page: the topic and its angle at the left, and at the right <span class="ui">Your voice</span>, <span class="ui">Who reads it</span>, <span class="ui">Characters it is about</span>, <span class="ui">Facts</span>, <span class="ui">Mood and loose ideas</span> and a <span class="ui">Teaser picture</span> in the 5:2 shape. The angle is what the article argues or shows.</p>
+            <p>Under the topic is the row <span class="ui">Ask the AI to</span>: <span class="ui">Find angles</span>, <span class="ui">Refine this angle</span>, <span class="ui">Challenge it</span>. The same three verbs work at the idea of a story and at every part of a plan. What comes back waits as a card: a <i>Refined</i> card offers <span class="ui">Put it into the angle</span> or <span class="ui">Dismiss</span>, a <i>Challenge</i> card <span class="ui">Answer it</span> or <span class="ui">Not a problem</span>. Nothing writes into your text by itself.</p>
+            <figure class="shot"><a href="assets/usage/texts/02-idea.webp"><img src="assets/usage/texts/02-idea.webp" width="2880" height="1800" alt="The Idea station of an article: the topic and angle, the Your voice card, who reads it, Iris as the character it is about, the facts count, and below the Ask the AI to row with a Refined card and a Challenge card waiting" loading="lazy" decoding="async" /></a><figcaption>Idea. The two cards under Ask the AI to are answers waiting for a click.</figcaption></figure>
+            <p>The bar at the bottom holds the <span class="ui">Frame</span> (Article, about 7,200 characters, where it goes; <span class="ui">Change</span> edits both), the <span class="ui">Language</span>, the writer for this station and <span class="ui">Open the plan</span>. A character listed under <i>Characters it is about</i> is a topic only: the article is always written in your voice.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Your voice, written once</h2></header>
+            <p>The card <span class="ui">Your voice</span> names the writer profile this article uses. With none yet it says so and offers <span class="ui">Set up your voice</span>; with one, <span class="ui">Edit</span> opens the sheet. A profile is how <i>one</i> writer writes, and it serves articles, stories and poems alike:</p>
+            <ul><li><span class="ui">In your own words</span>: how you write, as you would say it to a colleague.</li><li><span class="ui">Lean towards</span>: chips for the qualities the voice has (Dry irony, Warmth, Asides, Plain words, and your own).</li><li><span class="ui">Never</span>: one phrase or pattern per line. It is a hard list, repeated in every writing call.</li><li><span class="ui">Passages that sound like you</span>: short pieces you paste, with a note where they are from.</li><li><span class="ui">Break the patterns</span>: switches for variety the app deals out per point, so no two paragraphs take the same shape.</li><li><span class="ui">For this article only</span>: the writer&#8217;s mood today, saved on the text and never on the profile.</li></ul>
+            <figure class="shot"><a href="assets/usage/texts/03-voice.webp"><img src="assets/usage/texts/03-voice.webp" width="2880" height="1800" alt="The How you write sheet for the writer profile Plain voice: In your own words, Lean towards chips with four lit, a Never list of three lines, passages that sound like you, Break the patterns, and the mood For this article only" loading="lazy" decoding="async" /></a><figcaption>The voice sheet. Everything in it is typed or pasted by you.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">No default voice.</span> The app ships no profile and no style of its own: a new install has none, and the first one is created empty with the name you type. Several writers are possible; a text uses the one you pick, else the first.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Plan: sections, points and the facts sheet</h2></header>
+            <p>The Plan lists the sections, each with its title, a line on <span class="ui">What this section does for the argument</span>, and its <span class="ui">Points</span>, one per line. A number on a point, such as <i>[1]</i>, says which fact it stands on. Per section you can ask for <span class="ui">Suggest points</span>, <span class="ui">Refine this section</span> or <span class="ui">Challenge it</span>; <span class="ui">Move up</span>, <span class="ui">Move down</span> and <span class="ui">Add a section</span> reorder by hand.</p>
+            <figure class="shot"><a href="assets/usage/texts/04-plan.webp"><img src="assets/usage/texts/04-plan.webp" width="2880" height="1800" alt="The Plan station of an article: four sections, the first open with its points, and the Facts sheet at the right listing five facts with their sources, above the Write the article button" loading="lazy" decoding="async" /></a><figcaption>Plan. The sheet at the right holds the facts the writer is allowed to state.</figcaption></figure>
+            <p>The <span class="ui">Facts sheet</span> is the heart of an article. Add a fact with <span class="ui">Add a fact</span>, with where you have it from (your own count, a link, a quote), or paste a source and let the writer pull facts from it. <b>The rule:</b> the writer states as fact only what is on this sheet, which means numbers, names, dates and quotes. Anything else it must write as your view, or mark for you. For a piece of pure opinion the sheet may stay empty.</p>
+            <p><span class="ui">Write the article</span> runs section by section, point by point. Stop works between points, and each written section is then checked against the sheet, one extra call per section.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Write, and the claims check</h2></header>
+            <p>The Write station keeps the sections at the left with their state (Planned, Draft, Final), the text in the middle, and the sheet at the right. In the margin of every point stands which point it is and which model wrote it. A small number after a sentence is its fact; <span class="ui">Written like</span> names the voice in use, and the toolbar has <span class="ui">Back to draft</span>, <span class="ui">Mark final</span> and <span class="ui">More</span>.</p>
+            <figure class="shot"><a href="assets/usage/texts/05-write.webp"><img src="assets/usage/texts/05-write.webp" width="2880" height="1800" alt="The Write station on section 2: the text by points with fact numbers after sentences, one sentence highlighted as stated as fact and not on the facts sheet with four choices under it, and To check listing it at the right" loading="lazy" decoding="async" /></a><figcaption>Write. The highlighted sentence states something the sheet does not hold.</figcaption></figure>
+            <p>After a section is written, the check reads it against your sheet. A sentence that states something the sheet does not hold is marked, under the words <i>Stated as fact, not on your facts sheet</i>, and you choose: <span class="ui">I know this — add it as a fact</span>, <span class="ui">Give a source</span>, <span class="ui">Rewrite as my impression</span> or <span class="ui">Remove the sentence</span>. The right-hand panel lists what is <i>Used in this section</i> and what is <i>To check</i>; <span class="ui">Check the section again</span> runs it again. The panel is honest about its limit: it checks what is stated against your sheet, and cannot tell whether a fact is true.</p>
+            <aside class="callout"><p><span class="runin">Two checks that need no AI.</span> The <span class="ui">Patterns</span> tab counts the phrases and paragraph shapes you lean on, on your own machine; nothing is sent anywhere. The check after writing can be switched off in the Frame.</p></aside>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Publish: where it goes, and how it leaves</h2></header>
+            <p>The last station is not an AI station: it counts the text exactly as it will be posted. <span class="ui">Where it goes</span> lists <span class="ui">X long post</span>, <span class="ui">X article</span>, <span class="ui">X thread</span> and <span class="ui">Own limit…</span> with a character limit you type, each saying <i>fits in one</i> or how many posts it takes, and a line for files: <span class="ui">Markdown · HTML · PDF · EPUB</span>. A text that is too long is cut into parts at section ends; a part is never cut inside a heading, and you can move any cut by clicking a gap.</p>
+            <figure class="shot"><a href="assets/usage/texts/06-publish.webp"><img src="assets/usage/texts/06-publish.webp" width="2880" height="1800" alt="The Publish station of an article: the Where it goes list with X article picked and fitting in one, the article text with its sources at the end, and Copy as Rich text with the buttons Copy the article and Export as Markdown or HTML" loading="lazy" decoding="async" /></a><figcaption>Publish. The article fits an X article in one piece.</figcaption></figure>
+            <p><span class="ui">Copy as</span> picks the form the place wants (rich text, Markdown or plain text) and <span class="ui">Copy the article</span> puts it on the clipboard; <span class="ui">Export as Markdown or HTML…</span> writes files, and PDF and EPUB are there too. With <span class="ui">Sources at the end</span> on, the fact numbers stay in the text and the sheet is listed under <i>Sources</i>; off, the numbers are left out. Nothing on this station shortens the text, because that would be a rewrite, and a rewrite is yours.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-storyboard.html"><span class="lab">Before this</span><b>Storyboard</b></a>
+            <a class="nx" href="usage-stories.html"><span class="lab">Next</span><b>A story with your characters</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

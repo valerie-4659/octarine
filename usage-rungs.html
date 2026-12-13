@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>The render rungs: Quick, Draft, Quality, Final — Octarine</title>
+  <meta name="description" content="Quick, Draft, Quality, Final and Custom: which is a button and which a switch, the steps each takes, the Modes matrix, the seed, and how Prod picks up a Draft." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-rungs.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-rungs.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="The render rungs: Quick, Draft, Quality, Final" />
+  <meta property="og:description" content="Quick, Draft, Quality, Final and Custom: which is a button and which a switch, the steps each takes, the Modes matrix, the seed, and how Prod picks up a Draft." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The render rungs: Quick, Draft, Quality, Final" />
+  <meta name="twitter:description" content="Quick, Draft, Quality, Final and Custom: which is a button and which a switch, the steps each takes, the Modes matrix, the seed, and how Prod picks up a Draft." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    .u-table-wrap { margin: 1.4rem 0 1.6rem 3.6rem; overflow-x: auto; }
+    .u-table { width: 100%; min-width: 36rem; border-collapse: collapse; font-size: .95rem; line-height: 1.4; }
+    .u-table th, .u-table td { text-align: left; vertical-align: top; padding: .55rem .8rem .55rem 0; border-bottom: 1px solid rgba(33, 29, 24, .18); }
+    .u-table thead th { font-family: var(--display); font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid rgba(33, 29, 24, .5); }
+    .u-table tbody th { font-weight: 600; white-space: nowrap; }
+    .u-table caption { caption-side: bottom; text-align: left; padding-top: .6rem; font-style: italic; font-size: .92rem; color: var(--ink-2); }
+    .u-tip { margin: 1rem 0 1.2rem 3.6rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--ink-3); font-family: var(--display); font-size: .88rem; line-height: 1.5; color: var(--ink-2); }
+    .u-tip p { margin: 0 0 .15rem; }
+    .u-tip .h { color: var(--ink); font-weight: 600; }
+    @media (max-width: 760px) { .u-table-wrap, .u-tip { margin-left: 0; } }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>The engine room, 2 of 6</p>
+        <h1 id="a-h">The render rungs</h1>
+        <p class="u-dek">Quick, Draft, Quality, Final: what each one runs.</p>
+        <p class="u-lede">The Builder renders at a ladder of rungs (how far a render goes: Quick, Draft, Quality, Final), from a ten-step check to the picture that is saved. They sit in one row, a switch and a few buttons, and they differ in how many steps they take, which stages of the workflow run, and what reaches the disk. Eight steps. You do not need any of this to render: Render works at Final with its defaults. This is for when you want to know what happens on each rung.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 8 minutes</li><li>Film <span data-film-len>1:23</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="rungs" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/rungs/poster.jpg" alt="The film: The render rungs" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Pick a rung. Render. Climb.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The render rungs. A ladder from a cheap look to the finished picture, and one row in the Builder that climbs it.</li>
+            <li><time>0:08</time>Quality, Final and Custom are a switch. Quick, Draft and Prod are buttons. Render goes out on whichever rung the switch stands on.</li>
+            <li><time>0:17</time>Picking a rung renders nothing, and rendering picks no rung. Quick, Draft and Prod fire at once, and the switch stays where it was.</li>
+            <li><time>0:27</time>Quick is the check, not the art: the base pass only, ten steps by default, just to see whether the checkpoint fits. Draft, Quality and Final run at its own steps.</li>
+            <li><time>0:38</time>What else runs is the workflow&#8217;s say. The Modes matrix has a column each for Draft, Quality and Final, and a mark wherever a stage sits out.</li>
+            <li><time>0:48</time>Every rung tells you what it will do to this workflow before you press it. Hover, and read.</li>
+            <li><time>0:54</time>Custom is Final with your own bypass switches in charge. The matrix is not asked.</li>
+            <li><time>1:00</time>Changing the rung never touches the seed. After a render it moves on, unless the padlock is shut.</li>
+            <li><time>1:07</time>Prod finishes the last Draft on its seed. On your own ComfyUI, with nothing changed before hi-res, it even starts from the Draft&#8217;s latent.</li>
+            <li><time>1:17</time>Pick a rung. Render. Climb.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The row in the Builder's head</a></li>
+            <li><a href="#step-2"><span>2</span>Picking is not rendering</a></li>
+            <li><a href="#step-3"><span>3</span>What each rung does to the steps</a></li>
+            <li><a href="#step-4"><span>4</span>The Modes matrix</a></li>
+            <li><a href="#step-5"><span>5</span>Read what a rung will do</a></li>
+            <li><a href="#step-6"><span>6</span>Custom: your own switches</a></li>
+            <li><a href="#step-7"><span>7</span>The seed across the rungs</a></li>
+            <li><a href="#step-8"><span>8</span>Prod picks the Draft up</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) that renders, with a Description: <a href="usage-first-render.html">Your first render</a> shows how to get there.</li>
+              <li>The Draft and Prod (the finished picture on the Draft's seed) walk-through is its own article, <a href="usage-draft-to-final.html">From Draft to final</a>; this one is about the ladder it stands on.</li>
+              <li>For the Modes matrix: a workflow with bypass groups. The <a href="workflows.html">Workflows</a> page shows what they look like, and <a href="usage-workflows.html">Workflows per base model</a> how they are made.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">The row in the Builder's head</h2></header>
+            <p>Everything on the ladder sits in one row of the Prompt Builder's head. Left to right: a pill switch with <span class="ui">Quality</span>, <span class="ui">Final</span> and <span class="ui">Custom</span>; the seed padlock; the buttons <span class="ui">Quick</span>, <span class="ui">Draft</span> and <span class="ui">Prod</span>; then three icon buttons, green, orange and red. Their tooltips read <span class="ui">Render Final</span> (the rung that is lit is named there), <span class="ui">Re-render Final</span> and <span class="ui">Stop</span>.</p>
+            <p>So the ladder, from the cheapest rung up, is Quick, Draft, Quality, Final, with Custom beside Final. Only three of them are positions on the switch. Quick and Draft are buttons that render at once, and so is Prod, which is a Final on a Draft's seed rather than a rung of its own.</p>
+            <figure class="shot"><a href="assets/usage/rungs/01-head-row.webp"><img src="assets/usage/rungs/01-head-row.webp" width="1464" height="60" alt="The Builder head row from Lineup to Stop: the switch Quality, Final, Custom with Final lit, the seed padlock, and the buttons Quick, Draft, Prod, Render, Re-render and Stop" loading="lazy" decoding="async" /></a><figcaption>The switch picks a rung; the buttons to its right fire.</figcaption></figure>
+            <p>A restart stands the switch on <span class="ui">Final</span>, the Builder's render as it has always been. Which rung you are standing on is where you are in a piece of work, so the app does not remember it between sessions.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Picking is not rendering</h2></header>
+            <p>The switch only chooses. <span class="ui">Render</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>Enter</kbd>), <span class="ui">Re-render</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>Shift</kbd>&#8202;+&#8202;<kbd>Enter</kbd>) and the floating HUD all send whatever rung is lit, and <span class="ui">Stop</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>.</kbd>) interrupts. Re-render repeats the last render at the same rung, so after a Draft it gives you another Draft.</p>
+            <p>The three buttons work the other way round: each renders once, at its own rung, and leaves the switch where it was. Their cards say so (&#8220;Render stays on Final&#8221;). You can sit on Final, press Draft until a picture sits, and Render still means Final.</p>
+            <p>The rung keys, all of which work while you are typing in the prompt (on a Mac, read <kbd>Ctrl</kbd> as <kbd>⌘</kbd>):</p>
+            <ul>
+              <li><span class="ui">Draft</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>1</kbd>, <span class="ui">Prod</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>Shift</kbd>&#8202;+&#8202;<kbd>1</kbd></li>
+              <li><span class="ui">Quality</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>2</kbd>, <span class="ui">Final</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>3</kbd>, <span class="ui">Custom</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>4</kbd></li>
+              <li><span class="ui">Lock the seed</span> <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>L</kbd></li>
+              <li><span class="ui">Quick</span> has no key.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Rebinding.</span> Every one of these chords can be changed or cleared in <span class="ui">Settings</span> › <span class="ui">Keyboard Shortcuts</span>, because another program on the machine sometimes owns the same keys.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">What each rung does to the steps</h2></header>
+            <p>Only Quick is capped. It runs the base pass and stops, at the <span class="ui">Quick render</span> count in <span class="ui">Settings</span> › <span class="ui">Render Steps</span>: 10 unless you change it. That count is a ceiling, never a raise, so a workflow already sampling at 8 stays at 8. A checkpoint can carry its own Quick count too, and the card says whose number it is showing.</p>
+            <p>Draft, Quality and Final run at the checkpoint's own steps. That is deliberate: on a model that wants 30 steps, a ten-step Draft is a different picture, and the seed you found there would not survive the climb.</p>
+            <div class="u-table-wrap" role="region" aria-labelledby="rung-cap" tabindex="0"><table class="u-table">
+              <caption id="rung-cap">The rungs side by side. Which stages run beyond the first pass is the workflow's answer, in step 4.</caption>
+              <thead><tr><th scope="col">Rung</th><th scope="col">You press</th><th scope="col">Steps</th><th scope="col">What runs</th><th scope="col">Saved</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Quick</th><td>the button</td><td>Quick count, 10 by default</td><td>The base pass only; the Draft column of the matrix</td><td>No</td></tr>
+                <tr><th scope="row">Draft</th><td>the button, <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>1</kbd></td><td>The checkpoint's own</td><td>The Draft column</td><td>No</td></tr>
+                <tr><th scope="row">Quality</th><td>the switch, <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>2</kbd></td><td>The checkpoint's own</td><td>The Quality column</td><td>No</td></tr>
+                <tr><th scope="row">Final</th><td>the switch, <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>3</kbd></td><td>The checkpoint's own</td><td>The Final column</td><td>Yes</td></tr>
+                <tr><th scope="row">Custom</th><td>the switch, <kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>4</kbd></td><td>The checkpoint's own</td><td>Your own bypass switches (step 6)</td><td>Yes</td></tr>
+              </tbody>
+            </table></div>
+            <p class="u-swipe">Swipe the table sideways</p>
+            <figure class="shot half"><a href="assets/usage/rungs/02-quick-card.webp"><img src="assets/usage/rungs/02-quick-card.webp" width="640" height="377" alt="The hover card of the Quick button: Quick render, does this checkpoint fit; 10 steps instead of 20; base pass only; nothing is saved, Render stays on Final" loading="lazy" decoding="async" /></a><figcaption>Quick says how many steps it will use, and whose number that is.</figcaption></figure>
+            <p>Only Final and Custom write a file. Quick, Draft and Quality are looks: they show in the Builder and go nowhere else.</p>
+            <aside class="callout"><p><span class="runin">Quick on a ComfyUI API job</span> cuts the workflow after its first sampler, so hi-res, upscales and detailers behind it do not run. A graph with no sampler to cut after renders whole and says so. On the older extension path, <span class="ui">ComfyUI (Local)</span>, the workflow cannot be cut: it runs whole at the Quick count, with the groups marked as skipped at Draft switched off.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">The Modes matrix: which stages run where</h2></header>
+            <p>Steps are half of a rung. The other half is which stages of the workflow run, and the workflow itself answers that, in the <span class="ui">Modes · what runs at each rung</span> panel. Find it under <span class="ui">Workflows</span> in the sidebar: open a workflow, then <span class="ui">Nodes &amp; Bindings</span>. The panel starts folded; click its head to open it.</p>
+            <figure class="shot"><a href="assets/usage/rungs/08-matrix.webp"><img src="assets/usage/rungs/08-matrix.webp" width="1869" height="371" alt="The Modes matrix: three bypass groups as rows, the columns Draft, Quality and Final; Hi-res fix is off at Draft, Upscale is off at Draft and Quality, Scale down runs everywhere" loading="lazy" decoding="async" /></a><figcaption>One row per bypass group, one column per rung that can be marked.</figcaption></figure>
+            <p>The rule is simple: everything with a bypass runs, and a cell marks where it does not. Click a cell to switch that group off at that rung (<span class="ui">OFF</span>), click again to bring it back. Here the Hi-res fix sits out at Draft, the Upscale sits out at Draft and Quality, and Scale down runs everywhere.</p>
+            <p>There are three columns, <span class="ui">Draft</span>, <span class="ui">Quality</span> and <span class="ui">Final</span>. Quick has no column of its own and reads Draft's. Final has one on purpose: leave it unmarked and the whole graph runs there, whatever your own switches were last left at. These marks travel with the workflow, so a workflow you export or share keeps its answer.</p>
+            <aside class="callout"><p><span class="runin">An unmarked workflow is not cheap.</span> With nothing marked, every rung runs the whole graph, and only the steps differ. A cheap Draft starts when somebody marks the hi-res, upscale and detailer groups OFF at Draft. The <a href="usage-workflows.html">Workflows per base model</a> article is about the workflows themselves.</p></aside>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Read what a rung will do before you press it</h2></header>
+            <p>Each rung states its own consequences for the workflow that is open now, so you do not have to render twice and compare. Hover a segment of the switch and its tooltip gives the rung, its key, and then this, for the workflow in this article on Quality:</p>
+            <div class="u-tip"><p class="h">Quality (⌘/Ctrl + 2) — Render and Re-render go out on this rung until you pick another.</p><p>20 steps · 2 of 3 switchable groups run</p><p>2 of 3 bypasses run — off: Upscale</p><p>Nothing reaches the disk</p></div>
+            <p>The <span class="ui">Draft</span> button's card says the same for the Draft rung, and adds what a Draft means for the seed and for Prod. Steps that were capped read &#8220;capped from&#8230;&#8221;. A workflow without bypass switches says <i>This workflow has no bypass switches</i>, which is an answer too.</p>
+            <figure class="shot half"><a href="assets/usage/rungs/03-draft-card.webp"><img src="assets/usage/rungs/03-draft-card.webp" width="680" height="369" alt="The hover card of the Draft button: 20 steps; 1 of 3 bypasses run, off Hi-res fix and Upscale; nothing reaches the disk; the seed moves on afterwards unless you locked it; its base pass is kept so Prod can go on from it; the switch stays on Final" loading="lazy" decoding="async" /></a><figcaption>Draft, read against the matrix of step 4.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Custom: your own switches decide</h2></header>
+            <p><span class="ui">Custom</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>4</kbd>) is Final with one change: the workflow's Modes matrix is not asked, and your own bypass switches decide what runs. The steps and the saving are Final's.</p>
+            <p>Those switches are in the Builder's <b>05 Machine</b> band, in the <span class="ui">Bypass &amp; parameters</span> rack, one per bypass group member. The <span class="ui">BYPASS</span> chip in the head row counts them and turns amber when something is off.</p>
+            <figure class="shot half"><a href="assets/usage/rungs/07-custom-switches.webp"><img src="assets/usage/rungs/07-custom-switches.webp" width="727" height="575" alt="The Bypass and parameters rack with three switches: Hires KSampler active, Upscale Image bypassed, Scale Down active" loading="lazy" decoding="async" /></a><figcaption>Upscale Image switched off by hand: on Custom, that is what the render does.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Why Custom exists.</span> On a ComfyUI API job the other rungs take the matrix's answer, so these switches change nothing at Quality or Final. If you want to try a render with one stage off without editing the workflow, stand on Custom.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">The seed across the rungs</h2></header>
+            <p>Picking a rung never writes the seed, and nothing happens to it around Render. After a render the seed field moves on by its mode (<span class="ui">+1</span> or random), unless the padlock is shut. <span class="ui">Lock the seed</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>L</kbd>) is a plain toggle: shut, every press repeats the same seed, which is how you test other words against one picture.</p>
+            <p>One exception: a render that is a step up from the last one, say Quick and then Draft, or Draft and then Final, leaves the field where it was. Climbing is not a new roll.</p>
+            <p>Render goes out on the seed that stands in the field. After a Draft the field has usually moved on, so a Render at Final is a new picture, not the Draft's. To finish the Draft you liked, use Prod: it names the Draft's seed itself and touches neither the field nor the lock.</p>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Prod picks the Draft up</h2></header>
+            <p>This is the one piece of the ladder with its own article: <a href="usage-draft-to-final.html">From Draft to final</a> walks through Draft, the seed, Prod and what comes after. In short: Prod renders a Final on the last Draft's seed. On your own ComfyUI over its API, with the Draft finished and nothing changed before the hi-res pass, it starts from the base pass the Draft saved and runs only the later passes. Change anything before them, or render on Comfy Cloud, and it renders the whole Final again on that seed. The card tells you which before you press.</p>
+            <figure class="shot half"><a href="assets/usage/rungs/04-prod-card.webp"><img src="assets/usage/rungs/04-prod-card.webp" width="680" height="290" alt="The hover card of the Prod button: the Final of your last Draft; Hi-res from your Draft on seed 567, the base pass is not rendered again; goes to the machine the Draft rendered on" loading="lazy" decoding="async" /></a><figcaption>Nothing changed: Prod goes on from the Draft.</figcaption></figure>
+            <figure class="shot half"><a href="assets/usage/rungs/05-prod-whole.webp"><img src="assets/usage/rungs/05-prod-whole.webp" width="680" height="255" alt="The hover card of the Prod button after a change: settings changed since the Draft, renders the whole Final on seed 567" loading="lazy" decoding="async" /></a><figcaption>Something before hi-res changed: the whole Final, same seed.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">The Lineup has two rungs of its own.</span> Its cells are made at two of these: <span class="ui">Render</span> is the Draft rung (the row's own steps, nothing saved) and <span class="ui">Quick</span> is the Quick rung (base pass, the Quick count). <span class="ui">Render N new</span> sends the cells that still lack a full picture; a Quick picture counts as missing. The <a href="usage-lineup.html">Lineup</a> article has the board.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-workflows.html"><span class="lab">Before this</span><b>Workflows per base model</b></a>
+            <a class="nx" href="usage-conditions.html"><span class="lab">Next</span><b>LoRA conditions</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,123 @@
+/* Features: every feature on one page — a contents list set like a good manual, weighted the way the app is,
+   beside a cream-enamel light box that shows the picture of the entry being read. */
+.ft-sec { position: relative; z-index: 1; padding: 6.4rem clamp(1rem, 3vw, 2.4rem) 4rem; }
+.ft-wrap { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(22rem, .82fr); gap: clamp(2rem, 4vw, 4.4rem); align-items: start; }
+
+/* ── the head ── */
+.ft-head { padding: 2.2rem 0 1rem; }
+.ft-head h1 span { display: block; color: var(--red); }
+.ft-lede { max-width: 38rem; margin: 1.3rem 0 1rem; font-size: 1.12rem; line-height: 1.55; color: #2e2922; text-wrap: pretty; }
+.ft-usage { margin: 0 0 1.6rem; font-size: 1.02rem; color: var(--ink-2); }
+.ft-toc { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; padding-top: .9rem; border-top: 1px solid rgba(33, 29, 24, .22); }
+.ft-toc a { font-family: var(--display); font-weight: 600; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); text-decoration: none; padding: .2rem 0; }
+.ft-toc a:hover { color: var(--red); }
+
+/* ── a part ── */
+.ft-part { margin-top: 3.4rem; scroll-margin-top: 5rem; }
+.ft-part h2 { scroll-margin-top: 5.5rem; }
+.ft-ph { display: flex; flex-direction: column-reverse; gap: .35rem; margin-bottom: .6rem; }
+.ft-k { margin: 0; font-family: var(--display); font-weight: 600; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+.ft-list { list-style: none; margin: 0; padding: 0; }
+
+/* ── an entry ── */
+.ft-e { position: relative; display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); column-gap: .4rem; padding: 1.55rem 0 1.65rem; border-top: 1px solid rgba(33, 29, 24, .2); scroll-margin-top: 6rem; }
+.ft-e::before { /* the reading mark: a thin red rule that grows along the active entry */
+  content: ""; position: absolute; left: 0; top: -1px; height: 2px; width: 0; background: var(--red); transition: width .5s var(--ease-out); }
+.ft-e.on::before { width: 3.4rem; }
+.ft-no { grid-row: 1 / span 2; padding-top: .55rem; font-family: var(--display); font-weight: 600; font-size: .8rem; letter-spacing: .1em; color: var(--ink-3); font-variant-numeric: tabular-nums; transition: color .3s; }
+.ft-e.on .ft-no { color: var(--red); }
+.ft-body { min-width: 0; }
+.ft-e h3 a { text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s var(--ease-out); }
+.ft-e h3 a:hover, .ft-e h3 a:focus-visible { background-size: 100% 1px; }
+main .ft-e.w-heart h3 { font-size: clamp(2.5rem, 3.9vw, 3.6rem) !important; font-weight: 500 !important; line-height: 1 !important; font-variation-settings: "opsz" 72; }
+main .ft-e.w-big h3 { font-size: clamp(1.8rem, 2.5vw, 2.3rem) !important; font-weight: 500 !important; line-height: 1.06 !important; font-variation-settings: "opsz" 60; }
+main .ft-e.w-room h3 { font-size: clamp(1.45rem, 1.9vw, 1.75rem) !important; font-weight: 500 !important; font-variation-settings: "opsz" 48; }
+main .ft-e.w-extra h3 { font-size: clamp(1.25rem, 1.6vw, 1.45rem) !important; font-weight: 500 !important; }
+.ft-sub { margin: .35rem 0 .7rem; font-style: italic; color: var(--red); font-size: 1.08rem; }
+.w-heart .ft-sub { font-size: clamp(1.15rem, 1.5vw, 1.35rem); }
+.ft-body > p:not(.ft-sub):not(.ft-links) { max-width: 40rem; font-size: 1.04rem; line-height: 1.55; color: #2e2922; text-wrap: pretty; }
+.w-extra .ft-body > p:not(.ft-sub):not(.ft-links) { font-size: .98rem; }
+.ft-facts { list-style: none; margin: .2rem 0 .9rem; padding: 0; max-width: 40rem; }
+.ft-facts li { position: relative; padding: .34rem 0 .34rem 1.15rem; border-bottom: 1px dotted rgba(33, 29, 24, .28); font-family: var(--display); font-size: .86rem; line-height: 1.45; color: var(--ink-2); }
+.ft-facts li::before { content: ""; position: absolute; left: 0; top: .95em; width: .55rem; height: 1px; background: var(--ink-3); }
+.ft-facts:empty { display: none; }
+.w-heart .ft-facts { columns: 2 16rem; column-gap: 1.6rem; max-width: none; }
+.w-heart .ft-facts li { break-inside: avoid; }
+.ft-links { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; margin: .4rem 0 0; }
+.ft-link { font-family: var(--display); font-weight: 600; font-size: .88rem; color: var(--ink); text-decoration: none; border-bottom: 1.5px solid rgba(33, 29, 24, .35); padding-bottom: .05rem; transition: border-color .2s, color .2s; }
+.ft-link::after { content: " \2192"; font-family: var(--serif); font-weight: 400; }
+.ft-link:hover, .ft-link:focus-visible { color: var(--red); border-color: currentColor; }
+.ft-link.ft-how { color: var(--ink-2); font-weight: 500; border-bottom-style: dotted; }
+.ft-link.ft-how:hover { color: var(--red); }
+
+/* the entry's own picture: shown inline on narrow screens and without JavaScript; the monitor takes over otherwise */
+.ft-pic { grid-column: 2; margin: 1.1rem 0 0; max-width: 34rem; }
+.ft-pic img { width: auto; max-width: 100%; max-height: 22rem; height: auto; border-radius: 3px; box-shadow: 0 1px 2px rgba(0, 0, 0, .12), 0 14px 24px -14px rgba(50, 30, 10, .5); }
+.mosaic { columns: 3; column-gap: 6px; }
+.mosaic img { width: 100%; max-height: none; margin-bottom: 6px; break-inside: avoid; border-radius: 2px; box-shadow: none; }
+
+/* readouts (Machines, Setup): a small dark glass panel */
+.screen { background: linear-gradient(180deg, #23241f, #16170f); border-radius: 10px; padding: 1.1rem 1.25rem 1rem; color: #e9e4d4; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), inset 0 0 0 1px rgba(0, 0, 0, .5), 0 14px 24px -14px rgba(20, 15, 5, .6); font-family: var(--display); max-width: 26rem; }
+.screen-h { margin: 0 0 .6rem; font-weight: 600; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: #a39d8a; }
+.screen ul { list-style: none; margin: 0; padding: 0; }
+.screen li { display: flex; justify-content: space-between; gap: 1rem; padding: .48rem 0; border-top: 1px solid rgba(255, 255, 255, .08); font-size: .9rem; }
+.screen b { font-weight: 500; display: inline-flex; align-items: center; gap: .45rem; color: #cfc8b4; white-space: nowrap; }
+.screen b::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #6d6858; }
+.screen b.st-ok::before { background: var(--oct); box-shadow: 0 0 6px rgba(210, 252, 74, .55); }
+.screen b.st-busy::before { background: var(--amber); }
+
+/* ── around it ── */
+.ft-around { margin-top: 3.6rem; padding-top: 2rem; border-top: 1px solid rgba(33, 29, 24, .3); }
+.ft-around h2 { margin-bottom: 1.2rem; }
+.ft-note { margin-top: 1rem; font-size: .9rem; font-style: italic; color: var(--ink-2); }
+
+/* ── the monitor: an aluminium-framed light box with an enamel nameplate ── */
+.monitor { position: sticky; top: 5.6rem; margin-top: 2.2rem; cursor: pointer; }
+.mon-bezel {
+  padding: 14px; border-radius: 22px;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .12) 0 1px, rgba(0, 0, 0, .025) 1px 3px), linear-gradient(180deg, #ebe8e1, #cbc7bc);
+  box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(0, 0, 0, .18), 0 0 0 1px rgba(60, 45, 25, .12), 0 34px 60px -28px rgba(50, 30, 10, .55), 0 8px 16px rgba(50, 30, 10, .1);
+}
+.mon-glass { position: relative; transition: height .45s var(--ease-out); height: min(calc(100vh - 14.5rem), 36rem); min-height: 20rem; border-radius: 12px; overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 40%, #fffdf6, #f1eadb 70%, #e6dcc6);
+  box-shadow: inset 0 2px 8px rgba(60, 40, 20, .22), inset 0 0 0 1px rgba(60, 45, 25, .14); }
+.mon-stage { position: absolute; inset: 0; }
+.mon-layer { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; /* flex, not grid: a grid item's max-height: 100% did not hold, a tall picture was cut */ padding: clamp(1rem, 2.4vw, 1.8rem); opacity: 0; transform: scale(.985); transition: opacity .55s var(--ease-out), transform .7s var(--ease-out); }
+.mon-layer.on { opacity: 1; transform: none; }
+.mon-layer img { max-width: 100%; max-height: 100%; width: auto; height: auto; min-width: 0; min-height: 0; object-fit: contain; border-radius: 3px; box-shadow: 0 1px 2px rgba(0, 0, 0, .14), 0 18px 30px -16px rgba(50, 30, 10, .55); }
+.mon-layer .mosaic { width: 100%; max-height: 100%; columns: 3; }
+.mon-layer .mosaic img { max-height: none; box-shadow: none; }
+.mon-layer .screen { width: 100%; }
+.mon-plate { display: flex; align-items: center; gap: 1rem; margin: 10px 6px 0; padding: .7rem 1.1rem; border-radius: 12px;
+  background: linear-gradient(180deg, #faf6ec, #eee6d4); box-shadow: inset 0 1px 0 #fff, 0 0 0 1px rgba(60, 45, 25, .12), 0 8px 16px -10px rgba(50, 30, 10, .4); }
+.mon-no { font-family: var(--display); font-weight: 600; font-size: 1.05rem; letter-spacing: .06em; color: var(--red); font-variant-numeric: tabular-nums; }
+.mon-name { flex: 1; min-width: 0; font-family: var(--head); font-size: 1.28rem; font-variation-settings: "opsz" 36; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mon-parts { display: flex; gap: .4rem; }
+.mon-parts i { width: 8px; height: 8px; border-radius: 50%; background: #cfc6b0; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .25); transition: background .3s, box-shadow .3s; }
+.mon-parts i.on { background: var(--oct); box-shadow: 0 0 0 1px rgba(80, 100, 10, .35), 0 0 7px rgba(190, 240, 60, .7); }
+
+/* with JavaScript on a wide screen the monitor shows the pictures; the inline ones step aside */
+@media (min-width: 1000px) {
+  html.js .ft-pic { display: none; }
+}
+@media (max-width: 999px) {
+  .ft-wrap { grid-template-columns: minmax(0, 1fr); }
+  .monitor { display: none !important; }
+  .ft-sec { padding-top: 5rem; }
+}
+@media (max-width: 560px) {
+  .ft-e { grid-template-columns: 2.4rem minmax(0, 1fr); }
+  .ft-e.on::before { width: 2.4rem; }
+  .ft-pic { grid-column: 1 / -1; }
+  .ft-pic img { max-height: 18rem; }
+  .mosaic { columns: 2; }
+}
+@media (max-height: 700px) and (min-width: 1000px) {
+  .mon-glass { height: calc(100vh - 12.5rem); min-height: 16rem; }
+  .mon-plate { padding: .5rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mon-layer { transition: none; transform: none; }
+}
+/* without JavaScript there is no monitor: one column, the pictures inline */
+html:not(.js) .ft-wrap { grid-template-columns: minmax(0, 1fr); max-width: 980px; }

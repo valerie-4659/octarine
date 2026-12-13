@@ -1,0 +1,27 @@
+/* Services page: one table per group; stacked cards at 640px and below. */
+.svp { padding-top: 5.5rem; }
+.svp .sheet-in { max-width: 62rem; }
+.svp h1 { margin-bottom: 1.2rem; }
+.sv-lede { font-size: 1.2rem; max-width: 42rem; color: var(--ink-2); }
+.sv-jump { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin: 1.6rem 0 .4rem; font-family: var(--display); font-weight: 600; font-size: .9rem; }
+.sv-jump a { color: var(--ink); text-decoration: none; border-bottom: 1px solid rgba(33, 29, 24, .35); }
+.sv-jump a:hover { color: var(--red); border-color: var(--red); }
+.sv-group { margin-top: 3rem; scroll-margin-top: 5rem; }
+.sv-group h2 { margin: 0 0 .4rem; }
+.sv-intro { margin: 0 0 1rem; max-width: 40rem; color: var(--ink-2); }
+.sv-cap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.spec.sv { font-size: 1rem; }
+.spec.sv thead th { font-family: var(--display); font-weight: 600; font-stretch: 100%; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: .5rem 1rem .5rem 0; border-bottom: 1px solid rgba(33, 29, 24, .3); }
+.spec.sv tbody th { width: 13rem; }
+.spec.sv td { padding: .6rem 1rem .6rem 0; vertical-align: top; }
+.sv-end { margin-top: 3rem; font-size: 1.05rem; }
+.sv-end a { color: var(--ink); }
+@media (max-width: 860px) { .spec.sv tbody th { width: 9rem; } }
+@media (max-width: 640px) {
+  .spec.sv, .spec.sv tbody, .spec.sv tr, .spec.sv th, .spec.sv td { display: block; width: auto; }
+  .spec.sv thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .spec.sv tr { padding: .8rem 0; }
+  .spec.sv tbody th { width: auto; padding: 0 0 .3rem; font-size: 1.1rem; }
+  .spec.sv td { padding: .15rem 0; }
+  .spec.sv td::before { content: attr(data-l); display: block; font-family: var(--display); font-weight: 600; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+}

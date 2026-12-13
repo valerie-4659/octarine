@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Poses: a pose from a photo — Octarine</title>
+  <meta name="description" content="Make a pose from a photo: the AI reads it with a part for each person, you check the rings, and in the Builder whoever you cast plays it." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-poses.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-poses.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Poses: a pose from a photo" />
+  <meta property="og:description" content="Make a pose from a photo: the AI reads it with a part for each person, you check the rings, and in the Builder whoever you cast plays it." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Poses: a pose from a photo" />
+  <meta name="twitter:description" content="Make a pose from a photo: the AI reads it with a part for each person, you check the rings, and in the Builder whoever you cast plays it." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Ingredients, 4 of 5</p>
+        <h1 id="a-h">Poses: a pose from a photo</h1>
+        <p class="u-dek">Read it from a photo, check it, and let whoever you cast play it.</p>
+        <p class="u-lede">A pose is written once, with a part for each person: <i>@char1</i>, <i>@char2</i>. It does not know who will play it. In the Builder, whoever you cast takes the parts, and the pose's text names them in the prompt. This article makes one pose from a photo, checks it, previews it and uses it. Eight steps; step 7 needs your ComfyUI.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="poses" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/poses/poster.jpg" alt="The film: Poses: a pose from a photo" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Read it, check it, cast it.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Poses. Written once, with a part for each person, and played by whoever you cast.</li>
+            <li><time>0:07</time>Open Poses, under Ingredients. Every pose shows its picture, or a line figure until it has one.</li>
+            <li><time>0:14</time>Load photos, pick from Images, or paste one. Up to three photos make one pose. No photo? Describe it in a line, and press Write this pose.</li>
+            <li><time>0:25</time>The AI reads the photo and rings each person. Wrong way round? Swap person 1 and person 2. Nothing is saved until Keep this pose.</li>
+            <li><time>0:35</time>The sheet: the picture, the pose in words with a part for each person, and what each base model gets.</li>
+            <li><time>0:42</time>Tell the AI what to change, and it rewrites the text. Write the tags from the text, for the models that read tags.</li>
+            <li><time>0:49</time>Does it work for every cast? The read-out says so in plain words, with stand-in names for the people.</li>
+            <li><time>0:55</time>Render a preview picture. Stand-in figures pose for it, so your characters stay out of it, and nothing in the Builder changes.</li>
+            <li><time>1:03</time>In the Builder, Browse opens the same wall, with your favourites. Pick a pose, and your cast plays it.</li>
+            <li><time>1:09</time>Read it. Check it. Cast it.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open the wall</a></li>
+            <li><a href="#step-2"><span>2</span>Bring a photo, or words</a></li>
+            <li><a href="#step-3"><span>3</span>Check what it read</a></li>
+            <li><a href="#step-4"><span>4</span>The pose sheet</a></li>
+            <li><a href="#step-5"><span>5</span>Change the words</a></li>
+            <li><a href="#step-6"><span>6</span>Does it work for every cast</a></li>
+            <li><a href="#step-7"><span>7</span>A preview picture</a></li>
+            <li><a href="#step-8"><span>8</span>Use it in the Builder</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A photo of the pose: one to three pictures of the same people in the same position. Any picture will do, a photo, a drawing, a wooden mannequin.</li>
+              <li>An AI service on your own key that can look at pictures, for reading the photo and for writing. The <span class="ui">Written by</span> switch next to the words picks which one.</li>
+              <li>For the preview in step 7: your ComfyUI and a checkpoint of the base model you preview on. The app brings the preview workflows with it.</li>
+              <li>For step 8: a job with one or two characters. <a href="usage-character.html">A character that stays the same</a> shows how to make one.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the wall</h2></header>
+            <p>Poses is in the sidebar under <b>Ingredients</b>. The page opens on a wall of tiles. A pose with a picture shows it whole, never cropped. A pose without one shows its people as line figures in their colours, marked <i>No picture yet</i>. Under each tile: the name, how many people, the posture.</p>
+            <figure class="shot"><a href="assets/usage/poses/01-wall.webp"><img src="assets/usage/poses/01-wall.webp" width="1800" height="1125" alt="The Poses wall: six poses with pictures, four as pink and blue line figures marked No picture yet, the bar for photos and words on top, and the filters People, Whose and the postures" loading="lazy" decoding="async" /></a><figcaption>The wall with ten poses of your own. The line figures are poses that have words but no picture yet.</figcaption></figure>
+            <ul>
+              <li>Filter by <b>People</b> (Any, 1, 2, 3, 4 or more), by <b>Whose</b> (All, My own, Shipped) and by posture, or search the names, texts and tags.</li>
+              <li><span class="ui">Favourites</span> and <span class="ui">Recently used</span> are shelves; the stars on a tile are yours to set. The Builder's pose library shows the same wall, stars and all.</li>
+              <li>Rest the pointer on a tile for a moment: <span class="ui">Open</span>, <span class="ui">Duplicate</span>, <span class="ui">Delete</span>. Delete asks first, and takes the pose's pictures with it.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Bring a photo, or words</h2></header>
+            <p>The bar at the top is the way in. A photo is the main road: <span class="ui">Load photos</span>, <span class="ui">Pick from Images</span>, <span class="ui">Paste a photo</span>, or drop it anywhere on the page. Several photos at once are one pose, seen from another side or a moment later; up to three are read together.</p>
+            <figure class="shot"><a href="assets/usage/poses/02-intake.webp"><img src="assets/usage/poses/02-intake.webp" width="1555" height="56" alt="The bar with Load photos, Pick from Images, Paste a photo, a field with the words she leans on a stone balustrade and looks back over her shoulder, Written by, and Write this pose" loading="lazy" decoding="async" /></a><figcaption>Photos on the left, words on the right.</figcaption></figure>
+            <ul>
+              <li>From the Images page: a picture's menu has <span class="ui">Make a pose from this picture</span>. It opens here, read as a pose; nothing is saved until you keep it.</li>
+              <li>No photo? Type the pose in the field and press <span class="ui">Write this pose</span>. It opens on the sheet as a draft, not saved yet.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">The photo stays.</span> The photo is kept with the pose from the first second, whole, as its picture. The AI reads the pose only: who stands, sits or kneels where, and who touches whom. Hair, clothes, room and light come from your cast and your job.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Check what it read</h2></header>
+            <p>The check view shows the photo with a numbered ring where the reading saw each person, in that person's colour, and beside it what it wrote: the name, the posture, the people, the pose in words and the tags.</p>
+            <figure class="shot"><a href="assets/usage/poses/03-check.webp"><img src="assets/usage/poses/03-check.webp" width="1800" height="1125" alt="The check view: the photo of two women by a tree with a pink ring 1 on the woman on the right and a blue ring 2 on the woman on the left, the buttons Swap person 1 and person 2 and Crop to the two people above it, and on the right the name, posture, people and the pose in words" loading="lazy" decoding="async" /></a><figcaption>Ring 1 sits on the woman on the right, but the text makes person 1 the one with a hand in her pocket. One of them is wrong.</figcaption></figure>
+            <ul>
+              <li>A ring on the wrong person: drag it onto the right one.</li>
+              <li><span class="ui">Swap person 1 and person 2</span> renumbers the text, the order of the people and the rings together.</li>
+              <li><span class="ui">Crop to the two people</span> or <span class="ui">Draw a crop</span> decides what is read and shown. The photo itself stays whole.</li>
+              <li><b>Read by</b>: <span class="ui">The model alone</span>, or <span class="ui">JoyCaption looks first</span> and passes what it saw to the writer.</li>
+              <li><span class="ui">Tell the AI what it read wrong</span>, then <span class="ui">Read again with this</span>. <span class="ui">Add another photo of this pose</span> reads all of them again together.</li>
+            </ul>
+            <p>Nothing is saved until <span class="ui">Keep this pose</span>. <span class="ui">Discard this draft</span> throws it away, photo and all. A draft you walk away from waits for you on the wall.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">The pose sheet</h2></header>
+            <p>Open a pose and its sheet has three columns: the picture, the words, and what the model gets.</p>
+            <figure class="shot"><a href="assets/usage/poses/04-sheet.webp"><img src="assets/usage/poses/04-sheet.webp" width="1800" height="1125" alt="The sheet of Talking by the tree: the picture on the left with Read the pose from this picture and Render a preview picture, the people and the pose in words in the middle, and What the model gets on the right" loading="lazy" decoding="async" /></a><figcaption>The sheet of “Talking by the tree”.</figcaption></figure>
+            <ul>
+              <li><b>The picture</b>: <span class="ui">Read the pose from this picture</span> reads the picture shown (and asks first if the pose already has words). <span class="ui">Load a picture</span> and <span class="ui">Paste</span> only add one; <span class="ui">Use as the pose’s picture</span> picks the one the wall shows.</li>
+              <li><b>The words</b>: the people, each with a letter, a colour and a part (<i>A Person 1 @char1</i>). Click a person to put the name into the text where the cursor is.</li>
+              <li><b>What the model gets</b>: the line the Builder writes for this pose, per base model.</li>
+            </ul>
+            <p><span class="ui">Previous pose</span> and <span class="ui">Next pose</span> step through the wall in its order and save on the way.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Change the words</h2></header>
+            <p>Type into the text yourself, or let the AI do it. Every change is saved as you type.</p>
+            <figure class="shot"><a href="assets/usage/poses/05-text.webp"><img src="assets/usage/poses/05-text.webp" width="750" height="375" alt="The words column: Person 1 and Person 2, the pose in words, Tell the AI what to change, Rewrite the text and Write the tags from the text" loading="lazy" decoding="async" /></a><figcaption>The pose in words, with the AI's two buttons under it.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Tell the AI what to change</span>, in your words, and <span class="ui">Rewrite the text</span>.</li>
+              <li><span class="ui">Write the tags from the text</span> fills <b>Tags for the tag models</b>. The text goes into every prompt ahead of the tags; the tags help the models that read tags, and help the app tell whether your cast fits.</li>
+              <li><b>Who touches whom</b>: pick a part on one person and a part on the other, a hand and a shoulder. The pair is the touch.</li>
+              <li>A pose with tags but no text says so and offers <span class="ui">Write the text from the tags</span>.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Does it work for every cast</h2></header>
+            <p>The right column shows the prompt the Builder would write, with two stand-in people, Mara and Jo, in the parts. <b>Read with</b> picks which stand-ins, and the base model changes the form.</p>
+            <figure class="shot narrow"><a href="assets/usage/poses/06-readout.webp"><img src="assets/usage/poses/06-readout.webp" width="403" height="800" alt="What the model gets: the composed prompt with Mara and Jo in the parts, and under Does it work for every cast a list of casts, each marked as written, the last one Only A is cast marked B left out of the text" loading="lazy" decoding="async" /></a><figcaption>Every cast as written, except when only one person is cast.</figcaption></figure>
+            <p>Under it, <b>Does it work for every cast</b> runs the pose against the casts it could meet and says in words what happens. When only person A is cast, the text leaves B out: a part nobody plays is written as “another person”, so no model paints <i>@char2</i> into the picture as lettering.</p>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">A preview picture</h2></header>
+            <p><span class="ui">Render a preview picture</span>, under the picture, opens the preview. It renders beside your work: nothing in the Builder changes, and the render keeps going if you leave the page.</p>
+            <figure class="shot"><a href="assets/usage/poses/08-render.webp"><img src="assets/usage/poses/08-render.webp" width="1800" height="1125" alt="The preview of Talking by the tree: Model Krea2 with its checkpoint and Change checkpoint, Draft or Quality, the format, Who stands in with two stand-in figures, the workflow Krea 2 — Pose preview, the picture in the middle with Render again with a new seed, Keep with this pose and Use as the pose’s picture" loading="lazy" decoding="async" /></a><figcaption>The preview. The picture in the middle is a demo picture, not a render.</figcaption></figure>
+            <ul>
+              <li><b>Who stands in</b>: stand-in figures, told apart by their hair. They are not in your character library, and each one's body can be changed for this picture.</li>
+              <li>The app brings a <i>Pose preview</i> workflow for Krea 2, Anima and Illustrious: a base render only. Steps, CFG and sampler come from the checkpoint you pick; <span class="ui">Change checkpoint</span> picks another.</li>
+              <li>The takes stay in the strip under the picture. <span class="ui">Keep with this pose</span> adds a take to the pose's pictures; <span class="ui">Use as the pose’s picture</span> makes it the one the wall shows.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Use it in the Builder</h2></header>
+            <p>In the Builder's Scene stage, the <b>Pose</b> rack shows the chosen pose as a card with its picture. <span class="ui">Browse</span> opens the pose library: the same wall, with its shelves, stars and filters, and <span class="ui">Fits my cast</span> for poses your cast can play. A click chooses the pose and closes it. <span class="ui">No pose</span> takes it off.</p>
+            <figure class="shot"><a href="assets/usage/poses/09-builder-rack.webp"><img src="assets/usage/poses/09-builder-rack.webp" width="884" height="340" alt="The Pose rack: the card Talking by the tree, 2 people, Standing, with Browse; the rows Favourites and Recently used; under Casting, Person 1 played by Iris and Person 2 by Sora" loading="lazy" decoding="async" /></a><figcaption>The rack: the card, the two quick rows, and who plays which part.</figcaption></figure>
+            <p>Choosing a pose casts your people into its parts, in the order of the cast list; <b>Casting</b> lets you change who plays which. The text then names them in the prompt:</p>
+            <figure class="shot"><a href="assets/usage/poses/11-prompt.webp"><img src="assets/usage/poses/11-prompt.webp" width="885" height="113" alt="A line of the prompt: iris stands by a lone tree, one hand in a pocket, smiling at sora, who talks with one hand raised, followed by the pose tags" loading="lazy" decoding="async" /></a><figcaption>@char1 became Iris, @char2 became Sora. The pose's tags follow.</figcaption></figure>
+            <p><span class="ui">Favourites</span> and <span class="ui">Recently used</span> under the card choose in one click. A pose chosen here, on the phone's Pose card, or from the library counts as recently used.</p>
+            <aside class="callout"><p><span class="runin">Poses that come with the app</span> are read-only. Their sheet says so and offers <span class="ui">Duplicate to edit</span>: the copy is yours, and stays beside the original.</p></aside>
+            <aside class="callout"><p><span class="runin">Any pose, any model.</span> A pose written with one base model in mind can still be chosen with every model. Nothing is filtered away.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-styles.html"><span class="lab">Before this</span><b>A style from a picture</b></a>
+            <a class="nx" href="usage-backgrounds.html"><span class="lab">Next</span><b>Backgrounds: places for every model</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

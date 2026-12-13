@@ -1,0 +1,53 @@
+/* A real app screen on the site: straight (no tilt), in a slim brushed-aluminium bezel, the picture whole.
+   A click opens it large (js/shot.js); without JavaScript the link opens the file itself.
+   Markup:
+   <figure class="app-shot [wide|narrow]">
+     <a class="app-shot-a" href="assets/shots/x.jpg"><img src="assets/shots/x.jpg" width=".." height=".." alt="…" loading="lazy" decoding="async" /></a>
+     <figcaption>…</figcaption>
+   </figure> */
+.app-shot { margin: 3rem auto 0; max-width: 980px; position: relative; }
+.app-shot.wide { max-width: 1180px; }
+.app-shot.narrow { max-width: 30rem; }
+.app-shot-a {
+  display: block; position: relative; padding: 9px; border-radius: 14px; cursor: zoom-in;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, .22) 0 1px, rgba(0, 0, 0, .025) 1px 3px),
+    linear-gradient(180deg, #e9e7e1, #c9c6be 55%, #b7b3aa);
+  box-shadow: 0 0 0 1px rgba(60, 45, 25, .22), inset 0 1px 0 rgba(255, 255, 255, .8),
+    0 34px 50px -30px rgba(60, 40, 20, .55), 0 8px 16px -8px rgba(60, 40, 20, .25);
+  transition: transform .35s var(--ease-out), box-shadow .35s var(--ease-out);
+}
+.app-shot-a img { display: block; width: 100%; height: auto; border-radius: 7px; background: #15171c; box-shadow: 0 0 0 1px rgba(0, 0, 0, .55); }
+.app-shot-a::after {
+  content: "Open large"; position: absolute; right: 20px; bottom: 20px; padding: .38em .7em .34em; border-radius: 4px;
+  font-family: var(--display); font-weight: 600; font-size: .78rem; letter-spacing: .04em; color: var(--ink);
+  background: rgba(242, 235, 217, .94); box-shadow: 0 2px 6px rgba(0, 0, 0, .3); opacity: 0; transform: translateY(4px);
+  transition: opacity .2s .15s, transform .2s .15s;
+}
+.app-shot-a:hover, .app-shot-a:focus-visible { transform: translateY(-2px); }
+.app-shot-a:hover::after, .app-shot-a:focus-visible::after { opacity: 1; transform: none; }
+.app-shot-a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.app-shot figcaption { font-family: var(--display); font-size: .86rem; line-height: 1.45; color: var(--ink-2); padding: .8rem .3rem 0; max-width: 62ch; }
+.app-shot figcaption i { font-family: var(--serif); }
+/* breathing room so a following quote or note never touches the frame */
+.app-shot + * { margin-top: 2.2rem; }
+
+.shot-zoom { border: 0; padding: 0; background: transparent; max-width: min(96vw, 1800px); max-height: 96vh; overflow: visible; }
+.shot-zoom::backdrop { background: rgba(27, 24, 20, .88); }
+.shot-zoom img { display: block; max-width: min(96vw, 1800px); max-height: 86vh; width: auto; height: auto; border-radius: 6px; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
+.shot-zoom form { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0 0; color: #f2ebd9; font-family: var(--display); font-size: .92rem; }
+.shot-zoom button { font-family: var(--display); font-weight: 600; font-size: .9rem; border: 0; border-radius: 4px; padding: .55em 1em; background: var(--enamel); color: var(--ink); cursor: pointer; }
+@media (max-width: 680px) {
+  .app-shot { margin-top: 2rem; }
+  .app-shot-a { padding: 6px; border-radius: 10px; }
+  .app-shot-a::after { display: none; }
+  /* on a phone the large view scrolls sideways at the screen's own size, so it is actually larger */
+  .shot-zoom { max-width: 100vw; max-height: 100vh; width: 100vw; }
+  .shot-zoom .sz-pan { overflow: auto; max-height: 82vh; -webkit-overflow-scrolling: touch; }
+  .shot-zoom img { max-width: none; max-height: none; width: 220vw; border-radius: 0; }
+  .shot-zoom form { padding: .7rem .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-shot-a, .app-shot-a::after { transition: none; }
+  .app-shot-a:hover { transform: none; }
+}

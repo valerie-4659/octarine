@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Story: from one person's helper to a picture studio — Octarine</title>
+  <meta name="description" content="How Octarine started as a helper for one person's characters, and grew into a free studio for pictures, with video, words and songs in the box." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/story.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/story.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Story: from one person's helper to a picture studio" />
+  <meta property="og:description" content="How Octarine started as a helper for one person's characters, and grew into a free studio for pictures, with video, words and songs in the box." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Story: from one person's helper to a picture studio" />
+  <meta name="twitter:description" content="How Octarine started as a helper for one person's characters, and grew into a free studio for pictures, with video, words and songs in the box." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/story.css" />
+  <script src="js/site.js" defer></script>
+  <script src="assets/history/history.js" defer></script>
+  <script src="js/story.js" defer></script>
+</head>
+<body class="story-page">
+  <a class="skip" href="#after">Skip the story</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a aria-current="page" class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="story" id="story" aria-labelledby="st-h">
+      <div class="st-stage">
+        <div class="st-bench" aria-hidden="true">
+          <div class="st-case">
+            <div class="chassis">
+              <span class="stamp">promptcharmanager</span>
+              <span class="wire w1"></span><span class="wire w2"></span><span class="wire w3"></span>
+              <span class="cap c1"></span><span class="cap c2"></span>
+            </div>
+            <div class="door">
+              <span class="screw ds1"></span><span class="screw ds2"></span><span class="screw ds3"></span><span class="screw ds4"></span>
+              <div class="plate-a"><span>SD Prompt Manager</span></div>
+              <div class="plate-b">
+                <span class="screw pb1"></span><span class="screw pb2"></span><span class="screw pb3"></span><span class="screw pb4"></span>
+                <span class="engr">Prompting Helper</span>
+              </div>
+              <div class="plate-c">
+                <span class="screw pc1"></span><span class="screw pc2"></span>
+                <img src="assets/octarine-mark.svg" alt="" /><b>Octarine</b>
+              </div>
+              <span class="hinge h1"></span><span class="hinge h2"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="st-text">
+          <div class="st-step" data-s="0">
+            <p class="st-k">The story</p>
+            <h1 id="st-h">It started as a helper for my characters.</h1>
+            <p>Characters are lovely. They are also terrible at staying the same from one prompt to the next. So the first version did one thing: it kept my own characters in one place and wrote them into prompts. It was called SD Prompt Manager, a name with all the poetry of a filing cabinet.</p>
+          </div>
+          <div class="st-step" data-s="1">
+            <h2>Then it kept growing.</h2>
+            <p>Hour after hour, it grew past the prompt, and a manager of prompts it no longer was. So it got a new plate: Prompting Helper, which was at least honest about the helping. The old label stayed underneath. Labels do that.</p>
+          </div>
+          <div class="st-step" data-s="2">
+            <h2>Now it has a name with room in it.</h2>
+            <p>Pictures first, always: characters, prompts, renders, a canvas to finish them on. Video, words and songs moved in too, and it is still free. A studio like that needs a name it can grow into, so it borrowed the eighth colour. Seven colours are on every palette. The eighth is the one you bring.</p>
+          </div>
+          <div class="st-step" data-s="3">
+            <h2>Open the case.</h2>
+            <p>Inside, the first name is still stamped on the chassis: the code lives in a folder called promptcharmanager to this day. Renaming it would be the sensible thing to do, which may explain why it has not happened. And at the heart of it all, still, are the characters. Everything else grew around them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="log" id="log" aria-labelledby="log-h">
+      <div class="log-head">
+        <p class="sec">The service log</p>
+        <h2 id="log-h">How it grew.</h2>
+        <p>The first commit is dated 27 February 2026, and the real work began that spring. By December 2026 the log held 5,223 commits and 668 releases. Here are some of the pages, with a picture of how the app looked at the time.</p>
+      </div>
+      <div class="rec-track">
+        <div class="rec-stage">
+          <div class="recorder">
+            <span class="screw r1" aria-hidden="true"></span><span class="screw r2" aria-hidden="true"></span>
+            <div class="rec-win">
+              <div class="paper">
+                <svg class="trace" aria-hidden="true"></svg>
+                <ol class="entries" aria-label="Service log entries">
+                  <li class="entry"><span class="e-date">27 Feb 2026</span><p class="e-title">The first commit</p><p class="e-cap">The log opens, under the name SD Prompt Manager.</p></li>
+                  <li class="entry"><span class="e-date">12 Dec 2026</span><p class="e-title">Octarine</p><p class="e-cap">Pictures first; video, words and songs in the box. Still free.</p></li>
+                </ol>
+              </div>
+              <span class="pen" aria-hidden="true"></span>
+            </div>
+            <div class="rec-foot"><span class="rec-l">Service log</span><span class="rec-date" aria-hidden="true"></span><span class="rec-speed" aria-hidden="true">the paper feeds as you scroll</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="after" id="after" aria-labelledby="after-h">
+      <div class="after-in">
+        <p class="maker-tag" data-maker></p>
+        <h2 id="after-h">Hour after hour.</h2>
+        <p>Octarine is free. It was built for my characters first. It is for yours now too.</p>
+        <div class="after-keys">
+          <a class="key cream" href="index.html">Meet the instrument</a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Octarine — a free desktop app for pictures of your characters</title>
+  <meta name="description" content="Octarine is a free desktop app for Windows, macOS and Linux: your characters written the way each model reads them, rendered on ComfyUI or services you pick." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Octarine — a free desktop app for pictures of your characters" />
+  <meta property="og:description" content="Octarine is a free desktop app for Windows, macOS and Linux: your characters written the way each model reads them, rendered on ComfyUI or services you pick." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Octarine — a free desktop app for pictures of your characters" />
+  <meta name="twitter:description" content="Octarine is a free desktop app for Windows, macOS and Linux: your characters written the way each model reads them, rendered on ComfyUI or services you pick." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","url":"https://valerie-4659.github.io/octarine/","name":"Octarine","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, macOS, Linux","description":"Octarine is a free desktop app for Windows, macOS and Linux: your characters written the way each model reads them, rendered on ComfyUI or services you pick.","image":"assets/social.jpg","downloadUrl":"https://github.com/valerie-4659/promptinghelper-app/releases/latest","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"softwareVersion":"4.3.503"}</script>
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/rope.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script src="js/home-open.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#bands">Skip the film and the instrument</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="open" id="film" aria-labelledby="hero-h">
+      <div class="open-in">
+        <div class="open-words">
+          <h1 id="hero-h">Patch a character <span class="br">all the way into a picture.</span></h1>
+          <div class="open-rest">
+          <p class="lede">Octarine is a free desktop app for Windows, macOS and Linux for making pictures of your characters. At its heart, the Prompt Builder writes them the way each model reads them, and not a word more than the picture needs. Video, words and songs come in the box too.</p>
+          <div class="open-keys">
+            <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+            <a class="key cream" href="features.html">See every feature</a>
+          </div>
+          <p class="open-aside">Free. No account, no subscription; the services you connect run on your own keys.</p>
+          </div>
+        </div>
+        <figure class="open-film">
+          <div class="case">
+            <span class="case-screw cs1" aria-hidden="true"></span><span class="case-screw cs2" aria-hidden="true"></span>
+            <div class="case-crown" aria-hidden="true"><span class="case-legend">Monitor · the film</span><span class="case-leds"><i></i><i></i><i></i></span></div>
+            <div class="glass">
+              <div class="yt" data-film="trailer" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/film/poster.jpg" alt="The film: Octarine" width="1920" height="1080" /><button class="play-film yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span><span class="pf-t">Play the film</span><span class="pf-s">1:15, with sound</span></button><p class="yt-soon">The film is coming soon.</p></div>
+            </div>
+          </div>
+          <figcaption>In the film Iris lives at night; on these pages she is painted. Same Iris, which is rather the point. <span class="film-len">The film runs 1:15: music and words on screen, nobody talking.</span></figcaption>
+          <details class="film-text" id="film-text">
+            <summary>The film as text</summary>
+            <ol>
+              <li><time>0:00</time>This is Iris. <span class="pic">Iris on a city street at night, in the rain.</span></li>
+              <li><time>0:02</time>You made her up. <span class="pic">Her eyes and freckles, close, rain on her lashes.</span></li>
+              <li><time>0:04</time>Now she wants to be in every picture. <span class="pic">Her outfit changes on every beat: yellow raincoat, gala, leather jacket, winter knit.</span></li>
+              <li><time>0:07</time>Describe her once. A portrait never hears about her boots. <span class="pic">A frame snaps from her whole figure to her face; trousers and boots are struck off her list.</span></li>
+              <li><time>0:13</time>The heart of it: the Prompt Builder. <span class="pic">The real Prompt Builder with Iris in the cast.</span></li>
+              <li><time>0:15</time>Every model gets her in its own words. Krea 2 reads sentences. Anima reads plain language. Illustrious reads tags. FLUX.1 dev reads a description. <span class="pic">The same rainy rooftop four times — painted, anime, bold anime, photo — each with its prompt.</span></li>
+              <li><time>0:24</time>Four models. One seed.</li>
+              <li><time>0:26</time>Draft. Each Draft tries a new seed. <span class="pic">Four Drafts of the rooftop, one per beat, each coming up out of a blur.</span></li>
+              <li><time>0:28</time>Prod. Same seed. The finished picture.</li>
+              <li><time>0:30</time>Canvas: repair one spot. Everything else stays put. <span class="pic">A black cat appears on the railing; nothing else changes.</span></li>
+              <li><time>0:34</time>Enlarge: 688 × 384 to 5483 × 3060. Eight times. Same freckles. <span class="pic">A small picture of her eyes, then the enlarged one, sharp down to the lashes.</span></li>
+              <li><time>0:37</time>Library: keep them all. Find them again. "Iris in the rain." <span class="pic">A wall of her pictures; only the ones in the rain stay lit.</span></li>
+              <li><time>0:47</time>Also in the box: Video. Words. Songs. <span class="pic">A clip of wind in her hair; the Texts and Songs pages.</span></li>
+              <li><time>0:50</time>One app. Every picture.</li>
+              <li><time>0:52</time>Characters: the same person in every picture. Prompt Builder: every model gets the prompt in its own words. Wildcards: a deck every render draws from. Flows: from an idea to the finished picture. Canvas: layers, repairs, a finished picture. Enlarge: bigger, and still itself.</li>
+              <li><time>1:03</time>Seven colours are on every palette. The eighth is the one you bring. <span class="pic">The Octarine ring builds band by band; the eighth lands on the last hit.</span></li>
+              <li><time>1:11</time>Octarine. Download Octarine. It's free. Windows, macOS, Linux. Made by Valerie.</li>
+            </ol>
+            <p class="film-credit">The pictures in this film were made with AI image models to show the idea, not by Octarine; the app renders with your models. The screens are the app's own, with demo data. Music made for this film with Suno.</p>
+          </details>
+        </figure>
+      </div>
+    </section>
+
+    <section id="patch" class="patch" aria-labelledby="patch-h">
+      <div class="stage">
+        <div class="instrument">
+          <div class="cheek alu" aria-hidden="true"></div>
+          <div class="panel">
+            <span class="screw ps1" aria-hidden="true"></span><span class="screw ps2" aria-hidden="true"></span>
+            <span class="screw ps3" aria-hidden="true"></span><span class="screw ps4" aria-hidden="true"></span>
+
+            <div class="band">
+              <p class="band-k">The second act</p>
+              <h2 id="patch-h">Now patch her through <span class="br">the whole studio.</span></h2>
+              <p class="lede">Character, scene, Builder, machine, picture, canvas, library: each part of the app is a module on this panel, and a picture travels along the cable from one to the next.</p>
+            </div>
+
+            <p class="instr" id="instr"><span class="js-only">Pull a cable from a lit <b>OUT</b> to the next <b>IN</b>. Or just scroll; the instrument is patient.</span></p>
+
+            <div class="fields" role="list">
+              <svg class="stack-cables" aria-hidden="true"></svg>
+
+              <!-- Character -->
+              <div class="mod" role="listitem" data-i="0" style="--lamp:#ff9b3d">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-0">Character</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="pwr" aria-hidden="true">on</span>
+                  <span class="fader" aria-hidden="true" style="--fl:22"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:-40deg"><i></i></span><span class="kl" aria-hidden="true">variant</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="0" aria-label="Patch Character into Scene"></button>
+                </div>
+                <article class="card" id="card-0" aria-labelledby="h-0">
+                  <div class="screen fit"><img src="assets/shots/studio.jpg" width="848" height="1202" alt="From the Character Studio: what a model receives for the demo character Iris at Upper body, with her jeans left out" decoding="async" /></div>
+                  <div class="copy">
+                    <h2 id="h-0">Characters, built once.</h2>
+                    <p class="heart">Where it all started.</p>
+                    <p>Describe a person once, completely, in the Character Studio. Every picture then gets only what its frame shows, in the words its model reads. Variants are a layer; the cast table places several people. <a class="more" href="characters.html">The Character Studio</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Scene -->
+              <div class="mod" role="listitem" data-i="1" style="--lamp:#e0a019">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-1">Scene</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">in</span>
+                  <span class="jack in" data-in="1" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:12"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:30deg"><i></i></span><span class="kl" aria-hidden="true">pose</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="1" aria-label="Patch Scene into Builder"></button>
+                </div>
+                <article class="card" id="card-1" aria-labelledby="h-1">
+                  <div class="screen phos">
+                    <ul class="phos-list">
+                      <li><b>Poses</b><span>a wall of them; a photo becomes one</span></li>
+                      <li><b>Backgrounds</b><span>places, in each model's words</span></li>
+                      <li><b>Styles</b><span>a library, packs as ZIP</span></li>
+                      <li><b>Wildcards</b><span>outfits that follow the frame</span></li>
+                    </ul>
+                    <p class="phos-foot">shelves: pick, place, render<span class="cursor"></span></p>
+                  </div>
+                  <div class="copy">
+                    <h2 id="h-1">Put them somewhere.</h2>
+                    <p>Pick a pose for one, two or three people, a place from the wall of backgrounds, a style, an outfit dealt from the wildcards. Each one is written the way the job's model reads it. <a class="more" href="poses.html">Poses &amp; Backgrounds</a> <a class="more" href="styles.html">Styles</a> <a class="more" href="wildcards.html">Wildcards</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Builder -->
+              <div class="mod core" role="listitem" data-i="2" style="--lamp:#e5452a">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-2">Builder</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">in</span>
+                  <span class="jack in" data-in="2" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:8"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:20deg"><i></i></span><span class="kl" aria-hidden="true">model</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="2" aria-label="Patch Builder into Machine"></button>
+                </div>
+                <article class="card" id="card-2" aria-labelledby="h-2">
+                  <div class="screen fit"><img src="assets/shots/builder-main.jpg" width="1800" height="1125" alt="The Prompt Builder: the stage rail, the cast, and the live preview with the session's renders" loading="lazy" decoding="async" /></div>
+                  <div class="copy">
+                    <h2 id="h-2">The Prompt Builder.</h2>
+                    <p class="heart">The heart of it.</p>
+                    <p>Every picture starts as a job tied to one base model, and the Prompt Builder writes your characters, the pose, the place and the outfit the way that model reads it: tags for one, sentences for the next. <a class="more" href="builder.html">The Prompt Builder</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Machine -->
+              <div class="mod" role="listitem" data-i="3" style="--lamp:#f0b021">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-3">Machine</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">in</span>
+                  <span class="jack in" data-in="3" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:30"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:75deg"><i></i></span><span class="kl" aria-hidden="true">route</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="3" aria-label="Patch Machine into Picture"></button>
+                </div>
+                <article class="card" id="card-3" aria-labelledby="h-3">
+                  <div class="screen phos">
+                    <ul class="phos-list">
+                      <li><b>This PC</b><span>ComfyUI installed for you</span></li>
+                      <li><b>A PC in your network</b><span>paired by a code</span></li>
+                      <li><b>Cloud PC</b><span>rented on RunPod, stops when idle</span></li>
+                      <li><b>Comfy Cloud</b><span>your own account</span></li>
+                    </ul>
+                    <p class="phos-foot">route: the first free machine that can run it, yours first<span class="cursor"></span></p>
+                  </div>
+                  <div class="copy">
+                    <h2 id="h-3">Your PC, your network, the cloud.</h2>
+                    <p>Octarine drives ComfyUI for you: the setup assistant installs ComfyUI, the node packs and the core workflows. Every ComfyUI it can use is a machine, and a render goes to the first free one, your own before the paid ones. <a class="more" href="machines.html">The machine room</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Picture -->
+              <div class="mod" role="listitem" data-i="4" style="--lamp:#3d93ff">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-4">Picture</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">in</span>
+                  <span class="jack in" data-in="4" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:14"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:-80deg"><i></i></span><span class="kl" aria-hidden="true">seed</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="4" aria-label="Patch Picture into Canvas"></button>
+                </div>
+                <article class="card" id="card-4" aria-labelledby="h-4">
+                  <div class="screen fit"><img src="assets/img/hill-painted-b.webp" width="1600" height="1073" alt="A finished painted picture: Iris in a green coat on a hilltop at dusk beside a wind-bent tree" loading="lazy" decoding="async" /></div>
+                  <div class="copy">
+                    <h2 id="h-4">Draft it. Then Prod it.</h2>
+                    <p>Fire a quick Draft to find a seed; Prod renders the finished picture on that same seed. Try the setup on other models side by side, and let an AI check look over the finished pictures and render the misses again. No graphics card? Higgsfield, Wavespeed, Mage or Venice render on your own key. <a class="more" href="builder.html#try">Draft and Prod</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Canvas -->
+              <div class="mod" role="listitem" data-i="5" style="--lamp:#3fbf6a">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-5">Canvas</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">in</span>
+                  <span class="jack in" data-in="5" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:40"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:10deg"><i></i></span><span class="kl" aria-hidden="true">mask</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="5" aria-label="Patch Canvas into Library"></button>
+                </div>
+                <article class="card" id="card-5" aria-labelledby="h-5">
+                  <div class="screen fit"><img src="assets/shots/canvas.jpg" width="1800" height="1125" alt="The Canvas with a picture open, its tools, the Navigator and the Layers panel" loading="lazy" decoding="async" /></div>
+                  <div class="copy">
+                    <h2 id="h-5">Finish it on the Canvas.</h2>
+                    <p>A layered editor for the picture you made: masks, crop, colour, select the subject. Repair one spot with the picture's own LoRAs, and enlarge it with free local engines or Topaz and Magnific on your own key. Every save is a new version beside the render. <a class="more" href="canvas.html">The Canvas</a> <a class="more" href="enlarge.html">Enlarge</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Library -->
+              <div class="mod" role="listitem" data-i="6" style="--lamp:#9a7bff">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-6">Library</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">in</span>
+                  <span class="jack in" data-in="6" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:26"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="knob" aria-hidden="true" style="--k:55deg"><i></i></span><span class="kl" aria-hidden="true">tags</span>
+                  <span class="jl" aria-hidden="true">out</span>
+                  <button class="jack out" type="button" data-link="6" aria-label="Patch Library into the octarine output"></button>
+                </div>
+                <article class="card" id="card-6" aria-labelledby="h-6">
+                  <div class="screen fit"><img src="assets/shots/library.jpg" width="1800" height="798" alt="Settings, Picture library: the Self Produced and References folders, Check and Update" loading="lazy" decoding="async" /></div>
+                  <div class="copy">
+                    <h2 id="h-6">Keep them findable.</h2>
+                    <p>Your own picture library: what you made and what you collected, with tags, a search by meaning and descriptions, all only when you press Update. The browser extension drops references in. <a class="more" href="library.html">The library</a> <a class="more" href="images.html">Images</a></p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- The eighth jack: octarine, the output -->
+              <div class="mod eighth" role="listitem" data-i="7" style="--lamp:#d2fc4a">
+                <div class="f f-in">
+                  <button class="legend" type="button" aria-controls="card-7">Out</button>
+                  <i class="lamp" aria-hidden="true"></i>
+                  <span class="jl" aria-hidden="true">octarine</span>
+                  <span class="jack in big" data-in="7" aria-hidden="true"></span>
+                  <span class="fader" aria-hidden="true" style="--fl:0"><i></i></span>
+                </div>
+                <div class="f f-out">
+                  <span class="mark-print badge big" aria-hidden="true"><img src="assets/octarine-mark.svg" alt="" /></span>
+                  <span class="mark-note" aria-hidden="true">the eighth colour</span>
+                </div>
+                <article class="card" id="card-7" aria-labelledby="h-7">
+                  <div class="screen markscreen"><img src="assets/octarine-mark.svg" alt="" /></div>
+                  <div class="copy">
+                    <p class="eighth-line">Seven colours are on every palette. The eighth is the one you bring.</p>
+                    <h2 id="h-7">Download Octarine. It's free.</h2>
+                    <p>Windows, macOS and Linux. No account, no subscription; the services you connect run on your own keys.</p>
+                    <a class="key oct" href="download.html">Get Octarine <span class="arrow">→</span></a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="monitor" aria-hidden="true"><span class="mon-badge">Monitor</span></div>
+          </div>
+          <div class="cheek alu" aria-hidden="true"></div>
+        </div>
+
+        <div class="table js-only">
+          <button class="auto" type="button" aria-describedby="instr"><span class="cap" aria-hidden="true"></span><span class="auto-l">Patch it for me</span></button>
+          <ol class="meter" aria-label="Patched"><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ol>
+          <p class="masking" aria-live="polite"><span class="count">Nothing patched yet.</span></p>
+        </div>
+
+        <canvas class="cables" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <section class="bands" id="bands" aria-labelledby="bands-h">
+      <div class="bands-in">
+        <div class="bands-index">
+          <p class="m-sec">The eight bands</p>
+          <h2 id="bands-h">What this box does that others do not.</h2>
+          <p class="bands-dek">One for each band of the mark. Point at a band to read it, or at a line to see its band.</p>
+          <div class="ring-wrap" aria-hidden="true">
+            <svg class="ring" viewBox="0 0 64 64">
+              <g class="ring-g">
+              <path d="M52.25 24.88L52.25 41.12L43.32 37.42L43.32 28.58Z" fill="#e6857e"/>
+              <path d="M51.77 42.29L40.29 53.77L36.59 44.84L42.84 38.59Z" fill="#de8f57"/>
+              <path d="M39.12 54.25L22.88 54.25L26.58 45.32L35.42 45.32Z" fill="#bca341"/>
+              <path d="M21.71 53.77L10.23 42.29L19.16 38.59L25.41 44.84Z" fill="#69ba7c"/>
+              <path d="M9.75 41.12L9.75 24.88L18.68 28.58L18.68 37.42Z" fill="#14bbc2"/>
+              <path d="M10.23 23.71L21.71 12.23L25.41 21.16L19.16 27.41Z" fill="#6fa7ee"/>
+              <path d="M22.88 11.75L39.12 11.75L35.42 20.68L26.58 20.68Z" fill="#b093e5"/>
+              <path d="M42.24 10.28L53.72 21.76L44.79 25.46L38.54 19.21Z" fill="#d2fc4a"/>
+            </g>
+            </svg>
+            <span class="ring-hub"></span>
+            <span class="ring-ptr"></span>
+          </div>
+        </div>
+        <ol class="usps">
+            <li class="usp" id="band-1" style="--b:#e6857e" data-i="0"><span class="usp-n" aria-hidden="true">1</span><div><h3>Only what the picture shows</h3><p>Her sheet holds everything; the frame, her clothes and her gaze decide what goes into the prompt. A portrait never hears about her boots. <a class="more" href="characters.html">The Character Studio</a></p></div></li>
+            <li class="usp" id="band-2" style="--b:#de8f57" data-i="1"><span class="usp-n" aria-hidden="true">2</span><div><h3>One character, every model</h3><p>Each model gets her in its own words, tags or sentences, and when you change her, every model's wording is brought up to date. <a class="more" href="characters.html">Characters</a></p></div></li>
+            <li class="usp" id="band-3" style="--b:#bca341" data-i="2"><span class="usp-n" aria-hidden="true">3</span><div><h3>Variants are a layer<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>An outfit for the rain changes only what it changes. Everything else stays her base, in every model. <a class="more" href="characters.html#variants">Variants</a></p></div></li>
+            <li class="usp" id="band-4" style="--b:#69ba7c" data-i="3"><span class="usp-n" aria-hidden="true">4</span><div><h3>A cast, not a crowd<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Several people in one picture, each with her own frame, body and gaze. Far away, each keeps only her essentials. <a class="more" href="characters.html#cast">The cast table</a></p></div></li>
+            <li class="usp" id="band-5" style="--b:#14bbc2" data-i="4"><span class="usp-n" aria-hidden="true">5</span><div><h3>Everything in two forms</h3><p>Outfits, places and styles are written as tags and as sentences, and an outfit wildcard follows the frame it lands in. <a class="more" href="wildcards.html">Wildcards</a></p></div></li>
+            <li class="usp" id="band-6" style="--b:#6fa7ee" data-i="5"><span class="usp-n" aria-hidden="true">6</span><div><h3>Draft, then Prod, same seed</h3><p>Find the seed fast, then render the finished picture on it. Or try the same setup on other models, side by side, on one seed. <a class="more" href="builder.html">The Prompt Builder</a></p></div></li>
+            <li class="usp" id="band-7" style="--b:#b093e5" data-i="6"><span class="usp-n" aria-hidden="true">7</span><div><h3>A second pair of eyes<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>A vision model checks each finished picture against the job's own list and renders a miss again on a new seed. Nothing is deleted. <a class="more" href="builder.html#check">AI check</a></p></div></li>
+            <li class="usp" id="band-8" style="--b:#d2fc4a" data-i="7"><span class="usp-n" aria-hidden="true">8</span><div><h3>Every machine you have</h3><p>This PC, a PC in your network, a cloud PC, Comfy Cloud: a render goes to the first free one, yours before the paid ones. <a class="more" href="machines.html">The machine room</a></p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="doors" aria-labelledby="doors-h">
+      <div class="doors-in">
+        <h2 id="doors-h" class="vh">Go on from here</h2>
+        <div class="door d-feat">
+          <p class="d-k">Features</p>
+          <h3><a href="features.html">Everything in the box, on one page.</a></h3>
+          <p>The Prompt Builder at the heart, the big pieces around it, and the engine room underneath.</p>
+          <ul class="d-list">
+            <li class="d-lead"><a href="builder.html">Prompt Builder <span class="d-note">the heart</span></a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="wildcards.html">Wildcards<span class="new-mark" title="New: built, not yet used live">New</span></a></li>
+            <li><a href="flows.html">Flows<span class="new-mark" title="New: built, not yet used live">New</span></a></li>
+            <li><a href="canvas.html">Canvas</a></li>
+            <li><a href="enlarge.html">Enlarge</a></li>
+          </ul>
+          <p class="d-under">Around them: <a href="description.html">Description editor</a>, <a href="styles.html">Styles</a>, <a href="poses.html">Poses &amp; Backgrounds</a>, <a href="references.html">From a picture</a>. Underneath: <a href="models.html">Model Library</a>, <a href="workflows.html">Workflows</a>, <a href="machines.html">Machines</a>, <a href="setup.html">Setup</a>, <a href="services.html">Services</a>. Kept: <a href="library.html">Library</a>, <a href="images.html">Images</a>, <a href="jobs.html">Jobs</a>, <a href="dashboard.html">Dashboard</a>, <a href="storage.html">Your files and folders</a>.</p>
+          <a class="more" href="features.html">All features</a>
+        </div>
+        <div class="door d-use">
+          <p class="d-k">Usage</p>
+          <h3><a href="usage.html">How to, one task at a time.</a></h3>
+          <p>Forty-two short articles, each with a film of a minute or so. Start with the first two; the rest when you need them.</p>
+          <ol class="d-list">
+            <li><a href="usage-first-setup.html">First setup</a></li>
+            <li><a href="usage-first-render.html">Your first render</a></li>
+            <li><a href="usage-character.html">A character that stays the same</a></li>
+            <li><a href="usage-draft-to-final.html">From Draft to final</a></li>
+            <li><a href="usage-models.html">Getting models</a></li>
+            <li><a href="usage-flows.html">Using Flows</a></li>
+          </ol>
+          <a class="more" href="usage.html">All forty-two articles</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="manual" class="manual home-manual" aria-labelledby="manual-h">
+      <div class="m-wrap">
+        <header class="m-head">
+          <p class="m-sec">Operator's notes</p>
+          <h2 id="manual-h">Also in the box.</h2>
+          <p class="m-intro">The patch above is the main road: pictures. These came along for the ride, and they do not mind being found later.</p>
+        </header>
+        <div class="bonus">
+          <a class="extra" href="video.html">
+            <span class="ex-pic"><img src="assets/img/vd-hill-poster.webp" width="960" height="644" alt="Iris on a hilltop at dusk beside a wind-bent tree, the first frame of a short clip made from the picture" loading="lazy" decoding="async" /><span class="ex-play" aria-hidden="true"></span></span>
+            <span class="ex-t"><span class="ex-k">Video &amp; Storyboard</span><b>From a picture to a cut.</b> A clip from a picture, on your own ComfyUI or a hosted service, and a cut editor with tracks, transitions and a beat grid. Storyboards go from a story to an mp4.</span>
+          </a>
+          <a class="extra" href="words.html">
+            <span class="ex-pic"><img src="assets/img/home-words-s.webp" srcset="assets/img/home-words-s.webp 640w, assets/img/home-words.webp 1200w" sizes="(max-width: 760px) 92vw, 34vw" width="1200" height="800" alt="Iris at a writing desk in the evening, writing in a notebook, a small typewriter and a record player beside her" loading="lazy" decoding="async" /></span>
+            <span class="ex-t"><span class="ex-k">Words &amp; Songs<span class="new-mark" title="New: built, not yet used live">New</span></span><b>Something to say.</b> Stories passage by passage, articles in your own voice, poems in versions, and songs from a concept to lyrics to music, starring your characters.</span>
+          </a>
+        </div>
+        <div class="m-cols">
+          <p><span class="runin">The browser extension.</span> It adds pictures from the web to your References and downloads Civitai models into the right folders.</p>
+          <p><span class="runin">On your phone.</span><span class="new-mark" title="New: built, not yet used live">New</span> The Builder, your characters, your pictures and your writing on the phone over your home network, rendering through the machines your desktop uses. <a class="more" href="phone.html">On your phone</a></p>
+          <p><span class="runin">The Floating HUD.</span> A small always-on-top window with the last render and its seed, and Render, Re-render and Stop — for when Octarine is not in front. <a class="more" href="hud.html">The Floating HUD</a></p>
+          <p><span class="runin">Claude at the controls.</span> Claude Desktop or Claude Code can plan a picture series and render it through Octarine over MCP, look at each picture and render the misses again. <a class="more" href="claude.html">Claude at the controls</a></p>
+        </div>
+
+        <div class="m-services" aria-labelledby="svc-h">
+          <h3 id="svc-h">Bring the services you like. Or none.</h3>
+          <p>Octarine itself is free. ComfyUI on your own PC is free too. A service you connect runs on your own account and bills you directly — the setup wizard shows what each one is for, what it costs where that is known, and what its terms allow, before you add a key.</p>
+          <table class="spec">
+            <tbody>
+              <tr><th scope="row">Render</th><td>Comfy Cloud, RunPod, Wavespeed, Higgsfield, Venice, Mage, Grok Imagine, reAPI</td></tr>
+              <tr><th scope="row">Enlarge</th><td>Topaz, Magnific</td></tr>
+              <tr><th scope="row">Read and write</th><td>Claude, Grok, OpenAI, Gemini, GLM, OpenRouter, Ollama</td></tr>
+              <tr><th scope="row">Models and sound</th><td>Civitai, Hugging Face, ElevenLabs</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

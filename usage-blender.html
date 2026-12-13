@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Build a scene in Blender for the depth map — Octarine</title>
+  <meta name="description" content="No picture with the right pose? The app's assistant builds the scene in a Blender window you can watch and edit, and the depth map is taken from its camera." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-blender.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-blender.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Build a scene in Blender for the depth map" />
+  <meta property="og:description" content="No picture with the right pose? The app's assistant builds the scene in a Blender window you can watch and edit, and the depth map is taken from its camera." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Build a scene in Blender for the depth map" />
+  <meta name="twitter:description" content="No picture with the right pose? The app's assistant builds the scene in a Blender window you can watch and edit, and the depth map is taken from its camera." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Picture craft, 7 of 7</p>
+        <h1 id="a-h">Build a scene in Blender <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">No picture with the right pose? Have one built.</p>
+        <p class="u-lede">On the depth road the render keeps the shape of a reference and nothing else. When no picture has the shape you want, the app's assistant builds it: figures, a room, a camera, in a Blender window you watch and can change yourself. Then the app takes the depth map from Blender's camera. Six steps.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 15 minutes, the first time longer</li><li>Film <span data-film-len>0:55</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="blender" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/blender/poster.jpg" alt="The film: Build a scene in Blender" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Describe it, watch it, take the map.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol data-transcript>
+            <li><time>0:00</time>Build in Blender. No picture with the right pose? Have the scene built, and take its depth map.</li>
+            <li><time>0:08</time>On the depth road, press Build in Blender. The app finds your Blender, or installs one, with the add-ons and figures it needs.</li>
+            <li><time>0:17</time>Blender opens in a window of its own. Tell the assistant who stands where, the room, and the camera.</li>
+            <li><time>0:24</time>It builds step by step while you watch. Change anything by hand. It reads the scene again before every step, and never undoes you.</li>
+            <li><time>0:34</time>Each of its steps is one Control Z in Blender, which is more than most collaborators offer.</li>
+            <li><time>0:41</time>Take the depth map renders the camera twice. The grey picture becomes the reference, and the map goes to the depth road, held at Body volumes.</li>
+            <li><time>0:50</time>Describe it. Watch it. Take the map.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open the panel</a></li>
+            <li><a href="#step-2"><span>2</span>Set Blender up</a></li>
+            <li><a href="#step-3"><span>3</span>Describe the scene</a></li>
+            <li><a href="#step-4"><span>4</span>Watch, and change it</a></li>
+            <li><a href="#step-5"><span>5</span>Take the depth map</a></li>
+            <li><a href="#step-6"><span>6</span>Render, and come back</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job on a base model with a depth road: Anima, Krea 2, Qwen Image 2.1 or Illustrious, with a render size set. <a href="usage-img2img.html">img2img and the depth map</a> shows the road itself.</li>
+              <li>An AI service with your own key whose model can use tools: the assistant is the app's own and runs on the model you pick for it.</li>
+              <li>Blender 5.1 or newer, or about 400 MB of room for the app to install Blender 5.2.5, plus about 330 MB for its add-ons and the figures.</li>
+            </ul>
+            <p><b>Untested so far:</b> Built and tested against a real Blender on a Mac. It has never been driven by a real AI model and never run on Windows.</p>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open the panel</h2></header>
+            <p>Open img2img (<b>Ctrl+I</b>, <b>⌘I</b> on a Mac), switch <span class="ui">Use reference</span> on and take the reference as <span class="ui">Depth map</span>. Under the map stand its actions: <span class="ui">Read the map</span>, <span class="ui">Paint on it</span>, and <span class="ui">Build in Blender</span>. Without a reference selected, <span class="ui">Build in Blender</span> sits in the panel's head row instead.</p>
+            <figure class="shot"><a href="assets/usage/blender/01-entry.webp"><img src="assets/usage/blender/01-entry.webp" width="1388" height="680" alt="The Depth map pane of the img2img panel: the map as sent, and under it Read it again, Paint on it, Build in Blender, Keep it and Drop it" loading="lazy" decoding="async" /></a><figcaption>Build in Blender, beside the map's other actions.</figcaption></figure>
+            <p>The panel opens full width under the head row. It belongs to the job: another job has its own scene and its own conversation.</p>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Set Blender up</h2></header>
+            <p>The first time, the panel looks for Blender: in the usual install folders, in Steam, and in the app's own folder. What it finds decides the button.</p>
+            <ul>
+              <li><span class="ui">Install Blender (about 400 MB)</span> downloads Blender 5.2.5 for the app alone, checked against blender.org's checksum. <span class="ui">Choose Blender's folder…</span> points the app at one you already have.</li>
+              <li><span class="ui" style="white-space: normal">Set up Blender — the MCP add-on and MakeHuman figures (about 330 MB)</span> adds what the assistant needs: the add-on it talks through, and MakeHuman for Blender with the figures' skins, clothes and hair.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/blender/02-setup.webp"><img src="assets/usage/blender/02-setup.webp" width="1392" height="262" alt="The Blender panel saying Blender 5.1 or newer is needed, with Install Blender (about 400 MB) and Choose Blender's folder…" loading="lazy" decoding="async" /></a><figcaption>No Blender found yet: install one, or point at yours.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Your own Blender stays yours.</span> A Blender you choose keeps its normal settings; the app's own copy keeps its add-ons in its own folder.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Describe the scene</h2></header>
+            <p><span class="ui">Open in Blender</span> starts Blender in a window of its own and builds the job's starting scene: a ground, a camera, a sun. Then write to the assistant at the foot of the panel: who stands where, the room, the camera. <b>@char1</b> is the first person of the cast, <b>@char2</b> the second. <span class="ui">Paste picture</span> and <span class="ui">Add pictures</span> send a picture along, if the model can see.</p>
+            <figure class="shot"><a href="assets/usage/blender/03-panel.webp"><img src="assets/usage/blender/03-panel.webp" width="1392" height="852" alt="The Blender panel: the camera view of two grey figures by a café table on the left, the conversation with the assistant and its finished steps on the right, Take the depth map under the view" loading="lazy" decoding="async" /></a><figcaption>The camera view, the conversation, and each step the assistant took. (The browser preview stands in for Blender and for the AI here, so the view is a drawing and the head says no AI is set up.)</figcaption></figure>
+            <ul>
+              <li>The assistant places figures, poses them, adds props and a room, and sets the camera. The figures are MakeHuman figures with a standard rig, always adults.</li>
+              <li>The camera always has the job's shape. Change the render size, and the next view follows it.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Watch, and change it</h2></header>
+            <p>Blender is a normal window. Move a figure, turn the camera, delete the lamp: the assistant reads the scene again before every step, sees what you changed by hand, and never undoes it.</p>
+            <ul>
+              <li>Each step of the assistant is one <b>Ctrl+Z</b> in Blender, so you can take back exactly one of its steps.</li>
+              <li>The camera view in the panel refreshes after each step; <span class="ui">Refresh view</span> looks through the camera again after you moved something. <span class="ui">Copy</span> puts the view on the clipboard.</li>
+              <li>Close the panel when you like: the scene, the conversation and the view stay.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Take the depth map</h2></header>
+            <p><span class="ui">Take the depth map</span> renders Blender's camera twice: once as a plain grey picture, once as a depth map, white near and black far. Everything the take changed in Blender is put back afterwards.</p>
+            <figure class="shot narrow"><a href="assets/usage/blender/04-taken.webp"><img src="assets/usage/blender/04-taken.webp" width="1424" height="1760" alt="The img2img panel on the depth road with the scene's map as sent, the schedule chart, How long, How free, and Hold the picture at Body volumes" loading="lazy" decoding="async" /></a><figcaption>The depth road with the scene's map, held at Body volumes. (The map is a stand-in drawn for this page.)</figcaption></figure>
+            <ul>
+              <li>The grey picture is saved as a reference and selected; img2img goes on, on the depth road, with <span class="ui">Hold the picture</span> at <span class="ui">Body volumes</span>.</li>
+              <li>The map is the one Blender rendered, not a guess from the grey picture.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Render, and come back</h2></header>
+            <p>Render as always. The prompt says who the people are and what they wear; the map says where they stand. Not quite? Open the panel again: <span class="ui">Open in Blender</span> opens the job's own scene where you left it, the conversation goes on, and the next take replaces the map.</p>
+            <aside class="callout"><p><span class="runin">One scene per job.</span> Each job keeps its scene, its two pictures and the conversation in a folder of its own. The app saves its scene before it opens another job's, and will not leave a Blender file of yours with unsaved changes.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-layout-boxes.html"><span class="lab">Before this</span><b>Layout boxes</b></a>
+            <a class="nx" href="usage-canvas.html"><span class="lab">Next</span><b>Finishing a picture in the Canvas</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

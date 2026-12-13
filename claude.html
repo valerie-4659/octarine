@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Claude at the controls: Octarine as the host over MCP — Octarine</title>
+  <meta name="description" content="Octarine runs an MCP server. Claude Desktop or Claude Code plans a picture series through it, renders on your machines with your characters and jobs, looks at every picture and renders the misses again." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/claude.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/claude.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Claude at the controls: Octarine as the host over MCP" />
+  <meta property="og:description" content="Octarine runs an MCP server. Claude Desktop or Claude Code plans a picture series through it, renders on your machines with your characters and jobs, looks at every picture and renders the misses again." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Claude at the controls: Octarine as the host over MCP" />
+  <meta name="twitter:description" content="Octarine runs an MCP server. Claude Desktop or Claude Code plans a picture series through it, renders on your machines with your characters and jobs, looks at every picture and renders the misses again." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <link rel="stylesheet" href="css/claude.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/shot.js" defer></script>
+  <script src="js/claude.js" defer></script>
+</head>
+<body class="claude-page">
+  <a class="skip" href="#host">Skip the session</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a aria-current="page" href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="cl-hero" id="session" aria-labelledby="cl-h">
+      <div class="cl-wrap">
+        <div class="cl-words">
+          <h1 id="cl-h">Claude at the controls</h1>
+          <p class="cl-sub">Octarine is the host. Claude plans, renders, looks and adjusts through it.</p>
+          <p class="cl-lede">Octarine runs an MCP server on your computer. Connect Claude Desktop or Claude Code to it and describe a series. Claude works through the app: it reads your jobs and characters, writes each picture's Description, renders on your machine, looks at every picture and renders the misses again. The studio itself stays in Octarine.</p>
+          <p class="cl-hint js-only">Step through a session with Next. The tool names are the app's own.</p>
+        </div>
+
+        <figure class="relay" aria-label="A session between you, Claude and Octarine">
+          <div class="relay-crown">
+            <span class="legend">A session over MCP</span>
+            <span class="step-no js-only" aria-hidden="true"><b class="sn">0</b> of 7</span>
+            <div class="keys js-only">
+              <button class="rk k-back" type="button" disabled>Back</button>
+              <button class="rk k-next" type="button">Next</button>
+              <button class="rk k-again" type="button" hidden>Start again</button>
+            </div>
+          </div>
+
+          <div class="relay-body">
+            <!-- left: the conversation, printed on a teleprinter roll -->
+            <div class="unit roll-unit">
+              <p class="u-name">The conversation <span>Claude Desktop or Claude Code</span></p>
+              <div class="roll" tabindex="0" aria-label="The conversation">
+                <ol class="talk">
+                  <li class="t-sys" data-s="0"><span class="who">Link</span><p>Connected to Octarine on this computer. Its tools and its instructions are in.</p></li>
+                  <li class="t-you" data-s="1"><span class="who">You</span><p>Three pictures of Iris on the hill by the old tree, with my painted job. 3:2.</p></li>
+                  <li class="t-call" data-s="1"><span class="who">Tool</span><div><code class="fn">list_jobs</code><span class="args">query: "painted"</span></div></li>
+                  <li class="t-call" data-s="1"><span class="who">Tool</span><div><code class="fn">get_character</code><span class="args">character: "Iris", job: "Painted hills"</span></div></li>
+                  <li class="t-claude" data-s="1"><span class="who">Claude</span><p>Painted hills is open in the Builder, so it renders as it is set right now, with Iris as the job has her. Three ideas: a misty path at dawn, reading under the tree at noon, an overcast afternoon at the gate.</p></li>
+
+                  <li class="t-you" data-s="2"><span class="who">You</span><p>How long will that take?</p></li>
+                  <li class="t-call" data-s="2"><span class="who">Tool</span><div><code class="fn">render_time_estimate</code><span class="args">workflow: "Anima — Pipeline v1", pictures: 3</span></div></li>
+                  <li class="t-claude" data-s="2"><span class="who">Claude</span><p>About 38 seconds a picture on this computer at Final, so about two minutes for the three.</p></li>
+
+                  <li class="t-you" data-s="3"><span class="who">You</span><p>Go.</p></li>
+                  <li class="t-call" data-s="3"><span class="who">Tool</span><div><code class="fn">render_series</code><span class="args">job: "Painted hills", aspect_ratio: "3:2",
+characters: [{ character: "Iris", from_job: true }],
+images: [ "!ch1Look climbs a misty path towards the old tree at dawn …", 2 more ]</span></div></li>
+
+                  <li class="t-call" data-s="4"><span class="who">Tool</span><div><code class="fn">get_results</code><span class="args">job_ids: [3 renders]</span></div></li>
+                  <li class="t-claude" data-s="4"><span class="who">Claude</span><p>Picture 2 is right. Picture 1: her coat came out blue; her card says green. Picture 3 misses the main thing: the old tree is not there.</p></li>
+
+                  <li class="t-call" data-s="5"><span class="who">Tool</span><div><code class="fn">rerender</code><span class="args">job_id: picture 3, reason: "the tree is missing",
+description: "The lone old tree by the gate, and !ch1Look leaning on the gate beside it …"</span></div></li>
+                  <li class="t-call" data-s="5"><span class="who">Tool</span><div><code class="fn">rerender</code><span class="args">job_id: picture 1, reason: "coat colour",
+characters: [{ person: 1, outfit: "a knee-length green wool coat with a belt" }]</span></div></li>
+                  <li class="t-claude" data-s="5"><span class="who">Claude</span><p>Round 1 for pictures 1 and 3, on the next seed. The tree comes first in the Description now. Your first attempts stay.</p></li>
+
+                  <li class="t-call" data-s="6"><span class="who">Tool</span><div><code class="fn">get_attempts</code><span class="args">job_id: picture 3</span></div></li>
+                  <li class="t-claude" data-s="6"><span class="who">Claude</span><p>Met in all three: the green coat in 1, the tree back in 3. Here are both attempts of each side by side, and the files.</p></li>
+
+                  <li class="t-you" data-s="7"><span class="who">You</span><p>Keep the gate one as a job of its own.</p></li>
+                  <li class="t-call" data-s="7"><span class="who">Tool</span><div><code class="fn">save_as_job</code><span class="args">from_render: picture 3, name: "Iris at the gate"</span></div></li>
+                  <li class="t-claude" data-s="7"><span class="who">Claude</span><p>Saved as a new job on your Job Deck. Painted hills is as it was.</p></li>
+                </ol>
+              </div>
+            </div>
+
+            <!-- the patch cable between the two -->
+            <div class="cable" aria-hidden="true"><span class="jack j1"></span><span class="wire"><i class="pulse"></i></span><span class="tag">MCP</span><span class="jack j2"></span></div>
+
+            <!-- right: Octarine, the host -->
+            <div class="unit host">
+              <p class="u-name">Octarine <span>the host, on your computer</span></p>
+              <ul class="plates">
+                <li data-k="characters"><i class="lamp" aria-hidden="true"></i><span class="pl-l">Characters</span><span class="pl-v"><span class="ava"><img src="assets/img/iris-outfit-everyday.webp" alt="" width="900" height="1342" loading="lazy" decoding="async" /></span>Iris</span></li>
+                <li data-k="jobs"><i class="lamp" aria-hidden="true"></i><span class="pl-l">Jobs</span><span class="pl-v"><span class="job-v">Painted hills · open</span><span class="job-new">+ Iris at the gate</span></span></li>
+                <li data-k="models"><i class="lamp" aria-hidden="true"></i><span class="pl-l">Models</span><span class="pl-v">my-anima-checkpoint</span></li>
+                <li data-k="machines"><i class="lamp" aria-hidden="true"></i><span class="pl-l">Machines</span><span class="pl-v">This computer</span></li>
+              </ul>
+
+              <ol class="frames">
+                <li class="frame" data-f="1">
+                  <div class="win"><img src="assets/img/hill-painted-c.webp" alt="Picture 1: Iris on a misty path towards the old tree at dawn, in her green coat" width="900" height="600" decoding="async" /><span class="grain" aria-hidden="true"></span>
+                    <span class="kept"><img src="assets/img/hill-painted-c-bluecoat.webp" alt="The first attempt, kept: the coat came out blue" width="900" height="600" loading="lazy" decoding="async" /><span>Round 0 · kept</span></span>
+                  </div>
+                  <p class="f-foot"><b>1</b><span class="f-tag met">Round 1 · met</span></p>
+                </li>
+                <li class="frame" data-f="2">
+                  <div class="win"><img src="assets/img/hill-painted-d.webp" alt="Picture 2: Iris reading under the tree at midday" width="900" height="600" decoding="async" /><span class="grain" aria-hidden="true"></span>
+                  </div>
+                  <p class="f-foot"><b>2</b><span class="f-tag met">Met</span></p>
+                </li>
+                <li class="frame" data-f="3">
+                  <div class="win"><img src="assets/img/hill-painted-f.webp" alt="Picture 3: Iris at a gate beside the old tree on an overcast afternoon" width="900" height="600" decoding="async" /><span class="grain" aria-hidden="true"></span>
+                    <span class="kept"><img src="assets/img/hill-painted-f-notree.webp" alt="The first attempt, kept: the tree is missing" width="900" height="600" loading="lazy" decoding="async" /><span>Round 0 · kept</span></span>
+                  </div>
+                  <p class="f-foot"><b>3</b><span class="f-tag met">Round 1 · met</span></p>
+                </li>
+              </ol>
+
+              <div class="crt">
+                <p class="crt-l">Calls answered</p>
+                <ol class="log">
+                  <li data-s="0"><b>initialize</b> Octarine · its short instructions</li>
+                  <li data-s="0"><b>tools/list</b> the app’s tools, by name</li>
+                  <li data-s="1"><b>list_jobs</b> Painted hills · open in the Builder · Anima · Iris</li>
+                  <li data-s="1"><b>get_character</b> Iris: her card in words, her variants, her avatar</li>
+                  <li data-s="2"><b>render_time_estimate</b> 38 s median · 24–61 s · 40 pictures · this computer, Final</li>
+                  <li data-s="3"><b>render_series</b> 3 renders queued · Gallery, “Claude” card · Claude’s folder</li>
+                  <li data-s="4"><b>get_results</b> 3 pictures, each after its base pass</li>
+                  <li data-s="5"><b>rerender</b> round 1 of 3 · seed + 1 · the first picture stays</li>
+                  <li data-s="5"><b>rerender</b> round 1 of 3 · person 1’s outfit · the first picture stays</li>
+                  <li data-s="6"><b>get_attempts</b> 2 attempts · one numbered contact sheet</li>
+                  <li data-s="7"><b>save_as_job</b> new job “Iris at the gate” · Painted hills unchanged</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <div class="relay-foot">
+            <p class="readout" aria-live="polite">The whole session as it ends: three pictures, two of them rendered again, every first attempt kept, and the setup saved as a new job.</p>
+          </div>
+          <figcaption class="relay-cap">A scripted session. The tool names and what they do are the app's; the job, the times and the answers are written for this page, and the pictures are illustrations, not Octarine output.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet host-sheet" id="host" aria-labelledby="host-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The host and the guest</p>
+          <h2 id="host-h">Everything stays in Octarine.</h2>
+          <p>Claude does not get a copy of your studio. It asks the app, and the app answers from what it holds and renders on your ComfyUI. What Claude adds is the planning, the writing and a second pair of eyes on every picture.</p>
+        </header>
+        <table class="ledger">
+          <thead><tr><th scope="col"><span class="vh">What</span></th><th scope="col">Octarine holds</th><th scope="col">Claude does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Characters</th><td>Her card, her variants, her avatar. The app writes her look and her body into the prompt.</td><td>Reads her card whole and writes <code>!ch1Look</code> where she enters the picture. It never describes her itself.</td></tr>
+            <tr><th scope="row">Jobs</th><td>Checkpoint, workflow, LoRAs, settings. A job open in the Builder renders as it is set now, saved or not.</td><td>Names the job to render with. Another checkpoint, size or person is for that render only; a job is never changed.</td></tr>
+            <tr><th scope="row">Models</th><td>The checkpoint library, and how each model wants to be written to: sentences or tags.</td><td>Writes each Description the way the job's model reads it, and keeps your rough words beside its version.</td></tr>
+            <tr><th scope="row">Machines</th><td>Your ComfyUI renders, or a Comfy Cloud job on your own account.</td><td>Asks how long a series will take, and starts, restarts or stops ComfyUI when you ask it to.</td></tr>
+            <tr><th scope="row">Pictures</th><td>Every finished picture in the Gallery on a “Claude” card, and copied into Claude's folder, one subfolder per story.</td><td>Gets each picture back to look at. Claude Desktop shows no pictures inside a tool's answer, so Claude sends you the files and contact sheets.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sheet connect-sheet" id="connect" aria-labelledby="con-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Connecting</p>
+          <h2 id="con-h">One click, one restart.</h2>
+          <p>Settings › Phone &amp; other apps › Claude (MCP). The section starts with a short guide, “How to use it”, that ticks off each step it can see.</p>
+        </header>
+        <ol class="steps">
+          <li><span class="st-n" aria-hidden="true">1</span><div><h3>Connect Claude Desktop</h3><p>The button writes the app's entry into Claude Desktop's config. Every other server in that file stays, and a broken file is left alone. It also switches “Claude may render” on. For Claude Code, “Copy the command” and paste it once into a terminal: the same bridge.</p></div></li>
+          <li><span class="st-n" aria-hidden="true">2</span><div><h3>Restart Claude Desktop once</h3><p>Quit it completely, also from the tray or the menu bar, and open it again. On Windows the bridge runs on PowerShell and stays connected through app updates; elsewhere, reopen Claude Desktop once after an update.</p></div></li>
+          <li><span class="st-n" aria-hidden="true">3</span><div><h3>Start ComfyUI</h3><p>With the lamp in the sidebar, or ask Claude to start it.</p></div></li>
+          <li><span class="st-n" aria-hidden="true">4</span><div><h3>Tell Claude what to render</h3><p>In any language. You name the job (or workflow and checkpoint), the size and who is in it; Claude writes each picture's Description.</p></div></li>
+        </ol>
+        <p class="note">Only from this computer. The app answers on this computer alone and only with its token, never from the network. Switch “Claude may render” off and every call is refused.</p>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/claude-connect.jpg"><img src="assets/shots/claude-connect.jpg" width="1968" height="806" alt="Settings, Claude (MCP): the folded guide “How to use it”, Claude Desktop marked Connected with Connect again, Disconnect and Open its folder, Story setups, and Claude may render switched on" loading="lazy" decoding="async" /></a>
+          <figcaption>Settings › Phone &amp; other apps › Claude (MCP), connected. The real app screen, with demo paths.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet loop-sheet" id="loop" aria-labelledby="loop-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Looking, and rendering again</p>
+          <h2 id="loop-h">It looks at every picture.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Claude gets every picture back and judges it before you do. On your own ComfyUI it sees each one after its base pass, so a broken picture can be started again at once, while the first one finishes.</p>
+        </header>
+        <div class="loop-grid">
+          <ol class="rules">
+            <li><span class="r-n" aria-hidden="true">1</span><div><h3>The main thing first</h3><p>Claude names the main thing you asked for and checks it first on every picture. “About to kiss” counts as missed, and a picture that misses is never called good.</p></div></li>
+            <li><span class="r-n" aria-hidden="true">2</span><div><h3>Up to three rounds by itself</h3><p>While something is missed, Claude cleans the Description (drops what contradicts it, puts the action first) and renders again on the next seed without asking. Three rounds per picture; the app refuses a fourth. Then Claude shows you every attempt, says honestly what is met and what is not, and asks.</p></div></li>
+            <li><span class="r-n" aria-hidden="true">3</span><div><h3>Nothing thrown away</h3><p>The earlier picture stays, and a render still running finishes. Claude discards one only when you say so, and then to the trash.</p></div></li>
+            <li><span class="r-n" aria-hidden="true">4</span><div><h3>One person, not the whole picture</h3><p>When one person's framing, stance, gaze or outfit is off, <code>rerender</code> changes just her, as a round of the same picture, instead of starting over.</p></div></li>
+            <li><span class="r-n" aria-hidden="true">5</span><div><h3>Hints, never a stop</h3><p>The app's own prompt checks come back as hints: a word written twice, a person nobody plays, a placeholder that does not exist. They never block a render.</p></div></li>
+            <li><span class="r-n" aria-hidden="true">6</span><div><h3>The right preset</h3><p>A workflow's setting preset by name; and when everyone in a picture is a close-up and the workflow has a “Shot” preset for close-ups, that one is taken by itself.</p></div></li>
+          </ol>
+          <figure class="sheet-print" aria-label="The attempts of one picture, as a numbered contact sheet">
+            <div class="sp-paper">
+              <p class="sp-h"><span>get_attempts</span><span>Picture 3 · 2 attempts</span></p>
+              <div class="sp-cells">
+                <div class="sp-cell"><img src="assets/img/hill-painted-f-notree.webp" alt="Attempt 1: Iris at the gate, but the tree is missing" width="900" height="600" loading="lazy" decoding="async" /><p><b>1</b> Round 0 · the tree is missing</p></div>
+                <div class="sp-cell pick"><img src="assets/img/hill-painted-f.webp" alt="Attempt 2: the tree is back beside the gate" width="900" height="600" loading="lazy" decoding="async" /><p><b>2</b> Round 1 · seed + 1 · met</p></div>
+              </div>
+            </div>
+            <figcaption>One picture's attempts on one numbered sheet, with what each round fixed. An illustration.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet studio-sheet" id="studio" aria-labelledby="st-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Your jobs and characters</p>
+          <h2 id="st-h">Read whole, saved as new.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Claude sees your studio the way you set it up, not a summary of it. And when a setup works, it can keep it the way you would.</p>
+        </header>
+        <div class="studio-grid">
+          <dl class="reads">
+            <div><dt><code>list_jobs</code>, <code>get_job</code></dt><dd>Your jobs newest first, in short rows: base model, checkpoint, size, who is in it, which LoRAs are on, and which one is open. One job read whole: its Description, Style Block, reference, every person as the job has her, its LoRAs.</dd></div>
+            <div><dt><code>list_characters</code>, <code>get_character</code></dt><dd>Her card in words, each variant and what it changes, and her avatar as a picture. A whole cast as one numbered sheet of avatars.</dd></div>
+            <div><dt><code>list_workflows</code></dt><dd>Each workflow's stages, its presets and when to take them, and what it can do: depth, placed boxes, a picture to start from.</dd></div>
+            <div><dt><code>save_as_job</code></dt><dd>A setup that works becomes a new job, through the Job Deck's own copy: the job behind the render, with that picture's Description and people, and any workflow, checkpoint, size or LoRAs you name. A name that is taken is refused; an existing job is never overwritten.</dd></div>
+          </dl>
+          <div class="cards" aria-label="A setup saved as a new job">
+            <div class="icard old"><p class="ic-l">Job</p><p class="ic-n">Painted hills</p><ul><li>Anima — Pipeline v1</li><li>my-anima-checkpoint</li><li>Iris, Sora</li></ul><p class="ic-s">Unchanged</p></div>
+            <div class="icard new"><p class="ic-l">New job</p><p class="ic-n">Iris at the gate</p><ul><li>Anima — Pipeline v1</li><li>my-anima-checkpoint · 3:2</li><li>Iris · the Description of picture 3</li></ul><p class="ic-s">From the render</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet mix-sheet" id="mix" aria-labelledby="mix-h">
+      <div class="sheet-in mix-in">
+        <div class="mix-words">
+          <p class="sec">Mix from the chat</p>
+          <h2 id="mix-h">A draft first. Apply on your word.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Say in one message which picture is the base and what comes from which other one (outfit, pose, light), and who plays the person. Claude wires the job's Mix Board in Octarine, and the board opens on your screen. Asked for a draft, the board renders one and Claude shows it to you.</p>
+          <p>Apply happens when you press it on the board, or when you tell Claude “apply it” in the chat. Never before. A question the board asks about a locked input is never answered for you.</p>
+          <p>The pictures can come from anywhere: the clipboard, the drop folder, a link, a file path, your Images. A picture with several people: Claude asks which of your characters plays which person, and starts nothing until you say.</p>
+        </div>
+        <div class="board" aria-label="The Mix Board, wired from the chat">
+          <p class="b-h"><span class="legend">Mix Board · Painted hills</span><span class="b-state">Draft rendered · not applied</span></p>
+          <div class="b-row">
+            <div class="b-in"><img src="assets/img/s/hill-painted-d.webp" alt="" width="560" height="374" loading="lazy" decoding="async" /><p><b>Base</b> Picture 2</p></div>
+            <div class="b-in"><img src="assets/img/s/hill-painted-c.webp" alt="" width="560" height="374" loading="lazy" decoding="async" /><p><b>Lighting</b> from picture 1</p></div>
+            <div class="b-in b-who"><img src="assets/img/iris-outfit-everyday.webp" alt="" width="900" height="1342" loading="lazy" decoding="async" /><p><b>Played by</b> Iris</p></div>
+          </div>
+          <svg class="b-wires" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0 C50 26 150 14 150 40" /><path d="M150 0 L150 40" /><path d="M250 0 C250 26 150 14 150 40" /></svg>
+          <div class="b-out">
+            <p class="b-desc"><span class="legend">Description, if applied</span>The base's words, with the light of picture 1 and Iris in the person's place.</p>
+            <span class="apply" aria-hidden="true">Apply<small>waits for your word</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet time-sheet" id="time" aria-labelledby="time-h">
+      <div class="sheet-in time-in">
+        <div class="time-words">
+          <p class="sec">Render times</p>
+          <h2 id="time-h">How long will it take?<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Octarine keeps the run time of the last 40 finished ComfyUI pictures for each workflow, machine and mode (Draft, Quality, Final). That is the time a picture ran, not the time it waited in a queue. Ask Claude “how long?” and it answers from that record: the median, the usual range and, for a series, the total, with your machines working side by side when you have several.</p>
+          <p>Fewer than three pictures recorded, and there is no number, only “not enough renders yet”.</p>
+        </div>
+        <div class="dial-plate" aria-label="A render-time answer, with demo numbers">
+          <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+          <p class="dp-l"><code>render_time_estimate</code></p>
+          <p class="dp-k">Anima — Pipeline v1 · This computer · Final</p>
+          <div class="dp-meter" aria-hidden="true"><span class="dp-range"></span><span class="dp-med"></span><span class="dp-t t0">0 s</span><span class="dp-t t1">60 s</span><span class="dp-t t2">90 s</span></div>
+          <dl class="dp-read">
+            <div><dt>Median</dt><dd>38 s</dd></div>
+            <div><dt>Usual range</dt><dd>24–61 s</dd></div>
+            <div><dt>Recorded</dt><dd>40 pictures</dd></div>
+            <div><dt>3 pictures</dt><dd>about 2 min</dd></div>
+          </dl>
+          <p class="dp-demo">Demo numbers</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet kit-sheet" id="kit" aria-labelledby="kit-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">What the server brings along</p>
+          <h2 id="kit-h">Instructions, skills, prompts.</h2>
+          <p>Claude learns how to work with Octarine from the app itself, so it follows the same steps the app was built around.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Short instructions.</span> The server's own instructions hold only the rules that matter most: placeholders for people, no body words, outfit and place as fields, what needs your OK, the adjust loop. Claude reads the rest when it needs it, through <code>help</code> and a topic (rendering, stories, cast, writing, mix, seeds, repair and more).</p>
+          <p><span class="runin">Writing for a model.</span> Ask Claude how to write for a model and it reads that model's own rules from the app, with the frame table, and writes by them. <code>rewrite_for_model</code> turns rough words into the model's form and keeps yours beside it.</p>
+          <p><span class="runin">Prompts to start from.</span> New picture, Mix pictures, Seed test, Continue a story, Illustrate a text: offered to Claude as ready prompts.</p>
+          <p><span class="runin">Skills and export.</span> Export skills makes one ZIP per skill, for Customize › Skills in Claude. Export Cowork plugin makes one ZIP with all of them and the connection, for Cowork and Claude Code on this computer. Neither ZIP holds the token.</p>
+          <p><span class="runin">Two folders.</span> Claude's folder gets a copy of every finished picture, one subfolder per story. Put a picture into the drop folder and tell Claude “drop:latest”; it also takes the clipboard and any file path.</p>
+          <p><span class="runin">What waits for your word.</span> Apply on the Mix Board. Discarding a picture. Anything that costs money on a service: the app tells Claude to name the price and wait for your OK, and a paid video goes only with the price confirmed.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/claude-folders.jpg"><img src="assets/shots/claude-folders.jpg" width="1968" height="809" alt="Settings, Claude (MCP), lower half: Claude's folder and Drop folder with their paths, Skills for Claude with Export skills and Export Cowork plugin, and Claude Code with Copy the command" loading="lazy" decoding="async" /></a>
+          <figcaption>The rest of the section: Claude's folder, the drop folder, the skills to export and the Claude Code command. The real app screen, with demo paths.</figcaption>
+        </figure>
+        <div class="next">
+          <a class="key cream" href="hud.html"><span class="arrow">←</span> Floating HUD</a>
+          <a class="key cream" href="usage-claude.html">How-to: Claude through Octarine <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

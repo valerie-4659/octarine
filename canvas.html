@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Canvas: layers, repairs, a finished picture — Octarine</title>
+  <meta name="description" content="A layered editor for the pictures you made: masks, select the subject, crop, black and white, repair one spot with the picture's own LoRAs, edit with an instruction." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/canvas.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/canvas.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Canvas: layers, repairs, a finished picture" />
+  <meta property="og:description" content="A layered editor for the pictures you made: masks, select the subject, crop, black and white, repair one spot with the picture's own LoRAs, edit with an instruction." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Canvas: layers, repairs, a finished picture" />
+  <meta name="twitter:description" content="A layered editor for the pictures you made: masks, select the subject, crop, black and white, repair one spot with the picture's own LoRAs, edit with an instruction." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <link rel="stylesheet" href="css/canvas.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/picgen.js" defer></script>
+  <script src="js/shot.js" defer></script>
+  <script src="js/canvas.js" defer></script>
+</head>
+<body class="canvas-page">
+  <a class="skip" href="#easel">Skip the light box</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a aria-current="page" href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="lb-sec" id="lightbox" aria-labelledby="c-h">
+      <div class="lb-wrap">
+        <div class="lb-words">
+          <h1 id="c-h">Canvas</h1>
+          <p class="lb-sub">Finish the picture. Not a new one.</p>
+          <p class="lb-lede">A layered editor for the pictures you made: layers and masks, selections, crop, colour, black and white, text. Repair one spot, edit with an instruction, enlarge it. And every Canvas save is a new version beside your render, never over it.</p>
+          <div class="layers" role="group" aria-label="Layers">
+            <p class="ly-head">Layers <span class="ly-top">top first</span></p>
+            <ol class="ly-list"></ol>
+          </div>
+          <button class="key cream js-only explode-k" type="button" aria-pressed="false">Pull the layers apart</button>
+        </div>
+        <div class="lightbox">
+          <div class="lb-frame">
+            <span class="pegbar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="glass-lb">
+              <div class="cels" aria-label="The picture, made of its layers" role="img"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="easel" aria-labelledby="ea-h">
+      <div class="sheet-in ea">
+        <div class="ea-copy">
+          <p class="sec">Select, crop</p>
+          <h2 id="ea-h">Mark what matters.</h2>
+          <p>Select subject puts a mask around the person in the picture. Click an object with the Object tool and it is selected, in the size you pick. Then crop to any ratio, your own included: 5:2, 16:9, or whatever the place it is going wants. Rotate and mirror are one press each.</p>
+          <div class="tools" role="group" aria-label="Tools on the easel">
+            <button class="tool" type="button" data-t="subject" aria-pressed="false">Select subject</button>
+            <button class="tool" type="button" data-t="object" aria-pressed="false">Object: click the tree</button>
+            <span class="sizes" role="group" aria-label="Selection size"><button type="button" data-s="0" aria-pressed="false">Small</button><button type="button" data-s="1" aria-pressed="true">Medium</button><button type="button" data-s="2" aria-pressed="false">Large</button></span>
+          </div>
+          <div class="tools" role="group" aria-label="Crop ratio">
+            <span class="tl">Crop</span>
+            <button class="ratio" type="button" data-r="0" aria-pressed="true">Free</button>
+            <button class="ratio" type="button" data-r="1" aria-pressed="false">1:1</button>
+            <button class="ratio" type="button" data-r="0.8" aria-pressed="false">4:5</button>
+            <button class="ratio" type="button" data-r="1.7778" aria-pressed="false">16:9</button>
+            <button class="ratio" type="button" data-r="2.5" aria-pressed="false">5:2</button>
+          </div>
+        </div>
+        <div class="easel">
+          <div class="cx-frame">
+            <div class="cx-crown"><span class="cx-legend">Easel</span><span class="cx-leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="cx-view">
+              <div class="stage-e">
+                <img class="ea-img" src="assets/img/hill-painted-b.webp" width="1600" height="1074" alt="A painted picture: Iris in a green coat on a hilltop at dusk beside a wind-bent tree" loading="lazy" decoding="async" />
+                <svg class="ea-over" viewBox="0 0 800 537" preserveAspectRatio="none" aria-hidden="true"></svg>
+                <div class="crop" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></div>
+              </div>
+            </div>
+          </div>
+          <p class="ea-read" aria-live="polite">Pick a tool.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="bw" aria-labelledby="bw-h">
+      <div class="sheet-in bw">
+        <div class="bw-pic">
+          <div class="cx-frame">
+            <div class="cx-crown"><span class="cx-legend">Darkroom</span><span class="cx-leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="cx-view">
+              <img class="bw-img" src="assets/img/roses-bw-source.webp" width="1000" height="667" alt="A painted portrait of Iris among roses, in black and white" loading="lazy" decoding="async" />
+            </div>
+          </div>
+          <svg class="bw-defs" width="0" height="0" aria-hidden="true" focusable="false">
+            <filter id="bw-filter" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+              <feColorMatrix id="bw-mix" type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0" />
+              <feComponentTransfer id="bw-tone">
+                <feFuncR type="table" tableValues="0 1" /><feFuncG type="table" tableValues="0 1" /><feFuncB type="table" tableValues="0 1" />
+              </feComponentTransfer>
+            </filter>
+          </svg>
+          <p class="bw-read" aria-live="polite">Neutral filter, no toning.</p>
+        </div>
+        <div class="bw-copy">
+          <p class="sec">Colour, and the lack of it</p>
+          <h2 id="bw-h">A darkroom with no smell.</h2>
+          <p>Curves, levels, HSL, colour wheels, grain and looks for colour. For black and white, a mixer: a colour filter in front of the lens, then a toning bath, exactly as the old printers did it, minus the fixer on your sleeves.</p>
+          <div class="gels" role="group" aria-label="Colour filter">
+            <span class="tl">Filter</span>
+            <button class="gel" type="button" data-f="neutral" aria-pressed="true" style="--g:#d9d5ca">Neutral</button>
+            <button class="gel" type="button" data-f="red" aria-pressed="false" style="--g:#c8402a">Red</button>
+            <button class="gel" type="button" data-f="orange" aria-pressed="false" style="--g:#de8f3a">Orange</button>
+            <button class="gel" type="button" data-f="yellow" aria-pressed="false" style="--g:#e3c24a">Yellow</button>
+            <button class="gel" type="button" data-f="green" aria-pressed="false" style="--g:#5e9c62">Green</button>
+            <button class="gel" type="button" data-f="blue" aria-pressed="false" style="--g:#4f7fc4">Blue</button>
+          </div>
+          <div class="gels" role="group" aria-label="Toning">
+            <span class="tl">Toning</span>
+            <button class="bath" type="button" data-t="none" aria-pressed="true">None</button>
+            <button class="bath" type="button" data-t="sepia" aria-pressed="false">Sepia</button>
+            <button class="bath" type="button" data-t="selenium" aria-pressed="false">Selenium</button>
+            <button class="bath" type="button" data-t="cyanotype" aria-pressed="false">Cyanotype</button>
+            <button class="bath" type="button" data-t="platinum" aria-pressed="false">Platinum</button>
+            <button class="bath" type="button" data-t="split" aria-pressed="false">Split</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="repair" aria-labelledby="fin-h">
+      <div class="sheet-in fin">
+        <div class="fin-pad">
+          <div class="cx-frame">
+            <div class="cx-crown"><span class="cx-legend">Repair pad</span><span class="cx-leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="cx-view">
+              <div class="pad">
+                <canvas class="pad-cv" width="960" height="644" aria-label="A painted landscape with Iris by an oak tree. The repair pad below paints over a part of it; that part is repaired." role="img">A painted landscape with Iris by an oak tree.</canvas>
+                <canvas class="pad-mask" width="960" height="644" tabindex="0" role="application" aria-label="Repair pad. Arrow keys move the brush, Enter or Space repairs the spot under it."></canvas>
+                <span class="pad-brush" aria-hidden="true"></span>
+                <span class="pad-tip js-only" aria-hidden="true">Paint over anything. Let go to repair it.</span>
+              </div>
+            </div>
+          </div>
+          <div class="pad-bar js-only">
+            <p class="pad-read" aria-live="polite">The brush is loaded. Drag over anything, or use the arrow keys and Enter.</p>
+            <div class="pad-keys">
+              <button class="key cream pad-spot" type="button">Repair this spot</button>
+              <button class="key cream pad-reset" type="button">Start over</button>
+            </div>
+          </div>
+        </div>
+        <div class="fin-copy">
+          <p class="sec">Repair, Refine, Edit</p>
+          <h2 id="fin-h">Repair a spot, not the picture.</h2>
+          <p>Paint a mask over what went wrong and only that area is rendered again, with the picture's own LoRAs. Ready recipes know the usual suspects: a face, hands, eyes, an outfit, detail. Words like "remove" are understood: the spot is filled from around it first, then smoothed.</p>
+          <p>Edit takes an instruction instead of a mask, on models that can edit, and every edit lands as a layer of its own. When a repair is done, send it on to the Final render.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="hand" aria-labelledby="hd-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Text, colour, palette</p>
+          <h2 id="hd-h">Words and colours stay in hand.</h2>
+          <p>Everything you add is a layer you can come back to, until you save.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Text stays text.</span> Click for words at a point, or drag a side for a box that wraps. A bar sits at the words with font, weight, size, colour and alignment; step through the fonts with the arrow keys and see each one on the picture. Drag a corner and the size follows. Outline, shadow, a gradient fill and six ready looks are one press away, and the layer is still editable text.</p>
+          <p><span class="runin">The colour in hand</span> is named in the options bar after the tool, for the brush, fill, gradient, noise and eyedropper, and the cursor wears it. Under the picker is a palette: press plus to keep the colour, and it is there next time, up to forty of them.</p>
+          <p><span class="runin">Recolour.</span> Select the eyes, or a coat, and press Recolour. It is a layer that keeps the picture's own light and shadow, so folds and highlights survive. Brightness stays the picture's, so black, white and grey are for a repair.</p>
+          <p><span class="runin">Versions.</span> Save writes <code>name_v1.png</code>, then <code>_v2</code>, beside the render. In the Gallery you mark the one that counts as final, and the rest can go to the bin together.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="usage-canvas.html">How-to: Finishing a picture in the Canvas <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-repair.html">How-to: Repairing one place <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">And then, bigger</p>
+          <h2 id="mo-h">Enlarge has a station of its own.</h2>
+          <p>Engines from faithful to inventive, regions painted before the render, runs to compare and stack. <a class="more" href="enlarge.html">Enlarge</a></p>
+        </header>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/canvas.jpg"><img src="assets/shots/canvas.jpg" width="1800" height="1125" alt="The real Canvas: a picture open at 61 percent, the tool column, rulers, the Navigator, the Tool, Repair, Adjust and Lens tabs, and the Layers panel" loading="lazy" decoding="async" /></a>
+          <figcaption>The real Canvas, with the picture from the app's own demo.</figcaption>
+        </figure>
+        <p class="note">The paintings on this page were made for the website with AI image models, to show the idea; see the credits.</p>
+        <div class="next">
+          <a class="key cream" href="builder.html"><span class="arrow">←</span> The Prompt Builder</a>
+          <a class="key cream" href="enlarge.html">Enlarge <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

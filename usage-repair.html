@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Repairing one place — Octarine</title>
+  <meta name="description" content="Fix a face, hands, eyes or an outfit piece: pick the part or paint a mask, let a recipe set the repair up, and have the repaired picture replace its render." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-repair.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-repair.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Repairing one place" />
+  <meta property="og:description" content="Fix a face, hands, eyes or an outfit piece: pick the part or paint a mask, let a recipe set the repair up, and have the repaired picture replace its render." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Repairing one place" />
+  <meta name="twitter:description" content="Fix a face, hands, eyes or an outfit piece: pick the part or paint a mask, let a recipe set the repair up, and have the repaired picture replace its render." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    .u-tip { margin: 1rem 0 1.2rem 3.6rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--ink-3); font-family: var(--display); font-size: .88rem; line-height: 1.5; color: var(--ink-2); }
+    @media (max-width: 760px) { .u-tip { margin-left: 0; } }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Finishing, 2 of 3</p>
+        <h1 id="a-h">Repairing one place</h1>
+        <p class="u-dek">Paint over it, and only that place is rendered again.</p>
+        <p class="u-lede">A render is nearly right and one place is not: a hand, an eye, a mark on the forehead. A repair renders that place again and leaves the rest of the picture alone. Six steps, from the door to what happens to your render afterwards.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 7 minutes</li><li>Film <span data-film-len>1:03</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="repair" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/repair/poster.jpg" alt="The film: Repairing one place" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Paint it. Repair it. Keep it.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Repairing one place. Paint over what went wrong, and only that place is rendered again.</li>
+            <li><time>0:06</time>In the Canvas, the Repair tab holds the setup: a row of changes on top, recipes under it, then what to fix.</li>
+            <li><time>0:13</time>Under Change, pick hair colour, haircut, eye colour, expression, another face, or an outfit piece. The part is selected for you.</li>
+            <li><time>0:23</time>Or paint the mask yourself. A card appears beside it, with the strength, the variants, and Generate.</li>
+            <li><time>0:29</time>A recipe, Face, Hands, Eyes, Outfit or Detail, sets the strength, the variants, the ring and the words, and says what it set. Change any of it.</li>
+            <li><time>0:40</time>Write remove, and the spot is filled from around it first, then smoothed in. Your words are left out.</li>
+            <li><time>0:46</time>From the Builder&#8217;s repair bench, the repaired picture replaces its render. Nothing keeps the original, and the Repaired mark shows where the changes were. The Canvas saves a new version beside it.</li>
+            <li><time>0:57</time>Paint it. Repair it. Keep it.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Where the doors are</a></li>
+            <li><a href="#step-2"><span>2</span>Change: the part is selected for you</a></li>
+            <li><a href="#step-3"><span>3</span>Or paint the mask yourself</a></li>
+            <li><a href="#step-4"><span>4</span>A recipe sets the repair up</a></li>
+            <li><a href="#step-5"><span>5</span>Remove means remove</a></li>
+            <li><a href="#step-6"><span>6</span>A repair replaces its render</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A render to repair: the picture of a job (<a href="usage-first-render.html">Your first render</a>), or one you opened in the Canvas.</li>
+              <li>A repair is a render: it needs a ComfyUI (on this PC, a cloud PC or Comfy Cloud) that can run an inpaint workflow. The bench tells you which step stops it if it cannot.</li>
+              <li>What the Canvas does besides repairing: <a href="usage-canvas.html">Finishing a picture in the Canvas</a>.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Where the doors are</h2></header>
+            <p>A repair always starts from a render, and every door asks one question: can this picture be sent to a repair model now? In the Builder those doors are the wand on a preview tile, <span class="ui">Repair</span> on the AI check's badge, <span class="ui">Repair</span> in the lightbox, and the Repair door in the head on the newest render. In the Canvas it is the <span class="ui">Repair</span> tab. The door is always drawn: where nothing can be sent yet, the bench opens anyway and names the step that stops it.</p>
+            <p>Each door hands over the prompt that picture was rendered with, not the Builder's live one. Four repair workflows ship with the app, already tagged, so nothing asks you to tag or bind anything; the workflow and the checkpoint are yours to pick. The repair also uses the LoRAs the picture was rendered with, on the same backend and base model, so faces and anatomy do not come from the bare checkpoint. <span class="ui">Repair</span> sits beside <span class="ui">Refine</span> and <span class="ui">Edit</span>, the other two jobs of the same tab.</p>
+            <figure class="shot"><a href="assets/usage/repair/01-repair-tab.webp"><img src="assets/usage/repair/01-repair-tab.webp" width="2490" height="1800" alt="The Canvas with the Repair tab open: the CHANGE row, the RECIPE row, the Repair, Refine and Edit jobs, the variants and the words for what to fix" loading="lazy" decoding="async" /></a><figcaption>The Repair tab: Change, Recipe, then the job and its words.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Change: the part is selected for you</h2></header>
+            <p>The top row of the tab is headed <span class="ui">CHANGE</span>: <i>pick what to change, it is selected for you</i>. <span class="ui">Hair colour</span>, <span class="ui">Haircut</span>, <span class="ui">Eye colour</span>, <span class="ui">Expression</span>, <span class="ui">Other face</span> and <span class="ui">Outfit piece</span> each select the part first (hair, eyes, face, or the piece you name), then ask for the one thing that goes with it: a colour three ways (swatches, the picture's own colour words, any colour), words, an expression, or a character from your library for another face.</p>
+            <p><span class="ui">Set up the render</span> then fills in the strength, the variants and the ring for that task. If the part is not found, or the word model is not installed, the row says so, and <span class="ui">Brush it yourself</span> puts the mask brush in your hand. A colour change can also skip the render: <span class="ui">Recolour now</span> makes a layer that colours only what is selected.</p>
+            <figure class="shot half"><a href="assets/usage/repair/04-change.webp"><img src="assets/usage/repair/04-change.webp" width="610" height="560" alt="The CHANGE row of the Repair tab: Hair colour, Haircut, Eye colour, Expression, Other face, Outfit piece; under it the RECIPE row: Face, Hands, Eyes, Outfit, Detail" loading="lazy" decoding="async" /></a><figcaption>Change, and under it the recipes.</figcaption></figure>
+
+            <aside class="callout"><p><span class="runin">Words, not a mask.</span> The part is found by name, so it needs the word model (about 1.1 GB, downloaded on a press) and, today, Windows or Linux. Without it, step 3 does the same by hand.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Or paint the mask yourself</h2></header>
+            <p>The mask brush (<span class="ui">Mask</span> group, <kbd>Q</kbd>) paints the place. A card opens beside it: the words for what should be there (<span class="ui">What should be here</span>, empty takes the main prompt), <span class="ui">Strength</span>, <span class="ui">Variants</span> one to four, and <span class="ui">Generate</span> with the count. Under those, <span class="ui">Remove</span>, <span class="ui">Mirror</span> and <span class="ui">Edge</span>. The dashed frame on the picture is the region the repair model sees: a crop around the mask with some context, rendered larger, and laid back through the mask.</p>
+            <p>Several masks can stand at once, each with its own words and strength. The status line says what will be sent.</p>
+            <figure class="shot"><a href="assets/usage/repair/02-mask.webp"><img src="assets/usage/repair/02-mask.webp" width="2490" height="1800" alt="A mask painted over Iris on the hill, and the repair card beside it: Repair, Refine and Edit, the words field, Strength, Variants one to four, Generate 4, Remove, Mirror and Edge" loading="lazy" decoding="async" /></a><figcaption>A mask over the place, and its card.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">A recipe sets the repair up</h2></header>
+            <p>The <span class="ui">RECIPE</span> row is for the usual suspects: <span class="ui">Face</span>, <span class="ui">Hands</span>, <span class="ui">Eyes</span>, <span class="ui">Outfit</span> and <span class="ui">Detail</span>. A press sets the job, the mask's strength, the variants, the ring, the words and the negative, and says in one line what it set. It is a starting point, never a lock: every value it sets is the card's own control.</p>
+            <p>The words come from who is in the picture. The picture's cast is beside the repair as plain details, and <span class="ui">Use all of it</span> appends her finished prompt to the words you were typing; nothing there edits a character. No AI finds the defect for you; you point at it.</p>
+            <figure class="shot half"><a href="assets/usage/repair/03-recipe.webp"><img src="assets/usage/repair/03-recipe.webp" width="610" height="1000" alt="The Face recipe pressed: one line says Repair, strength 0.60, 4 variants, ring 24 px, the words and what is kept out; below it the job tabs, the variants and the words field" loading="lazy" decoding="async" /></a><figcaption>Face: the line says what it set.</figcaption></figure>
+
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Remove means remove</h2></header>
+            <p>A repair model reads words as a description of the spot, so an instruction such as <i>remove the black mark</i> would paint a new object there. So when the words of a repair are only removal (or empty), the repair works in two steps: it fills the mask from around it first, then lets the model smooth that in lightly, with an empty prompt, and keeps the named object out through the negative.</p>
+            <p>A line under the tiles says so: <i>Removing: filled from around, then smoothed in at 0.40; the words were left out.</i> If some regions remove and others describe, they go as written and the card says to send that region on its own. This is for Repair only: Refine and Edit follow your words as they are.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">A repair replaces its render</h2></header>
+            <p>You repair a picture so that the picture is right, so the repaired one takes the place of the render it was made from. Leaving the Builder's repair bench (<span class="ui">Send back</span>, the close button, or <span class="ui">Close anyway</span>) writes the picture as it looks over that render's own file, in its own format. A render that was never saved (a Draft or Quality look) stays unsaved, and the app's own copy is the one replaced. The render keeps its tile in the Builder, so a second repair is still a repair of that render.</p>
+            <p>The original is not kept: no copy, no restore. What answers <i>where did it change?</i> is a record written with the picture. Per place it holds the box, a name and how it was made, and the picture shows a <span class="ui">Repaired</span> mark in the strip, the lightbox and the Gallery. Press it, and the picture opens whole with every place outlined and numbered, each described in words.</p>
+            <aside class="callout"><p><span class="runin">The Canvas page is different.</span> Its <span class="ui">Save</span> writes a new version beside the render (step 7 of <a href="usage-canvas.html">Finishing a picture in the Canvas</a>), so there the render stays as it was.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-canvas.html"><span class="lab">Before this</span><b>Finishing a picture in the Canvas</b></a>
+            <a class="nx" href="usage-enlarge.html"><span class="lab">Next</span><b>Enlarging a picture</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

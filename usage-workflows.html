@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Workflows per base model — Octarine</title>
+  <meta name="description" content="Which Core pipeline each base model has, its stages and Comfy Cloud twin, how a job gets its workflow, the presets, and bringing your own. With a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-workflows.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-workflows.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Workflows per base model" />
+  <meta property="og:description" content="Which Core pipeline each base model has, its stages and Comfy Cloud twin, how a job gets its workflow, the presets, and bringing your own. With a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Workflows per base model" />
+  <meta name="twitter:description" content="Which Core pipeline each base model has, its stages and Comfy Cloud twin, how a job gets its workflow, the presets, and bringing your own. With a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    /* Tables on the usage pages: hairline rules, no fills. Scoped to .u-table; scrolls in its own box on a phone. */
+    .u-table-wrap { margin: 1.3rem 0 1.6rem; overflow-x: auto; -webkit-overflow-scrolling: touch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .u-table-wrap:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .u-table { border-collapse: collapse; width: 100%; min-width: 42rem; font-family: var(--display); font-size: .88rem; line-height: 1.4; text-align: left; }
+    .u-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .u-table th, .u-table td { padding: .55rem .8rem .55rem 0; vertical-align: top; border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table thead th { font-size: .72rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--ink); white-space: nowrap; }
+    .u-table tbody th { font-weight: 600; color: var(--ink); white-space: normal; min-width: 7.5rem; }
+    .u-table tbody th[rowspan] { border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table td:last-child { padding-right: 0; }
+    .u-table tr.own th, .u-table tr.own td { color: var(--ink-2); }
+    .u-table tr:last-child th, .u-table tr:last-child td { border-bottom: 0; }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>The engine room, 1 of 6</p>
+        <h1 id="a-h">Workflows per base model</h1>
+        <p class="u-dek">Which pipeline each base model gets, and how a job picks it.</p>
+        <p class="u-lede">Octarine ships a Core pipeline for most base models: the stages, the presets and the Comfy Cloud twin. The job (one picture's setup: base model, workflow, checkpoint, people and words) is fixed to its base model, and the workflow follows from that. Here is the list, how to pick, what the presets do, and what to do for a model that has none. Six steps. You do not need this to render: a job with no workflow chosen starts on the first one on offer, and Render works. This is for when you want to pick the pipeline yourself.</p>
+        <ul class="u-meta"><li>6 steps</li><li>About 12 minutes</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="workflows" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/workflows/poster.jpg" alt="The film: Workflows per base model" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Base model, pipeline, preset.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Workflows per base model. Every model gets the pipeline it deserves, and here is the list.</li>
+            <li><time>0:08</time>Open Workflows. The Core pipelines sit grouped by base model, each with a Core mark.</li>
+            <li><time>0:14</time>Krea 2, Anima, Illustrious and the newer models have one. SDXL and Pony have none, so bring your own.</li>
+            <li><time>0:24</time>A job is fixed to its base model when you make it. Its workflows follow, and nothing else is offered.</li>
+            <li><time>0:31</time>In Machine, the Workflow field lists them. Pick the pipeline, because the first on offer may only be a preview, and a preview is not a pipeline.</li>
+            <li><time>0:41</time>Presets are named value sets. Pick a picture preset, then lay a Shot preset over it.</li>
+            <li><time>0:48</time>Steps, CFG and sampler come from your checkpoint, never from the workflow.</li>
+            <li><time>0:54</time>Comfy Cloud gets its own twin of most pipelines. Your own ComfyUI and a rented PC run the local ones.</li>
+            <li><time>1:02</time>Your own workflow? Paste it, mark the stages in its node titles, and Guess finds the rest.</li>
+            <li><time>1:09</time>Base model. Pipeline. Preset.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Which pipeline for which base model</a></li>
+            <li><a href="#step-2"><span>2</span>A job is fixed to its base model</a></li>
+            <li><a href="#step-3"><span>3</span>Pick the workflow in the job</a></li>
+            <li><a href="#step-4"><span>4</span>Picture presets and Shot presets</a></li>
+            <li><a href="#step-5"><span>5</span>Comfy Cloud twins, and what runs where</a></li>
+            <li><a href="#step-6"><span>6</span>Bring your own workflow</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Nothing to install for the reading. To try the steps you need a job on <span class="ui">ComfyUI API (local)</span> or a Comfy Cloud job. <a href="usage-first-render.html">Your first render</a> shows how to get there, and <a href="usage-models.html">Getting models</a> how a pipeline's files arrive.</li>
+              <li>A checkpoint of the base model you pick. Its details, set in the Model Library, are where steps, CFG and sampler come from.</li>
+              <li>The pages behind this one: <a href="workflows.html">Workflows</a> on the site, <a href="machines.html">Machines</a> for where renders go. Next in this group: <a href="usage-rungs.html">The render rungs</a> and <a href="usage-conditions.html">LoRA conditions</a>.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Which pipeline for which base model</h2></header>
+            <p>Open <span class="ui">Workflows</span> in the sidebar, under Setup. The library groups its cards by <span class="ui">Base model</span> (the switch at the top right), and every workflow the app wrote itself carries a <span class="ui">Core</span> mark. A card shows the stages in its description, and <span class="ui">Local</span> or <span class="ui">Cloud</span> says which kind of machine it is for.</p>
+            <figure class="shot"><a href="assets/usage/workflows/01-library.webp"><img src="assets/usage/workflows/01-library.webp" width="1800" height="1125" alt="The Workflows page searched for Pipeline v, grouped by base model: Anima, FLUX, FLUX 3 Image and Illustrious, each with its Core pipeline and a Comfy Cloud twin beside it" loading="lazy" decoding="async" /></a><figcaption>Searched for “Pipeline v”: one group per base model, the local pipeline first, its Comfy Cloud twin beside it.</figcaption></figure>
+            <p>That is the whole library at a glance. Here it is as a list. A pipeline is named by model, purpose and version, and a newer generation gets a higher number beside the old one, so a picture you made last month can still be remade the way it was.</p>
+
+            <div class="u-table-wrap" role="region" aria-labelledby="tbl-cap" tabindex="0">
+              <table class="u-table">
+                <caption id="tbl-cap">Core picture pipelines by base model: what each holds, and whether it has a Comfy Cloud twin</caption>
+                <thead><tr><th scope="col">Base model</th><th scope="col">Core pipeline</th><th scope="col">Stages in its graph</th><th scope="col">Cloud twin</th></tr></thead>
+                <tbody>
+                  <tr><th scope="rowgroup" rowspan="4">Krea 2</th><td>Krea 2 — Landscape / Abstract v1</td><td>Base · Upscale model + repaint · Detail pass · SeedVR2</td><td>Yes</td></tr>
+                  <tr><td>Krea 2 — Landscape / Abstract v2</td><td>As v1, with Detail Daemon on the upscale and the detail pass. A test generation, beside v1</td><td>No</td></tr>
+                  <tr><td>Krea 2 — Characters v2</td><td>Base · Gentle upscale · Face · Eye · Hand · SeedVR2</td><td>Yes</td></tr>
+                  <tr><td>Krea 2 — Characters v3</td><td>As v2, with Detail Daemon on the repaint and the detail passes. A test generation, beside v2</td><td>No</td></tr>
+                  <tr><th scope="row">Anima</th><td>Anima — Pipeline v1</td><td>Base · Refine · Tiled upscale · Face · Second tiled refine · Hand · Colour correct · SeedVR2</td><td>Yes</td></tr>
+                  <tr><th scope="row">Illustrious</th><td>Illustrious — Pipeline v2</td><td>Base · Hires · Model polish + tiled upscale · Face · Tiled blend · Eye · Hand · SeedVR2</td><td>Yes</td></tr>
+                  <tr><th scope="row">MOSS Image</th><td>MOSS Image — Pipeline v1</td><td>Base (optional skip-layer guidance) · Hires · Upscale · Face · Hand · SeedVR2</td><td>Yes</td></tr>
+                  <tr><th scope="row">Qwen Image 2.1</th><td>Qwen Image 2.1 — Pipeline v1</td><td>Base · Hires · Upscale · Face · Hand · SeedVR2</td><td>Yes</td></tr>
+                  <tr><th scope="row">Ming Image</th><td>Ming Image — Pipeline v1</td><td>Base · Hires · Upscale · Face · Hand · SeedVR2</td><td>Yes</td></tr>
+                  <tr><th scope="row">FLUX 3 Image</th><td>FLUX 3 Image — Pipeline v1</td><td>Base · Upscale · Face · Hand</td><td>Yes</td></tr>
+                  <tr><th scope="row">FLUX</th><td>FLUX.1 dev — Pipeline v1</td><td>Base · Upscale · Face · Hand</td><td>Yes</td></tr>
+                  <tr><th scope="row">MiniMax H3 Image</th><td>MiniMax H3 Image — Pipeline v1</td><td>Base · Upscale model. Repaint, face and hand are in the graph but off at every rung</td><td>Yes</td></tr>
+                  <tr><th scope="row">Ideogram 4.6</th><td>Ideogram 4.6 — Pipeline v1</td><td>Magic prompt · Base · Upscale model · SeedVR2. Repaint, face and hand are in the graph but off at every rung</td><td>No</td></tr>
+                  <tr class="own"><th scope="row">SD 1.5 · SD 2.x · SDXL · SD 3.5 · Pony · NoobAI · Z Image Turbo · Qwen-Image · Other</th><td colspan="3">No Core pipeline. Bring your own: step 6.</td></tr>
+                  <tr class="own"><th scope="row">MiniMax H3 · Wan 2.2</th><td colspan="3">Video workflows only, no picture pipeline.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="u-swipe">Swipe the table sideways</p>
+            <p>Every stage is a switch in the pipeline, not a fixed part of it: <a href="usage-rungs.html">The render rungs</a> shows which run at Draft, Quality and Final. In several pipelines the hand pass ships off until it has been tried, and the SeedVR2 clean-up ships off until its models are installed. FLUX.1 dev, FLUX 3 Image and MiniMax H3 Image predate the clean-up and have no SeedVR2 stage; the table shows what each graph really holds.</p>
+            <aside class="callout"><p><span class="runin">Newer than their first render.</span> Some pipelines are newer than any real render of them. The app does not claim more than it knows: a card that has not rendered yet says <span class="ui">Never run</span>.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">A job is fixed to its base model</h2></header>
+            <p>The workflow does not follow your mood, it follows the job. When you make a job with <span class="ui">New setup</span>, you choose where it runs, then its <span class="ui">Base model</span>. A base model without a pipeline is still on the list; it says <span class="ui">— no workflow yet</span>, which is the table's last rows.</p>
+            <figure class="shot half"><a href="assets/usage/workflows/02-new-setup.webp"><img src="assets/usage/workflows/02-new-setup.webp" width="1760" height="920" alt="The New setup window: where it runs, with ComfyUI API (local) picked, and the Base model field set to Illustrious" loading="lazy" decoding="async" /></a><figcaption>Where it runs, then the Base model. The note under the field says what that fixes.</figcaption></figure>
+            <p>The note says it: <i>The job is fixed to it: the output mode, workflows, checkpoints, LoRAs and character tags follow it, and it cannot be changed later.</i> So the job only offers workflows and checkpoints of that family, and a workflow that names no base model is not offered at all. Press <span class="ui">Create &amp; open</span> and the job opens in the Prompt Builder.</p>
+            <aside class="callout"><p><span class="runin">Another base model, another job.</span> You switch models by making a second job, or by trying one with <a href="usage-try-models.html">Try on other models</a>, never by changing the base model of the first.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Pick the workflow in the job</h2></header>
+            <p>In the Builder, open the stage <span class="ui">Machine</span>. Its <span class="ui">Workflow</span> field lists the whole family of the job's base model, with a line under each name. The same switch sits in the Builder's head, beside the job's name.</p>
+            <figure class="shot half"><a href="assets/usage/workflows/03-picker.webp"><img src="assets/usage/workflows/03-picker.webp" width="1440" height="1120" alt="The Machine stage of an Illustrious job with the Workflow list open: Character Preview, Pipeline v2, inpaint-illustrious, Pose preview and Background preview, each with a short description" loading="lazy" decoding="async" /></a><figcaption>One family, several workflows. The pipeline is the second.</figcaption></figure>
+            <p>Besides the pipeline the list holds small ones the app uses for itself: previews for the Poses, Backgrounds and Style pages, and an inpaint graph. They are in the list because they belong to the family, not because they are the one you want for a finished picture.</p>
+            <aside class="callout warn"><p><span class="runin">Check the name.</span> A job that has no workflow stored yet starts on the first one on offer. In this demo that was <span class="ui">Illustrious — Character Preview</span>, a rudimentary starter, not the pipeline. The job keeps the workflow you picked.</p></aside>
+            <aside class="callout"><p><span class="runin">Sampling is not in the workflow.</span> Steps, CFG, sampler and scheduler are bound in a Core pipeline, and their values come from the checkpoint's details in the Model Library. The pipeline never fixes them; the Sampling box in the Machine stage shows <span class="ui">4 OF 4 BOUND</span> when they all reach the graph.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Picture presets and Shot presets</h2></header>
+            <p>A preset is a named set of values on one workflow. It sets only what it names, so two of them stack and nothing else is touched. In the Machine stage, the <span class="ui">Settings</span> box of the Bypass and parameters part has a list, <span class="ui">Choose a preset…</span>; the Builder's head carries the same choice as <span class="ui">Settings…</span>. Pick one, and every value it names changes. The fields stay editable, and the box says <i>changed</i> once they move away from it.</p>
+            <p>The pipelines ship two kinds. A <b>picture preset</b> is for the look: <span class="ui">Semi-realistic</span>, <span class="ui">Flat anime / cel shading</span>, <span class="ui">Character — as built</span>. A <span class="ui">Shot —</span> preset is for the frame, and it lays over a picture preset: pick the picture preset first, then the shot.</p>
+            <figure class="shot half"><a href="assets/usage/workflows/04-presets.webp"><img src="assets/usage/workflows/04-presets.webp" width="1440" height="1400" alt="The Machine stage with the Workflow Illustrious — Pipeline v2 and, in the Settings box, the preset Shot — several figures picked, with its description under it" loading="lazy" decoding="async" /></a><figcaption>Semi-realistic first, then Shot — several figures on top. The description says what it touches.</figcaption></figure>
+            <p>That shot preset, for instance, <i>sets only the detail passes</i>: a moderate repaint so no figure picks up another one's features, eyes a little stronger. It never touches the prompt text or which stages run. That is the pipeline's and the rung's business.</p>
+            <div class="u-table-wrap" role="region" aria-labelledby="pre-cap" tabindex="0">
+              <table class="u-table">
+                <caption id="pre-cap">Setting presets that ship with each pipeline</caption>
+                <thead><tr><th scope="col">Pipeline</th><th scope="col">Picture presets</th><th scope="col">Shot presets</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Krea 2 — Characters v2, v3</th><td>Portrait / skin · Anime / flat colour · Figure in a scene · Semi-realistic</td><td>Shot — close-up / portrait · Shot — group (3+ figures) · Shot — gentle passes</td></tr>
+                  <tr><th scope="row">Krea 2 — Landscape / Abstract v1, v2</th><td>Keep the picture · Landscape — more detail · Painted / illustration · Photo — clean finish</td><td>None</td></tr>
+                  <tr><th scope="row">Anima — Pipeline v1</th><td>Character — as built · Character — keep the face · Flat anime / cel shading · Landscape / scenery · Semi-realistic</td><td>Shot — close-up / portrait · Shot — full body / small face · Shot — several figures</td></tr>
+                  <tr><th scope="row">Illustrious — Pipeline v2</th><td>Character — as built · Flat anime / cel shading · Semi-realistic</td><td>Shot — close-up / portrait · Shot — full body / small face · Shot — several figures</td></tr>
+                  <tr><th scope="row">MOSS Image — Pipeline v1</th><td>Portrait / photographic · Anime / illustration · Figure in a scene</td><td>None. Speed — fast and full detail passes, and two skip-layer presets</td></tr>
+                  <tr><th scope="row">Qwen Image 2.1 — Pipeline v1</th><td>Portrait / photographic · Anime / illustration · Semi-realistic / painted · Figure in a scene / landscape · Native 2K — Builder at 2048 · Design / poster — keep the lettering</td><td>Shot — close-up · Shot — full body / small face · Shot — group (3+ figures)</td></tr>
+                  <tr><th scope="row">Ming Image — Pipeline v1</th><td>Portrait / photographic · Anime / illustration · Figure in a scene · Design / poster — keep the lettering</td><td>Shot — close-up · Shot — full body / small face · Shot — group (3+ figures)</td></tr>
+                  <tr><th scope="row">Ideogram 4.6 — Pipeline v1</th><td>Design / poster — keep the lettering · Portrait / photographic · Anime / illustration · Figure in a scene / landscape</td><td>Shot — close-up · Shot — full body / small face · Shot — group (3+ figures)</td></tr>
+                  <tr><th scope="row">FLUX 3 Image, FLUX.1 dev, MiniMax H3 Image — Pipeline v1</th><td>Portrait / photographic · Anime / illustration · Figure in a scene</td><td>None</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="u-swipe">Swipe the table sideways</p>
+            <p>The <span class="ui">+</span> beside the list saves the current values as a preset of your own, written on the workflow, so it travels with an export.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Comfy Cloud twins, and what runs where</h2></header>
+            <p>Comfy Cloud installs no custom nodes, so a pipeline that needs them cannot run there as it is. For ten of the pipelines the app keeps a <b>twin</b>, named after the local one plus <span class="ui">· Comfy Cloud</span>, for example <span class="ui">Illustrious — Pipeline v2 · Comfy Cloud</span>. It is made from the local pipeline: what Cloud lacks is taken out or swapped, and a change to the local one reaches the twin. The cards sit side by side in the library, as in step 1.</p>
+            <figure class="shot half"><a href="assets/usage/workflows/05-twins.webp"><img src="assets/usage/workflows/05-twins.webp" width="1040" height="780" alt="Two rows of cards: FLUX 3 Image — Pipeline v1 with its Cloud twin, and Illustrious — Pipeline v2 with its Cloud twin, each marked Core and Local or Cloud" loading="lazy" decoding="async" /></a><figcaption>The local pipeline and its twin. The tag says which is which.</figcaption></figure>
+            <p>What the twin gives up is named on its card. The Krea 2 Characters twin has no eye pass, because Cloud has no eye detector, and its face pass cuts the face out with SAM. The Anima twin has no Detail Daemon and no colour correct. Three pipelines have no twin: the two Krea 2 test generations (Detail Daemon is not on Cloud) and Ideogram 4.6.</p>
+            <p>The plain pipeline is for your own ComfyUI <i>and</i> for a rented cloud PC: both run the local ones. Which machine renders what is set on <a href="machines.html">Machines</a>.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Bring your own workflow</h2></header>
+            <p>No Core pipeline for your base model, or a graph you trust more? On the Workflows page, press <span class="ui">New Workflow</span>. Give it a name, and the <span class="ui">Base Model</span> it is for: that is what puts it on the job's list in step 3, so leave it blank and the job will not offer it. Then bring the graph in with <span class="ui">Paste</span> or <span class="ui">Load file</span>. Export it from ComfyUI in API format, or paste a normal save; <span class="ui">Check workflow</span> asks your running ComfyUI whether it holds up.</p>
+            <figure class="shot"><a href="assets/usage/workflows/06-new-workflow.webp"><img src="assets/usage/workflows/06-new-workflow.webp" width="1800" height="1125" alt="The New Workflow window with a name, the base model Illustrious, feature tags and the workflow JSON pasted in, and a tip about naming nodes with a stage marker" loading="lazy" decoding="async" /></a><figcaption>Name, base model, JSON. The tip under the box is the useful part.</figcaption></figure>
+            <p>The tip is: <i>title your nodes</i> <code>US2: Upscale Image</code> <i>in ComfyUI before exporting. The marker before the colon becomes a stage here.</i> Then open <span class="ui">Nodes &amp; Bindings</span>. <span class="ui">Guess</span> finds the checkpoint loader, the prompts, the sampler and the latent and binds them; the banner offers each stage marker as a bypass group, <span class="ui">Add all</span> takes them all. Nothing changes until you pick one.</p>
+            <figure class="shot"><a href="assets/usage/workflows/07-guess.webp"><img src="assets/usage/workflows/07-guess.webp" width="1800" height="1125" alt="Nodes and Bindings of the new workflow with the banner This workflow names 2 stages in its node titles and the button Add all, and a diagram whose nodes carry the stage tags BASE, HR and US" loading="lazy" decoding="async" /></a><figcaption>Two stages found in the titles, and the diagram coloured by stage.</figcaption></figure>
+            <p>Press <span class="ui">Save</span>. The stages you added become switches that <a href="usage-rungs.html">the render rungs</a> can turn on and off, which is the point of marking them. Run the workflow once: the card tracks what is still missing.</p>
+            <aside class="callout"><p><span class="runin">Help from a model.</span> With a chat model set up, <span class="ui">Build with AI</span> writes a workflow from a description, and <span class="ui">Describe</span> in Nodes &amp; Bindings fills in the card. Both are help, not requirements.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-enlarge.html"><span class="lab">Before this</span><b>Enlarging a picture</b></a>
+            <a class="nx" href="usage-rungs.html"><span class="lab">Next</span><b>The render rungs</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

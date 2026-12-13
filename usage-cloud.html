@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A cloud PC: RunPod and Comfy Cloud — Octarine</title>
+  <meta name="description" content="Rent a graphics card by the hour on RunPod, or add a Comfy Cloud account: the key, workflows, a daily limit and idle stop, and who gets the render. With the real screens and a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-cloud.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-cloud.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A cloud PC: RunPod and Comfy Cloud" />
+  <meta property="og:description" content="Rent a graphics card by the hour on RunPod, or add a Comfy Cloud account: the key, workflows, a daily limit and idle stop, and who gets the render. With the real screens and a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A cloud PC: RunPod and Comfy Cloud" />
+  <meta name="twitter:description" content="Rent a graphics card by the hour on RunPod, or add a Comfy Cloud account: the key, workflows, a daily limit and idle stop, and who gets the render. With the real screens and a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>The engine room, 5 of 6</p>
+        <h1 id="a-h">A cloud PC <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">A graphics card, rented by the hour.</p>
+        <p class="u-lede">When your own graphics card is busy or missing, a rented one can render beside it. Two ways: a cloud PC on RunPod, which is your own ComfyUI on a rented card, and Comfy Cloud, which is Comfy’s own servers. Seven steps, and nothing is charged before the last.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:07</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="cloud" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/cloud/poster.jpg" alt="The film: A cloud PC" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>The whole way, from the key to who gets the render.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>A cloud PC. A graphics card you rent by the hour, for when yours is busy or missing.</li>
+            <li><time>0:06</time>On the Machines page, press Add a machine and choose Rent a cloud PC. You need a RunPod account with credit, and a key. Create it on RunPod's page, paste it here, and check it.</li>
+            <li><time>0:18</time>Then pick the workflows the cloud PC should have. The app installs exactly what they need. Or skip, and start with a bare ComfyUI.</li>
+            <li><time>0:27</time>Next, a daily limit, and an idle stop. At the limit, no new render starts. After the minutes you choose without a render, the cloud PC stops itself.</li>
+            <li><time>0:37</time>Prefer Comfy Cloud? Add an account instead. Sign in, choose a plan, paste one key, and name it. The app keeps its own twins of the core workflows there.</li>
+            <li><time>0:47</time>When you render, your own machines come first: this computer, a PC in your network, a cloud PC. The first free one that has the workflow takes the job. If none is free, the render waits, and says so.</li>
+            <li><time>1:00</time>Nothing is rented until the last step. Next: services.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Add a machine: Rent a cloud PC</a></li>
+            <li><a href="#step-2"><span>2</span>The key</a></li>
+            <li><a href="#step-3"><span>3</span>Pick the workflows</a></li>
+            <li><a href="#step-4"><span>4</span>A daily limit and an idle stop</a></li>
+            <li><a href="#step-5"><span>5</span>Rent it, and what it is afterwards</a></li>
+            <li><a href="#step-6"><span>6</span>Or a Comfy Cloud account</a></li>
+            <li><a href="#step-7"><span>7</span>Who gets the render</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A RunPod account with credit, or a Comfy Cloud account on a paid plan: both are paid by you, directly to them.</li>
+              <li>The key of each account, created on its own website.</li>
+              <li>A moment to decide the limits: the cloud PC costs while it runs, and stops by itself when it is idle or at your daily limit.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Add a machine: Rent a cloud PC</h2></header>
+            <p>On the <span class="ui">Machines</span> page press <span class="ui">Add a machine</span> and choose <span class="ui">Rent a cloud PC</span>: your own ComfyUI on a rented graphics card, for what does not fit your machines. RunPod is the provider you can use (Vast.ai is shown as coming). You pay RunPod directly and the app adds nothing; prices are on RunPod’s own pages and the app reads the current one before anything is rented.</p>
+            <p>The <span class="ui">Account</span> step has two buttons that open RunPod’s own pages in your browser: one to make an account, one to add credit. The app cannot see those pages, so the two ticks are yours. Already have an account with credit? <span class="ui">Go straight to the key</span>.</p>
+            <aside class="callout"><p><span class="runin">Nothing runs without your click.</span> Nothing is rented or charged before the very last step, and the cloud PC stops by itself (step 4).</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The key</h2></header>
+            <p>On RunPod: Settings › API Keys › Create API Key, with the permission <i>All (Read &amp; Write)</i>, and copy the key (it is shown once). <span class="ui">Open RunPod’s key page</span> takes you there. Paste it into <span class="ui">Paste the key here</span> and press <span class="ui">Check the key</span>. The key is stored on this computer only, and closing the page never loses a pasted key.</p>
+<figure class="shot"><a href="assets/usage/cloud/04-key.webp"><img src="assets/usage/cloud/04-key.webp" width="1800" height="700" alt="The Key step of Rent a cloud PC with Open RunPod’s key page, the paste field and Check the key" loading="lazy" decoding="async" /></a><figcaption>Create the key on RunPod, paste it, check it.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Pick the workflows</h2></header>
+            <p>Which workflows should the cloud PC have? Tick them one by one: the app installs exactly the node packs and model files they need, and each row says how many add-ons and how much it is. Your own workflows are under <span class="ui">Your workflows</span>. Nothing is ticked for you.</p>
+<figure class="shot half"><a href="assets/usage/cloud/05-workflows.webp"><img src="assets/usage/cloud/05-workflows.webp" width="1800" height="1110" alt="Which workflows should the cloud PC have: the core pipelines by base model with checkboxes, and the Skip button" loading="lazy" decoding="async" /></a><figcaption>Tick what it should have.</figcaption></figure>
+            <p>Or <span class="ui">Skip — a bare ComfyUI, add workflows later</span>: the cloud PC starts as a plain ComfyUI and you add workflows from the Machines page whenever you want.</p>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">A daily limit and an idle stop</h2></header>
+            <p>Two limits protect your credit. <span class="ui">Daily limit</span> caps what the cloud PC may cost in a day: at the limit no new render starts, and the cloud PC stops when its render is done. <span class="ui">Stop when nothing renders for</span> sets how many minutes of idling it takes before the cloud PC stops by itself. A stopped cloud PC keeps its storage and its models; starting it again takes about 30 seconds. Both can be changed later on its rack.</p>
+<figure class="shot half"><a href="assets/usage/cloud/06-limit.webp"><img src="assets/usage/cloud/06-limit.webp" width="1800" height="720" alt="How much may it cost a day: the Daily limit field with preset buttons, and the idle stop in minutes" loading="lazy" decoding="async" /></a><figcaption>The two limits, set before anything is rented.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Rent it, and what it is afterwards</h2></header>
+            <p>The last step is a receipt: the graphics card the app picked, the storage, the first setup, your workflows, the limits, and your credit read from RunPod just now. <span class="ui">Pick the card yourself</span> opens the expert dialog. <span class="ui">Rent and set up</span> is the only button that spends anything.</p>
+            <p>Afterwards the cloud PC is a machine like the others, with a rack on the <span class="ui">Machines</span> page: <span class="ui">Stop</span> and <span class="ui">Start</span>, <span class="ui">Open ComfyUI</span>, and <span class="ui">More</span> for its limits, workflows and models. What it spent today shows in the band at the top of the page.</p>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Or a Comfy Cloud account</h2></header>
+            <p>Comfy Cloud is the other kind of cloud: Comfy’s own servers, with no machine of yours to look after. Choose <span class="ui">Comfy Cloud account</span> and the four steps are <span class="ui">Account</span> (sign in, and a paid plan: the API needs one), <span class="ui">Key</span>, <span class="ui">Name</span> and <span class="ui">Your models there</span>. You can add more than one account; the first is named “Comfy Cloud — private”.</p>
+<figure class="shot half"><a href="assets/usage/cloud/08-comfy-key.webp"><img src="assets/usage/cloud/08-comfy-key.webp" width="1800" height="700" alt="The Key step of Comfy Cloud account with Open Comfy Cloud’s key page and the paste field" loading="lazy" decoding="async" /></a><figcaption>One key per account.</figcaption></figure>
+            <p>The app keeps its own twins of the core workflows on Comfy Cloud (each named like its local workflow, plus <i>· Comfy Cloud</i>), made from the local ones. The models you uploaded there are listed in the last step; the app cannot read them, so you tick them yourself.</p>
+            <aside class="callout"><p><span class="runin">Credits are theirs.</span> Rendering on Comfy Cloud costs credits that you buy from that service; the app shows no credit figure, because it cannot read one with an API key.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Who gets the render</h2></header>
+            <p>Your own machines come first. For a job on your own ComfyUI the order is: this computer, a PC in your network, a cloud PC, and the first free one that has the workflow takes the render. If every machine is busy, the render waits and says <i>Waiting for a free machine</i>; it does not go shopping.</p>
+            <p>A job made for Comfy Cloud goes only to your Comfy Cloud accounts, and a job for your own ComfyUI never falls back to Comfy Cloud. Redo, variants and seed searches go back to the machine that made the picture, because another graphics card gives a slightly different picture for the same seed. The whole logic, with the five rules, is on the <a href="machines.html#rules">Machines</a> page.</p>
+          </section>
+
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-network-pc.html"><span class="lab">Before this</span><b>A PC in your network</b></a>
+            <a class="nx" href="usage-services.html"><span class="lab">Next</span><b>Services</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

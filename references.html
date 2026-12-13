@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>From a picture: img2img, depth maps, layout boxes and Blender — Octarine</title>
+  <meta name="description" content="Start from a picture: img2img with framing and a freed area, depth maps held loosely, layout boxes for MOSS Image, FLUX 3 and Ming Image, a scene built in Blender." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/references.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/references.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="From a picture: img2img, depth maps, layout boxes and Blender" />
+  <meta property="og:description" content="Start from a picture: img2img with framing and a freed area, depth maps held loosely, layout boxes for MOSS Image, FLUX 3 and Ming Image, a scene built in Blender." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="From a picture: img2img, depth maps, layout boxes and Blender" />
+  <meta name="twitter:description" content="Start from a picture: img2img with framing and a freed area, depth maps held loosely, layout boxes for MOSS Image, FLUX 3 and Ming Image, a scene built in Blender." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/references.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/references.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="references-page">
+  <a class="skip" href="#depth">Skip the copy stand</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a aria-current="page" href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="rf-hero" id="stand" aria-labelledby="rf-h">
+      <div class="rf-wrap">
+        <div class="rf-words">
+          <h1 id="rf-h">From a picture</h1>
+          <p class="rf-sub">Start from something you can already see.</p>
+          <p class="rf-lede">A picture you have, a photograph, a sketch, a render you nearly like: the job takes it as its reference. As pixels to paint over (img2img), as a depth map that keeps the pose and frees the rest, as boxes that say where each person stands, or as a scene the assistant builds for you in Blender.</p>
+          <p class="rf-hint js-only">Drag the picture to place it in the frame; the wheel or the slider zooms. Every control on the stand does what its namesake in the app does to the picture.</p>
+          <ul class="rf-roads" aria-label="The ways a picture goes in">
+            <li><a href="#stand"><b>Image</b><span>img2img, framed and freed</span></a></li>
+            <li><a href="#depth"><b>Depth map</b><span>the pose, not the pixels</span></a></li>
+            <li><a href="#boxes"><b>Layout boxes</b><span>who stands where, in words</span></a></li>
+            <li><a href="#blender"><b>Blender</b><span>a scene built for the map</span></a></li>
+          </ul>
+        </div>
+
+        <div class="stand" role="group" aria-label="The copy stand: the reference in the render's frame">
+          <div class="st-rig" aria-hidden="true">
+            <span class="st-column"></span>
+            <span class="st-arm"><i class="st-lamp l"></i><i class="st-cam"></i><i class="st-lamp r"></i></span>
+          </div>
+          <div class="st-base">
+            <div class="st-frame" data-shape="landscape">
+              <img class="st-still" src="assets/img/cast-wide.webp" width="1200" height="896" alt="A painted picture of Iris in a green coat and Sora in a mustard jumper and red skirt, talking on a hilltop at dusk beside a lone tree" />
+              <canvas class="st-canvas js-only" width="1216" height="832" aria-hidden="true"></canvas>
+              <span class="st-cross" aria-hidden="true"></span>
+              <span class="st-tag">What the render starts from</span>
+            </div>
+          </div>
+          <div class="st-panel js-only">
+            <div class="st-row">
+              <span class="st-lab" id="lab-shape">Frame</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lab-shape">
+                <button type="button" role="radio" aria-checked="false" data-shape="portrait">Portrait</button>
+                <button type="button" role="radio" aria-checked="false" data-shape="square">Square</button>
+                <button type="button" role="radio" aria-checked="true" data-shape="landscape">Landscape</button>
+              </div>
+            </div>
+            <div class="st-row">
+              <label class="st-lab" for="st-zoom">Zoom</label>
+              <input id="st-zoom" class="slide" type="range" min="1" max="2.6" step="0.05" value="1" />
+              <output class="st-val" for="st-zoom">1.00×</output>
+            </div>
+            <div class="st-row">
+              <span class="st-lab" id="lab-soft">Soften</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lab-soft">
+                <button type="button" role="radio" aria-checked="true" data-soft="0">Sharp</button>
+                <button type="button" role="radio" aria-checked="false" data-soft="96">Light</button>
+                <button type="button" role="radio" aria-checked="false" data-soft="32">Strong</button>
+              </div>
+            </div>
+            <div class="st-row">
+              <label class="st-lab" for="st-str">Strength</label>
+              <div class="ends"><input id="st-str" class="slide" type="range" min="0.05" max="1" step="0.05" value="0.5" /><span class="e l">keeps the picture</span><span class="e r">redraws it</span></div>
+              <output class="st-val" for="st-str">0.50</output>
+            </div>
+            <div class="st-row">
+              <span class="st-lab">Background</span>
+              <button type="button" class="key cream small st-free-btn" aria-pressed="false">Free the background</button>
+            </div>
+            <p class="st-read" aria-live="polite">The whole picture fits the frame. It redraws 0.50 everywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="image" aria-labelledby="im-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The Image road</p>
+          <h2 id="im-h">Placed, not stretched.</h2>
+          <p>The reference is cut to the render's shape before it leaves the app, so what you framed is what the model gets. Past the picture's edge the frame is plain grey, never invented content the model would try to keep.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Framing.</span> One point of the picture lands in the middle of the frame, and you can push it to the very edge. Moving never zooms; zoom is its own slider, and the framing window prints how far the picture can be magnified before it runs out of pixels.</p>
+          <p><span class="runin">Small pictures.</span> A reference smaller than the render is enlarged by an upscale model your ComfyUI already lists, picked for drawn or photographic pictures, so the eyes survive the trip.</p>
+          <p><span class="runin">A fitted description.</span> A picture read whole describes the whole picture. Framed down to two faces, the prompt still asks for the tree and the hills. <i>Fit description</i> has the AI strike what the frame no longer shows, nothing else; it is used only while that exact frame stands, and your Description is never rewritten.</p>
+          <p><span class="runin">Free this area.</span> One strength for the whole picture cannot restyle a person and leave the room, or the other way round. Paint an area on the reference, press <i>Free this area</i>, and that area gets the full strength while the rest gets the share you set. The freed area comes back when you open the bench again.</p>
+          <p><span class="runin">Free the background.</span> The same in one click: the people are found, the rest is freed, and the strength and the share are set so the people keep what they had.</p>
+          <p><span class="runin">Soften.</span> Sharp, Light or Strong blurs the picture into cells before it is sent: colours, light and composition stay, faces, folds and lettering are painted new. Strong enough to repaint it, too; below about 0.6 the render stays soft, and the row says so.</p>
+          <p><span class="runin">Every reference opens mirrored.</span> Flip H is on when a picture arrives, and the Description's left and right are turned with it, exactly once. One switch turns both back.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/references-img2img.jpg"><img src="assets/shots/references-img2img.jpg" width="1800" height="1125" alt="The Prompt Builder with the img2img panel open on the Image road: the picture of Iris and Sora as it is sent, Strength, Starts from, Soften and Background; on the right the prompt and the cast" loading="lazy" decoding="async" /></a>
+          <figcaption>The img2img panel in the app, on the Image road: the reference, the picture as it is sent, and every row above.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="depth" aria-labelledby="dp-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The Depth map road</p>
+          <h2 id="dp-h">Keep the pose, not the pixels.</h2>
+          <p>A depth map says how near everything is and nothing about colour, clothes or faces. The render keeps who stands where and how; the prompt gets everything else. On Anima, Krea 2, Qwen Image 2.1 and Illustrious, each through its own control.</p>
+        </header>
+
+        <div class="lightbox" role="group" aria-label="The depth map: as read and as sent">
+          <div class="lb-panes">
+            <figure class="lb-pane"><img src="assets/img/rf-scene-grey.webp" width="1216" height="832" alt="A grey render of two mannequin figures by a café table" loading="lazy" decoding="async" /><figcaption>Reference</figcaption></figure>
+            <figure class="lb-pane"><img src="assets/img/rf-scene-depth.webp" width="1216" height="832" alt="Its depth map: the figures pale, the floor dark toward the horizon, the sky black" loading="lazy" decoding="async" /><figcaption>Map as read</figcaption></figure>
+            <figure class="lb-pane lb-sent"><img class="lb-sent-still" src="assets/img/rf-scene-depth.webp" width="1216" height="832" alt="The map as it is sent, as read" loading="lazy" decoding="async" /><canvas class="lb-canvas js-only" width="608" height="416" aria-hidden="true"></canvas><figcaption>Map as sent</figcaption></figure>
+            <svg class="vh" aria-hidden="true" focusable="false"><filter id="rf-range" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="1" intercept="0" /><feFuncG type="linear" slope="1" intercept="0" /><feFuncB type="linear" slope="1" intercept="0" /></feComponentTransfer></filter></svg>
+          </div>
+          <div class="lb-desk js-only">
+            <div class="fr">
+              <span class="fr-l" id="lab-hold">Hold the picture</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lab-hold">
+                <button type="button" role="radio" aria-checked="true" data-hold="0">Exact</button>
+                <button type="button" role="radio" aria-checked="false" data-hold="40">Body volumes</button>
+                <button type="button" role="radio" aria-checked="false" data-hold="12">Placement only</button>
+              </div>
+              <p class="fr-h hold-h">The map as it was read — every limb and fold. The pose comes out the way the picture has it.</p>
+            </div>
+            <div class="fr">
+              <span class="fr-l" id="lab-range">Depth range</span>
+              <div class="seg" role="radiogroup" aria-labelledby="lab-range">
+                <button type="button" role="radio" aria-checked="true" data-range="0">Full</button>
+                <button type="button" role="radio" aria-checked="false" data-range="16">Softer</button>
+                <button type="button" role="radio" aria-checked="false" data-range="40">Flat</button>
+              </div>
+              <div class="seg ends-seg" role="radiogroup" aria-label="Which end">
+                <button type="button" role="radio" aria-checked="true" data-ends="both">Both ends</button>
+                <button type="button" role="radio" aria-checked="false" data-ends="far">Lift the far end</button>
+                <button type="button" role="radio" aria-checked="false" data-ends="near">Pull the near end back</button>
+              </div>
+              <p class="fr-h range-h">The map from pure black (far) to pure white (near), as it is.</p>
+            </div>
+            <div class="fr">
+              <label class="fr-l" for="dp-free">How free</label>
+              <div class="ends"><input id="dp-free" class="slide twotone" type="range" min="0" max="1" step="0.01" value="0.31" /><span class="e l">Map holds harder</span><span class="e r">Prompt is freer</span></div>
+              <output class="fr-v" for="dp-free">0.31</output>
+            </div>
+            <div class="fr">
+              <span class="fr-l">Schedule</span>
+              <div class="chart" aria-hidden="true"><span class="ch-blue"></span><i class="ch-tick" style="--t:0"></i></div>
+              <span class="fr-v"></span>
+            </div>
+            <div class="fr">
+              <label class="fr-l" for="dp-long">How long</label>
+              <input id="dp-long" class="slide" type="range" min="5" max="100" step="5" value="25" />
+              <output class="fr-v wide" for="dp-long">25% · until step 3 of 12</output>
+            </div>
+            <p class="lb-line" aria-live="polite">The map steers the first 25% (steps 1–3 of 12) at weight 0.69, the prompt alone the rest.</p>
+          </div>
+        </div>
+        <p class="note">The scene on this light box is a stand-in drawn for this page (the same method as the Blender take below: inverse depth between the nearest figure and the far plane). The softening and the range are the app's own arithmetic, done here in your browser: averaged into 40 or 12 cells along the short side and enlarged again in doublings; each chosen end moved in by 16 or 40 of 255.</p>
+
+        <div class="m-cols rf-after">
+          <p><span class="runin">Hold the picture.</span> Exact keeps every limb. Body volumes lets arms, hands and the face go to the prompt while placement and lean stay. Placement only leaves soft patches: who stands where, and how near; the pose is the prompt's.</p>
+          <p><span class="runin">Depth range.</span> Shorter at both ends, or only one: no pure black, so the background is no longer infinitely far; no pure white, so nothing presses against the camera. Whether a model stretches the map back before use is untested, and the row says so.</p>
+          <p><span class="runin">How hard and how long, in one picture.</span> The blue is the map: as tall as its weight, as long as it is read. The green is freedom. The steps are named in words at any count.</p>
+          <p><span class="runin">Paint on the map.</span> Read the map once for this framing, then paint on it. <i>Same distance as…</i> picks a depth with a click and paints at it, so a detail painted over becomes a smooth surface the prompt fills.</p>
+          <p><span class="runin">Which model, which control.</span> Anima through its LLLite steering, Krea 2 through UniDepth, Qwen Image 2.1 through its Fun ControlNet, Illustrious through its ControlNet with a depth map and a line map at once. Krea 2's and Qwen Image 2.1's controls run on your own ComfyUI only, and the row says so on Comfy Cloud.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/references-depth.jpg"><img src="assets/shots/references-depth.jpg" width="1800" height="1125" alt="The Prompt Builder with the img2img panel on the Depth map road on Krea 2: the map as sent with Read it again, Paint on it and Build in Blender under it, and the schedule chart with How long and How free" loading="lazy" decoding="async" /></a>
+          <figcaption>The Depth map road in the app, on Krea 2.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Beside both roads</p>
+          <h2 id="mo-h">A style, a face, a second opinion.</h2>
+          <p>Each of these sits in the same panel, each is optional, and each says on its row which model it needs and whether it has been tried on a real render.</p>
+        </header>
+        <dl class="plates">
+          <div class="plate-row"><dt>Style reference <small>Krea 2</small></dt><dd>One or two pictures from Images, and the render takes their style through Style Transfer, a patch on the model that leaves the prompt alone, so it runs beside the depth map. A strength of its own. Untested on a real render; with the depth map together, too.</dd></div>
+          <div class="plate-row"><dt>Krea2 Enhancer <small>Krea 2</small></dt><dd>Two switches, both off: <i>Follow the prompt harder</i>, and <i>Real weights</i>, which keeps <code>(phrase:1.4)</code> as a weight instead of turning it into words. It hooks into ComfyUI's insides, so an update may break it; the row says that too.</dd></div>
+          <div class="plate-row"><dt>Character reference <small>Anima</small></dt><dd>The cast drawn from their own pictures: the first picture of each person's reference set, two people side by side. Her look is then left to the picture, so the prompt does not describe her hair and face twice. Untested on a real render.</dd></div>
+          <div class="plate-row"><dt>Reference <small>Qwen Image 2.1</small></dt><dd>A third road: the picture goes into the text encoder, and the render starts fresh. <i>Close</i> or <i>Loose</i> sets how much it holds; there is no strength to slide.</dd></div>
+          <div class="plate-row"><dt>Prepare reference <small>any model</small></dt><dd>img2img keeps a picture's colours. Prepare renders the reference once through Illustrious with your cast on its depth map, and that picture stands in for the reference on any base model: the pose of the old one, the people of yours. Folded away until you want it.</dd></div>
+        </dl>
+        <figure class="app-shot">
+          <a class="app-shot-a" href="assets/shots/references-style.jpg"><img src="assets/shots/references-style.jpg" width="1424" height="600" alt="The Style reference row with one picture picked and its strength, marked untested with the depth map, and the Krea2 Enhancer rows: Follow the prompt harder with its strength, and Real weights (Krea 2)" loading="lazy" decoding="async" /></a>
+          <figcaption>Style reference and the Krea2 Enhancer, as Krea 2 shows them.</figcaption>
+        </figure>
+        <p class="rf-mix">Several pictures at once, each giving one thing (the outfit of one, the light of another)? That is the <a href="usage-mix-board.html">Mix Board</a>, and it hands its result to this same panel.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="boxes" aria-labelledby="bx-h">
+      <div class="sheet-in bx">
+        <header class="s-head">
+          <p class="sec">Layout boxes · MOSS Image, FLUX 3, Ming Image</p>
+          <h2 id="bx-h">Who stands where, in the prompt.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Three models read boxes: a place on the canvas and a caption for each person or thing. The app writes each model's own form, byte for byte, around the finished prompt as it is sent. The prompt field stays readable.</p>
+        </header>
+        <div class="board" role="group" aria-label="The drafting board: two boxes and what is sent">
+          <div class="bd-sheet">
+            <div class="bd-pic">
+              <img src="assets/img/cast-wide.webp" width="1200" height="896" alt="The picture of Iris and Sora on the hilltop, faint under the boxes" loading="lazy" decoding="async" />
+              <div class="bd-box" data-i="0" style="--y0:6%;--x0:6%;--y1:98%;--x1:54%" tabindex="0" role="button" aria-label="Box of Iris; drag it, or move it with the arrow keys"><b>Iris</b><span>derived</span></div>
+              <div class="bd-box" data-i="1" style="--y0:6%;--x0:46%;--y1:98%;--x1:94%" tabindex="0" role="button" aria-label="Box of Sora; drag it, or move it with the arrow keys"><b>Sora</b><span>derived</span></div>
+            </div>
+            <p class="bd-note">From the Description: “@char1 on the left, @char2 on the right”. Coarse bands, dashed. Drag one and it is drawn by hand.</p>
+          </div>
+          <div class="bd-out">
+            <div class="seg bd-model js-only" role="radiogroup" aria-label="Model">
+              <button type="button" role="radio" aria-checked="true" data-fmt="moss">MOSS Image</button>
+              <button type="button" role="radio" aria-checked="false" data-fmt="flux3">FLUX 3</button>
+              <button type="button" role="radio" aria-checked="false" data-fmt="ming">Ming Image</button>
+            </div>
+            <p class="bd-cap">Sent to the model</p>
+            <pre class="bd-print" aria-live="polite">{"summary":{"caption":"Two women talk beside a lone tree on a hilltop at dusk."},"items":[{"label":"character","caption":"Iris, long wavy red hair, green eyes, freckles","bbox":[-367,-536,400,49]},{"label":"character","caption":"Sora, black bob haircut, blunt bangs, brown eyes","bbox":[-367,-49,400,536]}],"bbox_coord_space":"abs_centralized","bbox_format":"yxyx"}</pre>
+            <p class="bd-size">1216 × 832 · as the app writes it for this model</p>
+          </div>
+        </div>
+        <div class="m-cols rf-after">
+          <p><span class="runin">Coarse, never guessed.</span> A box comes from where the Description says a person stands, or from the main picture's reading. Nobody placed, no box, and the prompt goes as it is.</p>
+          <p><span class="runin">Drawn by hand.</span> <i>Edit boxes</i> opens an editor over the picture or the reference: person, object and text boxes, captions, order; a box you draw replaces her band, and her side in the Description follows the box.</p>
+          <p><span class="runin">One person, several boxes.</span> A grid or comic panels with the same person twice, each box with its own outfit and pose.</p>
+          <p><span class="runin">Import, or say it.</span> Paste or open MOSS JSON, a FLUX 3 table or Ming's layers. Or describe the layout in words and the text AI drafts the boxes; nothing is applied before you press <i>Replace my boxes</i> or <i>Add to my boxes</i>.</p>
+          <p><span class="runin">Checks, never blocking.</span> A text box without text, letters too small to read, too many boxes, a size MOSS does not like: listed, not refused.</p>
+          <p><span class="runin">Untested.</span> Whether the models keep the boxes has not been tried on a real render yet; the drafting with the AI has never run against a real model.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/references-boxes.jpg"><img src="assets/shots/references-boxes.jpg" width="1800" height="1125" alt="The layout box editor over the picture of Iris and Sora, with their two boxes and the list of boxes with captions on the right" loading="lazy" decoding="async" /></a>
+          <figcaption>The box editor in the app.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="blender" aria-labelledby="bl-h">
+      <div class="sheet-in bl">
+        <div class="monitor" role="group" aria-label="The Blender panel: the camera view and the conversation">
+          <div class="mo-screen">
+            <div class="mo-view">
+              <img class="mo-grey" src="assets/img/rf-scene-grey.webp" width="1216" height="832" alt="The camera view of the scene: two grey mannequin figures by a café table" loading="lazy" decoding="async" />
+              <img class="mo-depth" src="assets/img/rf-scene-depth.webp" width="1216" height="832" alt="" loading="lazy" decoding="async" />
+              <span class="mo-scan" aria-hidden="true"></span>
+              <span class="mo-tag">Camera view</span>
+            </div>
+            <ol class="mo-talk">
+              <li class="you">Two people at a café table, @char1 on the left with a hand on her hip, @char2 on the right talking with her hands. Camera at eye height.</li>
+              <li class="step">Added a café table</li>
+              <li class="step">Placed @char1 and @char2, standing</li>
+              <li class="step">Posed @char2's left arm</li>
+              <li class="ai">The table stands between them, @char1 on the left, @char2 talking on the right. The camera is at eye height. Take a look and tell me what to change.</li>
+            </ol>
+          </div>
+          <div class="mo-foot">
+            <span class="mo-lamp" aria-hidden="true"></span><span class="mo-status">Blender connected</span>
+            <button type="button" class="key oct small mo-take js-only">Take the depth map</button>
+          </div>
+        </div>
+        <div class="bl-copy">
+          <p class="sec">Build in Blender</p>
+          <h2 id="bl-h">A scene, built while you watch.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>No picture with the right pose? Have one built. On the depth road, <i>Build in Blender</i> opens Blender in a window of its own, and the app's assistant builds the scene in it: figures, a room, props, the camera. You watch, and you change anything by hand at any time; the assistant reads the scene again before every step and never undoes what you did.</p>
+          <p><i>Take the depth map</i> renders the camera's view twice: a grey picture becomes the job's reference, and its depth map goes to the depth road, held at Body volumes.</p>
+          <ul class="bl-facts">
+            <li>Each step of the assistant is one Ctrl+Z in Blender.</li>
+            <li>The camera always has the job's shape.</li>
+            <li>The figures are MakeHuman figures with a standard rig, always adults.</li>
+            <li>The app finds your Blender (5.1 or newer) or installs Blender 5.2.5 with the add-ons and the figures' assets.</li>
+            <li>The assistant is the app's own, on the model you pick for it.</li>
+          </ul>
+          <p class="note">Built and tested against a real Blender on a Mac; never yet driven by a real AI model and never run on Windows. The camera view on this page is a stand-in drawn for it, not a Blender render.</p>
+        </div>
+        <figure class="app-shot bl-shot">
+          <a class="app-shot-a" href="assets/shots/references-blender.jpg"><img src="assets/shots/references-blender.jpg" width="1392" height="852" alt="The Blender panel: the camera view on the left with Refresh view, Copy and Take the depth map, the conversation with the assistant and its finished steps on the right" loading="lazy" decoding="async" /></a>
+          <figcaption>The Blender panel in the app. The browser preview stands in for Blender and for the AI, so the camera view is the stand-in drawing and the head says no AI is set up.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="howto" aria-labelledby="ht-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">How-to</p>
+          <h2 id="ht-h">Step by step.</h2>
+          <p>Three short articles, each with a narrated film.</p>
+        </header>
+        <div class="next">
+          <a class="key cream" href="usage-img2img.html">How-to: img2img and the depth map <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-layout-boxes.html">How-to: layout boxes <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-blender.html">How-to: build a scene in Blender <span class="arrow">→</span></a>
+        </div>
+        <div class="next">
+          <a class="key cream" href="builder.html"><span class="arrow">←</span> The Prompt Builder</a>
+          <a class="key cream" href="canvas.html">The Canvas <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+        <p class="note">The picture of Iris and Sora was made with an AI image model for the website, to show the idea; see the <a href="credits.html">credits</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

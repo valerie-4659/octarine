@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Usage: how-to articles with narrated films — Octarine</title>
+  <meta name="description" content="How to use Octarine, one task at a time: forty-two articles with the app's real screens and a short narrated film each, from the first setup to Claude rendering through the app." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Usage: how-to articles with narrated films" />
+  <meta property="og:description" content="How to use Octarine, one task at a time: forty-two articles with the app's real screens and a short narrated film each, from the first setup to Claude rendering through the app." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Usage: how-to articles with narrated films" />
+  <meta name="twitter:description" content="How to use Octarine, one task at a time: forty-two articles with the app's real screens and a short narrated film each, from the first setup to Claude rendering through the app." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#articles">Skip to the articles</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="page" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero u-hub-hero" aria-labelledby="u-h">
+      <div class="u-hero-in">
+        <div>
+          <h1 id="u-h">Usage</h1>
+          <p class="u-dek">One task, start to finish.</p>
+          <p class="u-lede">Short articles that walk through one thing at a time, with the real screens of the app. Each one opens with a narrated film of a minute or so that shows the whole way; the steps below it say every click. Start with the first two.</p>
+        </div>
+        <a class="u-feature" href="usage-first-setup.html">
+          <div class="mat"><img src="assets/usage/first-setup/poster.jpg" width="1920" height="1080" alt="The first frame of the First setup film: the question Octarine asks at its first start" /></div>
+          <span class="cap"><b>Start here: First setup</b><span>Film and 9 steps</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sheet" id="articles" aria-label="Articles">
+      <div class="sheet-in">
+        <div class="u-group">
+          <header>
+            <h2>Start here</h2>
+            <p>From the download to the first picture in your folder.</p>
+          </header>
+          <ol class="u-list">
+            <li class="u-item"><a href="usage-first-setup.html">
+              <span class="n" aria-hidden="true">1</span>
+              <div class="th"><img src="assets/usage/first-setup/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>First setup</h3><p>Install the app, answer its first question, and get ComfyUI running on this PC, on a cloud account or on another machine. Keys for services, if you want them.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-first-render.html">
+              <span class="n" aria-hidden="true">2</span>
+              <div class="th"><img src="assets/usage/first-render/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Your first render</h3><p>A job fixed to one base model, a checkpoint, a few plain words in the Prompt Builder, then Draft and Prod. And where the finished picture lands.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Go further</h2>
+            <p>The things you will do every day once the first picture is out, and Flows, for when one picture is not the whole job.</p>
+          </header>
+          <ol class="u-list" start="3">
+            <li class="u-item"><a href="usage-character.html">
+              <span class="n" aria-hidden="true">3</span>
+              <div class="th"><img src="assets/usage/character/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>A character that stays the same</h3><p>Describe her once on a sheet, refine her from pictures, tidy her tags; every picture gets the same words, in the form each model reads. Outfits are variants, not new people.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-character-settings.html">
+              <span class="n" aria-hidden="true">4</span>
+              <div class="th"><img src="assets/usage/character-settings/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>What the picture shows of her</h3><p>The Character Settings, opened from Cast settings under the Builder's stages: how much of each person the frame shows, which way she turns and whom she looks at, the variant she plays, and frame and stance read from the picture.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-models.html">
+              <span class="n" aria-hidden="true">5</span>
+              <div class="th"><img src="assets/usage/models/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Getting models</h3><p>Checkpoints and LoRAs from Civitai without leaving the app, or from Civitai and Hugging Face pages through the app's browser extension, and the details each model keeps: base model, trigger words, steps and CFG.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-draft-to-final.html">
+              <span class="n" aria-hidden="true">6</span>
+              <div class="th"><img src="assets/usage/draft-to-final/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>From Draft to final</h3><p>Find the picture with Draft, finish it with Prod on the same seed, then take it to print size in Enlarge and keep the run you like.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-flows.html">
+              <span class="n" aria-hidden="true">7</span>
+              <div class="th"><img src="assets/usage/flows/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Using Flows <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>One idea, a branch for every try: probe the setups, explore seeds, render the Finals, then triage, rework and enlarge on the way to your output folder.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Ingredients</h2>
+            <p>The words around your characters: the Description every model reads, wildcards, styles, poses and places.</p>
+          </header>
+          <ol class="u-list" start="8">
+            <li class="u-item"><a href="usage-description.html">
+              <span class="n" aria-hidden="true">8</span>
+              <div class="th"><img src="assets/usage/description/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>The Description editor</h3><p>People as placeholders, the lists and live hints as you type, your own language translated in place, suggestions at the caret, and one text that each model gets in the form it reads.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-wildcards.html">
+              <span class="n" aria-hidden="true">9</span>
+              <div class="th"><img src="assets/usage/wildcards/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Wildcards: a deck for every render <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Make a deck, have the AI write one, sort an outfit deck into regions, and put it on Iris's card, where her frame decides what is left out.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-styles.html">
+              <span class="n" aria-hidden="true">10</span>
+              <div class="th"><img src="assets/usage/styles/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>A style from a picture</h3><p>Read a picture's style into words, save it with its picture, word it for one model, let the AI propose a better one, and share it.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-poses.html">
+              <span class="n" aria-hidden="true">11</span>
+              <div class="th"><img src="assets/usage/poses/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Poses: a pose from a photo</h3><p>Read a pose from a photo with a part for each person, check it, preview it, and let whoever you cast play it.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-backgrounds.html">
+              <span class="n" aria-hidden="true">12</span>
+              <div class="th"><img src="assets/usage/backgrounds/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Backgrounds: places for every model</h3><p>A place written as sentences and as tags, so each model gets it in the words it reads; time and weather as its moments, and its preview pictures.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Picture craft</h2>
+            <p>Compare setups and models, mix pictures, let a model look for you, and start from a picture you already have.</p>
+          </header>
+          <ol class="u-list" start="13">
+            <li class="u-item"><a href="usage-lineup.html">
+              <span class="n" aria-hidden="true">13</span>
+              <div class="th"><img src="assets/usage/lineup/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Using the Lineup</h3><p>One picture put to many setups at once: compare whole jobs on one seed, tune one setup across seeds, then carry the winner into the Builder.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-try-models.html">
+              <span class="n" aria-hidden="true">14</span>
+              <div class="th"><img src="assets/usage/try-models/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Try on other models <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>The same picture on other base models, checkpoints or services, side by side on one seed, with what each one is sent. Your job stays as it is until you make a lane a job.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-mix-board.html">
+              <span class="n" aria-hidden="true">15</span>
+              <div class="th"><img src="assets/usage/mix-board/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Mix Board: mixing reference pictures</h3><p>The outfit of one picture, the light of another: wire traits into one prompt, blend two sources, try a draft, then apply. And the Stage, for people from different pictures in one frame.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-ai-analysis.html">
+              <span class="n" aria-hidden="true">16</span>
+              <div class="th"><img src="assets/usage/ai-analysis/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>AI analysis of your pictures</h3><p>A vision model of your choice reads a picture into words for each model you write for, and the AI check looks over finished renders and renders the misses again.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-img2img.html">
+              <span class="n" aria-hidden="true">17</span>
+              <div class="th"><img src="assets/usage/img2img/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>img2img and the depth map</h3><p>A job that begins from a picture: as an image the render paints over its pixels; as a depth map it keeps only who stands where, and how.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-layout-boxes.html">
+              <span class="n" aria-hidden="true">18</span>
+              <div class="th"><img src="assets/usage/layout-boxes/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Layout boxes <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>MOSS Image, FLUX 3 and Ming Image read a box for each person; the app writes them from the Description, or you draw them by hand.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-blender.html">
+              <span class="n" aria-hidden="true">19</span>
+              <div class="th"><img src="assets/usage/blender/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Build a scene in Blender <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>When no picture has the pose you want, the assistant builds figures, a room and a camera in a Blender window you watch, and the app takes the depth map from it.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Finishing</h2>
+            <p>The last touches, one place rendered again, and print size.</p>
+          </header>
+          <ol class="u-list" start="20">
+            <li class="u-item"><a href="usage-canvas.html">
+              <span class="n" aria-hidden="true">20</span>
+              <div class="th"><img src="assets/usage/canvas/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Finishing a picture in the Canvas</h3><p>A mask around the person, a crop, a line of text, a grade, black and white: the last touches, and every save a new version beside your render.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-repair.html">
+              <span class="n" aria-hidden="true">21</span>
+              <div class="th"><img src="assets/usage/repair/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Repairing one place</h3><p>One place is not right: a hand, an eye. Paint over it, and only that place is rendered again.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-enlarge.html">
+              <span class="n" aria-hidden="true">22</span>
+              <div class="th"><img src="assets/usage/enlarge/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Enlarging a picture</h3><p>Make a finished picture bigger, and decide how much an engine may invent: nothing, a little or a lot, and where in the picture.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>The engine room</h2>
+            <p>Which pipeline each base model gets, what each render rung runs, when a LoRA is sent, and the machines and services the pictures render on.</p>
+          </header>
+          <ol class="u-list" start="23">
+            <li class="u-item"><a href="usage-workflows.html">
+              <span class="n" aria-hidden="true">23</span>
+              <div class="th"><img src="assets/usage/workflows/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Workflows per base model</h3><p>Which Core pipeline each base model has, what stages it runs and whether it has a Comfy Cloud twin; how a job picks its workflow, picture and shot presets, and bringing your own.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-rungs.html">
+              <span class="n" aria-hidden="true">24</span>
+              <div class="th"><img src="assets/usage/rungs/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>The render rungs</h3><p>Quick, Draft, Quality, Final and Custom: the switch and the buttons, the steps each rung takes, the Modes matrix that says which stages run, and what happens to the seed on the way up.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-conditions.html">
+              <span class="n" aria-hidden="true">25</span>
+              <div class="th"><img src="assets/usage/conditions/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>LoRA conditions <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Say what the picture has to show, and a LoRA goes out only when it fits. Read the rows, send one anyway, and check every LoRA against the picture in one click.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-network-pc.html">
+              <span class="n" aria-hidden="true">26</span>
+              <div class="th"><img src="assets/usage/network-pc/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>A PC in your network <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Another computer at home with a bigger graphics card renders while you work here, paired by a code.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-cloud.html">
+              <span class="n" aria-hidden="true">27</span>
+              <div class="th"><img src="assets/usage/cloud/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>A cloud PC <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>A rented graphics card beside your own: a cloud PC on RunPod, or Comfy Cloud. Nothing is charged before the last step.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-services.html">
+              <span class="n" aria-hidden="true">28</span>
+              <div class="th"><img src="assets/usage/services/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Services <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Pictures, video, songs, text and model downloads from other services, each on your own key, which stays on this computer.</p><span class="m">4 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Keep track</h2>
+            <p>Your pictures and the ones you learn from, the jobs you fire again, the Dashboard, and where your files live.</p>
+          </header>
+          <ol class="u-list" start="29">
+            <li class="u-item"><a href="usage-library.html">
+              <span class="n" aria-hidden="true">29</span>
+              <div class="th"><img src="assets/usage/library/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Your picture library <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Self Produced and References, read from your own folders: Check and Update, taking over from the Crosspost Helper, finding a picture by words, meaning and tag.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-images.html">
+              <span class="n" aria-hidden="true">30</span>
+              <div class="th"><img src="assets/usage/images/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Images: learn from your pictures</h3><p>Your example pictures on a light table: searching, reading several in one go and checking them, the edited original, Tricks and Patterns.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-jobs.html">
+              <span class="n" aria-hidden="true">31</span>
+              <div class="th"><img src="assets/usage/jobs/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Jobs: a setup you fire again</h3><p>Make a job once, fire it from its card, take things from another job without breaking yours, and see what runs.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-dashboard.html">
+              <span class="n" aria-hidden="true">32</span>
+              <div class="th"><img src="assets/usage/dashboard/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Reading the Dashboard <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>The page the app opens on: whether you can render right now, what today made, what is still open, how much is left on each service, how full your drives are.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-storage.html">
+              <span class="n" aria-hidden="true">33</span>
+              <div class="th"><img src="assets/usage/storage/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Moving in from Prompting Helper <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>After the update from Prompting Helper: keep your folders as they are, or move into one Octarine folder with the plan shown first. Then each drive in order.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Video</h2>
+            <p>From a picture to a clip, from clips to a cut, from a story to a film.</p>
+          </header>
+          <ol class="u-list" start="34">
+            <li class="u-item"><a href="usage-video-make.html">
+              <span class="n" aria-hidden="true">34</span>
+              <div class="th"><img src="assets/usage/video-make/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Making clips <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Start from a picture, choose who makes the clip, and it lands in Clips with the prompt, the model and the seed it was made with.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-video-editor.html">
+              <span class="n" aria-hidden="true">35</span>
+              <div class="th"><img src="assets/usage/video-editor/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>The cut editor <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>A pool of clips, a monitor, tracks for video, pictures, text, a song and a voice-over, cut into one video in the shape you chose.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-storyboard.html">
+              <span class="n" aria-hidden="true">36</span>
+              <div class="th"><img src="assets/usage/storyboard/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Storyboard</h3><p>A story becomes scenes, each a real Prompt Builder setup. Pick a picture per scene, hand the clips on, lay them out against the song, cut and export.</p><span class="m">9 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Words and songs</h2>
+            <p>Articles in your own voice, stories with your characters, songs from a concept to music.</p>
+          </header>
+          <ol class="u-list" start="37">
+            <li class="u-item"><a href="usage-texts.html">
+              <span class="n" aria-hidden="true">37</span>
+              <div class="th"><img src="assets/usage/texts/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Writing an article in your own voice <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>An article in your own voice, from a plan of sections, every fact held against a sheet you can stand behind: Idea, Plan, Write, Publish.</p><span class="m">6 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-stories.html">
+              <span class="n" aria-hidden="true">38</span>
+              <div class="th"><img src="assets/usage/stories/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>A story with your characters <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>A brief with your cast, a plan of chapters and beats, and two writers passage by passage, with a lock between them.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-songs.html">
+              <span class="n" aria-hidden="true">39</span>
+              <div class="th"><img src="assets/usage/songs/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>A song, from a concept to music <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>A style and a theme, concepts that differ on purpose, lyrics with section labels, a video plan, and music on the road you choose.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <div class="u-group">
+          <header>
+            <h2>Other ways in</h2>
+            <p>The app, from your phone, from a small window over your other work, and through Claude.</p>
+          </header>
+          <ol class="u-list" start="40">
+            <li class="u-item"><a href="usage-phone.html">
+              <span class="n" aria-hidden="true">40</span>
+              <div class="th"><img src="assets/usage/phone/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Your phone <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h3><p>Switch on Phone access, open the address, enter the PIN: the whole Prompt Builder on the phone, Draft and Prod in the dock, while the computer renders.</p><span class="m">7 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-hud.html">
+              <span class="n" aria-hidden="true">41</span>
+              <div class="th"><img src="assets/usage/hud/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>The Floating HUD</h3><p>A small window on top of every other one: the last render, where the next one is, the rung, Draft and Prod, background tasks, and the same HUD in a browser.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+            <li class="u-item"><a href="usage-claude.html">
+              <span class="n" aria-hidden="true">42</span>
+              <div class="th"><img src="assets/usage/claude/poster.jpg" width="1920" height="1080" alt="" loading="lazy" decoding="async" /></div>
+              <div class="tx"><h3>Claude through Octarine</h3><p>Connect Claude Desktop or Claude Code once, then describe a series in a chat: Claude renders it with your jobs and characters, checks every picture and renders a miss again.</p><span class="m">8 steps · film</span></div>
+            </a></li>
+          </ol>
+        </div>
+
+        <p class="note u-later">Every feature also has its own page: <a href="features.html">all features</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

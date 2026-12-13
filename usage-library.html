@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Your picture library — Octarine</title>
+  <meta name="description" content="Octarine keeps your renders and references in its own picture library: name the folders, Check, Update, then find a picture by words, by meaning or by tag, and collect from the browser." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-library.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-library.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Your picture library" />
+  <meta property="og:description" content="Octarine keeps your renders and references in its own picture library: name the folders, Check, Update, then find a picture by words, by meaning or by tag, and collect from the browser." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your picture library" />
+  <meta name="twitter:description" content="Octarine keeps your renders and references in its own picture library: name the folders, Check, Update, then find a picture by words, by meaning or by tag, and collect from the browser." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Keep track, 1 of 5</p>
+        <h1 id="a-h">Your picture library<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Your renders and your references, findable.</p>
+        <p class="u-lede">Octarine keeps its own library of your pictures: <b>Self Produced</b> for what you made, <b>References</b> for what you collected, read from the folders you name. Nine steps: where the pictures are read from, your folders, Check and Update, taking over from the Crosspost Helper, finding a picture by words, by meaning and by tag, and collecting from the browser.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:37</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="library" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/library/poster.jpg" alt="The film: Your picture library" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the text below says the same.</p></div></div>
+          <figcaption><i>Name the folders. Check. Update.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The picture library. Your renders and your references, kept by Octarine itself, and findable.</li>
+            <li><time>0:08</time>In Settings, under App, data and help, Picture library says where your pictures are read from: the Crosspost Helper, or This app.</li>
+            <li><time>0:18</time>Add a Self Produced folder for what you made, and a References folder for what you collected. Remove one, and only its entries go. The files stay where they are.</li>
+            <li><time>0:28</time>Check counts what is new, and writes nothing at all. Then tick the steps you want, and press Update.</li>
+            <li><time>0:35</time>New pictures, thumbnails, tags, the meaning index, descriptions. In that order, only what you ticked, and Stop ends it at the next picture.</li>
+            <li><time>0:45</time>Coming from the Crosspost Helper? Import takes over what it knows about your pictures. The Helper itself is not touched, so going back is one switch.</li>
+            <li><time>0:55</time>In Images, My pictures shows your own pictures, folder by folder. The tab named Crosspost Helper shows your references.</li>
+            <li><time>1:03</time>Words searches prompts, names and tags. Meaning finds what a picture is about, in any words, closest first.</li>
+            <li><time>1:11</time>Tag chips narrow it down: one click to include, another to leave out. Or Ask AI, and your request becomes filters you can still change, with Undo.</li>
+            <li><time>1:22</time>And from the browser, the extension's Add to References sends a picture straight in. One you already have is politely turned away.</li>
+            <li><time>1:31</time>Name the folders. Check. Update.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Choose where pictures are read from</a></li>
+            <li><a href="#step-2"><span>2</span>Name your folders</a></li>
+            <li><a href="#step-3"><span>3</span>Check what is new</a></li>
+            <li><a href="#step-4"><span>4</span>Update the index</a></li>
+            <li><a href="#step-5"><span>5</span>Take over from the Crosspost Helper</a></li>
+            <li><a href="#step-6"><span>6</span>Your pictures in Images</a></li>
+            <li><a href="#step-7"><span>7</span>Find a picture by words or by meaning</a></li>
+            <li><a href="#step-8"><span>8</span>Find a picture by tag, or ask</a></li>
+            <li><a href="#step-9"><span>9</span>Collect from the browser</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Your pictures in folders on this computer or a drive it can reach. Octarine reads them where they are and never moves them.</li>
+              <li>For descriptions, a Venice key in <span class="ui">Settings</span> › <span class="ui">Services &amp; keys</span>, on your own account.</li>
+              <li>For collecting, the Octarine browser extension: <a href="usage-models.html">Getting models</a> shows how to set it up.</li>
+              <li>Reading one picture into a prompt for each model is <a href="usage-images.html">Images</a> and <a href="usage-ai-analysis.html">AI analysis</a>.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Choose where pictures are read from</h2></header>
+            <p>Open <span class="ui">Settings</span>, then <span class="ui">App, data &amp; help</span>. The row <span class="ui">Picture library</span> says where Images, the look search, the phone and Claude read your pictures from: <span class="ui">Crosspost Helper</span>, while it runs, or <span class="ui">This app</span>, which needs no other app. The chip beside it says <span class="ui">Default</span> until you choose; then it says <span class="ui">Your choice</span>, and <span class="ui">Use the default</span> takes the choice back.</p>
+            <figure class="shot"><a href="assets/usage/library/01-source.webp"><img src="assets/usage/library/01-source.webp" width="1800" height="410" alt="The Picture library row with the choices Crosspost Helper and This app, This app chosen, and below it Picture folders with two demo folders, Renders as Self Produced with 1,284 pictures and References with 312" loading="lazy" decoding="async" /></a><figcaption>The source, and the folders it reads. Demo folders.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">The default.</span> Without a choice, Octarine reads its own library once it has a folder or an import; the Crosspost Helper when that is paired or its database is on this computer; otherwise its own. Someone whose pictures live in the Crosspost Helper today keeps seeing them.</p></aside>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Name your folders</h2></header>
+            <p>Under <span class="ui">Picture folders</span>, <span class="ui">Add Self Produced folder…</span> picks a folder of pictures you made, and <span class="ui">Add References folder…</span> a folder of pictures you collected. Each folder gets a line: a tick to read it or not, its kind, the number of pictures, and <span class="ui">Remove</span>.</p>
+            <p><span class="ui">Remove</span> asks first: <span class="ui">Forget its pictures here? The files stay.</span> Only the entries go. Two folders that overlap are refused, so a picture is never listed twice, and a folder that cannot be opened right now, a sleeping drive for example, says <span class="ui">Not reachable right now</span> and keeps its pictures with their stars and tags.</p>
+            <aside class="callout"><p><span class="runin">Where it lives.</span> The library, its thumbnails and its meaning index sit in the app's data folder. Move that folder, and the library moves with it.</p></aside>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Check what is new</h2></header>
+            <p>Nothing in the library runs by itself: no watcher, no timer, no scan when the app starts. Under <span class="ui">What is new</span>, press <span class="ui">Check</span>. It walks your folders and counts, for example <span class="ui">12 new pictures</span> · <span class="ui">340 without tags</span> · <span class="ui">200 without a description</span>, and writes nothing at all.</p>
+            <figure class="shot"><a href="assets/usage/library/02-check.webp"><img src="assets/usage/library/02-check.webp" width="1800" height="253" alt="What is new after Check: 12 new pictures, 340 without tags, 200 without a description, and the steps New pictures, Thumbnails, Tags, Meaning index and Descriptions with their counts as ticks, above the Update button" loading="lazy" decoding="async" /></a><figcaption>Check counts. The ticks below it are the steps Update can run.</figcaption></figure>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Update the index</h2></header>
+            <p>Tick the steps you want and press <span class="ui">Update</span>. They run in this order, and only the ticked ones:</p>
+            <ul class="u-list">
+              <li><span class="ui">New pictures</span> reads new and changed files with their own prompts, and forgets files that are gone.</li>
+              <li><span class="ui">Thumbnails</span> makes the small pictures the grids show.</li>
+              <li><span class="ui">Tags</span> tags each picture with a WD14 tagger on your own computer.</li>
+              <li><span class="ui">Meaning index</span> lets a picture be found by what it is about (SigLIP 2, on your own computer).</li>
+              <li><span class="ui">Descriptions</span> has Venice describe each picture, on your own key.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/library/03-update.webp"><img src="assets/usage/library/03-update.webp" width="1800" height="172" alt="An Update running, Tags 120 of 340, with the Stop button" loading="lazy" decoding="async" /></a><figcaption>While it runs, the line says which step and how far. Stop ends it at the next picture.</figcaption></figure>
+            <figure class="shot"><a href="assets/usage/library/03b-done.webp"><img src="assets/usage/library/03b-done.webp" width="1800" height="172" alt="The line after an Update: Done. New pictures 12, Thumbnails 12, Tags 340, Meaning index 340" loading="lazy" decoding="async" /></a><figcaption>When it is done, each step says what it did.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">When a step cannot run.</span> A step that is not ready says why beside its tick. <span class="ui">Tags</span> and <span class="ui">Meaning index</span> run on Windows and Linux and need their model on your computer; <span class="ui">Descriptions</span> needs your Venice key. A picture Venice refuses is noted, so it is never paid for twice.</p></aside>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Take over from the Crosspost Helper</h2></header>
+            <p>If your pictures live in the Crosspost Helper today, <span class="ui">Import from Crosspost Helper</span>, further down the same page, takes over what it knows about them: folders, stars, ratings, prompts, tags, descriptions, stacks, the meaning index and the video history. The pictures stay where they are. Close the Crosspost Helper first; the row finds its database (<span class="ui">Found:</span>) or lets you <span class="ui">Choose file…</span>.</p>
+            <figure class="shot"><a href="assets/usage/library/04-import.webp"><img src="assets/usage/library/04-import.webp" width="1800" height="270" alt="Import from Crosspost Helper: the found database with its size and date, the tick Read pictures from this app afterwards, and the Import button" loading="lazy" decoding="async" /></a><figcaption>Close the Crosspost Helper, then Import. Demo path.</figcaption></figure>
+            <p>With <span class="ui">Read pictures from this app afterwards</span> ticked, the library switches to <span class="ui">This app</span> when the import is done. The report counts what came over, and always ends the same way.</p>
+            <figure class="shot"><a href="assets/usage/library/04b-import-done.webp"><img src="assets/usage/library/04b-import-done.webp" width="1800" height="610" alt="The import report: pictures, tags, descriptions, prompts, stacks, the meaning index and thumbnails added, Picture library now reads from this app, and Your Crosspost Helper is unchanged. To go back, switch Picture library to Crosspost Helper." loading="lazy" decoding="async" /></a><figcaption>Demo numbers. The last line is always there.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Nothing is lost on the other side.</span> The import reads a copy of the Crosspost Helper's database and never changes the Helper. Going back is one switch, in step 1. A second import fills only what is still empty and never overwrites what you changed here.</p></aside>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Your pictures in Images</h2></header>
+            <p>The library shows up on the <a href="usage-images.html">Images</a> page. <span class="ui">My pictures</span> holds your Self Produced pictures. With nothing searched, it opens folder by folder: cards for the folders, then the pictures lying in the one you stand in. <span class="ui">Previous folder</span> and <span class="ui">Next folder</span> step along; a search or a filter shows every picture at once.</p>
+            <figure class="shot"><a href="assets/usage/library/06-folders.webp"><img src="assets/usage/library/06-folders.webp" width="1800" height="1101" alt="Images on the My pictures tab with two folder cards, References and Renders, each with three of its newest pictures" loading="lazy" decoding="async" /></a><figcaption>My pictures, by folder. Demo folders with the site's Iris pictures.</figcaption></figure>
+            <figure class="shot"><a href="assets/usage/library/05-my-pictures.webp"><img src="assets/usage/library/05-my-pictures.webp" width="1800" height="1101" alt="My pictures inside the Renders folder: the trail Pictures › Renders, Previous folder and Next folder, Not posted yet, and a grid of Iris pictures with Posted and Not posted marks" loading="lazy" decoding="async" /></a><figcaption>Inside a folder. Not posted yet leaves out what you have already posted.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">The names of the tabs.</span> The tab <span class="ui">Crosspost Helper</span> shows your References. Both tabs kept their names from the time the Helper held these pictures; they read from whichever source step 1 names.</p></aside>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Find a picture by words or by meaning</h2></header>
+            <p>Beside the search field are three ways to search. <span class="ui">Words</span> finds pictures whose prompt, name or tags hold the words, while you type. <span class="ui">Meaning</span> finds pictures that mean what you describe, in any words, closest first: type it and press Enter or <span class="ui">Search</span>. One search per request, never one per keystroke.</p>
+            <figure class="shot"><a href="assets/usage/library/07-meaning.webp"><img src="assets/usage/library/07-meaning.webp" width="1800" height="1101" alt="Meaning search on the Crosspost Helper tab for a woman reading under a tree: the line says the pictures are closest to the request first, with Clear, and the picture of a woman reading under a tree comes first" loading="lazy" decoding="async" /></a><figcaption>Meaning on your references. Clear ends the search.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Where Meaning works.</span> On your references (the <span class="ui">Crosspost Helper</span> tab) and on <span class="ui">Local</span>. With this app as the source, the meaning index of step 4 answers.</p></aside>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Find a picture by tag, or ask</h2></header>
+            <p>The <span class="ui">Filters</span> button opens the filter bar: stars, people, prompt, colour, the base model a prompt works on, and the <span class="ui">Tags</span>. A tag chip cycles through three states with each click: included (green), left out (red), off. Every chip carries its count, so a chip promises what it finds.</p>
+            <figure class="shot"><a href="assets/usage/library/08-tags.webp"><img src="assets/usage/library/08-tags.webp" width="1800" height="466" alt="The filter bar on the Crosspost Helper tab with the tag tree included in green and 2girls left out in red" loading="lazy" decoding="async" /></a><figcaption>One tag in, one tag out.</figcaption></figure>
+            <p><span class="ui">Ask AI</span> turns a request into those same filters, where you can see and change them. <span class="ui">Undo</span> puts the page back as it was.</p>
+            <figure class="shot"><a href="assets/usage/library/09-ask.webp"><img src="assets/usage/library/09-ask.webp" width="1800" height="507" alt="Ask AI with the request one woman reading under a tree: the line says the AI set the filters with tree and reading, without 2girls, 1 person, with an Undo button, and the filter bar shows them set" loading="lazy" decoding="async" /></a><figcaption>The request became filters. All of them stay yours to change.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">On My pictures.</span> Every filter works there except the tag chips, which count your references. The line above the grid says so.</p></aside>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Collect from the browser</h2></header>
+            <p>With the Octarine browser extension, a picture on Civitai, DeviantArt, sta.sh, Luscious, X or Bluesky gets a small <b>+</b> badge, and a right-click on any picture offers <span class="ui">Add to References</span>. The extension sends only the page's address; Octarine fetches the picture and files it in the first References folder you set. A picture you already have, by its page address or by its bytes, is answered with <span class="ui">Already in References</span>. When the app is closed, it says <span class="ui">Octarine is not running</span>.</p>
+            <figure class="shot narrow"><a href="assets/usage/library/10-extension.webp"><img src="assets/usage/library/10-extension.webp" width="1544" height="619" alt="The extension settings, On web pages, with Collect pictures ticked for Civitai, DeviantArt, sta.sh, Luscious, X and Bluesky, and the hint Turn this off if the Crosspost Helper extension already collects pictures" loading="lazy" decoding="async" /></a><figcaption>The switch for collecting, on by default.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Both extensions?</span> If the Crosspost Helper's extension collects pictures too, turn <span class="ui">Collect pictures</span> off in one of them.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-services.html"><span class="lab">Before this</span><b>Services</b></a>
+            <a class="nx" href="usage-images.html"><span class="lab">Next</span><b>Images: learn from your pictures</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

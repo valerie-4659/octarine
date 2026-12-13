@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Dashboard: is everything ready, and what did today make — Octarine</title>
+  <meta name="description" content="The Dashboard says whether everything is ready to render, what you made today and this week, what your service balances are, what is still open, and how full your drives are." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/dashboard.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/dashboard.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Dashboard: is everything ready, and what did today make" />
+  <meta property="og:description" content="The Dashboard says whether everything is ready to render, what you made today and this week, what your service balances are, what is still open, and how full your drives are." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dashboard: is everything ready, and what did today make" />
+  <meta name="twitter:description" content="The Dashboard says whether everything is ready to render, what you made today and this week, what your service balances are, what is still open, and how full your drives are." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <a class="skip" href="#openwork">Skip the meter bridge</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a aria-current="page" href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="db-sec" id="bridge" aria-labelledby="db-h">
+      <div class="db-wrap">
+        <div class="db-words">
+          <h1 id="db-h">Dashboard<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+          <p class="db-sub">Is everything ready, and what did today make?</p>
+          <p class="db-lede">The page the app opens on. Its head says whether you can render right now. Below it: today in four numbers, your setups pinned, the work still open, what is left on each service, the week in a table, and how full your drives are. It reads its numbers when you open it and never polls in the background.</p>
+          <p class="db-hint js-only">Start the cloud PC. Press the keys under the counters and watch what each one counts. Refresh the budgets.</p>
+        </div>
+
+        <div class="bridge">
+          <span class="screw b1" aria-hidden="true"></span><span class="screw b2" aria-hidden="true"></span>
+          <div class="ready" aria-label="Ready to render">
+            <p class="pill" data-pill="comfy"><i class="lamp ok" aria-hidden="true"></i><span>ComfyUI ready</span></p>
+            <p class="pill" data-pill="pod"><i class="lamp off" aria-hidden="true"></i><span class="pod-w">Cloud PC stopped</span><button type="button" class="mini js-only" data-pod>Start</button></p>
+            <p class="pill" data-pill="queue"><span class="q-w">1 waiting</span><a href="jobs.html#queue">Open queue</a></p>
+          </div>
+
+          <div class="band">
+            <div class="ctr"><span class="ctr-n" data-c="finals" aria-live="polite">9</span><span class="ctr-l">Finals today</span><span class="ctr-s">14 yesterday · 100 this week</span></div>
+            <div class="ctr"><span class="ctr-n" data-c="attempts" aria-live="polite">48</span><span class="ctr-l">Attempts today</span><span class="ctr-s">80 yesterday · 504 this week</span></div>
+            <div class="ctr"><span class="ctr-n" data-c="changes" aria-live="polite">0</span><span class="ctr-l">Model changes today</span><span class="ctr-s">3 yesterday · 11 this week</span></div>
+            <div class="ctr"><span class="ctr-n" data-c="videos" aria-live="polite">0</span><span class="ctr-l">Videos today</span><span class="ctr-s">2 yesterday · 7 this week</span></div>
+          </div>
+          <div class="keys js-only" role="group" aria-label="Try what counts">
+            <button type="button" class="dk" data-k="draft">Render a draft</button>
+            <button type="button" class="dk" data-k="final">Save a final</button>
+            <button type="button" class="dk" data-k="switch">Another checkpoint</button>
+            <button type="button" class="dk" data-k="video">Finish a video</button>
+          </div>
+          <p class="band-read" aria-live="polite">Every finished render is an attempt. A final is a picture that lands in your output folder.</p>
+
+          <div class="budgets">
+            <p class="bd-head"><b>Budgets</b><span class="bd-state low">1 low</span><button type="button" class="mini js-only" data-refresh>Refresh all</button></p>
+            <div class="meters">
+              <div class="meter low" data-v="3.10" data-warn="5" data-max="20"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="arc" d="M10 62 A50 50 0 0 1 110 62" /><path class="arc-low" d="M10 62 A50 50 0 0 1 22.9 28.5" /><line class="needle" style="--a:-62deg" x1="60" y1="62" x2="60" y2="18" /><circle cx="60" cy="62" r="4" /></svg><p><b>Wavespeed</b><span class="mv">under warning</span><span class="ma">1 min ago</span></p></div>
+              <div class="meter" data-v="11.75" data-warn="5" data-max="20"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="arc" d="M10 62 A50 50 0 0 1 110 62" /><path class="arc-low" d="M10 62 A50 50 0 0 1 22.9 28.5" /><line class="needle" style="--a:15.8deg" x1="60" y1="62" x2="60" y2="18" /><circle cx="60" cy="62" r="4" /></svg><p><b>Venice</b><span class="mv">above warning</span><span class="ma">1 min ago</span></p></div>
+              <div class="meter" data-v="18.40" data-warn="10" data-max="40"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="arc" d="M10 62 A50 50 0 0 1 110 62" /><path class="arc-low" d="M10 62 A50 50 0 0 1 28.5 22.9" /><line class="needle" style="--a:-7.2deg" x1="60" y1="62" x2="60" y2="18" /><circle cx="60" cy="62" r="4" /></svg><p><b>RunPod</b><span class="mv">above warning</span><span class="ma">1 min ago</span></p></div>
+            </div>
+            <p class="bd-note">Each needle is a service&#39;s balance against the warning level you set. A demo reading; the site shows no amounts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="openwork" aria-labelledby="ow-h">
+      <div class="sheet-in ow">
+        <div class="ow-copy">
+          <p class="sec">Open work</p>
+          <h2 id="ow-h">What is still open, and the next step.</h2>
+          <p>Open work gathers what waits for you. Flows in progress, with how many pictures sit at which station and the step most of them share next. Jobs you are working on. Renders that wait for a pick or a free machine, video takes ready to look at. And what failed in the last day, with the reason, so a failure does not vanish with the job.</p>
+          <p>With nothing open it says so in one sentence and offers New flow. Beside it, your pinned setups sit on a shelf at the top of the page, one click from a render.</p>
+        </div>
+        <div class="ow-card">
+          <p class="ow-h"><b>Open work</b><span>1 failed</span></p>
+          <div class="ow-cols">
+            <div><p class="ow-k">Flows</p><p class="ow-l"><b>Harbour at dusk</b>6 pictures · 2 at Retouch · 1 finished</p><p class="ow-l nx">Next: Retouch <i>4 pictures</i></p></div>
+            <div><p class="ow-k">Waiting for you</p><p class="ow-l"><b>Night market</b>a pick between passes</p><p class="ow-k">Failed · last 24 hours</p><p class="ow-l bad"><b>Moss portrait series · 4 of 4</b>ComfyUI ran out of memory on the hires pass.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="production" aria-labelledby="pd-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Production</p>
+          <h2 id="pd-h">The week in a table, counted from the day you start.</h2>
+          <p>Counting begins the first time this version runs; nothing is filled in after the fact, and a day before that reads as not counted, not as zero. Days are your own calendar days, weeks run Monday to today.</p>
+        </header>
+        <div class="pd">
+          <table class="spec pd-t">
+            <caption class="vh">Production, demo numbers</caption>
+            <thead><tr><th scope="col"></th><th scope="col">Today</th><th scope="col">Yesterday</th><th scope="col">This week</th><th scope="col">Last week</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Final pictures</th><td>9</td><td>14</td><td>100</td><td>153</td></tr>
+              <tr><th scope="row">Render attempts</th><td>48</td><td>80</td><td>504</td><td>766</td></tr>
+              <tr><th scope="row">Model changes</th><td>0</td><td>3</td><td>11</td><td>10</td></tr>
+              <tr><th scope="row">Videos</th><td>0</td><td>2</td><td>7</td><td>19</td></tr>
+              <tr><th scope="row">Enlarge runs</th><td>2</td><td>1</td><td>8</td><td>7</td></tr>
+              <tr><th scope="row">Repairs</th><td>0</td><td>3</td><td>13</td><td>15</td></tr>
+            </tbody>
+          </table>
+          <dl class="pd-def">
+            <div><dt>Final pictures</dt><dd>A picture newly in your output folder: saved, downloaded, kept from a try, or a flow&#39;s Final. Enlarge and Repair results are copies and do not count twice.</dd></div>
+            <div><dt>Render attempts</dt><dd>Every finished render, drafts and throwaways included, by the pictures it made.</dd></div>
+            <div><dt>Model changes</dt><dd>A render on your own ComfyUI with another checkpoint than the render before it on the same machine. Comfy Cloud never counts.</dd></div>
+            <div><dt>Most used</dt><dd>The service, model and LoRA you rendered with most in the last 30 days.</dd></div>
+          </dl>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/dashboard-racks.jpg"><img src="assets/shots/dashboard-racks.jpg" width="1800" height="1125" alt="The Dashboard in the app: the readiness head, pinned setups, Open work beside Budgets, recent activity, the Production table and chart, Most used, and Library and disk" loading="lazy" decoding="async" /></a>
+          <figcaption>The Dashboard, as it actually looks, with demo numbers.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="library" aria-labelledby="ld-h">
+      <div class="sheet-in ld">
+        <div class="ld-copy">
+          <p class="sec">Library &amp; disk</p>
+          <h2 id="ld-h">How much you keep, and where it lies.</h2>
+          <p>The picture library&#39;s count and size, with how many were made today and in seven days. One row per drive, named by what lives on it: the output folder, ComfyUI&#39;s models, the app&#39;s data. Your checkpoints and LoRAs on disk, and every collection you have built, from characters to storyboards.</p>
+          <p>Nothing here scans a folder. <span class="ui">Rescan folders</span> runs the model index when you ask; <span class="ui">Open Storage</span>, or a click on a drive, opens the Storage page on that drive.</p>
+        </div>
+        <div class="drives">
+          <a class="drive" href="storage.html"><b>C:</b><span class="d-use">Output folder · ComfyUI models</span><span class="d-bar"><i style="--u:.77"></i></span><span class="d-free">197 GB free</span></a>
+          <a class="drive" href="storage.html"><b>D:</b><span class="d-use">Picture library</span><span class="d-bar"><i style="--u:.68"></i></span><span class="d-free">596 GB free</span></a>
+          <p class="d-note">Demo drives. A click opens the Storage page.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The head</p>
+          <h2 id="mo-h">Ready, in words.</h2>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">ComfyUI.</span> Ready, not running with a Start ComfyUI key, or Checking ComfyUI while the app does not know yet. Never a green lamp on a guess.</p>
+          <p><span class="runin">Cloud PCs.</span> Each one you rent is a pill: running, stopped or starting, with Start or Stop and a jump to its page. After a press it is watched until it settles; otherwise nothing polls.</p>
+          <p><span class="runin">The queue.</span> How many renders wait, and Open queue.</p>
+          <p><span class="runin">No output folder.</span> If renders would not be saved, the head says so and offers Choose folder.</p>
+          <p><span class="runin">Budgets.</span> Balances are read when the page opens, at most every ten minutes, and on Refresh. A service a pinned setup or a working job needs but has no key for says No key yet, with the way to connect it.</p>
+          <p><span class="runin">Billing.</span> Where a service shows no balance to read, the rack links to its billing page instead.</p>
+          <p class="note">All numbers on this page are invented for the demo.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="usage-dashboard.html">How-to: reading the Dashboard <span class="arrow">→</span></a>
+          <a class="key cream" href="jobs.html">Jobs and Activity <span class="arrow">→</span></a>
+          <a class="key cream" href="storage.html">Your files and folders <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

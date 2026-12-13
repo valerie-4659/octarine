@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>The Description editor: one description for every model — Octarine</title>
+  <meta name="description" content="Write a picture&#x27;s Description once in Octarine&#x27;s Prompt Builder: placeholders for people, lists and live hints as you type, your own language translated in place, and the form each model reads." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-description.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-description.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="The Description editor: one description for every model" />
+  <meta property="og:description" content="Write a picture&amp;#x27;s Description once in Octarine&amp;#x27;s Prompt Builder: placeholders for people, lists and live hints as you type, your own language translated in place, and the form each model reads." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Description editor: one description for every model" />
+  <meta name="twitter:description" content="Write a picture&amp;#x27;s Description once in Octarine&amp;#x27;s Prompt Builder: placeholders for people, lists and live hints as you type, your own language translated in place, and the form each model reads." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Ingredients, 1 of 5</p>
+        <h1 id="a-h">The Description editor</h1>
+        <p class="u-dek">Write what happens once. Every model gets it in the form it reads.</p>
+        <p class="u-lede">The Description in the Prompt Builder's Text stage is where you say what happens in the picture. People are placeholders, their looks come from the cast, and the editor helps while you type: lists, hints, translation, suggestions. Eight steps, from the first placeholder to a rewrite by an AI.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:30</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="description" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/description/poster.jpg" alt="The film: The Description editor" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Write it once. Every model reads it right.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The Description editor. Write what happens once, and every model gets it in the form it reads.</li>
+            <li><time>0:07</time>People are placeholders. Type an at sign for the cast, or the start of a name, and her placeholder goes in. The cast decides who she is.</li>
+            <li><time>0:17</time>An exclamation mark lists the placeholders this text has, with what each one says now. Filled in shows every value in place, and you can type right there.</li>
+            <li><time>0:27</time>Under the text, one line says how this model reads: sentences, or tags. If your words are in the wrong form, Rewrite for the model shows both versions side by side.</li>
+            <li><time>0:38</time>Live hints underline what is said twice, or what would reach the model broken. Hover for the reason. Nothing is blocked, and nothing pops up.</li>
+            <li><time>0:47</time>Type in your own language between two double exclamation marks. When you close them, the words turn into English, right where they stand.</li>
+            <li><time>0:56</time>A question mark, a few words, then Enter, brings three to five fragments for this picture. Your own poses and outfits come first.</li>
+            <li><time>1:05</time>After a person and a space, a quiet suggestion appears at the end of the line. Tab takes it. Keep typing, and it is gone.</li>
+            <li><time>1:13</time>For bigger changes, Ask AI rewrites the Description, another outfit for everyone, say, and the change stays in this job. A character's card is never touched.</li>
+            <li><time>1:24</time>Write it once. Every model reads it right.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>People are placeholders</a></li>
+            <li><a href="#step-2"><span>2</span>Placeholders and Filled in</a></li>
+            <li><a href="#step-3"><span>3</span>Written for the model</a></li>
+            <li><a href="#step-4"><span>4</span>Live hints</a></li>
+            <li><a href="#step-5"><span>5</span>Your own language</a></li>
+            <li><a href="#step-6"><span>6</span>Ask at the caret</a></li>
+            <li><a href="#step-7"><span>7</span>The suggestion after a person</a></li>
+            <li><a href="#step-8"><span>8</span>Ask AI, and Exact or Concept</a></li>
+          </ol>
+        </nav>
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job in the Prompt Builder with one or two characters in the cast. Here: Iris and Sora on a job for Illustrious, a model that reads tags. <a href="usage-first-render.html">Your first render</a> and <a href="usage-character.html">A character that stays the same</a> get you there.</li>
+              <li>For steps 3, 5, 6, 7 and 8: an AI service with your own key, chosen in Settings › AI. The lists, the hints and the weights cost nothing.</li>
+              <li>Everything here happens in the Description of stage 04, <b>Text</b>, in its <b>Raw</b> view unless a step says otherwise.</li>
+            </ul>
+          </aside>
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">People are placeholders</h2></header>
+            <p>Nobody is described by name or look in the Description. A person is <code>@char1</code>, <code>@char2</code> and so on, in the order of the cast; whoever plays her brings her face, hair and body in the words her model reads. Swap the cast, and the same text shows someone else.</p>
+            <figure class="shot"><a href="assets/usage/description/01-at.webp"><img src="assets/usage/description/01-at.webp" width="1408" height="1120" alt="The Raw editor of the Description with an @ typed at the start of a new line and the list below it offering @char1 for Iris and @char2 for Sora" loading="lazy" decoding="async" /></a><figcaption>An @, and the cast to pick from.</figcaption></figure>
+            <ul>
+              <li>Type <b>@</b> and the list offers the cast: <i>@char1 — Iris</i>, <i>@char2 — Sora</i>. <b>↑</b> <b>↓</b> choose, <b>Enter</b> or <b>Tab</b> put it in, <b>Esc</b> closes. Only people who are cast are offered.</li>
+              <li>Or start typing a name: two letters of a cast name (<i>So</i>) offer her placeholder in place of the word.</li>
+              <li>In the editor the placeholders are tinted; hovering one says what it sends right now.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Placeholders and Filled in</h2></header>
+            <p>The other placeholders start with <b>!</b>. A line <code>!ch1Outfit: a sage-green belted coat over a cream turtleneck</code> defines one, and <code>!ch1Outfit</code> in the text says it there. <code>!ch1Look</code> and <code>!ch1Core</code> are always there for every cast member: her whole look, or the core of it.</p>
+            <figure class="shot"><a href="assets/usage/description/02-lists.webp"><img src="assets/usage/description/02-lists.webp" width="1408" height="1120" alt="The Description with !ch1 typed and the list of placeholders: !ch1Look Iris, !ch1Core Iris, !ch1Outfit a sage-green belted coat over a cream…, with the keys to choose and put it in" loading="lazy" decoding="async" /></a><figcaption>The ! list, with what each placeholder says now.</figcaption></figure>
+            <ul>
+              <li>Type <b>!</b> and a letter, and the list shows the placeholders this Description has, each with the words it stands for now. A placeholder nobody wrote a line for is not invented.</li>
+              <li>The definition lines are folded out of the editor into the strip above it, <b>Placeholders</b>, one row each.</li>
+            </ul>
+            <p>The view switch above the text reads <span class="ui">Raw</span> · <span class="ui">Filled in</span> · <span class="ui">Areas</span> · <span class="ui">Who</span> · <span class="ui">Groups</span>. <b>Filled in</b> shows every value in its place, tinted, people by name, and you can type right there: words between the values go into the text, words in a value go into its own line.</p>
+            <figure class="shot"><a href="assets/usage/description/02-filled.webp"><img src="assets/usage/description/02-filled.webp" width="1408" height="840" alt="The Filled in view: Iris sits beside Sora on the stone steps, a sage-green belted coat over a cream turtleneck, in the rain, the street lamp glowing. Sora holds an umbrella over Iris" loading="lazy" decoding="async" /></a><figcaption>The same text, Filled in.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Weights by keyboard.</span> <b>Ctrl+↑</b> and <b>Ctrl+↓</b> weight the selection, the group around the caret, or the word at the caret: <code>(!ch1Outfit:1.1)</code>. At 1.0 the brackets go again. One undo step each.</p></aside>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Written for the model</h2></header>
+            <p>Under the text, one line says how this job's model reads: <i>Illustrious reads tags.</i>, <i>Krea 2 reads sentences.</i> When your words are in the other form, or something else is off, the line adds one finding with the button that fixes it.</p>
+            <figure class="shot"><a href="assets/usage/description/03-rewrite.webp"><img src="assets/usage/description/03-rewrite.webp" width="1800" height="1125" alt="The sheet Rewrite for Illustrious: Yours on the left, For Illustrious on the right while it is being written, the model picker Written by, and the buttons Ask again, Keep mine and Use the rewrite" loading="lazy" decoding="async" /></a><figcaption>Yours on the left; the version for Illustrious arrives on the right.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Rewrite for Illustrious</span> (in the toolbar, named after the job's model) opens both versions side by side, the new words tinted. <span class="ui">Use the rewrite</span> writes it in, one undo step; <span class="ui">Ask again</span> asks anew, and <b>Written by</b> picks the model; <span class="ui">Keep mine</span> or Esc closes without writing.</li>
+              <li>Every placeholder stays as written; the sheet says so, or names the one the rewrite dropped, and any of your words it left out.</li>
+              <li>The word list while you type follows the model too: tags for a tag model, none for a sentence model. The <b>@</b> and <b>!</b> lists work for both.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Live hints</h2></header>
+            <p>Half a second after you stop typing, the editor marks what it noticed with a thin wavy line: amber for a hint, red for something that would reach the model broken. Hover the line, and the reason shows. <i>N issues</i> on the field's edge lists them all; a click on one jumps there.</p>
+            <figure class="shot"><a href="assets/usage/description/04-hints.webp"><img src="assets/usage/description/04-hints.webp" width="1408" height="1200" alt="The Description with soft light underlined twice in amber and @char3 underlined in red, the list of 2 issues open: Said twice, soft light, and Nobody plays person 3; below it the hint line with Make it a plain person" loading="lazy" decoding="async" /></a><figcaption>Said twice, and a person nobody plays.</figcaption></figure>
+            <ul>
+              <li>What it looks for: a tag said twice (also in another part of the prompt), a word doubled by a typo, a placeholder or wildcard nobody answers, a bracket never closed, a look nobody in the cast has.</li>
+              <li>Nothing is blocked and nothing is fixed by itself. Mixing freely stays allowed.</li>
+              <li>Nothing pops up while you type, and nothing needs Esc. What you are typing at the caret is not called out until you are past it.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Your own language</h2></header>
+            <p>Write a passage in your own language between two <b>!!</b> marks. When you type the closing <b>!</b>, the passage is translated where it stands: into tags for a tag model, into plain English for a sentence model.</p>
+            <figure class="shot"><a href="assets/usage/description/05-translate.webp"><img src="assets/usage/description/05-translate.webp" width="1408" height="1120" alt="The Description with a German passage between double exclamation marks, underlined with a dashed line, and the small pill Translating… with Cancel" loading="lazy" decoding="async" /></a><figcaption>Translating, in place.</figcaption></figure>
+            <ul>
+              <li>Placeholders, wildcards and the number of a weight stay as they are; only words are translated. If the answer loses one, your text stays as you typed it, with a short note.</li>
+              <li>You can type on meanwhile. Typing inside the passage cancels it, so does Esc or <span class="ui">Cancel</span>. One undo step takes you back to the <b>!!…!!</b>.</li>
+              <li>It works in Filled in too.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Ask at the caret</h2></header>
+            <p>A <b>?</b> at the start of a line or after a space, a few words, then <b>Enter</b>: <i>? a pose for the two on the steps</i>. Three to five fragments open at the caret, written for this picture and this model; one pick replaces the question.</p>
+            <figure class="shot"><a href="assets/usage/description/06-ask.webp"><img src="assets/usage/description/06-ask.webp" width="1760" height="1120" alt="The question ? a pose for the two on the steps in the Description, and below it a list of three poses for @char1 and @char2 under Written for this model, with Ask again" loading="lazy" decoding="async" /></a><figcaption>Three fragments for the question (an example answer).</figcaption></figure>
+            <ul>
+              <li>Your own library comes first: for a pose question your own poses, for an outfit your outfit wildcards, then backgrounds, styles and wildcards, under <i>From your poses</i> and the like. The AI's rows follow under <i>Written for this model</i>.</li>
+              <li>Nothing is sent before Enter. Esc, typing on, or a click elsewhere cancels it.</li>
+              <li>The last answer stays for the job: Enter on the same question shows it again without a call; <span class="ui">Ask again</span> asks anew.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">The suggestion after a person</h2></header>
+            <p>Type a person and a space, or a person and <i>wears</i>, <i>sits</i>, <i>lying</i>, and pause. A muted suggestion appears at the end of the line. <b>Tab</b> takes it; typing anything else makes it vanish. It never asks for your attention and never needs Esc.</p>
+            <figure class="shot"><a href="assets/usage/description/07-ghost.webp"><img src="assets/usage/description/07-ghost.webp" width="1408" height="1120" alt="The line @char1 wears followed by a muted suggestion: a sage-green coat, buttoned to the chin" loading="lazy" decoding="async" /></a><figcaption>The suggestion, muted, after the caret (an example answer).</figcaption></figure>
+            <ul>
+              <li><b>Ctrl+Space</b> (or <b>↓</b> while a suggestion shows) opens the list: your own outfits or poses first, then three to five continuations from the AI, and the level chip <span class="ui">Harmless</span> · <span class="ui">Suggestive</span> · <span class="ui">Nude</span> · <span class="ui">Explicit</span> that says how revealing to go.</li>
+              <li>Mid-phrase it continues too: after <i>@char1 sitting on a </i> it offers the end of the phrase. Three dots ask for it after any person.</li>
+              <li>What goes in is English and never names the person twice.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/description/07-list.webp"><img src="assets/usage/description/07-list.webp" width="1408" height="1120" alt="The list after @char1 wears: the level chips Harmless, Suggestive, Nude and Explicit, From your outfits with none yet, and Written for this model with a row from the AI" loading="lazy" decoding="async" /></a><figcaption>The list, on Ctrl+Space (an example answer).</figcaption></figure>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Ask AI, and Exact or Concept</h2></header>
+            <p>For a bigger change, <span class="ui">Ask AI</span> in the toolbar talks about the whole Description: another outfit for one or for everyone, a makeup, a cleanup. The AI reads the text as Filled in shows it and writes back into the text and into each placeholder's own line.</p>
+            <figure class="shot"><a href="assets/usage/description/08-askai.webp"><img src="assets/usage/description/08-askai.webp" width="1800" height="1125" alt="The Ask AI dialog over the Prompt Builder, with a field for the request" loading="lazy" decoding="async" /></a><figcaption>Ask AI, before the first request.</figcaption></figure>
+            <ul>
+              <li>The change stays in this job. A character's card is never written; a rewritten look becomes this job's own words for that line.</li>
+              <li>Follow-ups work on the draft as it stands, <span class="ui">Take back</span> undoes one request, and <span class="ui">Use in Description</span> writes it in, one undo step.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Exact or Concept.</span> A Description that came from Example Images carries two sides: <b>Exact</b>, the picture as it is, and <b>Concept</b>, its idea without the details. The pill <span class="ui">Exact</span> · <span class="ui">Concept</span> in the Description's head switches between them, and saving back keeps each side where it belongs.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-flows.html"><span class="lab">Before this</span><b>Using Flows</b></a>
+            <a class="nx" href="usage-wildcards.html"><span class="lab">Next</span><b>Wildcards: a deck for every render</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Your first render, from job to finished picture — Octarine</title>
+  <meta name="description" content="Your first picture: a job fixed to one base model, a checkpoint, a few plain words, then Draft to find the picture and Prod to finish it. With a narrated film." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-first-render.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-first-render.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Your first render, from job to finished picture" />
+  <meta property="og:description" content="Your first picture: a job fixed to one base model, a checkpoint, a few plain words, then Draft to find the picture and Prod to finish it. With a narrated film." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your first render, from job to finished picture" />
+  <meta name="twitter:description" content="Your first picture: a job fixed to one base model, a checkpoint, a few plain words, then Draft to find the picture and Prod to finish it. With a narrated film." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Start here, 2 of 2</p>
+        <h1 id="a-h">Your first render</h1>
+        <p class="u-dek">A job, a few words, Draft, then Prod.</p>
+        <p class="u-lede">Octarine renders through ComfyUI. You open a job (one picture's setup: workflow, checkpoint, people and words), which is fixed to one base model, pick a checkpoint, say in plain words what should happen, and look at a Draft before Prod (the finished picture, rendered on the Draft's seed) makes the picture final. Seven steps, about ten minutes the first time.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:09</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="first-render" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/first-render/poster.jpg" alt="The film: Your first render" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>The whole way, from New setup to the finished picture.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Your first render. A job, a few words, Draft — then Prod.</li>
+            <li><time>0:06</time>Open Jobs and press New setup. Pick where it renders: ComfyUI API, local, is your own ComfyUI.</li>
+            <li><time>0:15</time>Then the base model. Choose with care — a job keeps its base model for life. Another family is simply another job.</li>
+            <li><time>0:23</time>In stage five, Machine, pick the workflow and the checkpoint. The checkpoint brings its own steps and sampler, so you don't have to remember them.</li>
+            <li><time>0:32</time>In stage four, Text, write what happens. Plain words: the place, the action, the light. The app translates for your model.</li>
+            <li><time>0:42</time>Press Draft. One render, nothing saved. A look, not a commitment.</li>
+            <li><time>0:47</time>Not quite it? Press Draft again. The seed moves on, and so does the picture.</li>
+            <li><time>0:52</time>Found the one? Press Prod. It finishes that Draft, on the same seed, with every pass.</li>
+            <li><time>0:59</time>The final lands in your renders folder, and in the Gallery on the right.</li>
+            <li><time>1:03</time>Draft, then Prod. That's the whole trick.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Start a job</a></li>
+            <li><a href="#step-2"><span>2</span>Fix the base model</a></li>
+            <li><a href="#step-3"><span>3</span>Workflow and checkpoint</a></li>
+            <li><a href="#step-4"><span>4</span>Say what happens</a></li>
+            <li><a href="#step-5"><span>5</span>Draft</a></li>
+            <li><a href="#step-6"><span>6</span>Prod</a></li>
+            <li><a href="#step-7"><span>7</span>Where the picture lands</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Octarine is set up and ComfyUI is running: the ComfyUI lamp in the sidebar says ready. If it is stopped, Render offers to start it. <a href="usage-first-setup.html">First setup</a> shows the way.</li>
+              <li>At least one checkpoint of the base model you want is in the Model Library. <a href="usage-models.html">Getting models</a> shows how one gets there.</li>
+              <li>A folder for finished pictures: Settings › ComfyUI &amp; folders › Where pictures go › <span class="ui">Your renders</span>. Without one, finished pictures are not saved.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start a job</h2></header>
+            <p>In the sidebar, open <span class="ui">Jobs</span> and press <span class="ui">New setup</span>. A job holds one way of making pictures: where it renders and with which base model. First, where: under <span class="ui">Where it runs</span>, pick <span class="ui">ComfyUI API (local)</span>, your own ComfyUI over its API. The other tiles in that row are image services and cloud PCs, for later.</p>
+            <figure class="shot"><a href="assets/usage/first-render/01-new-setup.webp"><img src="assets/usage/first-render/01-new-setup.webp" width="1800" height="1467" alt="The New setup dialog: the Where it runs tiles with ComfyUI API (local) picked, the Base model select and the Create &amp; open button" loading="lazy" decoding="async" /></a><figcaption>New setup: where it runs, and on which base model.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Fix the base model</h2></header>
+            <p>Choose the family in <span class="ui">Base model</span>, for example Illustrious or Krea 2. A <span class="ui">Label</span> is optional; left empty, the jobs are called Job 1, Job 2 and so on. Then <span class="ui">Create &amp; open</span>. The job opens in the Prompt Builder, which the sidebar now lists as <span class="ui">Current Job</span>.</p>
+            <aside class="callout warn"><p><span class="runin">The base model is for good.</span> A job cannot change its base model later, because the prompt, the LoRAs and the picture sizes are written for it. Another family is another job; making one takes a few seconds.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Pick the workflow and the checkpoint</h2></header>
+            <p>The Builder works in six stages along its top: <span class="ui">01 Base</span>, <span class="ui">02 Cast</span>, <span class="ui">03 Scene</span>, <span class="ui">04 Text</span>, <span class="ui">05 Machine</span> and <span class="ui">06 Polish</span>. For a first picture you need two of them.</p>
+            <figure class="shot"><a href="assets/usage/first-render/03-stages.webp"><img src="assets/usage/first-render/03-stages.webp" width="1443" height="124" alt="The Builder's six stages in a row: 01 Base, 02 Cast, 03 Scene, 04 Text, 05 Machine, 06 Polish" loading="lazy" decoding="async" /></a><figcaption>The six stages of the Prompt Builder.</figcaption></figure>
+            <p> Open <span class="ui">05 Machine</span>: in the <span class="ui">Workflow</span> rack pick the pipeline that came with the app for your base model, in the <span class="ui">Checkpoint</span> rack the checkpoint.</p>
+            <figure class="shot"><a href="assets/usage/first-render/02-machine.webp"><img src="assets/usage/first-render/02-machine.webp" width="729" height="677" alt="Stage 05 Machine of the Prompt Builder with the Workflow rack and the Checkpoint rack" loading="lazy" decoding="async" /></a><figcaption>05 Machine: the workflow and the checkpoint.</figcaption></figure>
+            <p>The checkpoint brings its own steps, CFG and sampler. They are set in its details in the Model Library, not in the workflow, so every job that uses it renders the same way.</p>
+            <aside class="callout"><p><span class="runin">The list is empty?</span> Then the library has no checkpoint of this base model yet, or the checkpoint's <span class="ui">Base model</span> field says something else. Both are fixed in the Model Library.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Say what happens</h2></header>
+            <p>Open <span class="ui">04 Text</span>. In the <span class="ui">Description</span> write, in plain words, where it is, what happens and what the light does:</p>
+            <figure class="shot"><a href="assets/usage/first-render/04-description.webp"><img src="assets/usage/first-render/04-description.webp" width="1450" height="836" alt="The Description rack with one plain line: sitting at a café table by the window, laughing, afternoon sun" loading="lazy" decoding="async" /></a><figcaption>One line is enough. The app turns it into the form your base model reads.</figcaption></figure>
+            <p>Leave <span class="ui">01 Base</span>, <span class="ui">03 Scene</span> and <span class="ui">06 Polish</span> as they are for now. If you have a character, add her in <span class="ui">02 Cast</span> first: she brings her own looks, so the Description does not repeat her hair or her eyes. <a href="usage-character.html">A character that stays the same</a> shows how.</p>
+            <aside class="callout"><p><span class="runin">Notes to yourself.</span> A line that starts with <kbd>#</kbd> stays in the Description and out of the prompt. <span class="ui">AI Write</span> above the field writes a Description for you; it needs a key for an AI service.</p></aside>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Draft: find the picture</h2></header>
+            <p>In the row at the top of the Builder, press <span class="ui">Draft</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>1</kbd>, on a Mac <kbd>⌘</kbd>&#8202;+&#8202;<kbd>1</kbd>). A Draft is one render of the first pass at the checkpoint's own steps, without the later passes, and nothing is saved. It shows in <span class="ui">Live preview</span>.</p>
+            <figure class="shot half"><a href="assets/usage/first-render/05-draft-prod.webp"><img src="assets/usage/first-render/05-draft-prod.webp" width="522" height="80" alt="The Builder's head row with the Draft and Prod buttons, the seed padlock, Quick and Render" loading="lazy" decoding="async" /></a><figcaption>Draft and Prod sit in the head row, before Render.</figcaption></figure>
+            <p>After every Draft the seed moves on, so the next press shows another picture. Change the words between Drafts if the picture is not what you meant. Stop when one sits right.</p>
+            <figure class="shot"><a href="assets/usage/first-render/07-preview.webp"><img src="assets/usage/first-render/07-preview.webp" width="1459" height="596" alt="The Live preview rack with the picture of the last render" loading="lazy" decoding="async" /></a><figcaption>The Draft appears in Live preview.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Quick is something else.</span> The <span class="ui">Quick</span> button is a fast check of at most ten steps. It is good for seeing whether the words land, not for choosing a picture.</p></aside>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Prod: finish it</h2></header>
+            <p>Press <span class="ui">Prod</span> (<kbd>Ctrl</kbd>&#8202;+&#8202;<kbd>Shift</kbd>&#8202;+&#8202;<kbd>1</kbd>). It finishes the last Draft of this job on its seed, with every pass: the same picture, finished. Before the first Draft it is greyed out; its card says why.</p>
+            <figure class="shot half"><a href="assets/usage/first-render/06-prod-card.webp"><img src="assets/usage/first-render/06-prod-card.webp" width="867" height="292" alt="The hover card of the Prod button, saying what Prod will do with the last Draft" loading="lazy" decoding="async" /></a><figcaption>Rest the pointer on Prod: the card says what it will do.</figcaption></figure>
+            <p>On your own ComfyUI over its API, Prod picks up where the Draft stopped and runs only the later passes, on the same machine, as long as nothing before them has changed. If you changed the words, a LoRA or the size after the Draft, it renders the whole picture again, still on the Draft's seed.</p>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Where the picture lands</h2></header>
+            <p>Prod makes a Final, and Finals are saved: into your renders folder, in a folder for the day, named, with the prompt inside the picture. In the app they appear in the <span class="ui">Gallery</span>, the drawer on the right edge of the Builder. Drafts and Quick checks are never saved.</p>
+            <figure class="shot narrow"><a href="assets/usage/first-render/08-gallery.webp"><img src="assets/usage/first-render/08-gallery.webp" width="518" height="864" alt="The Gallery drawer open on the right edge of the Builder, with finished pictures" loading="lazy" decoding="async" /></a><figcaption>The Gallery holds the saved pictures.</figcaption></figure>
+            <p>The folder is set in Settings › ComfyUI &amp; folders › <span class="ui">Where pictures go</span>, in the row <span class="ui">Your renders</span>.</p>
+            <figure class="shot"><a href="assets/usage/first-render/09-where.webp"><img src="assets/usage/first-render/09-where.webp" width="1800" height="372" alt="Settings, Where pictures go: the Your renders row with its folder" loading="lazy" decoding="async" /></a><figcaption>Where pictures go: your renders, and ComfyUI's own output.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">The first render is the slowest.</span> ComfyUI loads the checkpoint into the graphics card first; the next ones start at once.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-first-setup.html"><span class="lab">Before this</span><b>First setup</b></a>
+            <a class="nx" href="usage-character.html"><span class="lab">Next</span><b>A character that stays the same</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

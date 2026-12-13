@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Images: learn from your pictures — Octarine</title>
+  <meta name="description" content="Images keeps the pictures you learn from with their prompts: the light table, reading several pictures at once and checking them, the edited original, Tricks and Patterns." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-images.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-images.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Images: learn from your pictures" />
+  <meta property="og:description" content="Images keeps the pictures you learn from with their prompts: the light table, reading several pictures at once and checking them, the edited original, Tricks and Patterns." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Images: learn from your pictures" />
+  <meta name="twitter:description" content="Images keeps the pictures you learn from with their prompts: the light table, reading several pictures at once and checking them, the edited original, Tricks and Patterns." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Keep track, 2 of 5</p>
+        <h1 id="a-h">Images: learn from your pictures</h1>
+        <p class="u-dek">The pictures you learn from, with the prompts they were made with.</p>
+        <p class="u-lede">Images is where your example pictures live: the ones you keep to learn from, take a prompt from, or read again for another model. Nine steps: the tabs, searching, the light table, reading several pictures in one go and checking them, the edited original, Tricks and Patterns.</p>
+        <ul class="u-meta"><li>9 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:39</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="images" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/images/poster.jpg" alt="The film: Images: learn from your pictures" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the text below says the same.</p></div></div>
+          <figcaption><i>Look. Read. Keep.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Images. The pictures you learn from, with the prompts they were made with.</li>
+            <li><time>0:06</time>Local is your own collection. Temporary holds pictures for a few renders, kept out of the library until you keep them. Tricks and Patterns learn from your prompts.</li>
+            <li><time>0:17</time>Search by words, by meaning, or ask the AI. The filters narrow it further: tags, people, stars and colour.</li>
+            <li><time>0:27</time>Open a picture, and it lies on the light table. The picture and its own prompt on the left, one page per model beside it. Previous and Next walk the grid.</li>
+            <li><time>0:37</time>Side by side lays two models' prompts next to each other, paragraph by paragraph. How a picture is read is a story of its own, in the AI analysis article.</li>
+            <li><time>0:48</time>Several pictures at once? Select them and press Read. You choose the models once, and the queue reads two at a time.</li>
+            <li><time>0:56</time>Nothing is saved by itself. Check walks you through every reading, one by one: change what needs changing, then Save, or Discard.</li>
+            <li><time>1:05</time>Edit a copy leaves the picture's own prompt untouched, and lets you put placeholders in by hand. The suggestions beside it cost no call at all.</li>
+            <li><time>1:14</time>What is special? finds the tricks in a prompt. Keep one, and the AI Optimizer is offered it whenever you write for that model.</li>
+            <li><time>1:23</time>Patterns counts what many of your prompts keep doing, with the pictures to prove it. A good wording goes into a Style Block, Shot and Lighting, or your tricks.</li>
+            <li><time>1:33</time>Look. Read. Keep.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The page and its tabs</a></li>
+            <li><a href="#step-2"><span>2</span>Search and filter</a></li>
+            <li><a href="#step-3"><span>3</span>Open a picture on the light table</a></li>
+            <li><a href="#step-4"><span>4</span>Pages side by side</a></li>
+            <li><a href="#step-5"><span>5</span>Read several pictures at once</a></li>
+            <li><a href="#step-6"><span>6</span>Check them one by one</a></li>
+            <li><a href="#step-7"><span>7</span>Edit a copy of the original</a></li>
+            <li><a href="#step-8"><span>8</span>Keep a trick</a></li>
+            <li><a href="#step-9"><span>9</span>See your patterns</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A few pictures in Images: drop them on the page, paste them, or bring them in with the upload and Civitai buttons in the toolbar.</li>
+              <li>For reading a picture, a vision model from the services you set up. How a reading works, Write for, Looks first and the casting, is <a href="usage-ai-analysis.html">AI analysis of your pictures</a>.</li>
+              <li>Your picture library (My pictures and your references) is <a href="usage-library.html">Your picture library</a>.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">The page and its tabs</h2></header>
+            <p>Under <span class="ui">Pictures</span> in the side bar, open <span class="ui">Images</span>. The tabs above the grid choose what you look at:</p>
+            <ul class="u-list">
+              <li><span class="ui">Local</span>, this app's own Images: the pictures you keep to learn from.</li>
+              <li><span class="ui">Crosspost Helper</span> and <span class="ui">My pictures</span>, your picture library: references and your own renders (<a href="usage-library.html">Your picture library</a>).</li>
+              <li><span class="ui">Temporary</span>, pictures taken in for a few renders, read and used like any other, kept out of the library until you keep them.</li>
+              <li><span class="ui">Process images</span>, blockouts made with Process on in the Builder, to finish in another job.</li>
+              <li><span class="ui">Tricks</span> and <span class="ui">Patterns</span>, what your prompts teach (steps 8 and 9).</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/images/01-page.webp"><img src="assets/usage/images/01-page.webp" width="1800" height="1014" alt="The Images page on Local: Words, Meaning and Ask AI beside the search field, the tabs Local, Crosspost Helper, My pictures, Temporary, Process images, Tricks and Patterns, and a grid of Iris pictures with their stars and a Collect tick" loading="lazy" decoding="async" /></a><figcaption>Images, on Local. The site&rsquo;s Iris pictures stand in for yours.</figcaption></figure>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Search and filter</h2></header>
+            <p><span class="ui">Words</span> finds pictures whose prompt, name or tags hold the words, as you type. <span class="ui">Meaning</span> finds pictures that mean what you describe, in any words, closest first, after Enter. <span class="ui">Ask AI</span> turns a request into the page's own filters, which you can see and change, with <span class="ui">Undo</span>.</p>
+            <p>The <span class="ui">Filters</span> button at the top right opens the bar: category, purpose, stars, people, where the prompt came from, colour, the base models a reworked prompt works on, and the tag chips (click once to include, again to leave out).</p>
+            <figure class="shot"><a href="assets/usage/images/02-filters.webp"><img src="assets/usage/images/02-filters.webp" width="1800" height="1245" alt="The filter bar open above the grid: Category, Purpose, Generated on, Min stars, People, Prompt with Made with, AI caption and Typed, Colour, and Works on with one chip per base model" loading="lazy" decoding="async" /></a><figcaption>The filter bar. The counts on the tag chips come from what the other filters leave.</figcaption></figure>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Open a picture on the light table</h2></header>
+            <p>Click a picture, and it opens across the whole window: the <b>light table</b>. On the left is the picture with its own prompt under it, the <span class="ui">Production prompt</span>, and a chip that says where that prompt came from: <span class="ui">Made with</span>, from the file, from Civitai, an AI caption or typed. Above, the rail holds <span class="ui">Original</span> and one pill per model the picture has a prompt for; <span class="ui">+ Model</span> adds one. Each model's prompt is a page of its own.</p>
+            <figure class="shot"><a href="assets/usage/images/03-lighttable.webp"><img src="assets/usage/images/03-lighttable.webp" width="1800" height="1125" alt="A picture opened on the light table: Previous, Next and 1 of 24 at the top, the rail with Original, Krea 2 and Illustrious, the picture with its production prompt on the left, the Krea 2 page in the middle and the Casting panel on the right" loading="lazy" decoding="async" /></a><figcaption>The light table. The head walks the grid; the rail holds the models.</figcaption></figure>
+            <p><span class="ui">Previous</span> and <span class="ui">Next</span> walk the grid in its order, and so do the arrow keys. A change you have not saved is asked about first: <span class="ui">Save and go on</span>, <span class="ui">Discard and go on</span>, or <span class="ui">Stay</span>. <span class="ui">Fullscreen</span> under the picture fills the screen with it, the prompt beside it if you want.</p>
+            <figure class="shot"><a href="assets/usage/images/05-fullscreen.webp"><img src="assets/usage/images/05-fullscreen.webp" width="1800" height="1125" alt="The picture in fullscreen with Prompt, Rings, Fit, 100% and Exit fullscreen at the top, and its production prompt in a panel on the right with Show instead Production, Krea 2 and Illustrious" loading="lazy" decoding="async" /></a><figcaption>Fullscreen. The wheel zooms, a drag pans, Escape leaves.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Taking it further.</span> The footer sends the open page on: <span class="ui">To Builder</span> puts its prompt into the Prompt Builder, <span class="ui">To references</span> makes the picture the reference an img2img render can start from, and <span class="ui">Picture + prompt</span> does both. <span class="ui">Use this prompt</span> under the picture hands over its own prompt.</p></aside>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Pages side by side</h2></header>
+            <p>With two or more model pages, <span class="ui">Side by side</span> at the top right lays them next to each other and lines long texts up by paragraph, so a sentence for Krea 2 sits beside its tags for Illustrious. <span class="ui">One</span> goes back to a single page.</p>
+            <figure class="shot"><a href="assets/usage/images/04-side-by-side.webp"><img src="assets/usage/images/04-side-by-side.webp" width="1800" height="1125" alt="Side by side: the Krea 2 page in sentences and the Illustrious page in tags next to each other, with placeholders for the person, beside the picture and the Casting panel" loading="lazy" decoding="async" /></a><figcaption>Two models, one picture, lined up.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Reading is its own article.</span> How a model's page is written, <span class="ui">Write for</span>, <span class="ui">How to read</span>, <span class="ui">Looks first</span> and the casting, is in <a href="usage-ai-analysis.html">AI analysis of your pictures</a>.</p></aside>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Read several pictures at once</h2></header>
+            <p>The selection button in the toolbar turns the grid into a selection. Pick the pictures, then press <span class="ui">Read 3</span> (the number follows what you picked) in the bar at the bottom.</p>
+            <figure class="shot"><a href="assets/usage/images/06-select.webp"><img src="assets/usage/images/06-select.webp" width="1800" height="1269" alt="Three pictures selected in the grid, and the bar at the bottom: 3 images selected, Read 3, Analyze 3 images, Swap character in 3 and Clear selection" loading="lazy" decoding="async" /></a><figcaption>Pick, then Read.</figcaption></figure>
+            <p>A window asks the reading's questions once for all of them: <span class="ui">Write for</span> (the models), an optional <span class="ui">Direction</span> that holds for every picture, and <span class="ui">How to read</span>. Before you start, it counts the paid calls, such as <span class="ui">Up to 12 paid calls</span>. The queue reads two pictures at a time, at most fifty in one go. A model a picture already has a prompt for is left out for that picture, never written over.</p>
+            <figure class="shot narrow"><a href="assets/usage/images/07-batch.webp"><img src="assets/usage/images/07-batch.webp" width="1400" height="1464" alt="The Read 3 pictures window: Write for with Krea 2 and Illustrious ticked, Direction, How to read with Scene only, Full reading and Keep the wording, Looks first, the detail line, and Up to 12 paid calls at the bottom" loading="lazy" decoding="async" /></a><figcaption>One set of questions for the whole queue, with the calls counted first.</figcaption></figure>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Check them one by one</h2></header>
+            <p>Nothing the queue reads is saved by itself. The <span class="ui">Read queue</span> bar at the bottom counts what it has done, for example <span class="ui">5 read · 4 to check · 1 saved</span>. <span class="ui">Check 4</span> opens the light table on the first one, with the queue as its Previous and Next: change what needs changing and <span class="ui">Save</span>, or <span class="ui">Discard</span> to skip it.</p>
+            <figure class="shot"><a href="assets/usage/images/08-check-queue.webp"><img src="assets/usage/images/08-check-queue.webp" width="1800" height="1269" alt="The grid with the Read queue bar at the bottom: 5 read, 4 to check, 1 saved, and the buttons Check 4 and Clear" loading="lazy" decoding="async" /></a><figcaption>The queue waits until you look.</figcaption></figure>
+            <p>For a calmer pace, tick <span class="ui">Collect</span> on the cards you want while you browse, then <span class="ui">Analyse all</span> in the bar that gathers them: the same window, one picture at a time.</p>
+            <aside class="callout"><p><span class="runin">It survives a restart.</span> Every finished reading is kept, and a reading cut off by a restart waits for Continue.</p></aside>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Edit a copy of the original</h2></header>
+            <p>A picture's own prompt stays as it came. <span class="ui">Edit a copy</span> on the <span class="ui">Original</span> makes an <span class="ui">Edited original</span>: your copy, in which you put placeholders in by hand, so the person in it can become your character. Select words to make them a placeholder, or take the suggestions on the right.</p>
+            <figure class="shot"><a href="assets/usage/images/09-edited.webp"><img src="assets/usage/images/09-edited.webp" width="1800" height="650" alt="The Edited original page with the copy of the prompt in the middle, and Could be placeholders on the right: long wavy copper hair as a hair placeholder, blue eyes, silver earrings and the garment colours, each with Replace and Skip, and Replace all 6" loading="lazy" decoding="async" /></a><figcaption>The copy in the middle, the suggestions beside it.</figcaption></figure>
+            <p><span class="ui">Could be placeholders</span> is found without a call. <span class="ui">Find more with AI — 1 call</span> asks a model for more. Every step is one Undo, <span class="ui">Replace all</span> too. <span class="ui">Compare with original</span> shows what changed word by word, and <span class="ui">Use the edited original</span> sends the copy on.</p>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Keep a trick</h2></header>
+            <p>Under a prompt a picture was made with, Octarine points out what it does differently, for free: <span class="ui">BREAK</span>, odd weights, LoRA stacks, a camera sentence, a tag that is rare in your library. <span class="ui">What is special?</span> asks a vision model once, with the picture, the prompt and those findings. Every finding quotes the prompt.</p>
+            <p>A trick you keep lands in the <span class="ui">Tricks</span> tab, filed by model, with <span class="ui">Copy</span>, <span class="ui">Try in the Builder</span>, a note, and <span class="ui">Offer to the Optimizer</span>: then the AI Optimizer is offered it whenever you write for that model.</p>
+            <figure class="shot"><a href="assets/usage/images/10-tricks.webp"><img src="assets/usage/images/10-tricks.webp" width="1800" height="608" alt="The Tricks tab: a Krea trick about one plain camera sentence and two Illustrious tricks about BREAK and a weighted golden hour, each quoting its prompt, with a note field, Copy, Try in the Builder and Offer to the Optimizer" loading="lazy" decoding="async" /></a><figcaption>Your notebook of tricks, by model. Demo tricks.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Only made-with prompts.</span> A caption or a typed prompt explains nothing about how a picture came out, so only a prompt the picture was made with is looked at.</p></aside>
+          </section>
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">See your patterns</h2></header>
+            <p>A trick is what one prompt does that others do not. A <b>pattern</b> is what many do. The <span class="ui">Patterns</span> tab counts every prompt your pictures were made with, on this computer, and groups the wordings: <span class="ui">Style &amp; effect</span>, <span class="ui">Light</span>, <span class="ui">Camera</span>, <span class="ui">Pose</span>, <span class="ui">Outfit</span>, <span class="ui">Setting</span>. A person's looks are left out. <span class="ui">Written for</span> picks a model; <span class="ui">In at least</span> sets how often a wording must appear.</p>
+            <figure class="shot"><a href="assets/usage/images/12-patterns.webp"><img src="assets/usage/images/12-patterns.webp" width="1800" height="1245" alt="The Patterns tab: filters for Show, Written for and In at least, the line Often is not good, and cards for illustration and light with their wordings, counts per model, six pictures, and the buttons Save as Style Block or Add to Shot and Lighting, Name and describe, Keep as trick, Show all pictures, Try in the Builder and Hide" loading="lazy" decoding="async" /></a><figcaption>Each card shows its pictures and where its wording can go.</figcaption></figure>
+            <p>Each card says where it can go: <span class="ui">Save as Style Block</span>, <span class="ui">Add to Shot &amp; Lighting</span>, <span class="ui">Keep as trick</span> or <span class="ui">Try in the Builder</span>. Each opens the real editor, filled in, and saves nothing by itself. <span class="ui">Show all</span> narrows the grid to its pictures. <span class="ui">Name and describe — 1 call</span> gives it a name.</p>
+            <aside class="callout"><p><span class="runin">Often is not good.</span> The page says it too: a count says a wording is used, not that it works. Look at the pictures. <span class="ui">Count again</span> counts only when you press it.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-library.html"><span class="lab">Before this</span><b>Your picture library</b></a>
+            <a class="nx" href="usage-jobs.html"><span class="lab">Next</span><b>Jobs: a setup you fire again</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

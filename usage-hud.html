@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>The Floating HUD: keep rendering while you work elsewhere — Octarine</title>
+  <meta name="description" content="Use the Floating HUD: a small window on top of every other one that shows the last render, says where the next one is, and renders, re-renders and stops like the Builder." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-hud.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-hud.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="The Floating HUD: keep rendering while you work elsewhere" />
+  <meta property="og:description" content="Use the Floating HUD: a small window on top of every other one that shows the last render, says where the next one is, and renders, re-renders and stops like the Builder." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Floating HUD: keep rendering while you work elsewhere" />
+  <meta name="twitter:description" content="Use the Floating HUD: a small window on top of every other one that shows the last render, says where the next one is, and renders, re-renders and stops like the Builder." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Other ways in, 2 of 3</p>
+        <h1 id="a-h">The Floating HUD</h1>
+        <p class="u-dek">Keep rendering while you work in something else.</p>
+        <p class="u-lede">The HUD is a second, small window that stays on top of every other one. It shows the last render and where the next one is, and it renders, re-renders and stops exactly as the Builder does. Eight steps, from opening it to using it from another device.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:30</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="hud" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/hud/poster.jpg" alt="The film: The Floating HUD" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Out of the way, never out of reach.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>The Floating HUD. A small window on top of everything, so you can keep rendering while you work in another program.</li>
+            <li><time>0:08</time>Open it with the icon at the foot of the sidebar, and close it there too. It stays above every window until you unpin it.</li>
+            <li><time>0:16</time>It starts as a strip: the last render, its seed, Re-render and Stop. Drag it anywhere. Parked in a corner, it grows from that corner, never off the screen.</li>
+            <li><time>0:29</time>Expand it, and you have the panel: the picture, the seed, the latest renders, and Render, the very same button as in the Builder.</li>
+            <li><time>0:39</time>Quality, Final and Custom choose the rung. Draft renders one quick look, and Prod finishes your last Draft on its seed.</li>
+            <li><time>0:49</time>While it renders, it tells you where: the step, the node, which picture of the batch. Finished background tasks wait below until you open them.</li>
+            <li><time>0:59</time>With a reference picked in the Builder, the image-to-image row appears: Pixels or Depth, and how much freedom the render gets.</li>
+            <li><time>1:08</time>Double-click the picture to see it on its own. Zoom in, step through with the arrows, and Escape brings you back.</li>
+            <li><time>1:15</time>On another device, the same HUD opens in a browser, behind the phone's PIN. It can start renders, so share that PIN with care.</li>
+            <li><time>1:25</time>Out of the way. Never out of reach.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Open it</a></li>
+            <li><a href="#step-2"><span>2</span>The strip</a></li>
+            <li><a href="#step-3"><span>3</span>The panel</a></li>
+            <li><a href="#step-4"><span>4</span>Rung, Draft and Prod</a></li>
+            <li><a href="#step-5"><span>5</span>Where the render is</a></li>
+            <li><a href="#step-6"><span>6</span>img2img from the HUD</a></li>
+            <li><a href="#step-7"><span>7</span>The picture on its own</a></li>
+            <li><a href="#step-8"><span>8</span>From another device</a></li>
+          </ol>
+        </nav>
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job in the Prompt Builder that renders. The HUD is its remote control: it holds no setup of its own, so what it renders is what the Builder would. <a href="usage-first-render.html">Your first render</a> gets you there.</li>
+              <li>For step 8 only: <span class="ui">Phone access</span> switched on with a <span class="ui">Phone PIN</span>, as in <a href="usage-phone.html">Your phone</a>.</li>
+            </ul>
+          </aside>
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open it</h2></header>
+            <p>The door is the small picture-in-picture icon at the foot of the sidebar, beside the theme and bug-report icons. Its tooltip says <i>Floating HUD — a small always-on-top window</i>. Click it, and the HUD opens; click it again (<span class="ui">Close the floating HUD</span>), and it goes. The HUD itself has no close button, so it cannot be shut by a stray click.</p>
+            <figure class="shot narrow"><a href="assets/usage/hud/01-door.webp"><img src="assets/usage/hud/01-door.webp" width="392" height="176" alt="The foot of the Octarine sidebar with its row of small icons; the last one, a picture inside a frame, opens the Floating HUD" loading="lazy" decoding="async" /></a><figcaption>The last icon in the sidebar's foot.</figcaption></figure>
+            <p>It opens on top of every other window and stays there while you work in your browser, your editor or anything else. The pin in its head, <i>Pinned above other windows</i>, lets it go behind them when you want it out of sight.</p>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The strip</h2></header>
+            <p>The HUD starts small: one strip with the last render as a thumbnail, a status line (<i>Ready</i>, the seed and the checkpoint), <span class="ui">Re-render</span> (the same seed again), <span class="ui">Stop</span>, the pin and <span class="ui">Expand</span>.</p>
+            <figure class="shot"><a href="assets/usage/hud/02-strip.webp"><img src="assets/usage/hud/02-strip.webp" width="620" height="128" alt="The HUD strip: a thumbnail of the last render, Ready with the seed and the checkpoint name, and the buttons Re-render, Stop, the pin and Expand" loading="lazy" decoding="async" /></a><figcaption>The strip, ready.</figcaption></figure>
+            <ul>
+              <li>Drag it wherever it is out of the way. It remembers the place.</li>
+              <li>It grows from the corner it is parked in: parked bottom right, it expands up and to the left, so it never grows off the screen. A place on a monitor that is no longer there is brought back on screen.</li>
+              <li>A click on the thumbnail shows the last render; a double-click opens it on its own (step 7).</li>
+            </ul>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">The panel</h2></header>
+            <p><span class="ui">Expand</span> turns the strip into the panel. In its head, <b>BUILDER</b> (the mode this article uses), <span class="ui">Fill the screen</span>, the pin and <span class="ui">Collapse</span>.</p>
+            <figure class="shot narrow"><a href="assets/usage/hud/03-panel.webp"><img src="assets/usage/hud/03-panel.webp" width="840" height="1120" alt="The HUD panel: the last render of Iris under an oak on a hill, two finished background tasks, the Gallery tab with six renders, the seed row, the resolution, the rung switch, Draft and Prod, and Render, Re-render, Stop, Kept and Copy" loading="lazy" decoding="async" /></a><figcaption>The panel, with the Gallery tab open.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Render</span> is the Builder's own Render: the same function the button calls and Ctrl+Enter fires, so the two can never disagree about what a render will be.</li>
+              <li><span class="ui">Keep</span> saves the picture to disk (it reads <span class="ui">Kept</span> once it is), <span class="ui">Copy</span> puts it on the clipboard.</li>
+              <li>The seed row: <span class="ui">Seed −1</span>, the seed itself, <span class="ui">Seed +1</span>, <span class="ui">Random seed</span> and the padlock, <span class="ui">Lock the seed</span>. Below it the resolution and the checkpoint.</li>
+              <li>Three tabs, <b>Gallery</b>, <b>Prompt</b> and <b>Bypass</b>. Nothing is open when the panel opens, one opens at a time, and a click on the open one shuts it. The Gallery shows the latest renders; <span class="ui">Open the gallery in the app</span> brings the main window forward on it.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Two more modes.</span> The head switches between <b>BUILDER</b>, <b>RP</b> and <b>POST</b>. RP is a session of its own, with its own cast, checkpoint and scenes, and never touches the Builder. POST writes a social post for the picture through the Crosspost Helper. This article stays in Builder mode.</p></aside>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Rung, Draft and Prod</h2></header>
+            <p>The row above Render is the Builder's rung row, in small. The switch <span class="ui">Quality</span> · <span class="ui">Final</span> · <span class="ui">Custom</span> says how far Render and Re-render go; its tooltip says what that rung runs on this workflow. Beside it, <span class="ui">Draft</span> renders one quick look to judge the seed, and <span class="ui">Prod</span> finishes your last Draft on its seed (the last digits of that seed are printed beside it).</p>
+            <figure class="shot narrow"><a href="assets/usage/hud/04-rung.webp"><img src="assets/usage/hud/04-rung.webp" width="840" height="290" alt="The lower rows of the HUD panel: the seed row, the resolution, the switch Quality, Final, Custom, the buttons Draft and Prod with the seed ending 913, and Render" loading="lazy" decoding="async" /></a><figcaption>Quality on the switch, Prod ready for the Draft that ended in 913.</figcaption></figure>
+            <p>Picking a rung renders nothing, and Draft or Prod leave the switch where it is, as in the Builder. Where the job's render path has no Draft and Prod, the two buttons are not shown. <a href="usage-rungs.html">The render rungs</a> says what each rung does.</p>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Where the render is</h2></header>
+            <p>While a render runs, the picture carries one line: the step, the node the workflow is on and, in a batch, which picture. <i>Rendering 7 / 20 · KSampler (Hires) · picture 2 of 4</i>. The strip says the same in its second line, where the seed was.</p>
+            <figure class="shot narrow"><a href="assets/usage/hud/05-rendering.webp"><img src="assets/usage/hud/05-rendering.webp" width="840" height="1120" alt="The HUD panel while rendering: over the picture the line Rendering 7 / 20, KSampler (Hires), picture 2 of 4; below it the background tasks Video done and Picture read" loading="lazy" decoding="async" /></a><figcaption>Step, node and picture of the batch, and two finished background tasks.</figcaption></figure>
+            <figure class="shot"><a href="assets/usage/hud/05-strip.webp"><img src="assets/usage/hud/05-strip.webp" width="620" height="128" alt="The HUD strip while rendering: Rendering… and Step 7 / 20 · Hires · picture 2 of 4" loading="lazy" decoding="async" /></a><figcaption>The strip says it too.</figcaption></figure>
+            <p>Under the picture, <b>Background tasks</b> lists the work that runs without you watching: a video, the reading of a picture in Example Images, a character read, a Lineup board as one line, renders that are not the Builder's own. A Claude series is one line too.</p>
+            <ul>
+              <li>A finished line stays until you deal with it. A click on it brings the app forward on the right page and takes the line away; <b>×</b> dismisses it; <span class="ui">Clear all</span> dismisses every finished one. A running line has no ×.</li>
+              <li>Three lines show; more fold into <i>+N more</i>. With nothing at all, the list says so in one muted line.</li>
+              <li>When nothing renders, the newest finished task takes the strip's second line, so you see it without opening the panel.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">img2img from the HUD</h2></header>
+            <p>When the job has a reference picture selected in the Builder, a row appears under the picture: tick <span class="ui">img2img</span>, then <span class="ui">Pixels</span> (the picture itself is the starting point) or <span class="ui">Depth</span> (only its shapes), and the strength. A higher number gives the render more freedom, on both roads.</p>
+            <figure class="shot narrow"><a href="assets/usage/hud/06-img2img.webp"><img src="assets/usage/hud/06-img2img.webp" width="840" height="1120" alt="The HUD panel with the img2img row: img2img ticked, Depth chosen, strength 0.62, and below it Hold with Exact, Volumes and Placement, and Range with Full, Softer and Flat" loading="lazy" decoding="async" /></a><figcaption>The depth road: strength 0.62, Hold on Volumes, Range on Softer.</figcaption></figure>
+            <ul>
+              <li>On the depth road two more choices show: <b>Hold</b> (<span class="ui">Exact</span>, <span class="ui">Volumes</span>, <span class="ui">Placement</span>) and <b>Range</b> (<span class="ui">Full</span>, <span class="ui">Softer</span>, <span class="ui">Flat</span>).</li>
+              <li>Where the job cannot render with a depth map, <span class="ui">Depth</span> stays visible but greyed, and its tooltip says why.</li>
+              <li>The reference itself is picked in the app, not here.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">The picture on its own</h2></header>
+            <p>Double-click the picture in the panel, or the thumbnail in the strip, and it opens on its own over a dark screen, whole.</p>
+            <figure class="shot"><a href="assets/usage/hud/07-viewer.webp"><img src="assets/usage/hud/07-viewer.webp" width="1800" height="1125" alt="The HUD's picture viewer: the render of Iris under the oak, whole, on a dark screen" loading="lazy" decoding="async" /></a><figcaption>The viewer: the picture on its own, the arrow to the next render, Close at the top.</figcaption></figure>
+            <ul>
+              <li>The wheel zooms where the pointer is, dragging moves the picture, a double-click switches between fit and 100&nbsp;%, and <b>+</b>, <b>−</b> and <b>0</b> do the same from the keyboard.</li>
+              <li>The arrows step through the renders at full resolution: → to the older one, ← to the newer one.</li>
+              <li><b>Esc</b> closes it and puts the HUD back as it was.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Big, on purpose.</span> <span class="ui">Fill the screen</span> in the panel's head is the other large view: the picture and the panes over the whole screen. Esc, the button, or a click beside the picture brings the panel back.</p></aside>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">From another device</h2></header>
+            <p>The same HUD opens in a browser on another computer or a tablet on your home network: the last render, the gallery, the prompt, Render and Stop. The address is in Settings › Phone &amp; other apps › <b>The Floating HUD in a browser</b>; it is the phone's address with <code>hud</code> at the end, behind the same <span class="ui">Phone PIN</span>.</p>
+            <figure class="shot"><a href="assets/usage/hud/08-browser.webp"><img src="assets/usage/hud/08-browser.webp" width="1200" height="250" alt="The Settings row The Floating HUD in a browser, with two example addresses on the home network ending in /q/hud" loading="lazy" decoding="async" /></a><figcaption>The addresses for another device (the numbers are an example).</figcaption></figure>
+            <aside class="callout warn"><p><span class="runin">It can render.</span> Whoever has the PIN can start renders from that page. Give it only to people you would let press Render.</p></aside>
+            <p>The browser HUD has no picture viewer; a double-click does nothing there.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-phone.html"><span class="lab">Before this</span><b>Your phone</b></a>
+            <a class="nx" href="usage-claude.html"><span class="lab">Next</span><b>Claude through Octarine</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

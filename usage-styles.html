@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A style from a picture — Octarine</title>
+  <meta name="description" content="Make a Style Block from a picture you like, give it a wording per model, refine it with AI, use it in a job and share it as a pack." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-styles.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-styles.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A style from a picture" />
+  <meta property="og:description" content="Make a Style Block from a picture you like, give it a wording per model, refine it with AI, use it in a job and share it as a pack." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A style from a picture" />
+  <meta name="twitter:description" content="Make a Style Block from a picture you like, give it a wording per model, refine it with AI, use it in a job and share it as a pack." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Ingredients, 3 of 5</p>
+        <h1 id="a-h">A style from a picture</h1>
+        <p class="u-dek">Like the look of that one? Give it a name, and every model gets it.</p>
+        <p class="u-lede">A Style Block is one named look for the whole picture. You can write one, take one off the shelf, or lift one out of a picture you like. This article does the last: it reads a picture's style into words, saves it with its picture, words it for one model in particular, has the AI propose a better version, puts it on a job, and packs it up to share.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:20</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="styles" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/styles/poster.jpg" alt="The film: A style from a picture" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Find it, name it, send it.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Styles. One named look for the whole picture, handed to every model in the form it reads.</li>
+            <li><time>0:07</time>Found a picture whose look you love? Open it in Example Images, then Outfit and style, then Extract, Art style. Read art style puts the look into words.</li>
+            <li><time>0:19</time>Or select the style words in its prompt yourself and use the marked text. That way costs nothing, not even patience.</li>
+            <li><time>0:27</time>Save cuts the picture to the tile&#39;s four by three. Drag the frame, and the style has a face.</li>
+            <li><time>0:34</time>Your style waits on the Styles page. A click opens the editor: the picture, the paragraph, and the tags for tag models.</li>
+            <li><time>0:42</time>Add an own wording for one model, say a short line for Anima. That model gets it; every other model keeps the paragraph.</li>
+            <li><time>0:50</time>Refine with AI proposes and never overwrites. Softer, stronger, shorter: take all of it, part of it, or keep yours.</li>
+            <li><time>1:00</time>In the Builder, choose it under Polish, Style block. Sent as says what goes out, and you may overrule the model.</li>
+            <li><time>1:07</time>To share, Export styles writes a ZIP with the pictures. Import skips what you already have and overwrites nothing.</li>
+            <li><time>1:15</time>Find it. Name it. Send it.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Read the style of a picture</a></li>
+            <li><a href="#step-2"><span>2</span>Save it with its picture</a></li>
+            <li><a href="#step-3"><span>3</span>Find it on the Styles page</a></li>
+            <li><a href="#step-4"><span>4</span>A wording for one model</a></li>
+            <li><a href="#step-5"><span>5</span>Refine it with AI</a></li>
+            <li><a href="#step-6"><span>6</span>A preview picture</a></li>
+            <li><a href="#step-7"><span>7</span>Use it in a job</a></li>
+            <li><a href="#step-8"><span>8</span>Share it as a pack</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A picture whose look you want, in Images (pictures you collected, with the prompt they came with). Any of your own renders there will do.</li>
+              <li>For reading a picture and for Refine with AI: one AI service with your own key. Marking the style words yourself, saving, sending and sharing cost nothing.</li>
+              <li>For step 7, a job in the Prompt Builder. <a href="usage-first-render.html">Your first render</a> gets you to one.</li>
+              <li>For a preview picture in step 6: your own ComfyUI.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Read the style of a picture</h2></header>
+            <p>Open the picture in <span class="ui">Images</span>. In its head, <span class="ui">Outfit &amp; style</span> opens <b>Extract</b>: the outfit and the art style of this picture, read from the picture and the prompt shown. The right half, <b>Art style</b>, becomes a Style Block. Three ways in, all into the same fields:</p>
+            <ul>
+              <li><span class="ui">Read art style</span>: the picture and its prompt are read for the style, and the fields fill in. Once read, the button says <span class="ui">Read again</span>.</li>
+              <li><span class="ui">AI picks from prompt</span>: the passages of the prompt that describe the style, word for word. Each one is checked to stand in the prompt, so nothing is made up.</li>
+              <li><b>Mark it yourself</b>: select the style words in the prompt shown and press <span class="ui">Use marked text</span>; once the paragraph has words, the button is <span class="ui">Add marked text</span> and adds to them. No AI, no cost.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/styles/01-extract.webp"><img src="assets/usage/styles/01-extract.webp" width="1800" height="782" alt="An Example Image of Iris in a painter's studio with its prompt on the left, and Extract open on the right: the Art style card with AI picks from prompt and Read again, Keep background effect when reading the picture, the prompt to mark words in, and the name Studio Gouache with its paragraph" loading="lazy" decoding="async" /></a><figcaption>Extract, Art style: the picture's prompt to mark in, then the fields the reading filled.</figcaption></figure>
+            <p>The fields are the style's: <b>Name</b>, <b>Paragraph</b> (sent word for word to the caption models), <b>Style tags</b> (what tag models get), <b>Suited to</b> and <b>Caution</b>. Edit any of them before you save.</p>
+            <aside class="callout"><p><span class="runin">Keep background effect.</span> On by default. A picture's look is sometimes a device behind the subject, such as a scene split into four glowing panels. With the switch on, the reading keeps that device as part of the style, so it can stand behind any subject.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Save it with its picture</h2></header>
+            <p>Under <b>Picture for the library</b>, <span class="ui">Save this picture with the style</span> is ticked: the style keeps a picture of itself. The tile in the library is 4:3, so drag the frame over the part you want and use <b>Zoom</b> if the frame should be smaller; <span class="ui">Reset</span> puts it back.</p>
+            <figure class="shot narrow"><a href="assets/usage/styles/02-crop.webp"><img src="assets/usage/styles/02-crop.webp" width="1050" height="1500" alt="The lower half of the Art style card: Style tags, Suited to, Caution, Save this picture with the style ticked, the picture with a 4:3 frame on it, a Zoom slider, and the buttons Save and use in Builder, Save as Style Block and Copy paragraph" loading="lazy" decoding="async" /></a><figcaption>The 4:3 frame on the picture, and the three ways out.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Save as Style Block</span> saves it to your library.</li>
+              <li><span class="ui">Save &amp; use in Builder</span> saves it and chooses it for the job you are working in, which is step 7 in one click.</li>
+              <li><span class="ui">Copy paragraph</span> only copies the words.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Find it on the Styles page</h2></header>
+            <p><b>Styles</b> in the sidebar (under Ingredients) is the whole library: your own styles first, under <b>Own</b>, then the shipped shelves. The head has <span class="ui">Render previews</span>, <span class="ui">Write a style</span>, <span class="ui">Export styles</span> and <span class="ui">Import styles</span>; below are the Look pills (<b>Realistic</b>, <b>Semi-real</b>, <b>Painterly</b>, <b>Stylised</b>, <b>Comic &amp; anime</b>, <b>Abstract</b>), a search, <b>Written for</b>, and the shelves with Favourites and Recently used.</p>
+            <figure class="shot"><a href="assets/usage/styles/03-styles-page.webp"><img src="assets/usage/styles/03-styles-page.webp" width="1800" height="1125" alt="The Styles page: Render previews, Write a style, Export styles and Import styles in the head, the Look pills, a search, Written for set to All models, the shelves, and the Own section with five styles, two of them without a picture" loading="lazy" decoding="async" /></a><figcaption>The Styles page. Studio Gouache sits under Own with its picture.</figcaption></figure>
+            <p>The page chooses nothing: a click on a tile opens the <b>editor</b>. The editor shows the picture large beside the fields, and <b>‹ 4 / 609 ›</b> in its head steps through the shelf in the order it was shown; the arrow keys do the same while no field has the caret. A step saves what you typed; a style you only looked at stays untouched.</p>
+            <figure class="shot"><a href="assets/usage/styles/04-editor.webp"><img src="assets/usage/styles/04-editor.webp" width="1800" height="1245" alt="The style editor for Studio Gouache: the picture on the left with Render a preview under it, and on the right Name, The paragraph sent word for word, the eight-point checklist, Tags for tag models, and an own wording for Anima" loading="lazy" decoding="async" /></a><figcaption>The editor: picture, paragraph, the eight points a good paragraph covers, the tags, and an own wording.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Shipped styles are yours to change.</span> Saving a shipped style makes it your version, with <span class="ui">Reset to original</span> beside it. The artist styles are read-only; <span class="ui">Duplicate to edit</span> makes a copy that is yours.</p></aside>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">A wording for one model</h2></header>
+            <p>A long paragraph suits Krea 2 and the other sentence models; Anima reads a short line better. Under <b>Own wording for one model</b>, <span class="ui">Add an own wording for one model</span> starts one from the paragraph. Pick the model, shorten the words, and save. That model gets this wording in the paragraph's place; every other model keeps the paragraph. <span class="ui">Remove this wording</span> takes it off again.</p>
+            <p>The tags are a separate field because a tag model (Illustrious, NoobAI, Pony, and the header of Anima) cannot read a paragraph. Keep them to medium and look words: a tag that names a thing puts the thing in the picture.</p>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Refine it with AI</h2></header>
+            <p><b>Refine with AI</b> sits in the editor under the fields, with its own model choice at its right. Press a quick ask: <span class="ui">Stronger</span>, <span class="ui">Softer</span>, <span class="ui">More painterly</span>, <span class="ui">Closer to a photo</span>, <span class="ui">Keep faces intact</span>, <span class="ui">Fill the eight fields</span>, <span class="ui">No mood words</span>, <span class="ui">Shorter</span>, or type your own in the line below and press <span class="ui">Rewrite the paragraph</span>.</p>
+            <figure class="shot"><a href="assets/usage/styles/05-refine.webp"><img src="assets/usage/styles/05-refine.webp" width="1800" height="1245" alt="Refine with AI in the style editor with Claude Sonnet 4.6 picked: Show the AI the style's picture ticked, the quick asks, the free line, For other models, and a proposal titled Softer with the changed words marked and the buttons Use paragraph and tags, Only the paragraph, Only the tags, Keep mine, Try again and Keep as a new style" loading="lazy" decoding="async" /></a><figcaption>A proposal for Softer: the changed words are marked, and your text stays until you take it.</figcaption></figure>
+            <ul>
+              <li>Every answer is a <b>proposal</b>. <span class="ui">Use paragraph and tags</span>, <span class="ui">Only the paragraph</span> or <span class="ui">Only the tags</span> fill the editor's fields, and <span class="ui">Save</span> keeps them. <span class="ui">Keep mine</span> drops it, <span class="ui">Try again</span> asks once more, <span class="ui">Keep as a new style</span> saves it beside yours.</li>
+              <li><b>For other models</b>: <span class="ui">Write the tags from the paragraph</span>, <span class="ui">Write the paragraph from the tags</span>, or <span class="ui">Write an own wording for…</span> one model, the AI's version of step 4.</li>
+              <li><span class="ui">Three variations of this style</span> writes up to three whole styles of the same family to choose from.</li>
+              <li>With <span class="ui">Show the AI the style's picture</span> ticked, only models that can see are offered. A tag the library does not know is left out and named, each one a button to add it anyway.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Proposals wait.</span> Close the editor or step to the next style, and the proposal is still there when you come back.</p></aside>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">A preview picture</h2></header>
+            <p>A style you wrote by hand has no picture yet. Its tile, and the editor's picture spot, say so and offer <span class="ui">Render a preview</span>. It renders through one fixed preview setup, the same café scene for every style, so your pictures compare with the shipped ones.</p>
+            <figure class="shot"><a href="assets/usage/styles/07-preview.webp"><img src="assets/usage/styles/07-preview.webp" width="1454" height="560" alt="The editor of a style without a picture: No picture yet, give it one on its tile (Paste, Render, File), or render one here; the button Render a preview; the line With the style preview setup: Krea 2, the workflow's own checkpoint, Draft; and the name Plain Ink Line" loading="lazy" decoding="async" /></a><figcaption>No picture yet: Render a preview, with the setup it will use in one line.</figcaption></figure>
+            <ul>
+              <li>Model, checkpoint and Draft or Quality are chosen once for every preview and remembered.</li>
+              <li><span class="ui">Render previews</span> in the library's head works through every style on screen that has no picture, one at a time; it goes on when you close the library.</li>
+              <li>A tile also takes a picture by Paste, Render, File or a drop. A render over a picture of your own comes back as a choice: <span class="ui">Use this picture</span> or <span class="ui">Keep mine</span>.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Use it in a job</h2></header>
+            <p>In the Prompt Builder, open stage <b>06 Polish</b> and the rack <b>Style block</b>. <span class="ui">Browse</span> opens the same library as a dialog; there a click on a tile chooses the style for this job. The rack then shows it with its picture, Look label and paragraph.</p>
+            <figure class="shot"><a href="assets/usage/styles/06-panel.webp"><img src="assets/usage/styles/06-panel.webp" width="1422" height="657" alt="The Style block rack in the Builder with Studio Gouache chosen, Sent as set to Follows the job (Krea 2, the paragraph), and the line Sent in Krea2 mode as a paragraph after the scene, word for word" loading="lazy" decoding="async" /></a><figcaption>On a Krea 2 job the paragraph goes after the scene, word for word.</figcaption></figure>
+            <p><b>Sent as</b> says which form of the style goes out. <i>Follows the job</i> lets the job's model decide: the paragraph for the sentence models, tags and the paragraph for Anima, the tags for Illustrious, a STYLE block for GPT Image. Pick <span class="ui">The paragraph</span>, <span class="ui">The tags</span>, <span class="ui">The tags and the paragraph</span> or <span class="ui">The wording written for Anima</span> to overrule it; the line under it says what is sent and what the model would get by itself.</p>
+            <figure class="shot"><a href="assets/usage/styles/06b-sentas.webp"><img src="assets/usage/styles/06b-sentas.webp" width="1422" height="680" alt="The same rack with Sent as set to The tags: Sent in Krea2 mode after the scene, the style's tags. Your choice for this job, by itself Krea 2 gets the paragraph" loading="lazy" decoding="async" /></a><figcaption>Your choice, said in words.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">The style wins.</span> While a Style Block is chosen, the style words in the Description (the job's text) are left out of what is sent, and the panel names them. Nothing is deleted from the Description.</p></aside>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Share it as a pack</h2></header>
+            <p><span class="ui">Export styles</span> lists your own styles and the shipped ones you edited, each with its picture. Tick the ones to share (or <span class="ui">Select all</span>) and press <span class="ui">Export 3 as ZIP</span>. The pack holds the styles and their pictures; an untouched shipped style never goes in, since everyone has it already.</p>
+            <figure class="shot narrow"><a href="assets/usage/styles/08-export.webp"><img src="assets/usage/styles/08-export.webp" width="1118" height="848" alt="The Export styles dialog: your own and the shipped ones you edited, each with its picture; Select all, 3 of 5 picked; five own styles, three ticked; Cancel and Export 3 as ZIP" loading="lazy" decoding="async" /></a><figcaption>Three of five own styles ticked for the pack.</figcaption></figure>
+            <p><span class="ui">Import styles</span> takes such a ZIP. A style you already have word for word is skipped; one with the same name or id but other words comes in as <i>Name (imported)</i>. Nothing you have is overwritten.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-wildcards.html"><span class="lab">Before this</span><b>Wildcards: a deck for every render</b></a>
+            <a class="nx" href="usage-poses.html"><span class="lab">Next</span><b>Poses: a pose from a photo</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

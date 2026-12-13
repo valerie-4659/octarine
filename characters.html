@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Characters: the same person in every picture — Octarine</title>
+  <meta name="description" content="Describe a person once and get her in every picture and every model, with only what the frame shows in the prompt. Variants are a layer; the cast table places several." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/characters.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/characters.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Characters: the same person in every picture" />
+  <meta property="og:description" content="Describe a person once and get her in every picture and every model, with only what the frame shows in the prompt. Variants are a layer; the cast table places several." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Characters: the same person in every picture" />
+  <meta name="twitter:description" content="Describe a person once and get her in every picture and every model, with only what the frame shows in the prompt. Variants are a layer; the cast table places several." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <link rel="stylesheet" href="css/characters.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/shot.js" defer></script>
+  <script src="js/characters.js" defer></script>
+</head>
+<body class="characters">
+  <a class="skip" href="#variants">Skip the character sheet</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a aria-current="page" href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="cs-sec" id="sheet" aria-labelledby="ch-h">
+      <div class="cs-hero">
+        <div class="cs-words">
+          <h1 id="ch-h">Characters</h1>
+          <p class="cs-sub">The same person in every picture. And not a word more than the picture needs.</p>
+          <p class="cs-lede">Describe her once, completely, in the Character Studio. Then every picture asks: what of her can the camera see? The frame, what her clothes cover and where she looks decide which of her words go into the prompt, in the form the job's model reads. A face close-up does not need her boots, and a model does better without them.</p>
+        </div>
+        <div class="cs-ctl">
+          <div class="ctl" role="group" aria-label="Frame">
+            <span class="ctl-l">Frame</span>
+            <button class="fk" type="button" data-f="head" aria-pressed="false">Portrait</button>
+            <button class="fk" type="button" data-f="upper" aria-pressed="false">Upper body</button>
+            <button class="fk" type="button" data-f="lower" aria-pressed="false">Lower body</button>
+            <button class="fk" type="button" data-f="full" aria-pressed="true">Full body</button>
+          </div>
+          <div class="ctl" role="group" aria-label="Gaze">
+            <span class="ctl-l">Gaze</span>
+            <button class="gk" type="button" data-g="viewer" aria-pressed="true">At viewer</button>
+            <button class="gk" type="button" data-g="closed" aria-pressed="false">Eyes closed</button>
+            <button class="gk" type="button" data-g="hidden" aria-pressed="false">Face hidden</button>
+          </div>
+          <div class="ctl" role="group" aria-label="Model">
+            <span class="ctl-l">Model</span>
+            <button class="mk" type="button" data-m="krea" aria-pressed="true">Krea 2</button>
+            <button class="mk" type="button" data-m="illu" aria-pressed="false">Illustrious</button>
+          </div>
+        </div>
+        <div class="cabinet cs-cab">
+          <div class="cs-crown"><span class="cs-legend">Character Studio &middot; Iris</span><span class="cs-leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="cs-view">
+          <div class="vf">
+            <div class="vf-stage"><div class="vf-doll"><img class="vf-img" src="assets/img/iris-at-viewer.webp" width="1500" height="2236" alt="Iris, the demo character: long wavy copper-red hair, freckles, a green wool coat over a cream turtleneck, navy trousers and brown ankle boots, looking at the viewer" /></div></div>
+            <span class="vf-marks" aria-hidden="true"></span>
+            <span class="vf-label" aria-hidden="true">Full body</span>
+          </div>
+          </div>
+          <div class="ptape">
+          <p class="pt-head"><b class="pt-model">Krea 2</b> words her sheet in <span class="pt-all">0</span> words. This picture sends <b class="pt-n">0</b>.</p>
+          <p class="pt-text" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="cs-card">
+          <p class="clip-name">Iris <span>her sheet, described once</span></p>
+          <div class="facts"></div>
+        </div>
+      </div>
+      <p class="cs-note">Shown roughly; the app writes the real thing, and the Studio shows exactly what a model receives and what was left out. Her sheet is described once; each model gets its own wording of it, so the word counts differ from model to model. The pictures of Iris were made for the website with AI image models (see the credits).</p>
+    </section>
+
+    <section class="sheet" id="variants" aria-labelledby="va-h">
+      <div class="sheet-in va">
+        <div class="va-copy">
+          <p class="sec">Variants</p>
+          <h2 id="va-h">A variant is a layer, not a new person.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>An outfit for the rain, a dress for the evening: a variant keeps only what changes. Everything else is still her, in her base wording for every model. Mark one as her default and she starts every new card in it.</p>
+          <div class="vk" role="group" aria-label="Variants">
+            <button class="vbtn" type="button" data-v="0" aria-pressed="true">★ Everyday</button>
+            <button class="vbtn" type="button" data-v="1" aria-pressed="false">Rain day</button>
+            <button class="vbtn" type="button" data-v="2" aria-pressed="false">Evening</button>
+          </div>
+          <p class="va-read" aria-live="polite">The default variant: where she starts.</p>
+        </div>
+        <div class="flipbook" aria-hidden="true">
+          <div class="fb-bands"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="cast" aria-labelledby="ca-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The cast table</p>
+          <h2 id="ca-h">Two people, one picture, nobody blurred together.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Put several characters in one picture and each gets her own row: Frame, Body, who she Looks at, Cover. Reorder them and every gaze still points at the right person. And the further a figure stands from the camera, the fewer words she gets: in a very wide shot, only her essentials.</p>
+        </header>
+        <div class="theatre">
+          <div class="proscenium">
+            <div class="stage-in"><img class="cast-img" src="assets/img/cast-medium.webp" width="1200" height="900" alt="Medium shot: Iris and Sora side by side on a hilltop, laughing, looking at the viewer" /></div>
+          </div>
+          <div class="casttable">
+            <table class="ct">
+              <thead><tr><th scope="col">Who</th><th scope="col">Frame</th><th scope="col">Looks at</th><th scope="col">Words</th></tr></thead>
+              <tbody>
+                <tr data-i="0"><th scope="row">Iris</th><td class="c-frame">Full body</td><td class="c-look">At viewer</td><td class="c-words"></td></tr>
+                <tr data-i="1"><th scope="row">Sora</th><td class="c-frame">Full body</td><td class="c-look">At viewer</td><td class="c-words"></td></tr>
+              </tbody>
+            </table>
+            <div class="ctl" role="group" aria-label="Shot size">
+              <span class="ctl-l">Shot</span>
+              <button class="sk" type="button" data-s="0" aria-pressed="true">Medium</button>
+              <button class="sk" type="button" data-s="1" aria-pressed="false">Wide</button>
+              <button class="sk" type="button" data-s="2" aria-pressed="false">Very wide</button>
+            </div>
+            <p class="ct-read" aria-live="polite">Two people, each with her own words.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="settings" aria-labelledby="se-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Character Settings</p>
+          <h2 id="se-h">What this picture shows of each of them.</h2>
+          <p>Her sheet says who she is. Character Settings says what this picture shows of her: how much of her is in the frame, which way her body turns, whom she looks at, the variant she plays. One row per person, an ALL row that writes everyone at once, and it opens from every stage of the Prompt Builder: <i>Cast settings</i>, under the stages.</p>
+        </header>
+        <div class="cset">
+          <div class="cset-crown"><span class="cs-legend">Prompt Builder &middot; Cast settings</span><span class="cs-leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <figure class="cset-pic">
+            <div class="cset-frame"><img src="assets/img/cast-wide.webp" width="1200" height="900" alt="The Description's picture: Iris and Sora full length beside a lone tree, turned towards each other in conversation" loading="lazy" decoding="async" /></div>
+            <figcaption><span class="cset-tag">Description</span><span class="cset-desc"><b>@char1</b> and <b>@char2</b> stand beside a lone tree on the hill, talking.</span></figcaption>
+          </figure>
+          <div class="cset-card">
+            <p class="cset-head"><span class="cset-title">Character Settings</span><span class="cset-meta">2 characters</span></p>
+            <div class="cset-bar">
+              <p class="cset-bar-t" aria-live="polite">Frame and stance can be taken from the picture, per person.</p>
+              <p class="cset-bar-k"><button class="ck" type="button" data-act="read">Read from the picture</button></p>
+            </div>
+            <div class="cset-band"><span class="cset-band-l">Cast</span><span class="cset-band-n">2 characters &middot; Order: <span class="cset-ord">Regular</span></span><span class="cset-pair"></span><span class="cset-order" role="group" aria-label="Order"></span></div>
+            <div class="cset-scroll">
+              <table class="cst">
+                <thead><tr><th scope="col">Order &middot; figure &middot; variant</th><th scope="col">Frame</th><th scope="col">Body &middot; looks at</th></tr></thead>
+                <tbody>
+                  <tr class="cst-all" data-row="all"><th scope="row"><span class="cst-name">ALL</span></th><td data-ax="frame"><span class="cv">Full</span></td><td data-ax="look"><span class="cv">Facing camera &middot; At viewer</span></td></tr>
+                  <tr data-row="iris"><th scope="row"><span class="cst-name">Iris</span><span class="cst-var">Everyday &middot; default</span><span class="cst-p">Person 1</span></th><td data-ax="frame"><span class="cv">Full</span></td><td data-ax="look"><span class="cv">Facing camera</span><span class="cs2">looks at the camera</span></td></tr>
+                  <tr data-row="sora"><th scope="row"><span class="cst-name">Sora</span><span class="cst-p">Person 2</span></th><td data-ax="frame"><span class="cv">Full</span></td><td data-ax="look"><span class="cv">Facing camera</span><span class="cs2">looks at the camera</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="cset-foot" aria-live="polite">Click a cell to set it. The arrows change who is read first.</p>
+            <div class="cset-pop" hidden></div>
+          </div>
+          <div class="ptape cset-tape">
+            <p class="pt-head"><b>The cast</b> as this picture sends it, roughly in <b>Krea 2</b>'s words</p>
+            <p class="pt-text cset-out" aria-live="polite">Iris, an adult woman with long wavy copper-red hair, freckles and blue eyes, wearing a green wool coat, a cream turtleneck, a tied belt, navy trousers and brown ankle boots, full body, facing the camera, looking at the viewer. Sora, an adult woman with a black bob with a fringe and brown eyes, wearing an ochre turtleneck, a red skirt and white trainers, full body, facing the camera, looking at the viewer.</p>
+          </div>
+        </div>
+        <p class="cs-note">A working sketch of the card with demo data. In the app it opens over the stage you are on, has more columns and writes the real prompt; here only Frame and Body &middot; looks at, and the words roughly.</p>
+        <div class="m-cols st-notes">
+          <p><span class="runin">From the picture.</span> <i>Read from the picture</i> asks an AI once how much of each person the picture shows and which way she turns. Nothing changes until you press <i>Set from the picture</i>, and Undo puts the old values back. A new picture brought into the Description sets them by itself. <em>On your own AI key.</em></p>
+          <p><span class="runin">The place keeps its settings.</span> Take a character out with her eye and put the next one in: she takes over the place as it was set, frame, turn and gaze included. Portraits of one character after another, without setting the card again.</p>
+          <p><span class="runin">Gazes stay on the person.</span> The arrows change who is read first. Whoever looked at Sora still looks at Sora, and nobody ends up looking at herself.</p>
+          <p><span class="runin">Mirrored words.</span> Flip H mirrors the picture and, with it, every left and right in the Description: <i>her left hand</i> becomes <i>her right hand</i>, while <i>she left</i> stays as it is.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="usage-character.html"><span class="arrow">←</span> How-to: a character that stays the same</a>
+          <a class="key cream" href="usage-character-settings.html">How-to: what the picture shows of her <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="studio" aria-labelledby="st-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">The Character Studio</p>
+          <h2 id="st-h">One sheet, head to feet.</h2>
+          <p>One band per region of the body, each holding her words as chips you can drag between slots. Beside it, what a model receives, and what it does not. Then her models, her variants and a preview render, on the same sheet.</p>
+        </header>
+        <figure class="app-shot narrow">
+          <a class="app-shot-a" href="assets/shots/studio.jpg"><img src="assets/shots/studio.jpg" width="848" height="1202" alt="From the Character Studio, for the demo character Iris: what the model receives at Upper body: her dark jeans struck out and marked not sent as written, and the prompt the model gets, ending in upper body" loading="lazy" decoding="async" /></a>
+          <figcaption>From the real Studio, demo character, framed at Upper body: her jeans are "not sent as written".</figcaption>
+        </figure>
+        <div class="m-cols st-notes">
+          <p><span class="runin">Every model.</span> Each slot can carry its own wording per model. When you change her, the models she is made for are brought up to date with one AI call each, and lines you polished by hand stay yours. Rewrite for models shows every proposal first; nothing is taken until you take it.</p>
+          <p><span class="runin">A preview render.</span> Face, Head, Upper Body, Full Body or a Character Sheet, in Draft or Quality, right on the sheet. Keep one, or use it as her avatar.</p>
+          <p><span class="runin">From pictures.</span> Drop a picture on a band and a vision model proposes what to add or improve. Or send her whole reference set to be read, face first, then the body. <em>On your own AI key.</em></p>
+          <p><span class="runin">A persona.</span> Personality, background, speech, relationships, written with AI if you like. Her songs and stories read it.</p>
+          <p><span class="runin">History.</span> The last fifty saves of her, each one a Restore away.</p>
+          <p><span class="runin">Her own LoRA.</span> Train one on your own PC from her reference pictures, and compare the saves at one seed.</p>
+        </div>
+        <div class="next">
+          <a class="key cream" href="index.html"><span class="arrow">←</span> The whole instrument</a>
+          <a class="key cream" href="builder.html">Into the Prompt Builder <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

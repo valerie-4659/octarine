@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Library: your pictures, findable — Octarine</title>
+  <meta name="description" content="Octarine's own picture library: your renders and references from the folders you name, tags, search by meaning or by a similar picture. Nothing runs by itself." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/library.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/library.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Library: your pictures, findable" />
+  <meta property="og:description" content="Octarine's own picture library: your renders and references from the folders you name, tags, search by meaning or by a similar picture. Nothing runs by itself." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Library: your pictures, findable" />
+  <meta name="twitter:description" content="Octarine's own picture library: your renders and references from the folders you name, tags, search by meaning or by a similar picture. Nothing runs by itself." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/library.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/shot.js" defer></script>
+  <script src="js/library.js" defer></script>
+</head>
+<body class="library">
+  <a class="skip" href="#find">Skip to the search</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a aria-current="page" href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="cab-sec" id="cab" aria-labelledby="l-h">
+      <div class="cab-wrap">
+        <div class="cab-words">
+          <h1 id="l-h">Library<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+          <p class="cab-sub">Findable. That is rather the point.</p>
+          <p class="cab-lede">Octarine keeps its own library of the pictures you made and the ones you collected: Self Produced and References, read where they lie, from the folders you name. Tags, a search by meaning and descriptions come on top, and everything the Crosspost Helper knew about your pictures can come over in one import. And nothing runs by itself: the library moves when you turn the dial, and not a moment before.</p>
+          <p class="cab-hint js-only">Open a drawer. Press Check. Then turn the dial: drag it round, or click it for one turn.</p>
+          <p class="ticket-wrap"><span class="ticket" aria-live="polite">Check counts what is new and writes nothing.</span></p>
+        </div>
+
+        <div class="cabinet">
+          <div class="crown" aria-hidden="true"><span class="legend">Picture library</span><span class="leds"><i></i><i></i><i></i></span></div>
+          <div class="cab-front">
+            <div class="big">
+              <button class="drawer d-self" type="button" aria-expanded="false" aria-controls="tray-self">
+                <span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="dl"><span class="dn">Self Produced</span><span class="dc">What you made</span></span>
+                <span class="chev" aria-hidden="true"></span>
+              </button>
+              <button class="drawer d-ref" type="button" aria-expanded="false" aria-controls="tray-ref">
+                <span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="dl"><span class="dn">References</span><span class="dc">What you collected</span></span>
+                <span class="chev" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="tray" id="tray-self" aria-label="Self Produced" role="region"><div class="cards"></div></div>
+            <div class="tray" id="tray-ref" aria-label="References" role="region"><div class="cards"></div></div>
+            <ol class="steps" aria-label="What Update does, in this order">
+              <li class="step"><i class="slamp" aria-hidden="true"></i><span class="sn">New pictures</span></li>
+              <li class="step"><i class="slamp" aria-hidden="true"></i><span class="sn">Thumbnails</span></li>
+              <li class="step"><i class="slamp" aria-hidden="true"></i><span class="sn">Tags</span></li>
+              <li class="step"><i class="slamp" aria-hidden="true"></i><span class="sn">Meaning index</span></li>
+              <li class="step"><i class="slamp" aria-hidden="true"></i><span class="sn">Descriptions</span></li>
+            </ol>
+          </div>
+          <div class="side">
+            <button class="check-k" type="button">Check</button>
+            <div class="crank js-only">
+              <button class="crank-b" type="button" aria-label="Update: turn the dial"><span class="wheel" aria-hidden="true"><i class="arm"></i><i class="grip"></i></span></button>
+              <span class="crank-l">Update</span>
+            </div>
+            <button class="stop-k js-only" type="button" disabled>Stop</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="find" aria-labelledby="find-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Search by meaning</p>
+          <h2 id="find-h">Ask for "a tree at dusk".</h2>
+          <p>Tags say what is in a picture; the meaning index knows what it is about. In Images, search your pictures by <b>Words</b>, by <b>Meaning</b>, or let <b>Ask AI</b> set the filters; the Ideas page and Flows also find pictures that look like one you drop in. Try it on this drawer. The pictures were made for the website with AI image models; the idea is the app's.</p>
+        </header>
+        <div class="finder">
+          <label class="q-lab" for="q">Search the drawer</label>
+          <div class="q-row">
+            <input id="q" class="q" type="search" placeholder="a tree at dusk" autocomplete="off" spellcheck="false" />
+            <p class="q-try">or try <button type="button" class="q-s">reading under a tree</button>, <button type="button" class="q-s">someone in the rain</button>, <button type="button" class="q-s">two friends on a hill</button></p>
+          </div>
+          <div class="long-tray"><div class="cards wide" id="findcards"></div></div>
+          <p class="q-read" aria-live="polite">Click a card to find pictures like it.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/library-meaning.jpg"><img src="assets/shots/library-meaning.jpg" width="1800" height="1100" alt="Images on the Crosspost Helper tab with a Meaning search for a woman reading under a tree: the picture of a woman reading under a tree comes first, then the hill pictures" loading="lazy" decoding="async" /></a>
+          <figcaption>Images, a Meaning search over the references, with demo pictures. A click opens it large.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="collect" aria-labelledby="col-h">
+      <div class="sheet-in col">
+        <div class="chute-box" aria-hidden="true">
+          <div class="chute"><span class="chute-l">From the browser</span><div class="slot"></div></div>
+          <div class="bin"><span class="bin-l">References</span><div class="bin-cards"></div></div>
+        </div>
+        <div class="col-copy">
+          <p class="sec">Collecting</p>
+          <h2 id="col-h">The browser extension drops them in.</h2>
+          <p>Found a picture worth keeping as a reference? On Civitai, DeviantArt, sta.sh, Luscious, X and Bluesky the Octarine browser extension puts a small badge on it, and a right-click on any picture says <b>Add to References</b>. The extension sends only the page address; Octarine fetches the picture itself and files it in your first References folder. One you already have, by its page address or its bytes, is answered with <i>Already in References</i>, and politely left alone.</p>
+          <p>On a Civitai model page, the same extension offers the download into the right folder for its base model.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="rules" aria-labelledby="rules-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">House rules</p>
+          <h2 id="rules-h">Nothing runs by itself.</h2>
+          <p>No watcher, no timer, no scan when the app starts. You name the folders; you press the keys.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin">Check</span> counts what is new and what still lacks tags or a description, and writes nothing at all.</p>
+          <p><span class="runin">Update</span> runs only the steps you tick, in order: index, thumbnails, tags, the meaning index, descriptions. Stop ends it at the next picture.</p>
+          <p><span class="runin">Descriptions</span> are written by Venice on your own key. A picture Venice refuses is noted, so it is never paid for twice.</p>
+          <p><span class="runin">Your folders stay yours.</span> Removing a folder from the library never touches the files in it, and the whole library lives in the app's data folder: move that, and the library moves with it.</p>
+          <p><span class="runin">Where.</span> Settings › App, data &amp; help › Picture library: the source (this app or the Crosspost Helper), the folders, Check and Update. Tagging and building the meaning index run on Windows and Linux.</p>
+          <p><span class="runin">From the Crosspost Helper.</span> Import from Crosspost Helper takes over folders, stars, prompts, tags, descriptions and the meaning index. It reads a copy and changes nothing over there, so going back is one switch.</p>
+          <p><span class="runin">Where they show.</span> In Images: My pictures holds your own pictures, folder by folder; your references sit on the tab still named Crosspost Helper. The phone and Claude read the same library.</p>
+          <p><span class="runin">Models, not pictures.</span> Checkpoints and LoRAs have their own Model Library; new model files catalog themselves when the app starts.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/library.jpg"><img src="assets/shots/library.jpg" width="1800" height="798" alt="Settings, Picture library: the source (this app), the Self Produced and References folders with their picture counts, and What is new with Check, the steps to tick and Update" loading="lazy" decoding="async" /></a>
+          <figcaption>Settings › App, data &amp; help › Picture library, with demo folders. Check, tick, Update. A click opens it large.</figcaption>
+        </figure>
+        <div class="next">
+          <a class="key cream" href="usage-library.html">How-to: your picture library <span class="arrow">→</span></a>
+          <a class="key cream" href="images.html">Images <span class="arrow">→</span></a>
+          <a class="key cream" href="setup.html"><span class="arrow">←</span> Setup</a>
+          <a class="key cream" href="video.html">Video &amp; Storyboard <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

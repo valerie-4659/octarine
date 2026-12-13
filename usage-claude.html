@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Claude through Octarine: let Claude render a series — Octarine</title>
+  <meta name="description" content="Connect Claude Desktop or Claude Code to Octarine, then describe a series of pictures in a chat: Claude renders them with your jobs and characters, checks every picture and renders a miss again." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-claude.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-claude.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Claude through Octarine: let Claude render a series" />
+  <meta property="og:description" content="Connect Claude Desktop or Claude Code to Octarine, then describe a series of pictures in a chat: Claude renders them with your jobs and characters, checks every picture and renders a miss again." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Claude through Octarine: let Claude render a series" />
+  <meta name="twitter:description" content="Connect Claude Desktop or Claude Code to Octarine, then describe a series of pictures in a chat: Claude renders them with your jobs and characters, checks every picture and renders a miss again." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Other ways in, 3 of 3</p>
+        <h1 id="a-h">Claude through Octarine</h1>
+        <p class="u-dek">Describe a series in a chat. Claude renders it here.</p>
+        <p class="u-lede">Octarine is a host for Claude: connected once, Claude Desktop or Claude Code can list your jobs, characters and checkpoints, render with them, look at every picture and render a miss again. You keep the say over what is set up and what is kept. Eight steps: four to connect, four for a session.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:24</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="claude" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/claude/poster.jpg" alt="The film: Claude through Octarine" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>You talk. Claude renders. Octarine keeps it all.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Claude through Octarine. You describe a series of pictures in a chat, and Claude renders them here, with your jobs and your characters.</li>
+            <li><time>0:09</time>Open Settings, Phone and other apps, and find Claude. Press Connect Claude Desktop. It adds one entry to Claude Desktop's config, and switches Claude may render on.</li>
+            <li><time>0:22</time>Then quit Claude Desktop completely, and open it again. For Claude Code, copy the command into a terminal instead.</li>
+            <li><time>0:30</time>Start ComfyUI with the lamp in the sidebar, or simply ask Claude to start it.</li>
+            <li><time>0:36</time>Now ask. Name the job, the size, and who is in it. Claude writes each picture's description, in the form the job's model reads best.</li>
+            <li><time>0:45</time>Its renders land here: in the Gallery, in the Builder's preview strip, and as one line in the Floating HUD.</li>
+            <li><time>0:53</time>Claude looks at every picture. If the main thing is missing, it fixes the prompt and renders again, three rounds at most, and keeps every attempt.</li>
+            <li><time>1:03</time>Ask for a quick draft, four seeds side by side, or just a broken hand repaired. You stay the one who decides.</li>
+            <li><time>1:10</time>Every finished render is also copied into Claude's folder, one subfolder per story.</li>
+            <li><time>1:17</time>You talk. Claude renders. Octarine keeps it all.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Connect Claude Desktop</a></li>
+            <li><a href="#step-2"><span>2</span>Restart it, or use Claude Code</a></li>
+            <li><a href="#step-3"><span>3</span>Start ComfyUI</a></li>
+            <li><a href="#step-4"><span>4</span>Ask for a series</a></li>
+            <li><a href="#step-5"><span>5</span>Watch them arrive</a></li>
+            <li><a href="#step-6"><span>6</span>Claude checks every picture</a></li>
+            <li><a href="#step-7"><span>7</span>Drafts, seeds, repairs</a></li>
+            <li><a href="#step-8"><span>8</span>Where the pictures are</a></li>
+          </ol>
+        </nav>
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Claude Desktop or Claude Code on the same computer as Octarine. The connection is local: only from this computer, only with the app's token, never from the network.</li>
+              <li>A job that renders, and the characters you want in the pictures. Claude uses your jobs as the base and never changes them. <a href="usage-first-render.html">Your first render</a> and <a href="usage-character.html">A character that stays the same</a> get you there.</li>
+            </ul>
+          </aside>
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Connect Claude Desktop</h2></header>
+            <p>Open Settings › <b>Phone &amp; other apps</b> and scroll to <b>Claude (MCP)</b>. Press <span class="ui">Connect Claude Desktop</span> in the <b>Claude Desktop</b> row.</p>
+            <figure class="shot"><a href="assets/usage/claude/01-connect.webp"><img src="assets/usage/claude/01-connect.webp" width="1968" height="806" alt="Settings, Claude (MCP): the folded guide How to use it, the row Claude Desktop marked Connected with the buttons Connect again, Disconnect and Open its folder, Story setups, and Claude may render switched on" loading="lazy" decoding="async" /></a><figcaption>After the click: Connected, and Claude may render on (the path is an example).</figcaption></figure>
+            <ul>
+              <li>It writes one entry into Claude Desktop's config file and keeps every other server in it. It makes a backup once and never writes over a file it cannot read.</li>
+              <li>It switches <b>Claude may render</b> on. That switch is the lock: while it is off, Claude's calls are refused.</li>
+              <li>The row's chip says where it stands: <i>Connected</i>, <i>Switched off</i>, <i>Points elsewhere</i> (Connect again fixes that) or <i>Not connected</i>.</li>
+              <li><span class="ui">How to use it</span>, at the top, folds out the same steps with a tick where the app can see them done, and example requests.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Restart it, or use Claude Code</h2></header>
+            <p>Quit Claude Desktop completely, also from the tray or the menu bar, and open it again. The app's tools then show among its local MCP servers as <b>sd-prompt-manager</b>. On Windows the bridge runs on PowerShell and stays connected through app updates, so this restart is needed once.</p>
+            <p>For <b>Claude Code</b>, the row of that name holds one command. <span class="ui">Copy the command</span>, paste it once into a terminal, and Claude Code uses the same bridge.</p>
+            <figure class="shot"><a href="assets/usage/claude/02-code.webp"><img src="assets/usage/claude/02-code.webp" width="1968" height="200" alt="The Settings row Claude Code: Paste this once into a terminal, the same bridge Claude Desktop uses, with the button Copy the command and the command itself" loading="lazy" decoding="async" /></a><figcaption>The command for Claude Code (its paths are an example).</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Skills, too.</span> <b>Skills for Claude</b>, further down, exports the app's own skills for Claude Desktop and Cowork, so Claude follows the steps the app was built for: <span class="ui">Export skills</span> or <span class="ui">Export Cowork plugin</span>. The plugin points at this computer's bridge; keep it private.</p></aside>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Start ComfyUI</h2></header>
+            <p>Start ComfyUI with the lamp at the foot of the sidebar, as for any render. Or leave it: Claude can see whether ComfyUI runs, and start, restart or stop it when you ask.</p>
+            <figure class="shot narrow"><a href="assets/usage/claude/03-lamp.webp"><img src="assets/usage/claude/03-lamp.webp" width="392" height="96" alt="The ComfyUI lamp at the foot of the sidebar, green, with the word ready" loading="lazy" decoding="async" /></a><figcaption>The lamp says ready.</figcaption></figure>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Ask for a series</h2></header>
+            <p>Now talk to Claude, in any language. You name the job (or a workflow and a checkpoint), the size and who is in the pictures; Claude writes each picture's description, in the form the job's model reads best, sentences or tags. For example:</p>
+            <aside class="callout"><p><span class="runin">You:</span> Illustrate my story “Autumn walk” with the job Iris on the hill: four pictures, 3:2. Iris wears a sage green coat. The place is a hilltop with an old oak, at dusk.</p></aside>
+            <ul>
+              <li>A <b>story</b> holds the outfit and the place until you change them, so the next request (<i>Next scene: she walks down into the village, same coat.</i>) keeps them.</li>
+              <li>Each person is introduced once in the description and then named; her look comes from her character, never from Claude's words. Frame, stance and gaze per person can be asked for too.</li>
+              <li>The job is the base and is never changed: its workflow, checkpoint, LoRAs and sampling render, and what you name in the chat wins for this series. A job open in the Builder renders as it is set right now, saved or not.</li>
+              <li><b>What can you do here?</b> is a fair first question: Claude answers from the same text as the guide in Settings.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Story setups.</span> A story's fixed half (workflow, checkpoint, ratio, the cast with variant and level, notes) can be kept under a name in the <b>Story setups</b> row. Tell Claude the name, and it reads the rest from there.</p></aside>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Watch them arrive</h2></header>
+            <p>Claude's renders are ordinary renders of the app. They land in the Gallery on a Claude card, with the story's passage in each picture's tooltip and under it in the large view. On your own ComfyUI, their stage pictures also show in the Builder's preview strip while they render. And the Floating HUD lists the whole series as one line under <b>Background tasks</b>: <i>Autumn walk · 2 of 4</i>, then <i>4 pictures</i> when it is done.</p>
+            <figure class="shot narrow"><a href="assets/usage/claude/05-hud.webp"><img src="assets/usage/claude/05-hud.webp" width="840" height="1120" alt="The Floating HUD with two background tasks: Render, Autumn walk, 2 of 4, still running, and Render done, Autumn walk, 4 pictures" loading="lazy" decoding="async" /></a><figcaption>A running series and a finished one, each one line in the HUD.</figcaption></figure>
+            <aside class="callout warn"><p><span class="runin">Paid services.</span> Where a render costs money, Claude is told to name the price and wait for your OK first. That is an instruction Claude follows, not a lock in the app; the lock is <b>Claude may render</b>.</p></aside>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Claude checks every picture</h2></header>
+            <p>Claude looks at each finished picture. It names the main thing of your request first (a kiss: lips touching) and checks that before anything else; <i>about to kiss</i> counts as missed.</p>
+            <ul>
+              <li>While something is missed, Claude cleans the prompt (drops what contradicts it, puts the action first) and renders again on the next seed, by itself, at most three rounds.</li>
+              <li>Then it shows you every attempt side by side, says honestly what is met and what is missed, and asks.</li>
+              <li>An earlier attempt stays unless you say otherwise. Only when you tell it to discard one does Claude move it to the trash.</li>
+            </ul>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Drafts, seeds, repairs</h2></header>
+            <p>You set the pace with plain requests:</p>
+            <aside class="callout"><p><span class="runin">You:</span> Just a quick draft first — I want to see how the prompt works. · Try four seeds of picture 2 and show them side by side. · The left hand in picture 3 is broken — repair just the hand. · Put pictures 1 and 4 into my library and mark them as keepers.</p></aside>
+            <ul>
+              <li><b>Draft</b> · <b>Quality</b> · <b>Final</b> are the Builder's rungs. A draft is a quick look, not saved to the output folder; <i>that one, final</i> renders the same picture fully, on its seed.</li>
+              <li><b>Seeds</b>: several seeds of one picture as drafts, on one numbered contact sheet; the best goes on to Final.</li>
+              <li><b>Repair</b>: one place of a finished picture repainted through the app's inpaint, the rest left as it is. Claude looks at the variants and applies the best one, which replaces the picture.</li>
+              <li>Pictures from elsewhere: Claude takes a file path, the clipboard, or the newest picture in the <b>Drop folder</b> (<i>drop:latest</i>).</li>
+            </ul>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Where the pictures are</h2></header>
+            <p>Every finished render from Claude is copied at once into <b>Claude's folder</b>, one subfolder per story, whatever the output folder's auto-save does. A story's pictures stay there; without a story, or when you ask, they also go to your output folder. <span class="ui">Open it</span> shows the folder, <span class="ui">Choose another folder</span> moves it.</p>
+            <figure class="shot"><a href="assets/usage/claude/08-folder.webp"><img src="assets/usage/claude/08-folder.webp" width="1968" height="160" alt="The Settings row Claude's folder: every finished render from Claude is copied here, one subfolder per story, with the buttons Choose another folder and Open it" loading="lazy" decoding="async" /></a><figcaption>Claude's folder (the path is an example).</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Posting.</span> <b>Claude may post</b> is a switch of its own. Off, Claude can write posts and leave them as drafts in the Crosspost Helper; on, it may send one, but only after showing you the pictures, the text and the cost, and only once you said OK to that post.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-hud.html"><span class="lab">Before this</span><b>The Floating HUD</b></a>
+            <a class="nx" href="usage.html"><span class="lab">All articles</span><b>Usage</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

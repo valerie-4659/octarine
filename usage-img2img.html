@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>img2img and the depth map: start from a picture — Octarine</title>
+  <meta name="description" content="Start a render from a picture: frame it, set how much is redrawn, free one area, soften it, or keep only its shape as a depth map." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-img2img.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-img2img.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="img2img and the depth map: start from a picture" />
+  <meta property="og:description" content="Start a render from a picture: frame it, set how much is redrawn, free one area, soften it, or keep only its shape as a depth map." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="img2img and the depth map: start from a picture" />
+  <meta name="twitter:description" content="Start a render from a picture: frame it, set how much is redrawn, free one area, soften it, or keep only its shape as a depth map." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Picture craft, 5 of 7</p>
+        <h1 id="a-h">img2img and the depth map</h1>
+        <p class="u-dek">Start from a picture, and decide how much of it stays.</p>
+        <p class="u-lede">A job can begin from a picture instead of noise. As an image, the render paints over its pixels; as a depth map, it keeps only who stands where and how, and the prompt draws everything else. Framing, a freed area and a softened copy decide what the model gets. Eight steps; the last one depends on your model.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 15 minutes</li><li>Film <span data-film-len>1:32</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="img2img" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/img2img/poster.jpg" alt="The film: img2img and the depth map" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Pick it, frame it, let go of the rest.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol data-transcript>
+            <li><time>0:00</time>Image to image. Start from a picture you already have, and decide how much of it stays.</li>
+            <li><time>0:07</time>Pick it in the Reference image module: Change, Pick from Images, or drop a file. It arrives mirrored, and so do the Description&#x27;s left and right.</li>
+            <li><time>0:17</time>Open the image-to-image panel with Control I, switch Use reference on, and choose how it is taken: Image, or Depth map.</li>
+            <li><time>0:26</time>Strength runs from keeps the picture to redraws it. Somewhere in the middle, the picture becomes yours.</li>
+            <li><time>0:34</time>The framing window places it. Drag the point that lands in the middle, zoom with the wheel. Past the edge the frame is plain grey, never invented.</li>
+            <li><time>0:44</time>To change only part of it, select an area in Modify image and press Free this area. Free the background does it in one click, and the people keep what they had.</li>
+            <li><time>0:55</time>Soften blurs the picture first. Light melts faces and folds, Strong leaves only colour and composition, and the render paints the rest.</li>
+            <li><time>1:05</time>On the Depth map road only the shape goes in. How free and How long set how hard the map holds, and for how many steps. Hold the picture lets the arms and hands go.</li>
+            <li><time>1:17</time>Krea 2 adds a style reference, Anima a character reference. Each row says what it needs, and whether it has met a real render yet.</li>
+            <li><time>1:27</time>Pick it. Frame it. Let go of the rest.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Pick the reference</a></li>
+            <li><a href="#step-2"><span>2</span>Image or depth map</a></li>
+            <li><a href="#step-3"><span>3</span>Set the strength</a></li>
+            <li><a href="#step-4"><span>4</span>Frame it</a></li>
+            <li><a href="#step-5"><span>5</span>Free an area</a></li>
+            <li><a href="#step-6"><span>6</span>Soften it</a></li>
+            <li><a href="#step-7"><span>7</span>The depth map road</a></li>
+            <li><a href="#step-8"><span>8</span>Extras per model</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job in the Prompt Builder that renders through ComfyUI. <a href="usage-first-render.html">Your first render</a> gets you there.</li>
+              <li>A picture: one in Images, a file, or one on the clipboard.</li>
+              <li>For the depth map: a base model with a depth road (Anima, Krea 2, Qwen Image 2.1, Illustrious). For the fitted description and Free the background: an AI service with your own key, and your ComfyUI.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Pick the reference</h2></header>
+            <p>The <span class="ui">Reference image</span> module shows the job's picture whole. <span class="ui">Change</span> opens a menu with <span class="ui">Pick from Images…</span>; <span class="ui">Add</span> takes a file, a pasted picture or a drop, and puts it into Images as well. A click on the picture picks another one.</p>
+            <figure class="shot"><a href="assets/usage/img2img/01-reference.webp"><img src="assets/usage/img2img/01-reference.webp" width="1412" height="720" alt="The Reference image module with the picture Hilltop at dusk, its state line, Change and Add, and under it Flip H, Edit map and Modify image" loading="lazy" decoding="async" /></a><figcaption>The Reference image module, with Iris and Sora on the hilltop.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">It arrives mirrored.</span> Every reference opens with <span class="ui">Flip H</span> on, and the Description's left and right are turned with it, once. Switch Flip H off and both turn back.</p></aside>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Image or depth map</h2></header>
+            <p>Open img2img: the door under the stage rail, or <b>Ctrl+I</b> (<b>⌘I</b> on a Mac). Switch <span class="ui">Use reference</span> on and choose how the render takes it:</p>
+            <ul>
+              <li><span class="ui">Image</span>: the pixels. Colours, light and composition stay, as much as the strength allows.</li>
+              <li><span class="ui">Depth map</span>: only how near everything is. Pose and placement stay; clothes, faces and colours are the prompt's. Offered where the base model has a depth road.</li>
+            </ul>
+            <figure class="shot narrow"><a href="assets/usage/img2img/02-panel.webp"><img src="assets/usage/img2img/02-panel.webp" width="1424" height="2030" alt="The img2img panel on the Image road: Use reference on, the picture as sent, then Strength, Starts from, Soften, Background, Size and Framing, and the Krea 2 rows at the foot" loading="lazy" decoding="async" /></a><figcaption>The img2img panel on the Image road, with the picture as it is sent on top.</figcaption></figure>
+            <p>Closed, the door still names the road and its number, so you see on every stage what the render starts from.</p>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Set the strength</h2></header>
+            <p><span class="ui">Strength</span> runs from <i>keeps the picture</i> to <i>redraws it</i>, and the line under it says what the number means on this model's schedule. Low numbers change little more than the surface; high numbers keep only the rough layout. Around the middle is where a picture becomes yours.</p>
+            <p><span class="ui">Starts from</span> is <span class="ui">The reference</span>; <span class="ui">A picture of its own</span> starts from other material, a gradient or a pattern, while the reference stays the scene the other controls read.</p>
+            <ul>
+              <li>Size: <span class="ui">Builder resolution</span> fits the reference to the job's size; <span class="ui">Image shape</span> renders at the picture's own proportions.</li>
+              <li>A picture smaller than the render is enlarged first by an upscale model your ComfyUI lists, so it does not arrive blurred.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Frame it</h2></header>
+            <p>The <span class="ui">Framing</span> row shows where the frame stands (<i>centred</i> at first); <span class="ui">Adjust…</span> opens <span class="ui">Framing the reference</span>. Drag the picture, or use the arrow keys: what lies in the middle of the frame lands in the middle of the render. The wheel zooms on the pointer, and the window prints how far it can go (<i>max 641 %</i>) before the picture runs out of pixels. <span class="ui">Centre</span> and <span class="ui">Fit</span> go back; <span class="ui">Done</span> keeps it.</p>
+            <figure class="shot"><a href="assets/usage/img2img/03-framing.webp"><img src="assets/usage/img2img/03-framing.webp" width="1800" height="1125" alt="Framing the reference: the picture of Iris and Sora with the render's frame drawn over it at zoom 135 %, the zoom slider with its maximum, Centre and Done" loading="lazy" decoding="async" /></a><figcaption>Framing the reference: moving places, zoom magnifies.</figcaption></figure>
+            <ul>
+              <li>The point may go to the very edge. Past the picture the frame is plain grey, never invented content.</li>
+              <li><span class="ui">Fit description</span> on the framing row asks the AI to strike from the Description what the frame no longer shows, and nothing else. The fitted text is used only while that frame stands; your Description is not rewritten. <span class="ui">Fitted</span> marks it, and one click goes back to the full one.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Free an area</h2></header>
+            <p>One strength for the whole picture cannot restyle a person and keep the room. So free an area: <span class="ui">Modify image</span> under the reference opens the picture on the bench, the Canvas; select the area (freehand <b>M</b>, a loop <b>L</b>, a box <b>U</b> or by colour <b>W</b>) and press <span class="ui">Free this area</span>. That area gets the full strength, and the rest gets the share you set. <span class="ui">Send back</span> takes it to the job.</p>
+            <figure class="shot"><a href="assets/usage/img2img/04-freed.webp"><img src="assets/usage/img2img/04-freed.webp" width="1800" height="1125" alt="Modify image opens the picture in the Canvas: the selection tools on the left, the Rectangle tool picked, and in the Selection card the four ways to pick an area" loading="lazy" decoding="async" /></a><figcaption>The bench: pick an area with one of the selection tools; Free this area is in the Selection card.</figcaption></figure>
+            <ul>
+              <li>A selection alone frees nothing; the card says so until you press Free this area.</li>
+              <li>The freed area shows as a badge on the reference, and the strength's readout adds <i>in the freed area only</i>. It comes back when you open the bench again.</li>
+              <li><span class="ui">Free the background</span>, in the img2img panel, does it in one click: the people are found, everything else is freed, and the strength and share are set so the people keep what they had.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Soften it</h2></header>
+            <p><span class="ui">Soften</span> blurs the picture before it is sent, and shows the choices as the softened picture: <span class="ui">Sharp</span> as it is, <span class="ui">Light</span> until faces, folds and lettering melt, <span class="ui">Strong</span> until only colour masses and composition are left. The render paints the detail new.</p>
+            <aside class="callout"><p><span class="runin">Strong enough to repaint.</span> A softened picture needs a strength of about 0.6 or more, or the render stays blurred. The row says so.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">The depth map road</h2></header>
+            <p>On <span class="ui">Depth map</span> the panel has three pictures: <span class="ui">Reference</span>, <span class="ui">Map as read</span> and <span class="ui">Map as sent</span>. <span class="ui">Read the map</span> reads it now (a render reads it by itself otherwise); after that the row says <span class="ui">Read it again</span>. <span class="ui">Paint on it</span> lets you change the map, and <i>Same distance as…</i> picks a depth with a click and paints at it. <span class="ui">Keep it</span> keeps the map with the job; <span class="ui">Drop it</span> lets it go.</p>
+            <figure class="shot narrow"><a href="assets/usage/img2img/05-depth.webp"><img src="assets/usage/img2img/05-depth.webp" width="1424" height="1930" alt="The Depth map road on Krea 2: the reference, the map as read and the map as sent, the chart of the schedule with How free and How long, Hold the picture and Depth range" loading="lazy" decoding="async" /></a><figcaption>The depth road on Krea 2, with a scene of two figures. Its map is a stand-in drawn for this page.</figcaption></figure>
+            <ul>
+              <li><span class="ui">How long</span>, from <i>map only at the start</i> to <i>map until the end</i>: for how much of the schedule the map is read. <span class="ui">How free</span>, from <i>Map holds harder</i> to <i>Prompt is freer</i>: how hard it holds while it is read. The chart draws both, blue for the map and green for what is free for the prompt, and a line says it in words.</li>
+              <li><span class="ui">Hold the picture</span>: <span class="ui">Exact</span>, <span class="ui">Body volumes</span> (arms, hands and the face go to the prompt) or <span class="ui">Placement only</span> (who stands where, nothing more).</li>
+              <li><span class="ui">Depth range</span>: <span class="ui">Full</span>, <span class="ui">Softer</span> or <span class="ui">Flat</span>, at both ends or only one, so the background is no longer infinitely far or nothing presses against the camera.</li>
+            </ul>
+            <p>No picture with the right pose? <span class="ui">Build in Blender</span> under the map has one built: <a href="usage-blender.html">Build a scene in Blender</a>.</p>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Extras per model</h2></header>
+            <p>Some base models have more in the same panel. Each row says what it needs and whether it has run on a real render.</p>
+            <figure class="shot"><a href="assets/usage/img2img/06-extras.webp"><img src="assets/usage/img2img/06-extras.webp" width="1424" height="600" alt="On Krea 2: Style reference switched on with one picture and its strength, marked untested with the depth map, and Follow the prompt harder switched on with its strength, Real weights (Krea 2) off" loading="lazy" decoding="async" /></a><figcaption>Style reference and the Krea2 Enhancer on Krea 2.</figcaption></figure>
+            <ul>
+              <li><b>Krea 2</b>: <span class="ui">Style reference</span> takes the style of one or two pictures from Images, beside img2img or the depth map. The Krea2 Enhancer has two switches: <span class="ui">Follow the prompt harder</span>, and <span class="ui">Real weights (Krea 2)</span> for <code>(phrase:1.4)</code>. Both run on your own ComfyUI only.</li>
+              <li><b>Anima</b>: <span class="ui">Character reference</span> draws the cast from their own pictures, and leaves their look out of the prompt so it is not said twice.</li>
+              <li><b>Qwen Image 2.1</b>: a third road, <span class="ui">Reference</span>: the picture goes into the text encoder, held <span class="ui">Close</span> or <span class="ui">Loose</span>, without a strength.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Several pictures at once?</span> The outfit of one, the light of another: that is the <a href="usage-mix-board.html">Mix Board</a>, which hands its result to this same panel.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-ai-analysis.html"><span class="lab">Before this</span><b>AI analysis of your pictures</b></a>
+            <a class="nx" href="usage-layout-boxes.html"><span class="lab">Next</span><b>Layout boxes</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

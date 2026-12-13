@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>The Description editor: write it once, every model reads it — Octarine</title>
+  <meta name="description" content="The Prompt Builder's Description, written like code: people as placeholders, lists as you type, live hints, your own language translated in place, and suggestions that wait until you ask." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/description.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/description.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="The Description editor: write it once, every model reads it" />
+  <meta property="og:description" content="The Prompt Builder's Description, written like code: people as placeholders, lists as you type, live hints, your own language translated in place, and suggestions that wait until you ask." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Description editor: write it once, every model reads it" />
+  <meta name="twitter:description" content="The Prompt Builder's Description, written like code: people as placeholders, lists as you type, live hints, your own language translated in place, and suggestions that wait until you ask." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/description.css" />
+  <link rel="stylesheet" href="css/shot.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/description.js" defer></script>
+  <script src="js/shot.js" defer></script>
+</head>
+<body class="pictures">
+  <a class="skip" href="#cast">Skip the editor</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a aria-current="page" href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="dx-sec" id="editor" aria-labelledby="dx-h">
+      <div class="dx-wrap">
+        <div class="dx-words">
+          <p class="dx-crumb"><a href="builder.html">Prompt Builder</a> <span aria-hidden="true">›</span> Text</p>
+          <h1 id="dx-h">The Description <span>editor</span></h1>
+          <p class="dx-sub">Write it once. Every model gets its own words.</p>
+          <p class="dx-lede">The Description is the paragraph a picture is made from. In the Prompt Builder it is written the way code is written in an editor: people as placeholders, a list for every name you start, a wavy line under what will go wrong, your own language turned into English where you type it, and suggestions that wait until you ask.</p>
+
+          <ol class="reel" aria-label="What the editor does, scene by scene">
+            <li class="rl" data-i="0"><button type="button" class="rl-b"><span class="rl-n">01</span><span class="rl-t">@ for a person</span><kbd>Enter</kbd></button></li>
+            <li class="rl" data-i="1"><button type="button" class="rl-b"><span class="rl-n">02</span><span class="rl-t">The greyed suggestion</span><kbd>Tab</kbd></button></li>
+            <li class="rl" data-i="2"><button type="button" class="rl-b"><span class="rl-n">03</span><span class="rl-t">! for her lines</span><kbd>Enter</kbd></button></li>
+            <li class="rl" data-i="3"><button type="button" class="rl-b"><span class="rl-n">04</span><span class="rl-t">!!…!! in your language</span><kbd>!</kbd></button></li>
+            <li class="rl" data-i="4"><button type="button" class="rl-b"><span class="rl-n">05</span><span class="rl-t">? for a fragment</span><kbd>Enter</kbd></button></li>
+            <li class="rl" data-i="5"><button type="button" class="rl-b"><span class="rl-n">06</span><span class="rl-t">Weight with a key</span><kbd>Ctrl ↑</kbd></button></li>
+            <li class="rl" data-i="6"><button type="button" class="rl-b"><span class="rl-n">07</span><span class="rl-t">Hints, never in the way</span><kbd>2 issues</kbd></button></li>
+            <li class="rl" data-i="7"><button type="button" class="rl-b"><span class="rl-n">08</span><span class="rl-t">Another model</span><kbd>Rewrite</kbd></button></li>
+          </ol>
+        </div>
+
+        <div class="console" id="console">
+          <span class="screw k1" aria-hidden="true"></span><span class="screw k2" aria-hidden="true"></span><span class="screw k3" aria-hidden="true"></span><span class="screw k4" aria-hidden="true"></span>
+          <div class="c-plate">
+            <span class="c-legend" aria-hidden="true">Description</span>
+            <div class="c-views js-only" role="group" aria-label="Reading">
+              <button type="button" class="c-sw" data-view="raw" aria-pressed="true">Raw</button>
+              <button type="button" class="c-sw" data-view="filled" aria-pressed="false">Filled in</button>
+            </div>
+            <div class="c-models js-only" role="group" aria-label="Base model of the job">
+              <span class="c-pl" aria-hidden="true">Model</span>
+              <button type="button" class="c-sw" data-model="krea" aria-pressed="true">Krea 2</button>
+              <button type="button" class="c-sw" data-model="illu" aria-pressed="false">Illustrious</button>
+            </div>
+          </div>
+          <div class="c-cast" aria-label="The cast of this job">
+            <span class="cc"><i class="cc-n">@char1</i> Iris</span>
+            <span class="cc"><i class="cc-n">@char2</i> Sora</span>
+            <span class="cc cc-def"><i class="cc-k">!ch1Outfit</i> a sage-green belted coat over a cream turtleneck</span>
+          </div>
+          <div class="pane-wrap">
+            <div class="pane" tabindex="0" role="group" aria-roledescription="editor demo" aria-label="The Description, a scripted demo. Press the key the scene asks for, or use Next." aria-describedby="sc-cap">
+              <div class="ed" aria-hidden="true"><span class="tk c">@char1</span> sits beside <span class="tk c">@char2</span> on the stone steps, <span class="tk s">!ch1Outfit</span>, in the rain, the <span class="wt">(street lamp:1.2)</span> glowing.
+<span class="tk c">@char2</span> holds an umbrella over <span class="tk c">@char1</span>.</div>
+              <div class="pop" hidden></div>
+              <div class="sheet-rw" hidden></div>
+            </div>
+            <button type="button" class="issues js-only" hidden><i aria-hidden="true"></i><span>2 issues</span></button>
+          </div>
+          <p class="hint-line"><i class="hl-sw" aria-hidden="true"></i><b class="hl-model">Krea 2 reads sentences.</b> <span class="hl-find"></span></p>
+          <div class="c-foot js-only">
+            <p class="sc-cap" id="sc-cap" aria-live="polite"><b class="sc-t">@ for a person</b> <span class="sc-d">Type @ and the cast is listed, in slot order. The first row is ready: Enter puts her in.</span></p>
+            <div class="c-keys">
+              <button type="button" class="key cream k-back" aria-label="Previous scene"><span class="arrow">←</span></button>
+              <button type="button" class="key k-press" aria-label="Press the key"><span class="kp-l">Enter</span></button>
+              <button type="button" class="key cream k-next">Next <span class="arrow">→</span></button>
+              <button type="button" class="key cream k-replay">Replay</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="dx-note">A scripted demo of the editor in the Prompt Builder: the keys, the lists and the hint line are the app's own words; the answers that come from an AI model are made up for this page. Iris and Sora are demo characters.</p>
+    </section>
+
+    <section class="sheet" id="cast" aria-labelledby="cast-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">People as placeholders</p>
+          <h2 id="cast-h">One line, every model's words.</h2>
+          <p><code>@char1</code> is the first person of the job's cast, whoever plays her. <code>!ch1Outfit</code> is one of her lines, and <code>!ch1Look</code> is all of her. You write the sentence once; the Prompt Builder fills it in for each picture, in the words the job's base model reads.</p>
+        </header>
+
+        <figure class="two-slips" id="slips">
+          <div class="src">
+            <p class="src-h">Your Description</p>
+            <p class="src-line"><span class="tk c" data-k="p1" tabindex="0">@char1</span> sits beside <span class="tk c" data-k="p2" tabindex="0">@char2</span> on the stone steps, <span class="tk s" data-k="out" tabindex="0">!ch1Outfit</span>, in the rain, the street lamp glowing.</p>
+            <button type="button" class="key cream swap js-only" aria-pressed="false">Swap who plays person 1</button>
+          </div>
+          <div class="slips">
+            <div class="slip">
+              <p class="slip-h"><i class="sw-k" aria-hidden="true"></i>Krea 2 reads sentences</p>
+              <p class="slip-t"><b data-k="p1" class="n1">Iris</b> sits beside <b data-k="p2" class="n2">Sora</b> on the stone steps, <b data-k="out" class="o1">a sage-green belted coat over a cream turtleneck</b>, in the rain, the street lamp glowing.</p>
+              <p class="slip-t slip-look"><b data-k="p1" class="l1">Iris is a young woman with long, wavy copper hair, blue eyes and freckles.</b> <b data-k="p2" class="l2">Sora is a young woman with a short black bob and brown eyes.</b></p>
+            </div>
+            <div class="slip">
+              <p class="slip-h"><i class="sw-i" aria-hidden="true"></i>Illustrious reads tags</p>
+              <p class="slip-t"><b data-k="p1" class="n1">Iris</b> sits beside <b data-k="p2" class="n2">Sora</b> on the stone steps, <b data-k="out" class="o1">a sage-green belted coat over a cream turtleneck</b>, in the rain, the street lamp glowing.</p>
+              <p class="slip-t slip-look"><b data-k="p1" class="t1">Iris: (1girl, adult, long hair, wavy hair, copper hair, blue eyes, freckles, fair skin, soft smile, …)</b> <b data-k="p2" class="t2">Sora: (1girl, adult, short hair, bob cut, black hair, brown eyes, light skin, bright laugh, …)</b></p>
+            </div>
+          </div>
+          <figcaption>The Illustrious slip is what the app composes for this demo cast (shortened); the Krea 2 slip is roughly how a sentence model is spoken to. Each look comes from her character card, cut to what the frame shows. Point at a placeholder to see where it lands.</figcaption>
+        </figure>
+
+        <div class="m-cols">
+          <p><span class="runin">Who plays her.</span> A placeholder is a seat in the cast, not a name. Swap who plays person 1 and the sentence stays as it is; the picture follows the new player.</p>
+          <p><span class="runin">Her lines.</span> Definition lines such as <code>!ch1Outfit: …</code> sit at the top of the Description, folded out of the way as a strip of chips, one lane per person. A line can be linked to the character's own words or be this job's own words.</p>
+          <p><span class="runin">Where her look goes.</span> One choice per job: after the text, at <code>!ch1Look</code>, or where she is first named in the text. While she is placed in the text, her own hair and eye lines stay quiet, so nothing is said twice.</p>
+          <p><span class="runin">Point at one.</span> In the editor every placeholder is tinted, and the pointer over it says what it sends right now.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="typing" aria-labelledby="typing-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">While you type</p>
+          <h2 id="typing-h">An editor's help, for one paragraph.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Nothing pops up by itself and nothing needs Escape. The lists open where you start a name, the hints are a thin line under the spot, and your typing is never interrupted.</p>
+        </header>
+        <div class="m-cols">
+          <p><span class="runin"><code>@</code> lists the cast.</span> <code>@char1 — Iris</code>, in slot order; <code>@ir</code> finds her by name. Only people who are cast are offered.</p>
+          <p><span class="runin">A name you start.</span> Type the first letters of a cast member's name as a plain word and her <code>@charN</code> is offered in its place.</p>
+          <p><span class="runin"><code>!</code> lists her lines.</span> <code>!</code> and a letter list the placeholders this Description has, each with what it sends now, plus each person's <code>!chNLook</code> and <code>!chNCore</code>. Keys nobody wrote a line for are not made up.</p>
+          <p><span class="runin">Words by model.</span> On a tag model the list also offers tags as you type; on a sentence model such as Krea 2 it leaves them out.</p>
+          <p><span class="runin">Keys.</span> ↑ and ↓ choose, Enter or Tab put it in, Esc closes. Ctrl+↑ and Ctrl+↓ weight the selection, the weighted group around the caret, or the word at the caret, a tenth at a time; at 1.0 the brackets go.</p>
+          <p><span class="runin">Live hints.</span> Half a second after you stop: a tag said twice (also when Style or a background already says it), a word typed twice in a row, a person nobody plays, a placeholder with no line, a wildcard nobody has, a bracket never closed. Amber is a hint, red reaches the model broken. The reason shows when you rest the pointer on it, and "2 issues" on the field's edge lists them and jumps there.</p>
+          <p><span class="runin">The hint line.</span> Under the field: "Krea 2 reads sentences." and at most one finding with the button that fixes it, such as Turn it into @char1 when a cast name is typed out.</p>
+          <p><span class="runin">On the phone.</span> The phone's Description card has the same help: the lists and the suggestion in the strip above the keyboard, the reason of a hint on a tap.</p>
+        </div>
+        <div class="shot-pair">
+        <figure class="app-shot">
+          <a class="app-shot-a" href="assets/shots/description-lists.jpg"><img src="assets/shots/description-lists.jpg" width="1408" height="1120" alt="The Prompt Builder's Description in the Raw editor: !ch1 typed on a new line and the list open under it, !ch1Look Iris, !ch1Core Iris, !ch1Outfit with its coat, and the keys in its foot" loading="lazy" decoding="async" /></a>
+          <figcaption>The real editor: <code>!ch1</code> typed on a new line, and the list of what this Description has for person 1. The strip above already says "ch1 undefined" while the key is half typed. Demo cast, Illustrious job.</figcaption>
+        </figure>
+        <figure class="app-shot">
+          <a class="app-shot-a" href="assets/shots/description-hints.jpg"><img src="assets/shots/description-hints.jpg" width="1408" height="1200" alt="The Description with an amber wavy line under soft light, said twice, and a red one under @char3, the list opened from 2 issues on the field's edge, and the hint line offering Make it a plain person" loading="lazy" decoding="async" /></a>
+          <figcaption>Live hints in the real editor: the wavy lines, the list behind "2 issues", and the hint line's own fix under the field.</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="language" aria-labelledby="lang-h">
+      <div class="sheet-in lang">
+        <div class="lang-copy">
+          <p class="sec">Translations</p>
+          <h2 id="lang-h">Write it in your language.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Put a passage between <code>!!</code> and <code>!!</code>. When you type the closing <code>!</code>, it is translated where it stands: natural English for a sentence model, comma-separated tags for a tag model. Keep typing while it runs.</p>
+          <p>Placeholders, wildcards and the numbers of weights come back exactly as they went; the words inside <code>(rote Haare:1.2)</code> are translated. If the answer loses any of them, or the model declines, your text stays as you typed it and a short note says why. One undo brings back the <code>!!…!!</code>.</p>
+          <p>It works in Raw and in Filled in.</p>
+        </div>
+        <div class="xlate" aria-label="A translation, before and after">
+          <p class="xl-row"><span class="xl-k">Typed</span><span class="xl-t"><span class="tk c">@char1</span> waits under the awning, <span class="xl-span">!!im Regen, die Laterne leuchtet, <span class="wt">(rote Haare:1.2)</span>!!</span></span></p>
+          <p class="xl-row"><span class="xl-k">Sent</span><span class="xl-t"><span class="tk c">@char1</span> waits under the awning, in the rain, the street lamp glowing, <span class="wt">(red hair:1.2)</span></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="suggest" aria-labelledby="sg-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Suggestions</p>
+          <h2 id="sg-h">Help that waits to be asked.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>The AI writes for this picture and this base model, with the model you picked for quick assists. A question goes out only when you press Enter, and nothing in your text changes until you take it.</p>
+        </header>
+        <div class="sg-grid">
+          <article class="sg">
+            <p class="sg-k"><kbd>?</kbd> then <kbd>Enter</kbd></p>
+            <h3>A question at the caret.</h3>
+            <p>Type <code>? a pose for the rain</code> and press Enter: three to five fragments open at the caret, written for this picture. Your own poses, outfits, backgrounds, styles and wildcards come first, found in your library without a call; the AI's rows follow under "Written for this model". The one you pick replaces the question.</p>
+          </article>
+          <article class="sg">
+            <p class="sg-k"><kbd>Tab</kbd></p>
+            <h3>The greyed words after a person.</h3>
+            <p>Stop after <code>@char1 </code>, <code>@char1 wears</code> or <code>@char1 sitting</code>, and one suggestion appears greyed after the caret: one of your own poses or outfits, or the AI's first row when you have none. Tab takes it; typing anything makes it go. End a phrase with <code>...</code> and it finishes the phrase. Ctrl+Space opens the full list, with a level to pick: Harmless, Suggestive, Nude, Explicit.</p>
+          </article>
+          <article class="sg">
+            <p class="sg-k">Rewrite for Krea 2</p>
+            <h3>Your words, in the model's form.</h3>
+            <p>When the text is tags and the model reads sentences, or the other way round, the hint line offers a rewrite. Yours and the rewrite side by side, the new words tinted; every placeholder stays, and anything the rewrite dropped is said. Keep mine, or Use the rewrite.</p>
+          </article>
+          <article class="sg">
+            <p class="sg-k">Ask AI</p>
+            <h3>Change it, and keep the change.</h3>
+            <p>Ask AI in the Description's toolbar changes the Description itself: another outfit for one of them or all, a makeup, a cleanup. A conversation over a draft, with Take back per request. The change stays in this job; a character card is never written.</p>
+          </article>
+        </div>
+        <p class="note sg-note">The fragments, the greyed suggestion and the rewrite need an AI model. The browser preview the screens on this page come from has none, so there is no real screen of them here; the editor at the top plays them with made-up answers.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="read" aria-labelledby="rd-h">
+      <div class="sheet-in rd">
+        <figure class="app-shot rd-shot">
+          <a class="app-shot-a" href="assets/shots/description-filled.jpg"><img src="assets/shots/description-filled.jpg" width="1408" height="840" alt="The Description in Filled in: Iris sits beside Sora on the stone steps, the coat tinted in place where !ch1Outfit stands, the names underlined" loading="lazy" decoding="async" /></a>
+          <figcaption>Filled in: the same Description with every value in place. Demo cast.</figcaption>
+        </figure>
+        <div class="rd-copy">
+          <p class="sec">Reading it back</p>
+          <h2 id="rd-h">Read it as the model will.</h2>
+          <p><span class="runin">Filled in.</span> Every placeholder shows the words it sends, tinted, its key under the pointer, and you can type into them: words between go into the text, a value's words into its own line. It is where most editing happens.</p>
+          <p><span class="runin">Raw, Areas, Who, Groups.</span> Raw is the text as written. Areas sets each part against the original the Description came in with, so you see what you changed and can bring one part back.</p>
+          <p><span class="runin">Exact · Concept.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></span> A Description taken from a picture keeps both readings: Exact, the picture as it is, and Concept, the idea only. Switch between them in the Description's head; saving back keeps the side you edited.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="more" aria-labelledby="mo-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Back to the sheet</p>
+          <h2 id="mo-h">The Description is stage four.</h2>
+          <p>It sits in the Text stage of the <a href="builder.html">Prompt Builder</a>, after the cast and the scene, with AI Write to start it and each character's prompt under it, open side by side as written and as the model gets it.</p>
+        </header>
+        <div class="next">
+          <a class="key cream" href="builder.html"><span class="arrow">←</span> The Prompt Builder</a>
+          <a class="key cream" href="characters.html">Characters <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-description.html">How-to: the Description editor <span class="arrow">→</span></a>
+          <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

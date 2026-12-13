@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Wildcards: a deck for every render — Octarine</title>
+  <meta name="description" content="Make a wildcard deck, let the AI write one, sort outfits into regions, and put a deck on a character's card so every render draws a new card that fits her frame." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-wildcards.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-wildcards.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Wildcards: a deck for every render" />
+  <meta property="og:description" content="Make a wildcard deck, let the AI write one, sort outfits into regions, and put a deck on a character's card so every render draws a new card that fits her frame." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Iris, the demo character, on a city street at night in the rain, beside the Octarine mark and the words: Pictures of your characters, written the way each model reads them." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wildcards: a deck for every render" />
+  <meta name="twitter:description" content="Make a wildcard deck, let the AI write one, sort outfits into regions, and put a deck on a character's card so every render draws a new card that fits her frame." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/social.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <script src="assets/films.js" defer></script>
+  <script src="js/films.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Ingredients, 2 of 5</p>
+        <h1 id="a-h">Wildcards: a deck for every render<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Every render draws a card. The outfit changes; the frame stays.</p>
+        <p class="u-lede">A wildcard is a deck of lines: outfits, hairstyles, weather, places. Put one on a character's card, and every render draws a new line from it, so a series never wears the same thing twice. This article makes a deck, has the AI write one, sorts an outfit deck into regions, and puts it on Iris's card, where her frame decides what is left out.</p>
+        <ul class="u-meta"><li>8 steps</li><li>About 10 minutes</li><li>Film <span data-film-len>1:11</span>, narrated</li></ul>
+        <figure class="u-film">
+          <div class="mat"><div class="yt" data-film="wildcards" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/wildcards/poster.jpg" alt="The film: Wildcards: a deck for every render" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Deal, frame, render.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+        </figure>
+        <details class="u-transcript" id="film-text">
+          <summary>The film as text</summary>
+          <ol>
+            <li><time>0:00</time>Wildcards. A deck every render draws from, so a series never wears the same thing twice.</li>
+            <li><time>0:07</time>New wildcard opens a sheet. Say what it is about, and who it is for: one character, both, or the whole picture.</li>
+            <li><time>0:16</time>Add cards one per line, paste a list, or press Write more like these.</li>
+            <li><time>0:22</time>Or describe a deck in a few words and let the AI write it. Every line is a proposal: Take it, or Leave it out.</li>
+            <li><time>0:30</time>An outfit deck sorts every card into regions: head, upper body, lower body, legs and feet.</li>
+            <li><time>0:38</time>Try a frame shows what a head and chest picture leaves out. Rain boots will not turn a portrait into a full body shot.</li>
+            <li><time>0:46</time>On her card in the Builder, the deck rolls a line. Roll again, Pick one, or hide a whole region in words.</li>
+            <li><time>0:54</time>Frame her head and chest, and the jeans and boots drop out of the prompt. The roll itself stays put.</li>
+            <li><time>1:00</time>A deck for the whole picture, like the weather, sits in Polish, under Global Wildcards.</li>
+            <li><time>1:07</time>Deal. Frame. Render.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Make a deck</a></li>
+            <li><a href="#step-2"><span>2</span>Fill it</a></li>
+            <li><a href="#step-3"><span>3</span>Let the AI write one</a></li>
+            <li><a href="#step-4"><span>4</span>Outfits, sorted by region</a></li>
+            <li><a href="#step-5"><span>5</span>Try a frame</a></li>
+            <li><a href="#step-6"><span>6</span>Put it on her card</a></li>
+            <li><a href="#step-7"><span>7</span>Her frame decides</a></li>
+            <li><a href="#step-8"><span>8</span>For both, or the whole picture</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A job in the Prompt Builder with a character cast. <a href="usage-character.html">A character that stays the same</a> shows how to make one.</li>
+              <li>For step 3, one AI service with your own key. Everything else costs nothing.</li>
+              <li>Nothing to install: wildcards are plain text files, and the app ships nine outfit decks to start from.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Make a deck</h2></header>
+            <p>Open <b>Wildcards</b> in the sidebar, under Ingredients. The shelf shows every deck as a tile: its name, how many cards it holds, what it just gave, who it is for and where it is used. On the left, the decks by kind; at the top, <span class="ui">Import</span>, <span class="ui">New from other wildcards</span>, <span class="ui">Write a wildcard with AI</span> and <span class="ui">New wildcard</span>.</p>
+            <figure class="shot"><a href="assets/usage/wildcards/01-shelf.webp"><img src="assets/usage/wildcards/01-shelf.webp" width="1800" height="1125" alt="The Wildcards page: the kinds on the left (Outfits, Hair, Makeup, Expressions, Poses, Places, Light, Style, Colours), the filters For whom and My tags, and nine deck tiles such as City outfits, Weather and light, Hairstyles and Pastels, each with what it just gave" loading="lazy" decoding="async" /></a><figcaption>The shelf. City outfits is on Iris; Weather and light is in Global wildcards.</figcaption></figure>
+            <p><span class="ui">New wildcard</span> opens a sheet. Its band holds the settings that matter:</p>
+            <ul>
+              <li><b>About</b>: what the deck holds (Outfits, Hair, Makeup, Expressions, Poses, Places, Light, Style, Colours, or anything else). It names the buttons, <i>Add a light</i>, <i>Add an outfit</i>.</li>
+              <li><b>For whom</b>: <span class="ui">For the whole picture</span>, <span class="ui">For one character</span> or <span class="ui">For both</span>. Step 8 says what each one does.</li>
+              <li><b>Written in</b>: <span class="ui">Tags</span> or <span class="ui">Sentences</span>. <span class="ui">Write it for another model</span> beside it adds the other form, so the deck suits a tag model and a sentence model alike.</li>
+              <li><b>My tags</b> and <b>What is it for</b>, to find it again on the shelf.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/wildcards/03-for-whom.webp"><img src="assets/usage/wildcards/03-for-whom.webp" width="1800" height="140" alt="The band of an outfit deck: About Outfits, For whom with For the whole picture, For one character and For both, Follows the character's frame switched on, Colours, and the view switch Cards, Cards with their regions, Edit as plain text" loading="lazy" decoding="async" /></a><figcaption>The band of an outfit deck: For whom, Follows the character's frame, Colours.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Fill it</h2></header>
+            <p>Each card is one line. Above the rows: <span class="ui">Add a light</span> (the word follows About), <span class="ui">Search the cards</span>, <span class="ui">Write more like these</span>, and a box where pasted lines each become a row. <span class="ui">As rows</span> or <span class="ui">Edit as plain text</span> switches the view; underneath it is a plain text file either way.</p>
+            <figure class="shot"><a href="assets/usage/wildcards/02-sheet.webp"><img src="assets/usage/wildcards/02-sheet.webp" width="1800" height="510" alt="The sheet of Weather and light: About Light, For the whole picture, Written in Tags, the buttons Add a light, Search the cards, Write more like these and Paste lines, eight rows from light rain to clear winter sun, and on the right What it gives with Roll again, and Used in: Global wildcards, Polish" loading="lazy" decoding="async" /></a><figcaption>Eight cards. What it gives rolls them the way a render will; Used in says where the deck sits.</figcaption></figure>
+            <ul>
+              <li><b>What it gives</b>, on the right, rolls a few cards through the same function the prompt uses, so you see what a job gets. <span class="ui">Roll again</span> rolls anew.</li>
+              <li><b>Used in</b> names every card and fold the deck is on.</li>
+              <li>Sections (<code># Everyday</code>, <code># Evening</code> in the text) group cards; on a card, each section can be switched off.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">Out of two decks.</span> <span class="ui">New from other wildcards</span> makes a new deck by picking cards from decks you have, and changing them as you take them.</p></aside>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Let the AI write one</h2></header>
+            <p><span class="ui">Write a wildcard with AI</span> opens a draft. Describe what it should hold, or show it one to three pictures, or start from a deck you have (<i>More like "City outfits"</i>: it continues the style and repeats none of its lines). Then set <b>Write it for</b> (the model the lines are written for), <b>About</b>, <b>For whom</b>, <b>How many</b>, <b>Sections</b>, <b>Colours</b> and <b>Written by</b>, and press <span class="ui">Write this wildcard</span>.</p>
+            <figure class="shot"><a href="assets/usage/wildcards/04-write.webp"><img src="assets/usage/wildcards/04-write.webp" width="1800" height="1125" alt="Write a wildcard with AI: on the left the description of a countryside weekend, the picture and wildcard sources and the settings; on the right the draft Countryside weekend with lines in the sections Walking, Village pub and Rainy afternoon, some taken, one left out, the rest with Take and Leave out" loading="lazy" decoding="async" /></a><figcaption>A draft of nine lines: three taken, one left out, five to look at.</figcaption></figure>
+            <ul>
+              <li>Every line is a proposal: <span class="ui">Take</span> or <span class="ui">Leave out</span>, <span class="ui">Take it back</span>, or <span class="ui">Take all of "Walking"</span> per section. Every line can be typed into first.</li>
+              <li>The coloured dots in front of a line are the regions of its pieces, read from its words (step 4).</li>
+              <li>At the foot: tell the AI what to change, <span class="ui">Write 20 more</span>, or <span class="ui">Write the untaken ones again</span>.</li>
+              <li><span class="ui">Create this wildcard with the 3 taken lines</span> makes the deck; only taken lines go in. The draft is kept while you are away; <span class="ui">Discard this draft</span> drops it.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Outfits, sorted by region</h2></header>
+            <p>An outfit deck opens on <span class="ui">Cards with their regions</span>. Every card is its line plus its pieces, each coloured by its region: <b>Head</b>, <b>Upper body</b>, <b>Hands and arms</b>, <b>Lower body</b>, <b>Legs and feet</b>. A piece that runs over several regions says where (<i>light jeans, crotch to legs</i>).</p>
+            <figure class="shot"><a href="assets/usage/wildcards/05-regions.webp"><img src="assets/usage/wildcards/05-regions.webp" width="1800" height="1125" alt="City outfits in the view Cards with their regions: the region legend Head, Upper body, Hands and arms, Lower body, Legs and feet; nine cards with coloured piece chips, some marked not placed, stays in every frame; on the right Try a frame with a figure and the frame presets, and the loader on Iris's card" loading="lazy" decoding="async" /></a><figcaption>Nine outfits, 35 pieces: 31 placed by their words, 4 not placed.</figcaption></figure>
+            <ul>
+              <li>The regions are read from the words; nothing is typed. A piece in the wrong region is dragged onto the right one, and the correction holds for that word in the whole deck.</li>
+              <li>A piece no region claims (a raincoat, a fleece) is <i>not placed</i>, and stays in every frame.</li>
+              <li><span class="ui">Follows the character's frame</span> in the band is on for an outfit. <b>Colours</b> sets whether the colours are sent <span class="ui">As written</span>, as <span class="ui">Colour slots</span> you steer on the card, or <span class="ui">Left out</span>.</li>
+            </ul>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Try a frame</h2></header>
+            <p><b>Try a frame</b>, on the right, asks what is seen of her: <span class="ui">Full</span>, <span class="ui">Full, no feet</span>, <span class="ui">Head</span>, <span class="ui">Head and chest</span>, <span class="ui">Upper</span>, <span class="ui">Lower</span>, <span class="ui">Legs</span>, <span class="ui">Feet</span>, and how she stands, from <span class="ui">Front</span> to <span class="ui">From behind</span>. Every piece the frame cannot see is struck through on every card.</p>
+            <figure class="shot"><a href="assets/usage/wildcards/05b-try-frame.webp"><img src="assets/usage/wildcards/05b-try-frame.webp" width="1800" height="1125" alt="The same deck with Head and chest tried: the figure shows 3 of 11 zones, and on every card the trousers, skirts and shoes are struck through, while beanies, coats and blouses stay" loading="lazy" decoding="async" /></a><figcaption>Head and chest: the trousers and shoes are struck through on every card.</figcaption></figure>
+            <p>Trying a frame sets nothing; it only shows. Under it, <b>Where it is used</b> shows the real loader on the first card that has this deck.</p>
+            <aside class="callout"><p><span class="runin">Why it matters.</span> An outfit line that names shoes would otherwise pull a portrait out to a full-body shot. Following the frame, the shoes simply stay out of a portrait's prompt.</p></aside>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Put it on her card</h2></header>
+            <p>In the Prompt Builder, stage <b>02 Cast</b>, open her card. Under <b>Character wildcards</b>, <span class="ui">Add</span> picks a deck. Its loader sits on the card, and the deck shows in the card's Wildcards row as <code>{City outfits}</code> with the line it drew.</p>
+            <figure class="shot"><a href="assets/usage/wildcards/06-loader.webp"><img src="assets/usage/wildcards/06-loader.webp" width="1800" height="698" alt="Iris's card in the Builder with City outfits under Character wildcards: Random, Pick one, Roll again and More; the line striped beanie, yellow raincoat, light jeans, red rain boots; the pieces by region with Roll again and Hide head, Hide lower body, Hide legs and feet; yellow raincoat not placed with Place in; Sections, All 2 used, rolling from 9 lines, Change; and the prompt on the right" loading="lazy" decoding="async" /></a><figcaption>The loader on Iris's card, and her line in the prompt on the right.</figcaption></figure>
+            <ul>
+              <li><span class="ui">Random</span> draws a new line at every render; <span class="ui">Pick one</span> lets you choose the line. <span class="ui">Roll again</span> draws now.</li>
+              <li>Each region has its own <span class="ui">Roll again</span> and one switch in words: <span class="ui">Hide head</span>, <span class="ui">Hide lower body</span>, <span class="ui">Hide legs and feet</span>. A not placed piece gets <span class="ui">Place in…</span>.</li>
+              <li><b>Sections</b> says how much of the deck the card rolls from; <span class="ui">Change</span> switches sections off for this card only.</li>
+              <li><span class="ui">Keep this line</span> holds the line on every roll, <span class="ui">Leave out</span> takes it out of the prompt without removing it. On a narrow card both sit in <span class="ui">More</span>, with Replace words…, Extra tags…, Open on the Wildcards page, Copy this line and Remove from the card.</li>
+            </ul>
+            <aside class="callout"><p><span class="runin">By hand, until the next roll.</span> A piece you drop or a region you roll again lasts until the card rolls again. The loader says so, and <span class="ui">Keep this line</span> keeps it.</p></aside>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Her frame decides</h2></header>
+            <p>Her card's frame (what is seen of her) is the frame the deck follows. Set it to head and chest, and the loader says it in a sentence: <i>Follows Iris's frame (Head and chest) — 2 pieces left out: light jeans, red rain boots</i>. Those pieces are struck through and stay out of the prompt.</p>
+            <figure class="shot"><a href="assets/usage/wildcards/07-frame.webp"><img src="assets/usage/wildcards/07-frame.webp" width="1800" height="720" alt="The same loader with Iris framed head and chest: the sentence Follows Iris's frame, Head and chest, 2 pieces left out: light jeans, red rain boots; the jeans and boots struck through; and the prompt on the right reading iris: striped beanie, yellow raincoat, facing viewer, upper body" loading="lazy" decoding="async" /></a><figcaption>Head and chest: the prompt gets the beanie and the raincoat, and "upper body".</figcaption></figure>
+            <p>The frame is never stored in the deck. Change her frame back to full, and the jeans and boots return: the roll itself is kept.</p>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">For both, or the whole picture</h2></header>
+            <p><b>For whom</b>, from step 1, decides where a deck can go.</p>
+            <ul>
+              <li><b>For one character</b>: on a character's card, following her frame if it is an outfit.</li>
+              <li><b>For both</b>: in a two-person picture, each of them draws from it on her own card, and an outfit still follows each one's frame.</li>
+              <li><b>For the whole picture</b>: a global deck. It goes into stage <b>06 Polish</b>, in the fold <b>Global Wildcards</b>, with <span class="ui">Add</span> like a card. Nobody is followed there: every piece is sent.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/wildcards/08-global.webp"><img src="assets/usage/wildcards/08-global.webp" width="1800" height="693" alt="Stage 06 Polish in the Builder with the fold Global Wildcards open, 1 active: Weather and light, Random, the line light rain; and the prompt on the right with light rain in it" loading="lazy" decoding="async" /></a><figcaption>Weather and light for the whole picture: "light rain" this time.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Any deck, any model.</span> A deck may be written for one base model, and every deck still goes with every model. When a deck holds both forms, Sent as on the card picks the one it is sent in.</p></aside>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-description.html"><span class="lab">Before this</span><b>The Description editor</b></a>
+            <a class="nx" href="usage-styles.html"><span class="lab">Next</span><b>A style from a picture</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
