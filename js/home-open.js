@@ -1,5 +1,5 @@
 /* Home, first screen: the monitor plays a silent 9-second loop of the night film (Iris, then the same rooftop
-   written for four models) while it is in view. The whole film, 1:15 with sound, is on YouTube: js/films.js shows
+   written for four models) while it is in view. The whole film, 2:30 with sound, is on YouTube: js/films.js shows
    "Play the film" once the film has an id, and its click swaps the monitor's picture for YouTube's player. Without
    JavaScript, or with reduced motion, the monitor simply holds the film's poster; nothing moves by itself. */
 (function () {
