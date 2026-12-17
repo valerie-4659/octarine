@@ -1,7 +1,7 @@
 /* Video & Storyboard: the four station keys switch the monitor (the picture starts to move on Make; Edit plays the
    two clips one after the other under a playhead); Made by switches its card; the AI cut proposes, Keep applies,
-   Discard drops; the storyboard's rail switches stages, the scene strip picks a scene, "Choose this render" approves
-   it, the Handoff cards go to Wavespeed or stay Manual. Without JavaScript every panel is shown. */
+   Discard drops; the storyboard's rail switches its four steps, the strip picks a shot, "Approve" approves its
+   picture, the clip cards render a video or show their picture. Without JavaScript every panel is shown. */
 (function () {
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -112,7 +112,7 @@
       'Dusk on the hill, the first stars.',
       'Two small figures in a wide valley.'
     ];
-    var ALTS = ['Scene 1: Iris on a misty path at morning', 'Scene 2: Iris reading under the oak', 'Scene 3: Iris and Sora laughing on the hill', 'Scene 4: a windy autumn day on the hill', 'Scene 5: dusk on the hill', 'Scene 6: Iris and Sora, tiny in a wide valley'];
+    var ALTS = ['Picture 1: Iris on a misty path at morning', 'Picture 2: Iris reading under the oak', 'Picture 3: Iris and Sora laughing on the hill', 'Picture 4: a windy autumn day on the hill', 'Picture 5: dusk on the hill', 'Picture 6: Iris and Sora, tiny in a wide valley'];
     var ok = [false, false, false, false, false, false], sc = 0;
     function stage(i) {
       tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === i ? 'true' : 'false'); t.tabIndex = j === i ? 0 : -1; if (j === i) t.parentNode.classList.add('seen'); });
@@ -123,16 +123,16 @@
       scenes.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
       var src = scenes[i].querySelector('img');
       img.src = src.getAttribute('src'); img.width = src.width; img.alt = ALTS[i];
-      sid.textContent = 'SC' + (i + 1); stx.textContent = BEATS[i];
+      sid.textContent = i + 1; stx.textContent = BEATS[i];
       big.classList.toggle('ok', ok[i]);
-      choose.textContent = 'Choose this render for SC' + (i + 1); choose.disabled = ok[i];
+      choose.disabled = ok[i];
       msg.textContent = ok[i] ? 'Approved.' : '';
     }
     tabs.forEach(function (t, j) {
       t.addEventListener('click', function () { stage(j); });
       t.addEventListener('keydown', function (e) {
         var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-        if (!d) return; e.preventDefault(); var n = (j + d + 8) % 8; stage(n); tabs[n].focus();
+        if (!d) return; e.preventDefault(); var n = (j + d + tabs.length) % tabs.length; stage(n); tabs[n].focus();
       });
     });
     scenes.forEach(function (b, j) {
@@ -142,16 +142,16 @@
       ok[sc] = true; scenes[sc].parentNode.classList.add('ok'); big.classList.add('ok'); choose.disabled = true;
       var n = ok.filter(Boolean).length; cnt.textContent = n;
       var nx = ok.indexOf(false);
-      msg.textContent = 'Saved to the output folder as sc0' + (sc + 1) + '-….' + (nx >= 0 ? ' Next: SC' + (nx + 1) + '.' : ' Every scene has its picture.');
-      if (nx >= 0) setTimeout(function () { scene(nx); msg.textContent = 'Next: SC' + (nx + 1) + '.'; }, reduce ? 0 : 1400);
+      msg.textContent = nx >= 0 ? 'Approved. Next: picture ' + (nx + 1) + '.' : 'Every clip has its picture.';
+      if (nx >= 0) setTimeout(function () { scene(nx); msg.textContent = 'Next: picture ' + (nx + 1) + '.'; }, reduce ? 0 : 1400);
     });
     stage(0); scene(0);
 
-    // Handoff: each clip goes to Wavespeed or stays Manual
+    // Clips: each one is rendered, or shows its picture
     var hsum = $('.hsum', sb);
     function sum() {
       var hc = $$('.hc', sb), ws = hc.filter(function (c) { return !c.classList.contains('man'); }).length, man = hc.length - ws;
-      hsum.textContent = (ws ? 'Send ' + ws + ' clip' + (ws > 1 ? 's' : '') + ' to Wavespeed' : 'Nothing to send') + (man ? ' · ' + man + ' stay' + (man > 1 ? '' : 's') + ' Manual' : '');
+      hsum.textContent = (ws ? 'Render ' + ws + ' clip' + (ws > 1 ? 's' : '') : 'Nothing to render') + (man ? ' · ' + man + ' picture' + (man > 1 ? 's' : '') : '');
     }
     $$('.hc', sb).forEach(function (c) {
       $$('.hc-way button', c).forEach(function (b) {

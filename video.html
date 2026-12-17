@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script>document.documentElement.classList.add('js')</script>
   <title>Video &amp; Storyboard: from a picture to a cut — Octarine</title>
-  <meta name="description" content="Make clips from your pictures on your own ComfyUI or a service on your own key, cut them on a timeline, and turn a story into scenes, pictures, clips and a film." />
+  <meta name="description" content="Make clips from your pictures on your own ComfyUI or a service on your own key, cut them on a timeline, and turn an idea into shots, pictures, clips and a film." />
   <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Octarine" />
   <meta property="og:title" content="Video &amp; Storyboard: from a picture to a cut" />
-  <meta property="og:description" content="Make clips from your pictures on your own ComfyUI or a service on your own key, cut them on a timeline, and turn a story into scenes, pictures, clips and a film." />
+  <meta property="og:description" content="Make clips from your pictures on your own ComfyUI or a service on your own key, cut them on a timeline, and turn an idea into shots, pictures, clips and a film." />
   <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Video &amp; Storyboard: from a picture to a cut" />
-  <meta name="twitter:description" content="Make clips from your pictures on your own ComfyUI or a service on your own key, cut them on a timeline, and turn a story into scenes, pictures, clips and a film." />
+  <meta name="twitter:description" content="Make clips from your pictures on your own ComfyUI or a service on your own key, cut them on a timeline, and turn an idea into shots, pictures, clips and a film." />
   <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <!-- /site:head -->
   <meta name="theme-color" content="#dcd3bf" />
@@ -102,6 +102,7 @@
           </details>
         </li>
         <li><a class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
         <li><a class="tape" href="story.html">Story</a></li>
         <li><a class="tape dl" href="download.html">Download</a></li>
       </ul>
@@ -116,7 +117,7 @@
       <div class="vs-wrap">
         <div class="vs-words">
           <p class="bonus-stamp">Also in the box</p>
-          <h1 id="v-h">Video &amp; Storyboard <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+          <h1 id="v-h">Video &amp; Storyboard</h1>
           <p class="vs-sub">From a picture to a cut.</p>
           <p class="vs-lede">The Video page runs four stations in a row. Start from a picture you made, let it move on your own ComfyUI or on a service you connect, keep every clip with the settings it was made with, and cut the clips together.</p>
           <p class="vs-hint js-only">Press the stations one after another.</p>
@@ -255,7 +256,7 @@
         <div class="aicut">
           <div class="ac-copy">
             <h3>Ask the AI for a cut.</h3>
-            <p>Say what the cut is for, how long it should be and what it cuts by. The AI proposes an order from your clips' prompts, lengths, characters and the song's beats. Nothing changes in your cut until you press Keep.</p>
+            <p>Say what the cut is for and how long it should be. The AI proposes an order from your clips' prompts, lengths, characters and the song's beats. Nothing changes in your cut until you press Keep.</p>
             <div class="ac-keys js-only">
               <button class="ac-ask" type="button">Ask the AI for a cut</button>
               <button class="ac-keep" type="button" disabled>Keep</button>
@@ -280,7 +281,7 @@
         </table>
 
         <figure class="app-shot wide">
-          <a class="app-shot-a" href="assets/shots/video.jpg"><img src="assets/shots/video.jpg" width="1800" height="1125" alt="The Edit station of the Video page: a pool of clips, the monitor with a picture of Iris under a tree at dusk, clip settings, and tracks for text, video, pictures, song and voice-over under section markers" loading="lazy" decoding="async" /></a>
+          <a class="app-shot-a" href="assets/shots/video.jpg"><img src="assets/shots/video.jpg" width="1800" height="1125" alt="The Edit station of the Video page: a pool of clips, the monitor with Iris under an old oak, clip settings, and tracks for text, video, pictures, song and voice-over under section markers" loading="lazy" decoding="async" /></a>
           <figcaption>The real thing: the Edit station with a demo cut. A click opens it large.</figcaption>
         </figure>
       </div>
@@ -317,13 +318,17 @@
           </div>
           <div class="join-copy">
             <h3>Click the join, not the menu.</h3>
-            <p>Every join of two touching clips on a video or picture track shows a dashed <b class="ri">Transition</b> tag while it is a plain cut, and the transition's name once it has one. A click selects it and the inspector offers Cut, Crossfade, Dip, Wipe, Zoom, Whip, Morph and Bridge. A dip goes through black or through white.</p>
+            <p>While you edit, every join of two touching clips on a video or picture track shows a dashed <b class="ri">Transition</b> tag while it is a plain cut, and the transition's name once it has one. A click selects it and the inspector offers Cut, Crossfade, Dip, Wipe, Zoom, Whip, Morph and Bridge. A dip goes through black or through white.</p>
             <p class="join-read" aria-live="polite">A plain cut. Click the tag.</p>
           </div>
         </div>
         <ul class="ed-facts">
           <li><b>A clip comes in at its real length.</b> The editor measures a clip when you drop it in, so it is not cut short to a guess.</li>
-          <li><b>Colour and looks are the Canvas's.</b> The same grade, the same looks, and LUT files from the one LUT library in Settings › App, data &amp; help.</li>
+          <li><b>Colour and looks are the Canvas's.</b> The same grade, the same looks, and your LUT files, which have a page of their own under Ingredients. The LUT Maker there makes new ones.</li>
+          <li><b>Two or three clips at once.</b> Choose them, then side by side or on top of each other; behind them a blur, black or a colour.</li>
+          <li><b>Sound on a line.</b> <b class="ri">Volume lines</b> puts one across every clip: pull it down under a voice, or mute a whole track.</li>
+          <li><b>A long clip has scenes.</b> <b class="ri">Find scene changes</b> marks them, and one button splits the clip there.</li>
+          <li><b>A frame worth keeping.</b> <b class="ri">Extract frame…</b> shows it large, frame by frame, and files it into References.</li>
           <li><b>Save the project.</b> Every edit saves by itself; <b class="ri">Save</b> writes now, and <b class="ri">All cuts</b> lists the cuts, the newest first. Change the frame rate later and the cut is re-timed, so every clip keeps its seconds.</li>
         </ul>
         <div class="next">
@@ -337,48 +342,45 @@
       <div class="sheet-in">
         <header class="s-head">
           <p class="sec">Storyboard</p>
-          <h2 id="board-h">From a story to a film.</h2>
-          <p>A storyboard turns a story into scenes. Each scene is a real Prompt Builder setup with a fixed cast and their outfits; you render it, choose the picture, hand the clips on, lay them out against the song and cut them. Eight stages, one row.</p>
+          <h2 id="board-h">From an idea to a film.</h2>
+          <p>A video project starts with an idea, a few pictures, or both. The AI turns it into shots with your characters in them; every shot gets a picture, every picture a clip, and the clips go over the song and on to the video editor. Four steps, one row.</p>
         </header>
 
         <div class="sb" data-stage="0">
-          <ol class="sb-rail" role="tablist" aria-label="The storyboard's stages">
-            <li role="presentation"><button type="button" role="tab" aria-selected="true" aria-controls="sbp-0" data-s="0"><span>01</span>Story Bible</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-1" data-s="1"><span>02</span>Scenes</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-2" data-s="2"><span>03</span>Song</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-3" data-s="3"><span>04</span>Handoff</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-4" data-s="4"><span>05</span>Timeplan</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-5" data-s="5"><span>06</span>Cut</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-6" data-s="6"><span>07</span>Checklist</button></li>
-            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-7" data-s="7"><span>08</span>Export</button></li>
+          <ol class="sb-rail" role="tablist" aria-label="The four steps of a video project">
+            <li role="presentation"><button type="button" role="tab" aria-selected="true" aria-controls="sbp-0" data-s="0"><span>1</span>Plan</button></li>
+            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-1" data-s="1"><span>2</span>Pictures</button></li>
+            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-2" data-s="2"><span>3</span>Clips</button></li>
+            <li role="presentation"><button type="button" role="tab" aria-selected="false" aria-controls="sbp-3" data-s="3"><span>4</span>Put together</button></li>
           </ol>
 
           <div class="sb-body">
             <div class="sb-panel" id="sbp-0" role="tabpanel" data-s="0">
               <div class="sp-copy">
-                <h3><span>01</span> Story Bible</h3>
-                <p>The title, the story, and the lock every scene keeps: the checkpoint, the ruleset the prompts are written for, the LoRAs. The cast, each with the variant they wear by default, and the places the story happens in.</p>
+                <h3><span>1</span> Plan</h3>
+                <p>Say what the video is about, bring pictures, or let the AI suggest a story from them. <b class="ri">Write the plan</b> makes the shots: what happens, who is in it and what they wear, a prompt for the picture and one for the clip. Change anything; nothing is rendered yet.</p>
+                <p>The finished video has one shape, and every picture may have its own. The picker finds pictures that are landscape, portrait or square, or shaped like one you point at.</p>
               </div>
               <div class="sp-vis bible">
                 <dl>
-                  <dt>Title</dt><dd>A Walk to the Oak</dd>
-                  <dt>Style Lock</dt><dd>one checkpoint, one ruleset, the same LoRAs for every scene</dd>
-                  <dt>Cast</dt><dd class="cast"><span style="background-image:url(assets/img/iris-at-viewer.webp)"></span>Iris <span class="c2" style="background-image:url(assets/img/cast-medium.webp)"></span>Sora</dd>
-                  <dt>Environments</dt><dd>The hill with the oak · the valley</dd>
+                  <dt>About</dt><dd>Iris walks to the old oak with a book. Sora finds her there.</dd>
+                  <dt>Total length</dt><dd>39 s, six shots</dd>
+                  <dt>People</dt><dd class="cast"><span style="background-image:url(assets/img/iris-at-viewer.webp)"></span>Iris <span class="c2" style="background-image:url(assets/img/cast-medium.webp)"></span>Sora</dd>
+                  <dt>Clips join</dt><dd>Separate shots, or Connected: every clip ends on the start picture of the next one</dd>
                 </dl>
               </div>
             </div>
 
             <div class="sb-panel" id="sbp-1" role="tabpanel" data-s="1" hidden>
               <div class="sp-copy">
-                <h3><span>02</span> Scenes</h3>
-                <p><b class="ri">Break into scenes</b> lets the AI cut the story into scenes; they arrive as drafts and never overwrite yours. Each scene has its beat, its place and its cast, each person with the outfit, expression and pose of that scene.</p>
-                <p>The prompt is composed with the Prompt Builder's own panels, and the AI can Polish, Shorten, Add emotion or add More vivid detail. Then the scene goes to the Builder: render, and choose the picture.</p>
+                <h3><span>2</span> Pictures</h3>
+                <p>Every clip starts on its picture. Take one from your library, or render it with one of your jobs or an image service. Your own PC, Comfy Cloud and the services work side by side.</p>
+                <p>All tries stay under the picture. Approve the best one, use a good try as reference for the next, or take the picture to the Prompt Builder and back.</p>
               </div>
               <div class="sp-vis scene">
-                <figure class="sc-big"><img class="sc-img" src="assets/img/hill-painted-c.webp" width="900" height="600" alt="Scene 1: Iris on a misty path at morning" /><figcaption class="sc-beat"><b class="sc-id">SC1</b> <span class="sc-txt">Iris sets out at dawn; mist on the path.</span></figcaption></figure>
+                <figure class="sc-big"><img class="sc-img" src="assets/img/hill-painted-c.webp" width="900" height="600" alt="Picture 1: Iris on a misty path at morning" /><figcaption class="sc-beat"><b class="sc-id">1</b> <span class="sc-txt">Iris sets out at dawn; mist on the path.</span></figcaption></figure>
                 <div class="sc-act js-only">
-                  <button class="sc-choose" type="button">Choose this render for SC1</button>
+                  <button class="sc-choose" type="button">Approve</button>
                   <p class="sc-msg" aria-live="polite"></p>
                 </div>
               </div>
@@ -386,97 +388,47 @@
 
             <div class="sb-panel" id="sbp-2" role="tabpanel" data-s="2" hidden>
               <div class="sp-copy">
-                <h3><span>03</span> Song</h3>
-                <p>Theme, mood, genre, instruments, vocals, tempo. The AI writes concepts and lyrics and a style prompt, and you copy the brief into the music tool you use. The storyboard makes no sound here; the finished song comes back on the Timeplan.</p>
+                <h3><span>3</span> Clips</h3>
+                <p>Pick the provider, the model, the length and the resolution for each clip, or set them for all. <b class="ri">Write with AI</b> puts the prompt into the form that model reads. The price shows before anything leaves, if the provider names one. A shot can also simply show its picture, with a slow movement and without a render.</p>
+                <p>All takes of a clip lie side by side. Say what should be better, let the AI improve the prompt, and render again.</p>
               </div>
-              <div class="sp-vis song">
-                <p class="lyr"><span>[Verse 1]</span>Mist on the path and the oak on the hill,<br />the morning is early, the valley is still.<br /><span>[Chorus]</span>Walk with me, walk to the tree …</p>
-                <p class="copyrow"><span>Copy style prompt</span><span>Copy lyrics</span><span>Copy full brief</span></p>
+              <div class="sp-vis handoff">
+                <div class="hcards"><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-c.webp)"></span><b>Clip 1</b><span class="hc-len">5 s</span><span class="hc-way" role="group" aria-label="What clip 1 is"><button type="button" aria-pressed="true" data-w="ws">Render a video</button><button type="button" aria-pressed="false" data-w="man">Show the picture</button></span></div><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-d.webp)"></span><b>Clip 2</b><span class="hc-len">8 s</span><span class="hc-way" role="group" aria-label="What clip 2 is"><button type="button" aria-pressed="true" data-w="ws">Render a video</button><button type="button" aria-pressed="false" data-w="man">Show the picture</button></span></div><div class="hc man"><span class="hc-p" style="background-image:url(assets/img/cast-medium.webp)"></span><b>Clip 3</b><span class="hc-len">5 s</span><span class="hc-way" role="group" aria-label="What clip 3 is"><button type="button" aria-pressed="false" data-w="ws">Render a video</button><button type="button" aria-pressed="true" data-w="man">Show the picture</button></span></div><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-e.webp)"></span><b>Clip 4</b><span class="hc-len">3 s</span><span class="hc-way" role="group" aria-label="What clip 4 is"><button type="button" aria-pressed="true" data-w="ws">Render a video</button><button type="button" aria-pressed="false" data-w="man">Show the picture</button></span></div><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-b.webp)"></span><b>Clip 5</b><span class="hc-len">8 s</span><span class="hc-way" role="group" aria-label="What clip 5 is"><button type="button" aria-pressed="true" data-w="ws">Render a video</button><button type="button" aria-pressed="false" data-w="man">Show the picture</button></span></div><div class="hc man"><span class="hc-p" style="background-image:url(assets/img/cast-verywide.webp)"></span><b>Clip 6</b><span class="hc-len">10 s</span><span class="hc-way" role="group" aria-label="What clip 6 is"><button type="button" aria-pressed="false" data-w="ws">Render a video</button><button type="button" aria-pressed="true" data-w="man">Show the picture</button></span></div></div>
+                <p class="hsum" aria-live="polite">Render 4 clips · 2 pictures</p>
               </div>
             </div>
 
             <div class="sb-panel" id="sbp-3" role="tabpanel" data-s="3" hidden>
               <div class="sp-copy">
-                <h3><span>04</span> Handoff</h3>
-                <p>One clip card for every placed scene, with its picture, its video prompt and its length. A clip goes to Wavespeed, sent from inside the app on your own key with the cost shown first, or it stays Manual: export the clip list, make the clip where you like, and drop the file back in.</p>
-              </div>
-              <div class="sp-vis handoff">
-                <div class="hcards"><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-c.webp)"></span><b>CL01</b><span class="hc-len">5 s</span><span class="hc-way" role="group" aria-label="CL01 goes to"><button type="button" aria-pressed="true" data-w="ws">Wavespeed</button><button type="button" aria-pressed="false" data-w="man">Manual</button></span></div><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-d.webp)"></span><b>CL02</b><span class="hc-len">8 s</span><span class="hc-way" role="group" aria-label="CL02 goes to"><button type="button" aria-pressed="true" data-w="ws">Wavespeed</button><button type="button" aria-pressed="false" data-w="man">Manual</button></span></div><div class="hc man"><span class="hc-p" style="background-image:url(assets/img/cast-medium.webp)"></span><b>CL03</b><span class="hc-len">5 s</span><span class="hc-way" role="group" aria-label="CL03 goes to"><button type="button" aria-pressed="false" data-w="ws">Wavespeed</button><button type="button" aria-pressed="true" data-w="man">Manual</button></span></div><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-e.webp)"></span><b>CL04</b><span class="hc-len">3 s</span><span class="hc-way" role="group" aria-label="CL04 goes to"><button type="button" aria-pressed="true" data-w="ws">Wavespeed</button><button type="button" aria-pressed="false" data-w="man">Manual</button></span></div><div class="hc"><span class="hc-p" style="background-image:url(assets/img/hill-painted-b.webp)"></span><b>CL05</b><span class="hc-len">8 s</span><span class="hc-way" role="group" aria-label="CL05 goes to"><button type="button" aria-pressed="true" data-w="ws">Wavespeed</button><button type="button" aria-pressed="false" data-w="man">Manual</button></span></div><div class="hc man"><span class="hc-p" style="background-image:url(assets/img/cast-verywide.webp)"></span><b>CL06</b><span class="hc-len">10 s</span><span class="hc-way" role="group" aria-label="CL06 goes to"><button type="button" aria-pressed="false" data-w="ws">Wavespeed</button><button type="button" aria-pressed="true" data-w="man">Manual</button></span></div></div>
-                <p class="hsum" aria-live="polite">Send 4 clips · 2 stay Manual</p>
-              </div>
-            </div>
-
-            <div class="sb-panel" id="sbp-4" role="tabpanel" data-s="4" hidden>
-              <div class="sp-copy">
-                <h3><span>05</span> Timeplan</h3>
-                <p>Lay the clips out in time: drag and trim them, link the ones that touch and cross-fade them, set a target length, add markers. Import the finished song and set the clips against it.</p>
+                <h3><span>4</span> Put together</h3>
+                <p>The approved clips over the song and its beats. Put them in order, use one twice, cut them at their edges, or show two or three at the same time.</p>
+                <p><b class="ri">Send to the video editor</b> makes a cut on Video › Edit with everything in place. Send it again later and what you changed there stays. The project also keeps what it cost, failed tries included.</p>
               </div>
               <div class="sp-vis tplan">
-                <div class="tp-ruler"><span style="left:0">0 s</span><span style="left:25.64%">10 s</span><span style="left:51.28%">20 s</span><span style="left:76.92%">30 s</span></div>
-                <div class="tp-row tp-clips"><span class="tpb" style="left:0.00%;width:12.82%;background-image:url(assets/img/hill-painted-c.webp)"><b>CL01</b></span><span class="tpb" style="left:12.82%;width:20.51%;background-image:url(assets/img/hill-painted-d.webp)"><b>CL02</b></span><span class="tpb" style="left:33.33%;width:12.82%;background-image:url(assets/img/cast-medium.webp)"><b>CL03</b></span><span class="tpb" style="left:46.15%;width:7.69%;background-image:url(assets/img/hill-painted-e.webp)"><b>CL04</b></span><span class="tpb" style="left:53.85%;width:20.51%;background-image:url(assets/img/hill-painted-b.webp)"><b>CL05</b></span><span class="tpb" style="left:74.36%;width:25.64%;background-image:url(assets/img/cast-verywide.webp)"><b>CL06</b></span></div>
+                <div class="tp-ruler"><span style="left:0">0:00</span><span style="left:25.64%">0:10</span><span style="left:51.28%">0:20</span><span style="left:76.92%">0:30</span></div>
+                <div class="tp-row tp-clips"><span class="tpb" style="left:0.00%;width:12.82%;background-image:url(assets/img/hill-painted-c.webp)"><b>1</b></span><span class="tpb" style="left:12.82%;width:20.51%;background-image:url(assets/img/hill-painted-d.webp)"><b>2</b></span><span class="tpb" style="left:33.33%;width:12.82%;background-image:url(assets/img/cast-medium.webp)"><b>3</b></span><span class="tpb" style="left:46.15%;width:7.69%;background-image:url(assets/img/hill-painted-e.webp)"><b>4</b></span><span class="tpb" style="left:53.85%;width:20.51%;background-image:url(assets/img/hill-painted-b.webp)"><b>5</b></span><span class="tpb" style="left:74.36%;width:25.64%;background-image:url(assets/img/cast-verywide.webp)"><b>6</b></span></div>
                 <div class="tp-row tp-audio"><span class="wave"></span></div>
-              </div>
-            </div>
-
-            <div class="sb-panel" id="sbp-5" role="tabpanel" data-s="5" hidden>
-              <div class="sp-copy">
-                <h3><span>06</span> Cut</h3>
-                <p>The same editor as Video › Edit, filled from the Timeplan the first time you open it. Change a scene later and <b class="ri">Refill from the Timeplan</b> brings the new clips in and keeps your edits. Text overlays, extra audio, a preview, and Render video when it is done.</p>
-              </div>
-              <div class="sp-vis cutv">
-                <div class="cv-mon"><img src="assets/img/hill-painted-b.webp" width="1600" height="1074" alt="" loading="lazy" decoding="async" /><span class="cv-title">A Walk to the Oak</span></div>
-                <div class="cv-tracks"><span class="r1"></span><span class="r2"></span><span class="r3"></span></div>
-              </div>
-            </div>
-
-            <div class="sb-panel" id="sbp-6" role="tabpanel" data-s="6" hidden>
-              <div class="sp-copy">
-                <h3><span>07</span> Checklist</h3>
-                <p>What still stops the film, and what is only a warning: a scene without an approved picture, a clip without a file. Every clip with its file, to reveal, copy or drag out.</p>
-              </div>
-              <div class="sp-vis check">
-                <ul>
-                  <li class="c-blk"><b>Blocking</b> SC4 has no approved picture yet</li>
-                  <li class="c-wrn"><b>Warning</b> CL05 is shorter than its place on the Timeplan</li>
-                  <li class="c-ok"><b>Ready</b> CL01, CL02, CL03 have their files</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="sb-panel" id="sbp-7" role="tabpanel" data-s="7" hidden>
-              <div class="sp-copy">
-                <h3><span>08</span> Export</h3>
-                <p><b class="ri">Export storyboard</b> writes the approved pictures, the approved clips and the prompts as JSON into a folder, named the way you set. <b class="ri">Final Assembly</b> writes the numbered clips with a manifest, an ffmpeg script and an EDL for another editor.</p>
-              </div>
-              <div class="sp-vis export">
-                <ul class="files">
-                  <li>sc01-mist-on-the-path.png</li>
-                  <li>sc02-reading-under-the-oak.png</li>
-                  <li>the approved clips</li>
-                  <li>the prompts as JSON</li>
-                  <li>Final Assembly: numbered clips, a manifest, an ffmpeg script, an EDL</li>
-                </ul>
               </div>
             </div>
           </div>
 
-          <ol class="sb-strip" aria-label="Scenes">
-            <li><button type="button" data-sc="0" aria-pressed="true"><img src="assets/img/hill-painted-c.webp" width="900" height="600" alt="" loading="lazy" decoding="async" /><span>SC1</span></button></li>
-            <li><button type="button" data-sc="1" aria-pressed="false"><img src="assets/img/hill-painted-d.webp" width="900" height="600" alt="" loading="lazy" decoding="async" /><span>SC2</span></button></li>
-            <li><button type="button" data-sc="2" aria-pressed="false"><img src="assets/img/cast-medium.webp" width="1200" height="896" alt="" loading="lazy" decoding="async" /><span>SC3</span></button></li>
-            <li><button type="button" data-sc="3" aria-pressed="false"><img src="assets/img/hill-painted-e.webp" width="900" height="600" alt="" loading="lazy" decoding="async" /><span>SC4</span></button></li>
-            <li><button type="button" data-sc="4" aria-pressed="false"><img src="assets/img/hill-painted-b.webp" width="1600" height="1074" alt="" loading="lazy" decoding="async" /><span>SC5</span></button></li>
-            <li><button type="button" data-sc="5" aria-pressed="false"><img src="assets/img/cast-verywide.webp" width="1200" height="896" alt="" loading="lazy" decoding="async" /><span>SC6</span></button></li>
+          <ol class="sb-strip" aria-label="Shots">
+            <li><button type="button" data-sc="0" aria-pressed="true"><img src="assets/img/hill-painted-c.webp" width="900" height="600" alt="" loading="lazy" decoding="async" /><span>1</span></button></li>
+            <li><button type="button" data-sc="1" aria-pressed="false"><img src="assets/img/hill-painted-d.webp" width="900" height="600" alt="" loading="lazy" decoding="async" /><span>2</span></button></li>
+            <li><button type="button" data-sc="2" aria-pressed="false"><img src="assets/img/cast-medium.webp" width="1200" height="896" alt="" loading="lazy" decoding="async" /><span>3</span></button></li>
+            <li><button type="button" data-sc="3" aria-pressed="false"><img src="assets/img/hill-painted-e.webp" width="900" height="600" alt="" loading="lazy" decoding="async" /><span>4</span></button></li>
+            <li><button type="button" data-sc="4" aria-pressed="false"><img src="assets/img/hill-painted-b.webp" width="1600" height="1074" alt="" loading="lazy" decoding="async" /><span>5</span></button></li>
+            <li><button type="button" data-sc="5" aria-pressed="false"><img src="assets/img/cast-verywide.webp" width="1200" height="896" alt="" loading="lazy" decoding="async" /><span>6</span></button></li>
           </ol>
           <p class="sb-count"><span class="sb-appr">0</span> of 6 approved</p>
         </div>
 
-        <p class="decks">Two other kinds of storyboard use the same parts: a <b class="ri">deck</b> of cards (Deck · Cards · Export), where a card frame and lettering go into every card's prompt word for word, and a <b class="ri">series</b> of pictures.</p>
+        <p class="decks">The Storyboard page has two other kinds of project: a <b class="ri">card deck</b> (Deck · Cards · Export), where a card frame and lettering go into every card's prompt word for word, and a <b class="ri">picture series</b>, pictures that belong together, each with its own tool and shape.</p>
 
         <div class="next">
           <a class="key cream" href="library.html"><span class="arrow">←</span> The Library</a>
           <a class="key cream" href="words.html">Words &amp; Songs <span class="arrow">→</span></a>
-          <a class="key cream" href="usage-storyboard.html">How-to: a storyboard, start to finish <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-storyboard.html">How-to: a video project, start to finish <span class="arrow">→</span></a>
           <a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a>
         </div>
       </div>

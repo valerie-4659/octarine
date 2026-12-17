@@ -9,6 +9,13 @@
     var dateText = d && !isNaN(d) ? d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
     line.textContent = 'Version ' + rel.version + (dateText ? ' \u00b7 ' + dateText : '');
   }
+  // Most versions are Windows only: the macOS and Linux keys lead to the newest one that has their files.
+  if (rel && rel.allSystems && rel.allSystems !== rel.version) {
+    [].forEach.call(document.querySelectorAll('.sock[data-os="mac"] a.key, .sock[data-os="linux"] a.key'), function (a) {
+      a.href = a.href.replace(/\/releases\/latest$/, '/releases/tag/v' + rel.allSystems);
+    });
+    if (line) line.textContent += ' for Windows \u00b7 ' + rel.allSystems + ' for macOS and Linux';
+  }
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var canvas = document.querySelector('canvas.power');
   var grommet = document.querySelector('.grommet');

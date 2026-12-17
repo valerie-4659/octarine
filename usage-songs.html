@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script>document.documentElement.classList.add('js')</script>
-  <title>A song, from a concept to music — Octarine</title>
-  <meta name="description" content="Song concepts that differ on five axes, lyrics with section labels, a video plan per section, and the music made on your own machine, your own keys, or handed over to Suno." />
+  <title>A song, from the first idea to the last note — Octarine</title>
+  <meta name="description" content="Start from a thought or a few pictures, write the lyrics with a partner, change the tune as notes, let your ComfyUI, your keys or Suno sing, then remix, arrange and save." />
   <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -13,15 +13,15 @@
   <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-songs.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Octarine" />
-  <meta property="og:title" content="A song, from a concept to music" />
-  <meta property="og:description" content="Song concepts that differ on five axes, lyrics with section labels, a video plan per section, and the music made on your own machine, your own keys, or handed over to Suno." />
+  <meta property="og:title" content="A song, from the first idea to the last note" />
+  <meta property="og:description" content="Start from a thought or a few pictures, write the lyrics with a partner, change the tune as notes, let your ComfyUI, your keys or Suno sing, then remix, arrange and save." />
   <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="A song, from a concept to music" />
-  <meta name="twitter:description" content="Song concepts that differ on five axes, lyrics with section labels, a video plan per section, and the music made on your own machine, your own keys, or handed over to Suno." />
+  <meta name="twitter:title" content="A song, from the first idea to the last note" />
+  <meta name="twitter:description" content="Start from a thought or a few pictures, write the lyrics with a partner, change the tune as notes, let your ComfyUI, your keys or Suno sing, then remix, arrange and save." />
   <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <!-- /site:head -->
   <meta name="theme-color" content="#dcd3bf" />
@@ -30,6 +30,22 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="css/site.css" />
   <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    /* Tables on the usage pages: hairline rules, no fills. Scoped to .u-table; scrolls in its own box on a phone. */
+    .u-table-wrap { margin: 1.3rem 0 1.6rem; overflow-x: auto; -webkit-overflow-scrolling: touch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .u-table-wrap:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .u-table { border-collapse: collapse; width: 100%; min-width: 42rem; font-family: var(--display); font-size: .88rem; line-height: 1.4; text-align: left; }
+    .u-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .u-table th, .u-table td { padding: .55rem .8rem .55rem 0; vertical-align: top; border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table thead th { font-size: .72rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--ink); white-space: nowrap; }
+    .u-table tbody th { font-weight: 600; color: var(--ink); white-space: normal; min-width: 7.5rem; }
+    .u-table tbody th[rowspan] { border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table td:last-child { padding-right: 0; }
+    .u-table tr.own th, .u-table tr.own td { color: var(--ink-2); }
+    .u-table tr:last-child th, .u-table tr:last-child td { border-bottom: 0; }
+    /* a step number with two digits needs its room on a phone */
+    @media (max-width: 640px) { #step-10 .step-h, #step-11 .step-h { grid-template-columns: 3rem minmax(0, 1fr); } #step-10 .step-n, #step-11 .step-n { font-size: 2.1rem; } }
+  </style>
   <script src="js/site.js" defer></script>
   <script src="js/usage.js" defer></script>
   <script src="assets/films.js" defer></script>
@@ -102,6 +118,7 @@
           </details>
         </li>
         <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
         <li><a class="tape" href="story.html">Story</a></li>
         <li><a class="tape dl" href="download.html">Download</a></li>
       </ul>
@@ -114,26 +131,29 @@
     <section class="u-hero" aria-labelledby="a-h">
       <div class="u-hero-in">
         <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Words and songs, 3 of 3</p>
-        <h1 id="a-h">A song, from a concept to music <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
-        <p class="u-dek">Style, concepts, lyrics, and then the sound, on roads you choose.</p>
-        <p class="u-lede">A song in Octarine starts with a style and a theme, goes through concepts that the app makes differ from each other on purpose, and becomes lyrics with section labels, a video plan with one row per section and, if you want, music: made on your own ComfyUI, on your own service keys, or handed over to Suno. Nothing the AI returns changes your draft until you click Use this. Seven steps, about twelve minutes. The demo song is a quiet walk through a rainy alley, sung by Iris.</p>
-        <ul class="u-meta"><li>7 steps</li><li>About 12 minutes</li><li>Film <span data-film-len>1:25</span>, narrated</li></ul>
+        <h1 id="a-h">A song, from the first idea to the last note <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Write it, see the tune, let it sing, take it apart, put it back together better.</p>
+        <p class="u-lede">A song in Octarine opens as a small studio with five steps: Write, Tune, Takes, Arrange and Finish. You can start from a sentence, from a few pictures or from a song you already have, and stop wherever it is good enough. The AI suggests a great deal and changes nothing until you say so. Eleven steps, about eighteen minutes. The demo song is called &#8220;Hold Still, Tree&#8221;. Iris sings it. The tree does not.</p>
+        <ul class="u-meta"><li>11 steps</li><li>About 18 minutes</li><li>Film <span data-film-len>1:17</span>, narrated</li></ul>
         <figure class="u-film">
-          <div class="mat"><div class="yt" data-film="songs" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/songs/poster.jpg" alt="The film: A song, from a concept to music" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
-          <figcaption><i>Concept. Lyrics. Music. You keep the takes.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
+          <div class="mat"><div class="yt" data-film="songs" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/songs/poster.jpg" alt="The film: A song, from the first idea to the last note" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
+          <figcaption><i>Write, tune, sing, arrange, finish.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
         </figure>
         <details class="u-transcript" id="film-text">
           <summary>The film as text</summary>
           <ol>
-            <li><time>0:00</time>A song, from a concept to music. Style, concepts, lyrics, and then the sound.</li>
-            <li><time>0:07</time>Songs live on the Audio page. Each one is its own file, with drafts.</li>
-            <li><time>0:12</time>The style that gets sent is built from chips: genre, mood, instruments, vocals, tempo, and what to avoid. Beside it, the theme, the language, and who sings and who the song is about, from your characters.</li>
-            <li><time>0:26</time>Generate concepts draws a few ideas, and the app makes each one differ on five axes: form, perspective, narrative, rhyme and tempo feel. Pin the axes you like, and only the rest is redrawn.</li>
-            <li><time>0:39</time>Write lyrics writes the full song for a concept. Nothing changes in your draft until you press Use this. The lyrics are one block with section labels, and a video plan sits beside them, one row per section.</li>
-            <li><time>0:51</time>The style and the lyrics copy out for any service: as a style prompt, as lyrics, or as a full brief.</li>
-            <li><time>0:58</time>To make the song here, pick a road: ACE-Step or MiniMax Music on your own ComfyUI, or ElevenLabs Music and MiniMax on your own keys. Every result is a take. Listen, keep it, or use it in a storyboard.</li>
-            <li><time>1:12</time>Suno is only a hand-over: Open in Suno copies your words, and Import song file brings the result back.</li>
-            <li><time>1:19</time>Concept, lyrics, music. You keep the takes.</li>
+            <li><time>0:00</time>A song, from the first idea to the last note. Songs now have a studio of their own.</li>
+            <li><time>0:06</time>Start with a thought, with a song you already have, or with a few pictures. The AI reads them as one story, and you correct it.</li>
+            <li><time>0:14</time>Then it shows you three ways to tell it, different on purpose. Pick one, and it writes the first draft.</li>
+            <li><time>0:20</time>Click a line, and your writing partner looks for three others. Nothing changes until you say so.</li>
+            <li><time>0:27</time>Pick one of eight endings. The two line outro is still there, if you insist.</li>
+            <li><time>0:32</time>The sound is one sentence. Click a part of it to change it.</li>
+            <li><time>0:36</time>Tune shows you the notes before anybody sings. Drag one, and you hear it.</li>
+            <li><time>0:40</time>Then let it sing. Make several takes at once, and switch between them at the same spot. Your own ComfyUI can sing, your keys can, and so can Suno, once you sign in.</li>
+            <li><time>0:51</time>Take a song apart into voice, drums, bass and the rest. Keep the good bits as samples.</li>
+            <li><time>0:58</time>Arrange lays it all out on tracks. The AI suggests, and you keep it or drop it.</li>
+            <li><time>1:03</time>Finish trims the song, sets how loud it is, and saves it.</li>
+            <li><time>1:07</time>Write, tune, sing, arrange, finish. The last note is yours.</li>
           </ol>
         </details>
       </div>
@@ -144,13 +164,17 @@
         <nav class="u-toc" aria-label="Steps in this article">
           <p>In this article</p>
           <ol>
-            <li><a href="#step-1"><span>1</span>The Audio page</a></li>
-            <li><a href="#step-2"><span>2</span>The style and the brief</a></li>
-            <li><a href="#step-3"><span>3</span>Concepts and five axes</a></li>
-            <li><a href="#step-4"><span>4</span>Lyrics and the video plan</a></li>
-            <li><a href="#step-5"><span>5</span>Copy it out</a></li>
-            <li><a href="#step-6"><span>6</span>Make the song</a></li>
-            <li><a href="#step-7"><span>7</span>Suno</a></li>
+            <li><a href="#step-1"><span>1</span>Start with what you have</a></li>
+            <li><a href="#step-2"><span>2</span>Three ideas, different on purpose</a></li>
+            <li><a href="#step-3"><span>3</span>Lyrics with a partner</a></li>
+            <li><a href="#step-4"><span>4</span>Eight ways to end it</a></li>
+            <li><a href="#step-5"><span>5</span>The sound in one sentence</a></li>
+            <li><a href="#step-6"><span>6</span>See the notes first</a></li>
+            <li><a href="#step-7"><span>7</span>Takes, side by side</a></li>
+            <li><a href="#step-8"><span>8</span>Let Suno sing</a></li>
+            <li><a href="#step-9"><span>9</span>Remix: take it apart</a></li>
+            <li><a href="#step-10"><span>10</span>Arrange the tracks</a></li>
+            <li><a href="#step-11"><span>11</span>Finish and save</a></li>
           </ol>
         </nav>
 
@@ -158,57 +182,129 @@
           <aside class="u-need" aria-labelledby="need-h">
             <h2 id="need-h">Before you start</h2>
             <ul>
-              <li>A text service set up under Settings, Services &amp; keys for concepts and lyrics. You pick the model on the song&#8217;s panel; content can be NSFW and is never cleaned up.</li>
-              <li>Characters in your library if a song is sung by one, or about one. Both are optional.</li>
-              <li>To make the sound here, at least one road set up (step 6). Copying the words out to any other service needs none.</li>
+              <li>A text service set up under Settings, Services &amp; keys, for ideas, lyrics and suggestions. Beside every button that asks an AI you pick the model; what a question costs is settled with that service. To start from pictures, the model has to be able to see them.</li>
+              <li>Somebody who can sing: your own ComfyUI, an ElevenLabs or Wavespeed key, or a Suno account. Step 7 has a table. For the writing alone you need none of them.</li>
+              <li>Your lines are sent as you wrote them, never cleaned up. A service may still refuse them, and then it says so.</li>
             </ul>
           </aside>
 
           <section class="step" id="step-1" aria-labelledby="s1">
-            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start a song on the Audio page</h2></header>
-            <p><span class="ui">Audio</span> is in the sidebar under <b>MAKE</b>, under Texts. Its home lists the songs as cards, newest first: title, the theme&#8217;s first line, how many drafts and the estimated sung length, who sings, which storyboard uses it. <span class="ui">New song</span> makes the next one. Every song is its own file, so a storyboard&#8217;s Song tab and the Audio page edit the same song.</p>
-            <figure class="shot"><a href="assets/usage/songs/01-home.webp"><img src="assets/usage/songs/01-home.webp" width="2880" height="1800" alt="The Audio page: the New song button, two song cards, Out of the Rain and Untitled idea, and the Coming later block naming Voiceover, Re-voicing and Sound studio" loading="lazy" decoding="async" /></a><figcaption>The Audio page. The Coming later block says in words what is not there yet.</figcaption></figure>
-            <p>The block <i>Coming later</i> names what the page does not do yet (voiceover, re-voicing, a sound studio). Today it writes and makes songs.</p>
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start with what you have</h2></header>
+            <p><span class="ui">Audio</span> is in the sidebar under <b>MAKE</b>. <span class="ui">New song</span> opens a song as a studio with five steps across the top: <span class="ui">Write</span>, <span class="ui">Tune</span>, <span class="ui">Takes</span>, <span class="ui">Arrange</span> and <span class="ui">Finish</span>. You may skip any of them and come back. Under each name stands what is really there, such as <i>Draft 3, sound set</i> or <i>4 takes, 1 kept</i>.</p>
+            <p>The first page, <span class="ui">Idea</span>, has three doors:</p>
+            <ul>
+              <li><span class="ui">A picture, or a few</span>: up to eight, from the Gallery, from Images, from your own files or pasted. One gives the mood, several in a row tell a story.</li>
+              <li><span class="ui">A thought</span>: one sentence about the song, its language and whose voice it is. <span class="ui">Sung by</span> and <span class="ui">About</span> pick characters from your library, if somebody in there can sing.</li>
+              <li><span class="ui">A song that exists</span>: drop a file or pick one <span class="ui">From my songs</span>, and it comes in as a take. <span class="ui">From Suno</span> leads to Suno&#8217;s page in Takes. Step 9 takes the song apart.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/songs/01-idea.webp"><img src="assets/usage/songs/01-idea.webp" width="2880" height="1800" alt="The Idea page of a new song with its three doors: four numbered pictures of a painter and a hill behind A picture, or a few, the empty field What is this song about? with Iris as the singer behind A thought, and A song that exists with the buttons From Suno, From my songs and Files" loading="lazy" decoding="async" /></a><figcaption>Three doors into a song. Four pictures of Iris, and one oak with a will of its own.</figcaption></figure>
           </section>
 
           <section class="step" id="step-2" aria-labelledby="s2">
-            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The style that gets sent, and the brief</h2></header>
-            <p>A song has three columns. The left one is the prompting area: <span class="ui">The style that gets sent</span> is built from chips (<i>Genre</i>, <i>Mood</i>, <i>Instruments</i>, <i>Vocals</i>, <i>Tempo</i>, <i>Era</i>, and <i>Avoid</i> in red) and shows the sentence it makes, with a <span class="ui">Copy</span> button. Below it, the brief: <span class="ui">Theme</span>, <span class="ui">Language</span>, <span class="ui">Perspective</span> and <span class="ui">Must include</span>, and then <span class="ui">Sung by</span> (one singer, or two for a duet) and <span class="ui">About</span>, both picked from your character library.</p>
-            <figure class="shot"><a href="assets/usage/songs/02-song.webp"><img src="assets/usage/songs/02-song.webp" width="2880" height="1800" alt="A song open on the Audio page in three columns: the style chips and the brief with Iris as singer and Jonas as subject at the left, the lyrics with section labels and a video plan in the middle, and the Generate with AI panel at the right" loading="lazy" decoding="async" /></a><figcaption>A song in the three columns. The style and brief are at the left.</figcaption></figure>
-            <p>A style you set is a hard constraint, sent as <i>STYLE (required)</i>; a style left untouched is <i>not specified</i>, and the AI is free. The AI reads each singer&#8217;s name and appearance, and their persona when the character has one.</p>
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Get three ideas that differ on purpose</h2></header>
+            <p><span class="ui">Read the pictures</span> sends all of them in one go to the model chosen above the button. It comes back with one story: what every picture shows, what that means in the song, and in which picture the story turns. Every word is yours to correct with <span class="ui">Edit</span>. Nobody reads a painting right the first time.</p>
+            <p>Then <span class="ui">3 new ones</span> shows three ways to tell it; from a thought, <span class="ui">Find ideas</span> does the same. Ask a model for three different songs and you get one song three times, so the app deals the differences itself before it asks: form, perspective, narrative, rhyme, tempo and ending. They are the small chips on each idea. Click one to keep it for the next round, and only the rest is dealt again.</p>
+            <figure class="shot"><a href="assets/usage/songs/02-pictures.webp"><img src="assets/usage/songs/02-pictures.webp" width="2880" height="1800" alt="What the pictures tell: four pictures with a title, what each one shows and what it says in the song, the line The turn is in picture 4, and on the right Three ways to tell it with the ideas The tree moved again, Eleven hills and The tree&#8217;s side, each with six chips" loading="lazy" decoding="async" /></a><figcaption>The pictures as one story, and three ways to sing it (example answers). The chips are what the app dealt.</figcaption></figure>
+            <p><span class="ui">Let me change it first</span> opens every word of the picked idea. <span class="ui">Write the lyrics</span> writes the whole song from it. If your draft already has words, the new ones get a draft of their own.</p>
           </section>
 
           <section class="step" id="step-3" aria-labelledby="s3">
-            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Generate concepts, and pin what you like</h2></header>
-            <p>The right column is <span class="ui">Generate with AI</span>. <span class="ui">New proposals</span> asks how many concepts (3 by default, at most 4), the model to ask, and <span class="ui">Generate concepts</span>. Before the call, the app draws five axes for every concept: <b>form</b>, <b>perspective</b>, <b>narrative</b>, <b>rhyme</b> and <b>tempo feel</b>. Concepts in one draw differ on all five while the pools last, and no two share form and narrative. That is the point: asked to &#8220;make them different&#8221;, a model converges, so the app makes the difference itself.</p>
-            <figure class="shot"><a href="assets/usage/songs/03-concepts.webp"><img src="assets/usage/songs/03-concepts.webp" width="2880" height="1800" alt="The Generate with AI panel with three concept cards: the first, The Tree Moved Again, lists its five axes as chips to pin, a central idea, a hook line, details with twist, point of view and story arc, and a Write lyrics button" loading="lazy" decoding="async" /></a><figcaption>Three concepts, each with its own five axes. Pin a chip and the next draw keeps it.</figcaption></figure>
-            <p>On a concept, <span class="ui">Show details</span> opens its twist, point of view, arc, imagery, energy curve and a suggested style, all editable. A chip pins its value: <i>Pin what you want to keep, the next draw redraws the rest.</i> The pins are listed under <i>Kept on the next draw</i> with <span class="ui">Release</span>, and <span class="ui">Clear all</span> drops everything. Your own <span class="ui">Perspective</span> in the brief always wins over the drawn one.</p>
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Work on the lyrics with a partner</h2></header>
+            <p>The lyrics are one text with the parts in brackets, such as <i>[Verse 1]</i>. Write into it whenever you like. To work on one line, <b>click the line</b> and press <span class="ui">Show me three</span>. You get three other ways to say it, each with its reason. <span class="ui">Shorter</span>, <span class="ui">Plainer</span> and <span class="ui">Stranger</span> steer the next three, <span class="ui">Use</span> takes one, <span class="ui">Keep mine</span> ends the discussion.</p>
+            <figure class="shot"><a href="assets/usage/songs/03-lyrics.webp"><img src="assets/usage/songs/03-lyrics.webp" width="2880" height="1800" alt="The Lyrics page: the Shape column with a bar for every part on the left, the lyrics of Hold Still, Tree in the middle with the line Page three is where the tree walks off marked and three other ways to say it, and Your writing partner with three ideas on the right" loading="lazy" decoding="async" /></a><figcaption>One line, three other ways to say it (example answers). The text waits until you press Use.</figcaption></figure>
+            <p>On the right sits <span class="ui">Your writing partner</span>. <span class="ui">Only suggest</span> names a few places where a change would help, or tells you that nothing needs one. <span class="ui">Rewrite it</span> follows what you write under <span class="ui">Tell your partner</span> and shows the new text first. Nothing changes before you press <span class="ui">Use it</span>, and <span class="ui">Put the old text back</span> is there if you regret it. Below the ideas the app lists phrases that AI songs wear out. It finds those by itself, without asking a model.</p>
+            <p><span class="ui">Shape</span> on the left measures how full each part is. Drag a bar and you have made a wish for the next text; the words you have stay as they are. <span class="ui">Video plan</span> under the lyrics keeps one row per part, for the day the song wants pictures.</p>
           </section>
 
           <section class="step" id="step-4" aria-labelledby="s4">
-            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Write lyrics, and the video plan</h2></header>
-            <p><span class="ui">Write lyrics</span> on a concept writes the whole song for it in one call. The answer comes back as a card with the style, the lyrics and <i>Video plan: N sections</i>, and <b>nothing in your draft changes until you press <span class="ui">Use this</span></b>. Use this replaces the active draft&#8217;s lyrics, style, concept and video plan, so to keep the old text, start a new draft first with the plus beside the draft tabs. <span class="ui">Refine current</span> works on the open draft the same way.</p>
-            <p>The middle column is the draft itself. The lyrics are <b>one block of text with section labels in brackets</b>, such as <i>[Verse 1]</i> and <i>[Chorus]</i>, in the form Suno knows; there is no field per section. Under it the <span class="ui">Video plan</span> has one row per section: what the video shows, the place, which character, and an energy from 0 to 10. If the rows and the sections drift apart, the page says so in a sentence and offers <span class="ui">Match rows to lyrics</span>; it never fixes them silently.</p>
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">End it some other way</h2></header>
+            <p>Left alone, AI songs like to close with two polite lines of outro. <span class="ui">Choose the ending</span> offers eight ways out: <span class="ui">Back to the start</span>, <span class="ui">Ends mid-line</span>, <span class="ui">Only the voice is left</span>, <span class="ui">Ends on a question</span>, <span class="ui">The band plays on</span>, <span class="ui">One last new thought</span>, <span class="ui">Biggest at the end</span> and, for old times&#8217; sake, the <span class="ui">Two-line outro</span>. The app never deals that last one by itself.</p>
+            <figure class="shot"><a href="assets/usage/songs/04-ending.webp"><img src="assets/usage/songs/04-ending.webp" width="2880" height="1800" alt="How does it end?: eight cards with a small energy curve each, Back to the start picked, three written versions of the last 30 seconds with Version 1 in the song, and the eight switches under Break the pattern on the right" loading="lazy" decoding="async" /></a><figcaption>Eight endings, three written versions of the picked one (example answers), and the switches.</figcaption></figure>
+            <p><span class="ui">Write 3 versions</span> writes only the closing part, three times. <span class="ui">Use this</span> swaps it in and leaves everything before it untouched; <span class="ui">Put the old ending back</span> returns the old one. On the right, <span class="ui">Break the pattern</span> has eight switches for the next draft, such as <span class="ui">Start with the chorus</span>, <span class="ui">A part without words</span> or <span class="ui">One spoken line</span>. If you cannot decide, <span class="ui">Surprise me with one</span> can.</p>
           </section>
 
           <section class="step" id="step-5" aria-labelledby="s5">
-            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Copy it out, for any service</h2></header>
-            <p>Whatever you plan to do with the song, its words leave the app as plain text. Under the lyrics and the video plan, <span class="ui">Copy style prompt</span>, <span class="ui">Copy lyrics</span> and <span class="ui">Copy full brief</span> put the style, the lyrics or everything on the clipboard; every proposal card has <span class="ui">Copy style</span> and <span class="ui">Copy lyrics</span> too. Octarine does not assume where you take them.</p>
-            <figure class="shot"><a href="assets/usage/songs/04-copy.webp"><img src="assets/usage/songs/04-copy.webp" width="2880" height="1800" alt="The row of three copy buttons under the video plan: Copy style prompt, Copy lyrics and Copy full brief, with the Make the song heading below" loading="lazy" decoding="async" /></a><figcaption>Copy style prompt, Copy lyrics, Copy full brief.</figcaption></figure>
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Say the sound in one sentence</h2></header>
+            <p><span class="ui">Sound</span> is a sentence with coloured parts: <i>An indie folk song that feels playful and bittersweet, at a walking pace</i>, and so on. Click a part and it opens below, with words that fit and the reason why. <span class="ui">Add</span> one, search the whole list, or type your own. The last part is what the song must never have.</p>
+            <figure class="shot"><a href="assets/usage/songs/05-sound.webp"><img src="assets/usage/songs/05-sound.webp" width="2880" height="1800" alt="The Sound page: five ready sounds on the left, the sentence An indie folk song that feels playful and bittersweet with its coloured parts, the opened part Instruments with six suggestions such as Cello and Banjo, and Through the song with a bar and a few words for each part" loading="lazy" decoding="async" /></a><figcaption>The whole sound as one sentence. Instruments is open, and somebody has suggested a banjo.</figcaption></figure>
+            <p>You need not start from nothing. <span class="ui">Start from</span> has sounds that fit, your own saved ones and all 31 ready ones, or write <i>like a tired radio at 3 a.m.</i> and press <span class="ui">Turn it into a sound</span>. <span class="ui">Through the song</span> says what plays in which part, and those words travel with the lyrics to whoever sings. The height of a bar is only a note to yourself so far.</p>
           </section>
 
           <section class="step" id="step-6" aria-labelledby="s6">
-            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Make the song: pick a road</h2></header>
-            <p>Under the copy row, <span class="ui">Make the song</span> lists the roads. Two run on <b>your own ComfyUI</b> machines with no content filter: <span class="ui">ACE-Step 1.5</span> and <span class="ui">MiniMax Music 3</span>. Two use <b>your own service keys</b>: <span class="ui">ElevenLabs Music</span> directly (it needs a paid ElevenLabs plan, and the app says so), and <span class="ui">MiniMax Music 3.0</span> or <span class="ui">ElevenLabs Music</span> through Wavespeed. A road that is not ready says what is missing in amber and gives you the door: <span class="ui">Add ElevenLabs key</span>, <span class="ui">Set up on Machines</span>. Pick one, set <span class="ui">Length, seconds</span> where the road has it, read <span class="ui">What this road does with your words</span> (each road writes your lyrics in its own form and tells you what it did, for instance dropping the Avoid line when it has no field for it), and press <span class="ui">Generate</span>.</p>
-            <figure class="shot"><a href="assets/usage/songs/05-make.webp"><img src="assets/usage/songs/05-make.webp" width="2880" height="1800" alt="The Make the song section: roads with the note under each, the Generate button, and the takes: one kept and playable, one running with a Stop button, one failed with what ComfyUI is missing, one refused, and one made from older lyrics" loading="lazy" decoding="async" /></a><figcaption>Roads and takes. A take can be playing, running, failed, or refused with an offer.</figcaption></figure>
-            <p>Every result is a <b>take</b>, kept next to the draft it was made from: <span class="ui">Listen</span>, <span class="ui">Keep</span> (kept takes sort first), <span class="ui">Use in storyboard</span> (it asks before replacing) and <span class="ui">Delete</span>. A take made from words you have since changed wears <i>Made from older lyrics</i>. A running take shows its phase and <span class="ui">Stop</span> where a road can stop; a paid service road cannot, and it is sent once, never retried, because a retry could bill twice. When a service refuses, you read the refusal in its own words, with the offer to make it on a road of your own.</p>
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">See the tune before anybody sings it</h2></header>
+            <p>This step is optional. It is also the only place where you can read a melody before you hear it. <span class="ui">Write 3 tunes</span> turns your lyrics into melodies with chords, as notes. You listen on a plain piano and change what you do not like. Only then does somebody sing.</p>
+            <ul>
+              <li><b>Drag a note</b> up or down. You hear it while you drag.</li>
+              <li>Pick a part above the notes. <span class="ui">Darker</span> or <span class="ui">Brighter</span> changes its mood, <span class="ui">Lower</span> and <span class="ui">Higher</span> its pitch, and <span class="ui">From</span> borrows the same part from another tune.</li>
+              <li>Key and tempo of the whole song have their own buttons.</li>
+              <li><span class="ui">Your changes</span> lists everything you did, and each has its own <span class="ui">Undo</span>. The tune as it was written is never touched.</li>
+            </ul>
+            <figure class="shot"><a href="assets/usage/songs/06-tune.webp"><img src="assets/usage/songs/06-tune.webp" width="2880" height="1800" alt="The Tune step: three tunes on the left with Tune B in use, its notes over a piano keyboard with the words Hold still hill and hold still tree below them, and on the right key, tempo, mood and pitch and a list of four changes" loading="lazy" decoding="async" /></a><figcaption>Tune B, with the words under their notes and four changes that can all be taken back.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">What it needs.</span> The model ACE Music Flash: one file of about 6.9 GB and ComfyUI 0.49 or newer, on this PC, a cloud PC or Comfy Cloud. If only the file is missing here, <span class="ui">Download it</span> fetches it. How much graphics memory it wants is not documented anywhere, and the setup says so. On your own PC a tune costs nothing. A paid machine is marked <i>paid</i> in the list and once more above the button.</p></aside>
+            <p>No time for notes? <span class="ui">Go to takes without a tune</span>, and the model makes up its own melody. You cannot see or change that one.</p>
           </section>
 
           <section class="step" id="step-7" aria-labelledby="s7">
-            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Suno: a hand-over</h2></header>
-            <p>Suno gives apps no access, so the app does not pretend: <i>Suno has no app access, make it there and bring the file back.</i> <span class="ui">Open in Suno</span> copies your words and opens Suno; when the song is made, <span class="ui">Import song file</span> brings an mp3, wav or m4a back as a take.</p>
-            <figure class="shot"><a href="assets/usage/songs/06-suno.webp"><img src="assets/usage/songs/06-suno.webp" width="2880" height="1800" alt="The bottom of the Make the song section: a take made from older lyrics, and the Suno row with the buttons Open in Suno and Import song file" loading="lazy" decoding="async" /></a><figcaption>The Suno row: words out, a file back in.</figcaption></figure>
-            <aside class="callout"><p><span class="runin">On your phone.</span> The Write tab of the phone client lists your songs and stories too, and its Make part runs the same roads. Suno, Import song file, Use in storyboard and the key doors stay on the desktop.</p></aside>
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Let it sing, and compare the takes</h2></header>
+            <p><span class="ui">Takes</span> is where somebody opens their mouth. Pick who under <span class="ui">Let it sing</span>, where it runs under <span class="ui">On</span>, and how many takes you want, up to six. They are made one after another, and you can listen to the first while the others are still at it.</p>
+            <div class="u-table-wrap" role="region" aria-labelledby="who-cap" tabindex="0">
+              <table class="u-table">
+                <caption id="who-cap">Who can sing, what each one needs, and what a click may cost</caption>
+                <thead><tr><th scope="col">Who sings</th><th scope="col">What it needs</th><th scope="col">What a click may cost</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">ACE Music Flash</th><td>A ComfyUI with the model from step 6, and a tune. The only one that sings your notes.</td><td>Free on your own PC</td></tr>
+                  <tr><th scope="row">ACE-Step 1.5</th><td>A ComfyUI with its models, about 20 GB, and at least 12 GB of graphics memory.</td><td>Free on your own PC</td></tr>
+                  <tr><th scope="row">MiniMax Music 3</th><td>A ComfyUI with its models, about 14 GB, or your Wavespeed key.</td><td>Free on your own PC, paid on Wavespeed</td></tr>
+                  <tr><th scope="row">ElevenLabs Music</th><td>Your ElevenLabs key on a paid plan, or your Wavespeed key.</td><td>Paid, by length</td></tr>
+                  <tr><th scope="row">Suno</th><td>Your Suno account and one sign-in (step 8).</td><td>Suno credits for singing, a download for each song you bring in</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="u-swipe">Swipe the table for what it costs</p>
+            <p>A cloud PC or Comfy Cloud can stand in for your own PC, and both are paid. Wherever a take is paid, a line above the button says so before you click, and the count starts at one instead of four. A paid request is sent once and never again by itself.</p>
+            <figure class="shot"><a href="assets/usage/songs/07-takes.webp"><img src="assets/usage/songs/07-takes.webp" width="2880" height="1800" alt="The Takes step: Let it sing with Suno, ACE Music Flash, ACE-Step 1.5, MiniMax Music 3 and ElevenLabs Music on the left, and four takes as waveforms on the right, take 2 kept and paused in chorus 2 with Repeat this part switched on" loading="lazy" decoding="async" /></a><figcaption>Four takes of one tune, stopped in the second chorus. Keys 1 to 4 change the singer, not the spot.</figcaption></figure>
+            <p>Now the good part: press <span class="ui">Play</span> and then the keys <b>1</b> to <b>9</b>. The take changes, <b>the place in the song does not</b>, so you hear the same chorus from four singers in a row. <span class="ui">Repeat this part</span> keeps going round until you have made up your mind. Where the parts are is known for takes of your tune and for songs from Suno; for others <span class="ui">Find the parts</span> under <span class="ui">More</span> asks a speech service, which is paid, once per take.</p>
+            <p><span class="ui">Keep</span> marks the one you like. <span class="ui">More like this</span> makes two more from the same seed, if the model told it; how close they come, nobody promises. If a service refuses your words, you read its answer and get the offer to sing it on your own ComfyUI. If the graphics card runs full, the finished takes are safe and <span class="ui">Try again</span> goes on from there.</p>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Let Suno sing</h2></header>
+            <p>Pick Suno and press <span class="ui">Connect Suno</span>. You sign in at Suno in your browser and allow it once; Octarine never sees your password. Then <span class="ui">Make 2 songs</span> sends your lyrics and your sound, with the model, voice and length you choose and two sliders, from <span class="ui">Expected</span> to <span class="ui">Strange</span> and from <span class="ui">Loose style</span> to <span class="ui">Strict style</span>. Suno always makes two songs per click, for your Suno credits. It makes up its own melody; your notes from step 6 stay at home.</p>
+            <figure class="shot"><a href="assets/usage/songs/08-suno.webp"><img src="assets/usage/songs/08-suno.webp" width="2880" height="1800" alt="Takes from Suno: the settings for Suno on the left, two takes with their parts, the first with the buttons Listen on Suno and Bring it in and a dashed Outro, and below them What Suno hears in take 2 and Sing one line again" loading="lazy" decoding="async" /></a><figcaption>Two songs from Suno. The dashed outro in take 1 is not in the lyrics. Suno felt like it.</figcaption></figure>
+            <p>A new song first plays at Suno, with <span class="ui">Listen on Suno</span>. <span class="ui">Bring it in</span> fetches it into the app and uses one of your Suno downloads. A second click has to confirm that, and it tells you how many are left.</p>
+            <p><span class="ui">Let Suno listen</span> asks Suno what works in a take and what is too much. <span class="ui">Ask about this take</span> takes your own question. Both are free. <span class="ui">Sing it again</span> has one line sung with other words and brings two new takes, for credits. If no clear answer comes back, the app does not order the songs a second time by itself.</p>
+            <aside class="callout"><p><span class="runin">Without the sign-in.</span> <span class="ui">Do it by hand in Suno</span> copies your words and opens Suno. Bring the finished file back with <span class="ui">Import a song file</span>.</p></aside>
+          </section>
+
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Take a song apart</h2></header>
+            <p><span class="ui">Remix it</span> under <span class="ui">More</span>, or <span class="ui">Start the remix</span> on the first page, turns a finished song into raw material. First it has to come apart into single tracks:</p>
+            <ul>
+              <li><span class="ui">Take it apart</span> does it on this computer, free and without ComfyUI: voice, drums, bass and everything else. It needs a small helper of about 45 MB, downloaded once, and can take longer than the song lasts. On a Mac it needs an Apple chip and macOS 14.</li>
+              <li>Suno splits its own songs into twelve tracks, or into the voice and the rest, for Suno credits.</li>
+              <li>ElevenLabs splits any song into six, for credits of your account. It is asked only after you confirm.</li>
+            </ul>
+            <p>Then you decide for every track: <span class="ui">Keep</span>, <span class="ui">Samples only</span> or <span class="ui">Leave out</span>. <span class="ui">Play</span> plays only what stays. If the song ends with the usual little outro, the app points at it and offers to <span class="ui">Cut it</span>.</p>
+            <figure class="shot"><a href="assets/usage/songs/09-remix.webp"><img src="assets/usage/songs/09-remix.webp" width="2880" height="1800" alt="The Remix page: take 1 from Suno with its parts and waveform, six tracks from Voice to Strings each with Keep, Samples only or Leave out, and on the right four directions, a note about the usual two-line outro with Cut it, and Build it in Arrange" loading="lazy" decoding="async" /></a><figcaption>What stays, what goes? The strings have been thanked for their time.</figcaption></figure>
+            <p><span class="ui">Samples</span>, under <span class="ui">Arrange</span>, cuts the good bits out. Say what you are looking for, press <span class="ui">Find samples</span>, and the AI picks loops, single hits and sung lines, cut on the beat. It knows the bars and the words but does not hear the sound, so press <span class="ui">Play</span> before you press <span class="ui">Keep</span>. Or <span class="ui">Cut one myself</span>. What you keep goes on a shelf that every song can use.</p>
+            <figure class="shot"><a href="assets/usage/songs/10-samples.webp"><img src="assets/usage/songs/10-samples.webp" width="2880" height="1800" alt="The Samples page: take 2 in four tracks on the left with the request Short brass hits, a drum loop for the verse and the best sung line of the chorus, and on the right eight found pieces on the waveform and in a list, four of them kept" loading="lazy" decoding="async" /></a><figcaption>Eight pieces found, four kept (example answers).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-10" aria-labelledby="s10">
+            <header class="step-h"><span class="step-n" aria-hidden="true">10</span><h2 id="s10">Put it back together in Arrange</h2></header>
+            <p><span class="ui">Arrange</span> shows every track on its own line. Drag a clip to move it, drag its ends to make it shorter or longer, and let it snap to beats or bars. <span class="ui">Split here</span>, <span class="ui">Copy</span>, <span class="ui">Remove</span> and <span class="ui">Undo</span> do what they say, and every track has <span class="ui">Mute</span>, <span class="ui">Solo</span> and a volume. If a sample comes from a song with another tempo, the app offers to <span class="ui">Match the tempo</span>.</p>
+            <figure class="shot"><a href="assets/usage/songs/11-arrange.webp"><img src="assets/usage/songs/11-arrange.webp" width="2880" height="1800" alt="The Arrange step: voice, drums, bass, everything else and samples as tracks under the parts of the song, with dashed yellow clips as suggestions, and on the right What the AI suggests with Keep and No beside each of four ideas" loading="lazy" decoding="async" /></a><figcaption>Dashed yellow is a suggestion. It plays along, but it is not in the song until you keep it.</figcaption></figure>
+            <p>Say <span class="ui">What should happen?</span> and <span class="ui">Ask the AI</span>. Its ideas appear in dashed yellow and sound along. <span class="ui">Keep</span> or <span class="ui">No</span> decides each one, and <span class="ui">Hear it without</span> lets you compare. It counts in bars and has never heard your song, so your ears have the last word.</p>
+            <p><span class="ui">Add a part</span> brings in something new, in one, three or five variants. <span class="ui">Write the notes</span> has the AI write a part that the app plays with its own sounds, and you can change every note. <span class="ui">Make a sound</span> records a loop with Stable Audio 3 on a ComfyUI, about 10 GB of models. Keep one variant, and the others go away.</p>
+            <figure class="shot"><a href="assets/usage/songs/12-part.webp"><img src="assets/usage/songs/12-part.webp" width="2880" height="1800" alt="Arrange with three variants of strings in chorus 2 on tracks of their own, the second one playing, and the Add a part card on the right with Write the notes picked and Make a sound below it" loading="lazy" decoding="async" /></a><figcaption>Three string parts for the second chorus. One plays, two wait, one gets the job.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-11" aria-labelledby="s11">
+            <header class="step-h"><span class="step-n" aria-hidden="true">11</span><h2 id="s11">Finish and save</h2></header>
+            <p><span class="ui">Finish</span> takes the take you picked, or your whole arrangement. Drag the yellow handles to trim the start and the end, and set how it fades. <span class="ui">Loudness</span> has three choices; <span class="ui">Like on streaming services</span> fits next to other songs. <span class="ui">Sound</span> goes from <span class="ui">As it is</span> to <span class="ui">Warmer</span>, <span class="ui">Clearer</span> or <span class="ui">More punch</span>. Switch between <span class="ui">Finished</span> and <span class="ui">Before</span> while it plays: both are equally loud, so the louder one does not win by shouting.</p>
+            <figure class="shot"><a href="assets/usage/songs/13-finish.webp"><img src="assets/usage/songs/13-finish.webp" width="2880" height="1800" alt="The Finish step: the waveform with yellow handles and a fade at the end, Loudness set to Like on streaming services, Sound set to Warmer, and the Save and use card with FLAC or MP3, Save the song, Make a music video and Put it in the Video editor" loading="lazy" decoding="async" /></a><figcaption>Trim, loudness, sound, save. Take 2 itself stays as it was.</figcaption></figure>
+            <p><span class="ui">Save the song</span> writes a FLAC in full quality or a small MP3. <span class="ui">Make a music video</span> opens a storyboard project with the song in it, and <span class="ui">Put it in the Video editor</span> lays it under a new cut. The take stays as it is, so you can come back and finish it differently. You will.</p>
+            <aside class="callout"><p><span class="runin">In a storyboard and on your phone.</span> The same song also opens in a storyboard&#8217;s Song tab and in the Write tab of the phone, there in a shorter form with the words, the sound and the takes. Tune, the Suno sign-in, Remix, Arrange and Finish live in the studio on the desktop.</p></aside>
           </section>
 
           <nav class="u-end" aria-label="More articles">

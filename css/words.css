@@ -151,7 +151,7 @@ html:not(.js) .card-t h3, .stop.on .card-t h3 { color: var(--red); }
   background: linear-gradient(180deg, #f7f2e5, var(--enamel) 40%, #e9e0ca);
   box-shadow: 0 0 0 1px rgba(60, 45, 25, .14), inset 0 1px 0 #fff, inset 0 -2px 0 rgba(60, 45, 25, .08), 0 40px 60px -30px rgba(60, 40, 20, .5), 0 8px 18px -8px rgba(60, 40, 20, .25);
 }
-.reels { padding: 0 14px 0 20px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .8rem; }
+.reels { padding: 0 14px 0 20px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .6rem; }
 .reel { display: flex; flex-direction: column; gap: .6rem; min-width: 0; }
 .rl { font-family: var(--display); font-weight: 600; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); text-align: center; }
 .win { /* an aluminium reel seen through a dark recessed slot */
@@ -162,7 +162,7 @@ html:not(.js) .card-t h3, .stop.on .card-t h3 { color: var(--red); }
   box-shadow: 0 0 0 1px rgba(40, 30, 15, .3), 0 0 0 4px #2a2620, 0 0 0 5px rgba(0, 0, 0, .35), inset 0 2px 5px rgba(0, 0, 0, .3);
   margin: 4px;
 }
-.val { font-family: var(--display); font-weight: 600; font-size: .98rem; line-height: 1.15; text-align: center; color: var(--ink); }
+.val { font-family: var(--display); font-weight: 600; font-size: .92rem; line-height: 1.15; text-align: center; color: var(--ink); }
 .win.spin .val { animation: roll .09s linear infinite; filter: blur(.6px); }
 @keyframes roll { from { transform: translateY(-60%); } to { transform: translateY(60%); } }
 .win.stop .val { animation: settle .35s cubic-bezier(.3, 1.6, .5, 1); }

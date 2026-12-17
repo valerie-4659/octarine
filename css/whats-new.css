@@ -1,0 +1,59 @@
+/* What's new: three aluminium monitors with a row of keys each (js/whats-new.js switches the picture), then a
+   printed parts list. Built on .app-shot (css/shot.css): the screens are the app's own, whole, never cropped. */
+.wn-in { max-width: 1180px; margin: 0 auto; }
+.wn-head { position: relative; z-index: 1; padding: 8.2rem clamp(1rem, 3vw, 2.4rem) 2.6rem; }
+.wn-head .wn-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2rem clamp(2rem, 5vw, 5rem); align-items: end; }
+.wn-head h1 span { color: var(--red); }
+.wn-lede { max-width: 34rem; margin: 1.2rem 0 0; font-size: 1.14rem; line-height: 1.55; color: #2e2922; text-wrap: pretty; }
+.wn-index { border-top: 1px solid rgba(33, 29, 24, .28); }
+.wn-index a { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline; padding: .62rem 0; border-bottom: 1px solid rgba(33, 29, 24, .2); text-decoration: none; }
+.wn-index b { font-family: var(--head); font-weight: 600; font-size: 1.12rem; }
+.wn-index span { color: var(--ink-2); }
+.wn-index a:hover b, .wn-index a:focus-visible b { color: var(--red); }
+
+.wn-item { position: relative; z-index: 1; padding: 3.2rem clamp(1rem, 3vw, 2.4rem) 4.2rem; scroll-margin-top: 3rem; }
+.wn-words { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1rem clamp(2rem, 5vw, 5rem); align-items: end; }
+.wn-words p { max-width: 38rem; font-size: 1.06rem; line-height: 1.55; color: #2e2922; text-wrap: pretty; }
+.wn-words h2 { text-wrap: balance; }
+.wn-v { display: flex; gap: .45rem; margin: 0 0 .9rem; }
+.wn-v .tape:hover { transform: rotate(var(--r, -.6deg)); }
+.wn-v .tape:nth-child(2) { --r: .8deg; }
+.wn-words .wn-links { margin: 0; }
+
+/* the monitor: the bezel of .app-shot-a goes on below as the key strip */
+.wn-mon { margin-top: 2rem; }
+.wn-mon .app-shot-a img { aspect-ratio: var(--ar, 16 / 10); object-fit: contain; transition: opacity .16s; }
+.wn-mon.sw .app-shot-a img { opacity: .25; }
+.wn-keys { display: flex; flex-wrap: wrap; gap: .6rem .55rem; margin: 1.05rem .3rem 0; }
+.wn-k {
+  --edge: #b9ad91;
+  display: inline-flex; align-items: center; gap: .55em; padding: .62em 1.05em .56em; border-radius: 5px; text-decoration: none; cursor: pointer;
+  font-family: var(--display); font-weight: 600; font-size: .95rem; color: var(--ink); background: var(--enamel);
+  box-shadow: 0 4px 0 var(--edge), 0 7px 11px rgba(50, 30, 10, .22), inset 0 1px 0 #fff; transition: transform .09s, box-shadow .09s;
+}
+.wn-k i { font-style: normal; font-weight: 600; font-size: .78rem; color: var(--red); font-variant-numeric: tabular-nums; }
+.wn-k::after { content: ""; width: 8px; height: 8px; margin-left: .15em; border-radius: 50%; background: #cfc6b0; box-shadow: inset 0 1px 1px rgba(0, 0, 0, .3); }
+.wn-k:hover { transform: translateY(1px); box-shadow: 0 3px 0 var(--edge), 0 5px 9px rgba(50, 30, 10, .2), inset 0 1px 0 #fff; }
+.wn-k[aria-current] { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge), 0 2px 4px rgba(50, 30, 10, .25), inset 0 1px 2px rgba(60, 40, 20, .18); }
+.wn-k[aria-current]::after { background: var(--oct); box-shadow: 0 0 0 1px rgba(80, 100, 10, .4), 0 0 7px rgba(190, 240, 60, .8); }
+.wn-mon figcaption { font-size: .95rem; min-height: 3.9em; }
+
+/* the small parts */
+.wn-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0 2.6rem; margin: 2rem 0 0; }
+.wn-parts > div { padding: 1rem 0 1.1rem; border-top: 1px solid rgba(33, 29, 24, .28); }
+.wn-parts dt { font-family: var(--head); font-weight: 600; font-size: 1.22rem; }
+.wn-parts dd { margin: .3rem 0 0; line-height: 1.5; color: #2e2922; text-wrap: pretty; }
+.wn-parts .wn-n { font-family: var(--display); font-size: .8rem; font-weight: 500; letter-spacing: .04em; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.wn-os { margin-top: 2.4rem; max-width: 44rem; }
+.wn-log { margin: 1.2rem 0 0; }
+
+@media (max-width: 860px) {
+  .wn-head { padding-top: 6.4rem; }
+  .wn-head .wn-in, .wn-words { grid-template-columns: minmax(0, 1fr); }
+  .wn-item { padding-top: 2.2rem; padding-bottom: 2.6rem; }
+}
+@media (max-width: 520px) {
+  .wn-index a { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
+  .wn-k { font-size: .9rem; padding: .62em .8em .56em; }
+}
+@media (prefers-reduced-motion: reduce) { .wn-mon .app-shot-a img, .wn-k { transition: none; } }

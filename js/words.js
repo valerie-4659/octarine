@@ -137,9 +137,10 @@
     ['First person, confessing', 'Singing to "you"', 'Third person observer', '"We"', 'A thing that witnessed it', 'To a younger or older self', 'Unreliable narrator', 'Shifting point of view'],
     ['A letter', 'Confession', 'Dialogue', 'Story ballad', 'List song', 'Extended metaphor', 'One moment, slowed down', 'Told backwards', 'Instructions', 'Three vignettes', 'Argument or plea'],
     ['Tight couplets', 'Alternating rhyme', 'Slant rhyme', 'Dense internal rhyme', 'Sparse rhyme', 'Unrhymed, assonance', 'Multisyllabic'],
-    ['Slow and spacious', 'Half-time groove', 'Mid-tempo walk', 'Driving', 'Fast and urgent', 'Swung shuffle', 'In three', 'Free start, then a beat']
+    ['Slow and spacious', 'Half-time groove', 'Mid-tempo walk', 'Driving', 'Fast and urgent', 'Swung shuffle', 'In three', 'Free start, then a beat'],
+    ['Back to the start', 'Ends mid-line', 'Only the voice is left', 'Ends on a question', 'The band plays on', 'One last new thought', 'Biggest at the end']
   ];
-  var AXN = ['Form', 'Perspective', 'Narrative', 'Rhyme', 'Tempo feel'];
+  var AXN = ['Form', 'Perspective', 'Narrative', 'Rhyme', 'Tempo feel', 'Ending'];
   var reels = $$('.reel'), lever = $('.lever-btn'), kept = $('.kept'), drawing = false;
   function keptLine() {
     var h = reels.filter(function (r) { return $('.hold', r).getAttribute('aria-pressed') === 'true'; });
