@@ -281,7 +281,7 @@ html.still .table { display: none !important; }
 }
 
 /* ═════════════ stage mode: the landscape instrument, pinned ═════════════ */
-html.stage-mode .patch { height: calc(100vh + 8 * 58vh); padding: 0; }
+html.stage-mode .patch { height: calc(100vh + 8 * 20vh); padding: 0; }
 html.stage-mode .stage {
   position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column;
   padding: 4.1rem clamp(14px, 2vw, 32px) 0;
@@ -617,3 +617,27 @@ main .open h1 { font-size: clamp(2.5rem, min(3.9vw, 7.4vh), 4.3rem) !important; 
   .pf-s { display: none; }
   .pf-dot { grid-row: auto; }
 }
+
+/* ── What's new, right under the film: the three newest things, each a door into whats-new.html ── */
+.news { position: relative; z-index: 1; padding: clamp(2rem, 4vw, 3.2rem) clamp(1rem, 4vw, 3rem) clamp(1.6rem, 3vw, 2.4rem); }
+.news-in { max-width: 1180px; margin: 0 auto; border-top: 2px solid var(--ink); padding-top: 1.4rem; }
+.news-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem 1.4rem; margin-bottom: 1.2rem; }
+.news-head .d-k { margin: 0; }
+main .news-head h2 { margin: 0; font-size: clamp(1.5rem, 2.2vw, 2rem) !important; font-weight: 500 !important; line-height: 1.1 !important; font-variation-settings: "opsz" 60; }
+.news-head .more { margin-left: auto; }
+.news-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2rem); }
+.news-list a { display: flex; flex-direction: column; gap: .35rem; color: var(--ink); text-decoration: none; }
+.news-shot { display: block; aspect-ratio: 16 / 10; padding: 6px; border-radius: 6px; background: #1c1915; box-shadow: 0 0 0 1px #8a8272, 0 6px 14px rgba(50, 30, 10, .22); margin-bottom: .45rem; }
+.news-shot img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 3px; }
+.news-v { font-family: var(--display); font-weight: 600; font-size: .72rem; letter-spacing: .08em; color: var(--red); }
+.news-v .new-mark { margin-left: .5rem; }
+.news-list b { font-family: var(--serif); font-weight: 500; font-size: 1.18rem; line-height: 1.2; }
+.news-l { font-size: .98rem; color: #2e2922; }
+.news-list a:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.news-list a:hover .news-shot { box-shadow: 0 0 0 2px var(--red), 0 6px 14px rgba(50, 30, 10, .22); }
+@media (max-width: 760px) { .news-list { grid-template-columns: minmax(0, 1fr); } .news-head .more { margin-left: 0; } }
+
+/* the way past the patch bay, at the end of its instruction line */
+.skip-patch { margin-left: .6rem; color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; white-space: nowrap; }
+.skip-patch::after { content: " \2193"; font-family: var(--serif); }
+.skip-patch:hover { color: var(--red); }
