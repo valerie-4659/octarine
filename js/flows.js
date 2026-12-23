@@ -22,7 +22,7 @@
     ['Finished', 'Triage. This one is done as it is.'],
     ['Rework', 'This one wants a touch in the Canvas.'],
     ['Finished', 'Reworked in the Canvas and saved.'],
-    ['+ Post', 'Final copied them into your output folder. Where do they go?'],
+    ['+ Video', 'Final copied them into your output folder. Where do they go?'],
     ['Play from the start', 'Done. The flow keeps its own folder until you close and archive it.']
   ];
   // wires: [from, to, from step, colour]

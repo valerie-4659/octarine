@@ -181,6 +181,7 @@ kbd { font-family: var(--display); font-weight: 600; font-size: .82em; padding: 
   .u-hero { padding-top: 5.4rem; }
   .step-h { grid-template-columns: 2.6rem minmax(0, 1fr); }
   .step-n { font-size: 2.3rem; }
+  .step:nth-of-type(n+10) .step-n { font-size: 1.9rem; }
   .step > p, .step > ul, .step > ol, .step > .callout { margin-left: 0; }
   .shot figcaption { padding-left: .1rem; }
   .shot.narrow, .shot.half, .shot.phone { margin-left: 0; }

@@ -18,7 +18,7 @@
 .wn-v { display: flex; gap: .45rem; margin: 0 0 .9rem; }
 .wn-v .tape:hover { transform: rotate(var(--r, -.6deg)); }
 .wn-v .tape:nth-child(2) { --r: .8deg; }
-.wn-words .wn-links { margin: 0; }
+.wn-words .wn-links { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; margin: 0; }
 
 /* the monitor: the bezel of .app-shot-a goes on below as the key strip */
 .wn-mon { margin-top: 2rem; }

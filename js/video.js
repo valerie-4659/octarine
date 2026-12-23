@@ -1,6 +1,6 @@
 /* Video & Storyboard: the four station keys switch the monitor (the picture starts to move on Make; Edit plays the
-   two clips one after the other under a playhead); Made by switches its card; the AI cut proposes, Keep applies,
-   Discard drops; the storyboard's rail switches its four steps, the strip picks a shot, "Approve" approves its
+   two clips one after the other under a playhead); Made by switches its card; the AI cut adds a version beside the
+   Original, a kept piece stays in the next one; the storyboard's rail switches its four steps, the strip picks a shot, "Approve" approves its
    picture, the clip cards render a video or show their picture. Without JavaScript every panel is shown. */
 (function () {
   'use strict';
@@ -84,18 +84,25 @@
   var ac = $('.aicut');
   if (ac) {
     var ask = $('.ac-ask', ac), keep = $('.ac-keep', ac), drop = $('.ac-drop', ac), acr = $('.ac-read', ac);
+    var set = function (a, k, d, label, line) { ask.disabled = !a; keep.disabled = !k; drop.disabled = !d; ask.textContent = label; acr.textContent = line; };
+    set(true, false, false, 'Ask the AI for a cut', 'Your own cut, and the song getting louder under it.');
     ask.addEventListener('click', function () {
-      ac.classList.remove('kept'); ac.classList.add('asked');
-      keep.disabled = false; drop.disabled = false; ask.textContent = 'Ask again';
-      acr.textContent = 'A proposal, on the beats. Your cut is unchanged until you press Keep.';
+      if (!ac.classList.contains('asked')) {
+        ac.classList.add('asked');
+        set(true, true, true, 'Ask again', 'AI 1: long pieces while it is quiet, short ones after the drop. Your Original is untouched.');
+        return;
+      }
+      ac.classList.add('again');
+      set(false, false, true, 'Ask again', ac.classList.contains('kept') ? 'AI 2: a new cut around the piece you kept.' : 'AI 2: another version. AI 1 is still there.');
     });
     keep.addEventListener('click', function () {
-      ac.classList.add('kept'); keep.disabled = true; drop.disabled = true; ask.textContent = 'Ask the AI for a cut';
-      acr.textContent = 'Kept. The proposal is your cut now, and you can go on editing it.';
+      ac.classList.add('kept');
+      set(true, false, true, 'Ask again', 'Kept. Ask again, and it stays where it is.');
     });
     drop.addEventListener('click', function () {
-      ac.classList.remove('asked', 'kept'); keep.disabled = true; drop.disabled = true; ask.textContent = 'Ask the AI for a cut';
-      acr.textContent = 'Discarded. Your cut as it was.';
+      ac.classList.remove('asked', 'again', 'kept');
+      set(true, false, false, 'Ask the AI for a cut', 'Your own cut, and the song getting louder under it.');
+      ask.focus();
     });
   }
 
@@ -202,7 +209,7 @@
   if (jtl) {
     var jtag = $('.join-tag.js-only', jtl), jread = $('.join-read');
     var JK = [
-      ['cut', 'Transition', 'A plain cut. Click the tag.'],
+      ['cut', 'Cut', 'A plain cut. Click the tag.'],
       ['crossfade', 'Crossfade', 'Crossfade: the two clips overlap and blend. A new transition starts at 12 frames.'],
       ['dip', 'Dip', 'Dip: through black.'],
       ['dipw', 'Dip to white', 'Dip to white: a white flash between the clips.']

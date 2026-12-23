@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A voiceover, and pictures to it — Octarine</title>
+  <meta name="description" content="Write or bring a voiceover, mark its sections, record it, put a picture on each and send it to the video editor." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-voiceover.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-voiceover.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A voiceover, and pictures to it" />
+  <meta property="og:description" content="Write or bring a voiceover, mark its sections, record it, put a picture on each and send it to the video editor." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A voiceover, and pictures to it" />
+  <meta name="twitter:description" content="Write or bring a voiceover, mark its sections, record it, put a picture on each and send it to the video editor." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 7 of 7</p>
+        <h1 id="a-h">A voiceover, and pictures to it <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Somebody tells it. Pictures show it.</p>
+        <p class="u-lede">A story read aloud, with a picture standing for each stretch of it. You write the words, mark the sections, get a recording, and the Storyboard hangs its pictures on them. This article follows version 5.4.3, which so far exists for Windows only. macOS and Linux have 5.4.0, which is older than what is described here.</p>
+        <ul class="u-meta"><li>7 steps</li><li>About 20 minutes to plan, then as long as your renders take</li></ul>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>A new voiceover</a></li>
+            <li><a href="#step-2"><span>2</span>The text, in sections</a></li>
+            <li><a href="#step-3"><span>3</span>Record it, or bring your own</a></li>
+            <li><a href="#step-4"><span>4</span>Where each section starts</a></li>
+            <li><a href="#step-5"><span>5</span>Put pictures to it</a></li>
+            <li><a href="#step-6"><span>6</span>The picture story on the board</a></li>
+            <li><a href="#step-7"><span>7</span>Render the pictures, and send it off</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A text of yours, or a recording you already made.</li>
+              <li>A voice service with your key for recording, or your own recording. To find the section starts, a service that writes down speech. Keys go into Settings › Services &amp; keys.</li>
+              <li>An AI model that writes the plan, and something that renders pictures.</li>
+              <li>The screens come from the app with demo data, and the recording in them is invented.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">A new voiceover</h2></header>
+            <p>Open <span class="ui">Audio</span> in the sidebar, switch to <span class="ui">Voiceovers</span> and press <span class="ui">New voiceover</span>. Each voiceover is a card: its length, who speaks, whether it has a recording and which storyboard uses it.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/01-audio.webp"><img src="assets/usage/voiceover/01-audio.webp" width="1800" height="1125" alt="The Audio page on Voiceovers: two cards, one with 9 sections and 0:36 spoken by Dahlia and used in a storyboard, one with no recording yet, and the button New voiceover" loading="lazy" decoding="async" /></a><figcaption>One has been recorded. One is still being brave about it.</figcaption></figure>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">The text, in sections</h2></header>
+            <p>Step 1, <span class="ui">Text</span>. Type or paste what is to be said. Or set <span class="ui">The text comes from</span> to one from the Texts page; <span class="ui">Take the text again</span> fetches it after you changed it there. A section is one stretch of the voiceover that will later carry one picture. Select words and press <span class="ui">Start a section here</span>, or mark a whole text at once: a section for every <span class="ui">Sentence</span> or <span class="ui">Paragraph</span>. Name the sections if you like. To remove a marker, press <span class="ui">Remove the marker</span>.</p>
+            <p>Under <span class="ui">The narrator</span>, pick the service and the voice, and press <span class="ui">Listen</span> for a sample. Voices for the people who speak in the text are not there yet; the narrator reads every line. When the sections are right, press <span class="ui">Go on to Record</span>.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/02-text.webp"><img src="assets/usage/voiceover/02-text.webp" width="1800" height="1125" alt="Step Text: nine sections listed on the left, the text in the middle with a marker before each section and words selected with the button Start a section here, on the right the text source, the narrator and the storyboard it is used in" loading="lazy" decoding="async" /></a><figcaption>Nine sections. Each will get a picture, whether it likes it or not.</figcaption></figure>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Record it, or bring your own</h2></header>
+            <p>Step 2, <span class="ui">Record</span>. Under <span class="ui">Who speaks</span> choose the <span class="ui">Service</span>, the <span class="ui">Voice of the narrator</span> and, if the service has several, the model. <span class="ui">How it is spoken</span> is your stage direction. The services are ElevenLabs, Google Gemini, OpenRouter, Venice, Wavespeed and xAI, each with your own key. If none is set up, the page says so and offers <span class="ui">Open Settings</span>. The cost is shown before you press <span class="ui">Make the recording</span>.</p>
+            <p>Or <span class="ui">Use a recording of my own</span>: your file is copied in. Either way the take is listened to once, to find where each section starts, and that listening is paid too. Without a service that writes down speech, every start is a guess.</p>
+            <p>Every take stays. <span class="ui">Play</span> it, then press <span class="ui">Use this take</span> on the one you want; <span class="ui">Delete</span> asks first. The line under a take says how many sections were found. Changed the text afterwards? The old take stays as it was spoken. Make a new one, or record only the changed section in the next step.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/03-record.webp"><img src="assets/usage/voiceover/03-record.webp" width="1800" height="1125" alt="Step Record: service, voice and stage direction on the left, on the right two takes with waveforms, take 2 used with all 9 sections found, take 1 with one start guessed, and the buttons Make the recording and Use a recording of my own" loading="lazy" decoding="async" /></a><figcaption>Take 2 found everything. Take 1 guessed at one.</figcaption></figure>
+            <aside class="callout"><p><span class="runin">Honest note.</span> No voice service and no listening service has ever been called for real from the app. This is new. Try one short take before you record a whole story.</p></aside>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Where each section starts</h2></header>
+            <p>Step 3, <span class="ui">Cut</span>. The recording lies as a wave with a flag for every section. Drag a flag, or click a section and type <span class="ui">Starts at</span>. <span class="ui">Listen</span> plays it. A longer <span class="ui">Pause after</span> moves every later section, and the storyboard pictures follow. A start that was not found is drawn dashed; listen, then drag it into place. <span class="ui">Undo</span> takes it back.</p>
+            <p>One sentence came out wrong? <span class="ui">Record this section again</span> does only that one. <span class="ui">Split the recording here</span> cuts it where you are, and <span class="ui">Save the sections as numbered files</span> exports WAV files for another program. The app itself needs no cut: it works with the one recording and the starts. Nothing else to do here? Press <span class="ui">Open the storyboard</span>.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/04-cut.webp"><img src="assets/usage/voiceover/04-cut.webp" width="1800" height="1125" alt="Step Cut: the waveform with nine flags, a table with each section, its start, spoken length and pause, and on the right section 3 with Starts at, Spoken, Pause after, Record this section again and Split the recording here" loading="lazy" decoding="async" /></a><figcaption>Section 3 starts at 0:09.4. You may disagree and drag it.</figcaption></figure>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Put pictures to it</h2></header>
+            <p>Open <span class="ui">Storyboard</span>, press <span class="ui">New video project</span> and, under <span class="ui">What sets the pace</span>, choose <span class="ui">A voiceover</span>. Press <span class="ui">Pick a voiceover…</span>, or <span class="ui">Write a new one…</span>, which takes you to the Audio page. The length comes from the voiceover. Say what the video is about, choose the people and press <span class="ui">Write the plan</span>. The AI writes the scenes first, then their pictures, each on its sections. Nothing is rendered.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/05-pace.webp"><img src="assets/usage/voiceover/05-pace.webp" width="1800" height="1125" alt="The start form with A voiceover picked under What sets the pace, with Pick a voiceover and Write a new one, and the line that the length comes from the voiceover" loading="lazy" decoding="async" /></a><figcaption>The voiceover sets the clock. The pictures keep to it.</figcaption></figure>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">The picture story on the board</h2></header>
+            <p>The <span class="ui">Board</span> shows the voiceover and the scenes on one time line. Under each picture is the text it stands for. Until there is a recording, the lengths are estimated from the words; after it, they are the real ones. Click a picture to change <span class="ui">Stands on sections</span>, so it covers one section or several. Two pictures can also split a long section between them. <span class="ui">Add a picture</span> makes another.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/06-board.webp"><img src="assets/usage/voiceover/06-board.webp" width="1800" height="1125" alt="The Board of a picture story: the voiceover in nine sections above three scenes, each picture labelled with its sections and the words spoken over it" loading="lazy" decoding="async" /></a><figcaption>Nine sections, nine pictures. One covers two, another is shared by two.</figcaption></figure>
+            <figure class="shot"><a href="assets/usage/voiceover/07-shot.webp"><img src="assets/usage/voiceover/07-shot.webp" width="1800" height="1125" alt="Picture 3 opened on the Board: framing, Stands on sections 3 to 4, what happens, and where each person stands" loading="lazy" decoding="async" /></a><figcaption>Sections 3 and 4 share one picture.</figcaption></figure>
+            <p>Recorded again later? <span class="ui">Show what it was</span> shows the old lengths in a row above the new ones. <span class="ui">Unlink</span> removes the voiceover from the project and keeps the pictures.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Render the pictures, and send it off</h2></header>
+            <p><span class="ui">Pictures</span> works like any other storyboard: a job or a service, tries, <span class="ui">Approve</span>. <a href="usage-storyboard.html">The Storyboard article</a> walks through it. A picture story stands still by default, so <span class="ui">Clips</span> has nothing to render. If one picture should move, switch it to <span class="ui">Render a video</span> there, or give it a slow movement such as <span class="ui">Slowly closer</span>.</p>
+            <p><span class="ui">Put together</span> plays your voiceover under the pictures. Their lengths follow their sections. Then <span class="ui">Send to the video editor</span>: a cut on Video › Edit with the pictures and the recording on its time line. After a new recording, <span class="ui">Update that cut</span> takes the new one along. If you have changed the recording inside the editor, choose <span class="ui">Make a new cut</span> instead.</p>
+            <figure class="shot"><a href="assets/usage/voiceover/08-together.webp"><img src="assets/usage/voiceover/08-together.webp" width="1800" height="1125" alt="Put together for a picture story: the monitor, the clips of the project and a time line with the voiceover sections, its sound and the pictures" loading="lazy" decoding="async" /></a><figcaption>The narrator has the floor.</figcaption></figure>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-reel.html"><span class="lab">Before this</span><b>A reel from clips you already have</b></a>
+            <a class="nx" href="usage-texts.html"><span class="lab">Next</span><b>Writing an article in your own voice</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

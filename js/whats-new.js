@@ -38,6 +38,4 @@
       k.addEventListener('pointerenter', () => load(k), { once: true });
     });
   });
-  const all = document.querySelector('[data-all]');
-  if (all && window.OCT_RELEASE && window.OCT_RELEASE.allSystems) all.textContent = window.OCT_RELEASE.allSystems;
 })();

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script>document.documentElement.classList.add('js')</script>
   <title>What's new — Octarine</title>
-  <meta name="description" content="The newest in Octarine, shortly: a Storyboard that goes from an idea to a finished video in four steps, a video editor with clips side by side, and a studio for songs." />
+  <meta name="description" content="The newest in Octarine, shortly: a video editor that cuts to the song, pictures that are read into prompts step by step, and LoRA training on your own PC.\" />
   <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Octarine" />
   <meta property="og:title" content="What's new" />
-  <meta property="og:description" content="The newest in Octarine, shortly: a Storyboard that goes from an idea to a finished video in four steps, a video editor with clips side by side, and a studio for songs." />
+  <meta property="og:description" content="The newest in Octarine, shortly: a video editor that cuts to the song, pictures that are read into prompts step by step, and LoRA training on your own PC.\" />
   <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="What's new" />
-  <meta name="twitter:description" content="The newest in Octarine, shortly: a Storyboard that goes from an idea to a finished video in four steps, a video editor with clips side by side, and a studio for songs." />
+  <meta name="twitter:description" content="The newest in Octarine, shortly: a video editor that cuts to the song, pictures that are read into prompts step by step, and LoRA training on your own PC.\" />
   <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <!-- /site:head -->
   <meta name="theme-color" content="#dcd3bf" />
@@ -36,7 +36,7 @@
   <script src="js/shot.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#storyboard">Skip to the news</a>
+  <a class="skip" href="#cut">Skip to the news</a>
   <header class="top">
     <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
     <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -115,13 +115,15 @@
       <div class="wn-in">
         <div>
           <h1 id="wn-h">What's <span>new</span></h1>
-          <p class="wn-lede">December was busy. A picture can now become a shot, a shot a film, and the film can have a song of its own. Three big things, then the small ones.</p>
+          <p class="wn-lede">December did not calm down. A film is planned on one board, a song starts without a single word, the video editor cuts to the music, a picture is read step by step, and a character can become a LoRA on your own PC. Five big things, then the small ones.</p>
         </div>
         <nav class="wn-index" aria-label="On this page">
-          <a href="#storyboard"><b>Storyboard</b><span>From an idea to a video, in four steps</span></a>
-          <a href="#editor"><b>Video editor</b><span>Two or three clips at once, and a volume line</span></a>
-          <a href="#songs"><b>The song studio</b><span>Lyrics, a tune, takes, tracks</span></a>
-          <a href="#small"><b>And the small parts</b><span>Looks, scans, folders, searches</span></a>
+          <a href="#storyboard"><b>Storyboard</b><span>The whole film on one board</span></a>
+          <a href="#songs"><b>Songs</b><span>From no idea to lyrics</span></a>
+          <a href="#cut"><b>The AI cut</b><span>It listens to the song</span></a>
+          <a href="#read"><b>Reading a picture</b><span>Two prompts for every model, step by step</span></a>
+          <a href="#lora"><b>Train a LoRA</b><span>Pictures, training, the best version</span></a>
+          <a href="#small"><b>And the small parts</b><span>Tracks, words, effects, models</span></a>
         </nav>
       </div>
     </section>
@@ -130,49 +132,24 @@
       <div class="wn-in">
         <header class="wn-words">
           <div>
-            <p class="wn-v"><span class="tape">5.0.9</span><span class="tape">5.0.10</span></p>
-            <h2 id="sb-h">The Storyboard makes videos now.</h2>
+            <p class="wn-v"><span class="tape">5.4.1</span><span class="tape">5.4.2</span><span class="tape">5.4.3</span></p>
+            <h2 id="sb-h">The whole film on one board<span class="new-mark" title="New: built, not yet used live">New</span></h2>
           </div>
           <div>
-            <p>Say what happens, and the AI writes the shots. Each shot gets its picture, each picture becomes a clip, with the job, the service and the model you pick for that one. Clips render side by side, keep every take, and the bill counts the failed tries too.</p>
-            <p class="wn-links"><a class="more" href="usage-storyboard.html">How-to: Storyboard</a></p>
-          </div>
-        </header>
-        <figure class="app-shot wide wn-mon" data-mon style="--ar:1920/1357">
-          <a class="app-shot-a" href="assets/shots/new/sb-clips.webp"><img src="assets/shots/new/sb-clips.webp" width="1920" height="1357" alt="The Clips step: six clips in a list with their state, beside them the chosen clip with three takes, its model, its prompt and the price of rendering again" decoding="async" /></a>
-          <div class="wn-keys" role="group" aria-label="The four steps of the Storyboard">
-            <a class="wn-k" href="assets/shots/new/sb-plan.webp" data-alt="The Plan step: six shots on the left, the chosen shot with its people, its picture prompt and its clip prompt" data-cap="Every shot has its action, its people, a picture prompt and a clip prompt. Change anything."><i>1</i>Plan</a>
-            <a class="wn-k" href="assets/shots/new/sb-pictures.webp" data-alt="The Pictures step: a card for each shot with its start picture, in different shapes" data-cap="One start picture for each shot: from your library, from any job, or from a service. Each may have a shape of its own."><i>2</i>Pictures</a>
-            <a class="wn-k" href="assets/shots/new/sb-clips.webp" data-alt="The Clips step: six clips in a list with their state, beside them the chosen clip with three takes, its model, its prompt and the price of rendering again" data-cap="All clips at a glance. The chosen one has three takes side by side, so nothing good gets lost." aria-current="true"><i>3</i>Clips</a>
-            <a class="wn-k" href="assets/shots/new/sb-together.webp" data-alt="The Put together step: two upright clips side by side on the screen, above the song with its beats and the row of clips" data-cap="The clips against the song. Two upright ones share the screen, then everything goes to the video editor."><i>4</i>Put together</a>
-          </div>
-          <figcaption aria-live="polite">All clips at a glance. The chosen one has three takes side by side, so nothing good gets lost.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <article class="wn-item" id="editor" aria-labelledby="ed-h">
-      <div class="wn-in">
-        <header class="wn-words">
-          <div>
-            <p class="wn-v"><span class="tape">5.0.9</span><span class="tape">5.0.10</span><span class="tape">5.0.12</span></p>
-            <h2 id="ed-h">The video editor learned to share the screen.</h2>
-          </div>
-          <div>
-            <p>Two or three clips play at once, side by side or on top of each other. Transitions show while you set them, the sound of a clip bends on a line you drag, and a frame you like goes straight to your References. It also knows how to end: with a fade to black.</p>
-            <p class="wn-links"><a class="more" href="usage-video-editor.html">How-to: the cut editor</a></p>
+            <p>A video project is planned in scenes now, and all of it stands on one screen: the song on top, every shot below. The pictures hang on one wall. In Clips the prompts have room, and one button writes them all, holds each against its picture and corrects only what is wrong. Already have the clips? Pick them in order and skip the planning.</p>
+            <p class="wn-links"><a class="more" href="usage-storyboard.html">How-to: Storyboard</a> <a class="more" href="usage-reel.html">How-to: a reel from your clips</a> <a class="more" href="usage-voiceover.html">How-to: a voiceover, and pictures to it</a></p>
           </div>
         </header>
         <figure class="app-shot wide wn-mon" data-mon>
-          <a class="app-shot-a" href="assets/shots/new/ed-side.webp"><img src="assets/shots/new/ed-side.webp" width="1920" height="1200" alt="The video editor with three clips side by side in one frame and the panel Together on the screen" loading="lazy" decoding="async" /></a>
-          <div class="wn-keys" role="group" aria-label="New in the video editor">
-            <a class="wn-k" href="assets/shots/new/ed-side.webp" data-alt="The video editor with three clips side by side in one frame and the panel Together on the screen" data-cap="Side by side: choose the clips, choose the arrangement. What is behind them can be blurred, black or a colour." aria-current="true">Side by side</a>
-            <a class="wn-k" href="assets/shots/new/ed-trans.webp" data-alt="A crossfade chosen between two clips, with its length and the sound at the cut in the panel on the right" data-cap="Transitions play in the monitor while you set them. Length, beat, and where the sound changes.">Transitions</a>
-            <a class="wn-k" href="assets/shots/new/ed-sound.webp" data-alt="Yellow volume lines on the clips and the song, with points that pull the sound down under a voice-over" data-cap="The volume line: pull it down where somebody speaks. A whole track can be muted too.">Volume lines</a>
-            <a class="wn-k" href="assets/shots/new/ed-marks.webp" data-alt="A long clip with four found scenes and one mark set by hand, as strokes on the clip and as a list with small pictures" data-cap="Find scene changes marks the scenes inside a long clip, so you can jump to them and split there.">Scenes</a>
-            <a class="wn-k" href="assets/shots/new/ed-frame.webp" data-alt="The Extract frame window: one frame of a clip, large, with buttons to step frame by frame and Extract to References" data-cap="Extract frame: one picture, large, frame by frame. One click files it into References.">Extract frame</a>
+          <a class="app-shot-a" href="assets/shots/new/sb-board.webp"><img src="assets/shots/new/sb-board.webp" width="1920" height="1200" alt="The Plan step as a board: the song and five scenes on one time line, below them each scene as a row with its shots" decoding="async" /></a>
+          <div class="wn-keys" role="group" aria-label="Storyboard">
+            <a class="wn-k" href="assets/shots/new/sb-board.webp" data-alt="The Plan step as a board: the song and five scenes on one time line, below them each scene as a row with its shots" data-cap="Song, scenes and shots on one screen. A click on a shot opens it beside the board." aria-current="true">Board</a>
+            <a class="wn-k" href="assets/shots/new/sb-wall.webp" data-alt="The Pictures step: all pictures of the plan on one wall, one of them open on the right with its tries and its prompt" data-cap="Every picture of the film in order. To do shows only the missing ones.">Picture wall</a>
+            <a class="wn-k" href="assets/shots/new/sb-before-now.webp" data-alt="One clip prompt before and after the check, side by side with the changed words marked, and the button Take this one back" data-cap="What the check changed, word by word. Take this one back does what it says.">Before and now</a>
+            <a class="wn-k" href="assets/shots/new/sb-from-clips.webp" data-alt="The window From Clips: videos in their own shapes, four of them numbered, one shown large on the right with its prompt" data-cap="Move the mouse across a clip to look through it. Click, and it gets the next number.">Reel from clips</a>
+            <a class="wn-k" href="assets/shots/new/voice-story.webp" data-alt="A picture story on the board: the voiceover on top, and under each picture the text it stands for" data-cap="A story read aloud sets the pace, and every picture stands for its part of the text. Record it with a voice service, or bring your own recording.">Voiceover</a>
           </div>
-          <figcaption aria-live="polite">Side by side: choose the clips, choose the arrangement. What is behind them can be blurred, black or a colour.</figcaption>
+          <figcaption aria-live="polite">Song, scenes and shots on one screen. A click on a shot opens it beside the board.</figcaption>
         </figure>
       </div>
     </article>
@@ -181,24 +158,99 @@
       <div class="wn-in">
         <header class="wn-words">
           <div>
-            <p class="wn-v"><span class="tape">5.0.11</span></p>
-            <h2 id="so-h">A song gets a studio<span class="new-mark" title="New: built, not yet used live">New</span></h2>
+            <p class="wn-v"><span class="tape">5.4.3</span></p>
+            <h2 id="so-h">No lyrics in your head? Start anyway<span class="new-mark" title="New: built, not yet used live">New</span></h2>
           </div>
           <div>
-            <p>Start from a theme or from your pictures, and rewrite single lines with a partner who does not sulk. Look at the melody before anyone sings it, make several takes and compare them at the same spot. Then take one apart, move its tracks around and save the result. It sings on your own ComfyUI, on your service keys, or with Suno after you sign in.</p>
-            <p class="wn-links"><a class="more" href="usage-songs.html">How-to: a song</a></p>
+            <p>Start from a few pictures, or from nothing at all. You get three ideas, each with lines to read, and can talk about them before one is written. After a change the page says once what is new, and you undo it or keep it. A click on a line brings other ways to say it.</p>
+            <p class="wn-links"><a class="more" href="usage-song-simple.html">How-to: a song without lyrics</a> <a class="more" href="usage-songs.html">How-to: the full song studio</a></p>
           </div>
         </header>
         <figure class="app-shot wide wn-mon" data-mon>
-          <a class="app-shot-a" href="assets/shots/new/song-arrange.webp"><img src="assets/shots/new/song-arrange.webp" width="1920" height="1200" alt="The Arrange step: voice, drums, bass, everything else and samples as tracks on a timeline, with the AI's suggestions beside them" loading="lazy" decoding="async" /></a>
-          <div class="wn-keys" role="group" aria-label="The five steps of the song studio">
-            <a class="wn-k" href="assets/shots/new/song-write.webp" data-alt="The Write step: the shape of the song on the left, the lyrics in the middle with three other ways to say one line, the writing partner on the right" data-cap="The lyrics, how full each part is, and a writing partner for single lines."><i>1</i>Write</a>
-            <a class="wn-k" href="assets/shots/new/song-tune.webp" data-alt="The Tune step: three tunes to choose from, the notes of one as bars over the words, and a list of changes with Undo" data-cap="The melody as notes, before anybody sings. Drag one and you hear it; every change can be taken back."><i>2</i>Tune</a>
-            <a class="wn-k" href="assets/shots/new/song-takes.webp" data-alt="The Takes step: five ways to let it sing on the left, four takes as waveforms with the parts of the song above them" data-cap="Who sings is your choice. Switch between takes while the song goes on, and keep the best."><i>3</i>Takes</a>
-            <a class="wn-k" href="assets/shots/new/song-arrange.webp" data-alt="The Arrange step: voice, drums, bass, everything else and samples as tracks on a timeline, with the AI's suggestions beside them" data-cap="A take in its tracks: cut, move, mute, or add a part. Dashed yellow is what the AI suggests; you keep it or drop it." aria-current="true"><i>4</i>Arrange</a>
-            <a class="wn-k" href="assets/shots/new/song-finish.webp" data-alt="The Finish step: trim the start and the end, choose the loudness and the sound, save the song" data-cap="Trim, loudness, sound, save. From here it goes on to a music video."><i>5</i>Finish</a>
+          <a class="app-shot-a" href="assets/shots/new/song-begin.webp"><img src="assets/shots/new/song-begin.webp" width="1920" height="1200" alt="Songs in Simple under the question No lyrics in your head: three pictures in a row, a place to drop more, and the buttons Give me three ideas and Write the lyrics right away" loading="lazy" decoding="async" /></a>
+          <div class="wn-keys" role="group" aria-label="Songs in Simple">
+            <a class="wn-k" href="assets/shots/new/song-begin.webp" data-alt="Songs in Simple under the question No lyrics in your head: three pictures in a row, a place to drop more, and the buttons Give me three ideas and Write the lyrics right away" data-cap="Up to eight pictures, read as one story. Without any, press Give me three ideas all the same." aria-current="true">Start</a>
+            <a class="wn-k" href="assets/shots/new/song-ideas.webp" data-alt="Three song ideas side by side, each with a title and a few lines to read" data-cap="Read the lines, not a description of them. Then take one, or say what is missing (example answers).">Three ideas</a>
+            <a class="wn-k" href="assets/shots/new/song-lyrics.webp" data-alt="The finished lyrics in calm blocks by verse and chorus" data-cap="Verse by verse, without brackets all over the place (example answers).">Lyrics</a>
           </div>
-          <figcaption aria-live="polite">A take in its tracks: cut, move, mute, or add a part. Dashed yellow is what the AI suggests; you keep it or drop it.</figcaption>
+          <figcaption aria-live="polite">Up to eight pictures, read as one story. Without any, press Give me three ideas all the same.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="wn-item" id="cut" aria-labelledby="cu-h">
+      <div class="wn-in">
+        <header class="wn-words">
+          <div>
+            <p class="wn-v"><span class="tape">5.3.1</span><span class="tape">5.3.4</span><span class="tape">5.4.0</span></p>
+            <h2 id="cu-h">The cut listens to the song</h2>
+          </div>
+          <div>
+            <p>Say what kind of video it should be, and the AI cuts your clips to the song: where it gets loud, where it drops, on the beat. What it makes is a version of its own, and your Original stays the way you left it. Keep the pieces you like, and the next version works around them.</p>
+            <p class="wn-links"><a class="more" href="usage-ai-cut.html">How-to: let the AI cut</a></p>
+          </div>
+        </header>
+        <figure class="app-shot wide wn-mon" data-mon>
+          <a class="app-shot-a" href="assets/shots/new/ed-kind.webp"><img src="assets/shots/new/ed-kind.webp" width="1920" height="1200" alt="The question to the AI above the timeline: Kind of video with Power chosen, what to cut on, how to use the clips, which effects it may use, and the button Make a new version. The song has a row Energy with a mark Drop" decoding="async" /></a>
+          <div class="wn-keys" role="group" aria-label="The AI cut">
+            <a class="wn-k" href="assets/shots/new/ed-kind.webp" data-alt="The question to the AI above the timeline: Kind of video with Power chosen, what to cut on, how to use the clips, which effects it may use, and the button Make a new version. The song has a row Energy with a mark Drop" data-cap="Power, Emotional, Instrumental, Dance or Story. One click sets the cuts, the effects and the curves, and you can still change every single one." aria-current="true">Kind of video</a>
+            <a class="wn-k" href="assets/shots/new/ed-curves.webp" data-alt="Three curves drawn over the whole song, for Cuts, Transitions and Effects, high in both choruses. On the right the button Cut again along the curves" data-cap="Draw how busy it may get, and where. Cut again along the curves then needs no AI at all: same clips, same order, other cuts.">Curves</a>
+            <a class="wn-k" href="assets/shots/new/ed-versions.webp" data-alt="The versions Original, AI 1 and AI 2 as tabs above the editor; the open one says 62 pieces, from Original, with the buttons Show what was sent, Put Chorus into Original and Refine this cut" data-cap="Every cut is a tab beside your Original. Only the chorus is any good? Put that one into the Original.">Versions</a>
+            <a class="wn-k" href="assets/shots/new/ed-keep.webp" data-alt="Three clips on the timeline carry a green label Keep; on the right Keep this piece is ticked" data-cap="A kept piece stays as it is when the AI cuts again.">Keep this piece</a>
+            <a class="wn-k" href="assets/shots/new/ed-other.webp" data-alt="The column Other clips for this spot: the clip that is there now, and seven others with the reason they fit or do not, the last one too short" data-cap="The wrong clip in the right place? Go through the others while the music plays, and take one.">Other clips</a>
+          </div>
+          <figcaption aria-live="polite">Power, Emotional, Instrumental, Dance or Story. One click sets the cuts, the effects and the curves, and you can still change every single one.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="wn-item" id="read" aria-labelledby="re-h">
+      <div class="wn-in">
+        <header class="wn-words">
+          <div>
+            <p class="wn-v"><span class="tape">5.3.4</span><span class="tape">5.4.0</span></p>
+            <h2 id="re-h">Reading a picture shows its work.</h2>
+          </div>
+          <div>
+            <p>Give Images a picture and it writes two prompts for every model you tick: the exact one, with who stands where and wears what, and the Concept, which keeps only the idea. The steps and the AI calls are listed before you press Read. While it reads, every step shows its seconds, and Stop stops. Hair and eyes stay out, so your own characters fit in.</p>
+            <p class="wn-links"><a class="more" href="usage-images.html">How-to: Images</a></p>
+          </div>
+        </header>
+        <figure class="app-shot wide wn-mon" data-mon>
+          <a class="app-shot-a" href="assets/shots/new/read-texts.webp"><img src="assets/shots/new/read-texts.webp" width="1920" height="1200" alt="The Krea 2 page after a read: the exact text with its placeholders, the shorter Concept below it, and the Casting with position, pose, expression, outfit and colours of two people" loading="lazy" decoding="async" /></a>
+          <div class="wn-keys" role="group" aria-label="Reading a picture">
+            <a class="wn-k" href="assets/shots/new/read-before.webp" data-alt="The page before a read: Krea 2 ticked, two people chosen, and the list of steps Look, Write, Exact, Concept and Tidy under the line This read, 4 AI calls" data-cap="What it will do and how many AI calls that takes, before anything is sent.">Before</a>
+            <a class="wn-k" href="assets/shots/new/read-steps.webp" data-alt="A read in progress: Look and Write are done with their seconds, Krea 2 Exact is running, a Stop button at the top" data-cap="Each step with its seconds and what it found. Stop ends the call that is running.">While it reads</a>
+            <a class="wn-k" href="assets/shots/new/read-texts.webp" data-alt="The Krea 2 page after a read: the exact text with its placeholders, the shorter Concept below it, and the Casting with position, pose, expression, outfit and colours of two people" data-cap="The exact prompt above, the idea alone below. On the right is everything you can swap, down to the colour of the boots." aria-current="true">Exact and Concept</a>
+            <a class="wn-k" href="assets/shots/new/read-models.webp" data-alt="Krea 2 in sentences and Illustrious in tags side by side, with one Casting for both" data-cap="Sentences for Krea 2, tags for Illustrious. Who plays whom is decided once for both.">Every model</a>
+          </div>
+          <figcaption aria-live="polite">The exact prompt above, the idea alone below. On the right is everything you can swap, down to the colour of the boots.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="wn-item" id="lora" aria-labelledby="lo-h">
+      <div class="wn-in">
+        <header class="wn-words">
+          <div>
+            <p class="wn-v"><span class="tape">5.3.4</span><span class="tape">5.4.0</span></p>
+            <h2 id="lo-h">Train a LoRA, with help choosing the pictures<span class="new-mark" title="New: built, not yet used live">New</span></h2>
+          </div>
+          <div>
+            <p>Say who it should learn, or show it a style. Octarine says which pictures it needs, looks for them in your library and tells you what is wrong with the weak ones. Then it is one click: it waits for your renders, closes ComfyUI to make room on the graphics card, and trains on your own PC. After an interruption it can go on from the last saved step. At the end it renders the last versions side by side, and the best one is already in use.</p>
+            <p class="wn-links"><a class="more" href="usage-lora.html">How-to: train a LoRA</a></p>
+          </div>
+        </header>
+        <figure class="app-shot wide wn-mon" data-mon>
+          <a class="app-shot-a" href="assets/shots/new/lora-find.webp"><img src="assets/shots/new/lora-find.webp" width="1920" height="1200" alt="Pictures for Iris: five close-ups of her face are ticked, five others are greyed with a reason such as Eyes closed, Hat shades her eyes or Two people" loading="lazy" decoding="async" /></a>
+          <div class="wn-keys" role="group" aria-label="Training a LoRA">
+            <a class="wn-k" href="assets/shots/new/lora-find.webp" data-alt="Pictures for Iris: five close-ups of her face are ticked, five others are greyed with a reason such as Eyes closed, Hat shades her eyes or Two people" data-cap="It goes through your pictures on your PC, and the AI looks at the best ones only. What it leaves out has a reason under it." aria-current="true">Find</a>
+            <a class="wn-k" href="assets/shots/new/lora-pick.webp" data-alt="The Images browser with three picked pictures and the AI's answers beside it: Good, Hat shades her eyes, Two people" data-cap="Or pick them yourself. The AI says what it thinks when you ask, and you may still disagree.">Pick myself</a>
+            <a class="wn-k" href="assets/shots/new/lora-crop.webp" data-alt="A picture of two women with a frame around the one on the left, under the title Crop for Her face, close up" data-cap="Two people in it? Cut one out. The picture in your library stays as it is.">Crop</a>
+            <a class="wn-k" href="assets/shots/new/lora-train.webp" data-alt="Training Iris for Anima: pictures and captions are done, the training stands at step 640 of 2000" data-cap="Close the window if you like. It goes on, and Activity shows how far it is.">Training</a>
+            <a class="wn-k" href="assets/shots/new/lora-best.webp" data-alt="Four versions of the LoRA rendered with one prompt; step 1500 is marked and says On Iris" data-cap="The last versions with the same prompt. The AI says why it took this one, and another is one click away.">The best one</a>
+          </div>
+          <figcaption aria-live="polite">It goes through your pictures on your PC, and the AI looks at the best ones only. What it leaves out has a reason under it.</figcaption>
         </figure>
       </div>
     </article>
@@ -208,17 +260,24 @@
         <p class="sec">The small parts tray</p>
         <h2 id="sm-h">Smaller, still handy.</h2>
         <dl class="wn-parts">
-          <div><dt>LUT Maker</dt><dd>Make your own looks: start from one of eight directions, take the colours of a picture, or turn every control yourself. Looks have their own page under Ingredients.</dd><dd class="wn-n">5.0.7 · 5.0.8</dd></div>
-          <div><dt>Triage</dt><dd>Every new render waits for Keep or Delete, up to four of a series side by side.</dd><dd class="wn-n">5.0.0</dd></div>
-          <div><dt>Search by meaning</dt><dd>Finds references by what their prompts and descriptions say, and by the exact words.</dd><dd class="wn-n">5.0.11</dd></div>
-          <div><dt>Scan from where you are</dt><dd>The Dashboard, My pictures and References each have a Scan. It runs in the background and says beforehand what a description costs.</dd><dd class="wn-n">5.0.4 · 5.0.11</dd></div>
-          <div><dt>Reference in one click</dt><dd>On every picture in Images. It becomes the Builder's reference without being opened first.</dd><dd class="wn-n">5.0.6</dd></div>
-          <div><dt>Find tags</dt><dd>Tick some example pictures, say what you are after, and see which tags their prompts use for it.</dd><dd class="wn-n">5.0.5</dd></div>
-          <div><dt>What you use, and how long it takes</dt><dd>The Dashboard lists your ten most used checkpoints with their render times, and says of the newest ones whether you have tried them yet.</dd><dd class="wn-n">5.0.5</dd></div>
-          <div><dt>Every folder in one place</dt><dd>Where pictures, videos, models and projects live, with plain names, set on one page.</dd><dd class="wn-n">5.0.1</dd></div>
-          <div><dt>Under the bonnet</dt><dd>A current Chromium with its security updates, and a start that no longer stops to count your videos.</dd><dd class="wn-n">5.0.11 · 5.0.12</dd></div>
+          <div><dt>Words the cut must not miss</dt><dd>Mark a keyword or a phrase such as "she kneels" as always, and it is set. The most sung words are listed, and the lyrics stand beside the clip.</dd><dd class="wn-n">5.4.1</dd></div>
+          <div><dt>A shortest clip</dt><dd>Tell the AI cut how short a clip may get. Its cuts follow the sung words too, not only the beat.</dd><dd class="wn-n">5.4.1</dd></div>
+          <div><dt>More room where you need it</dt><dd>Drag the edge between picture and timeline, and drag every track taller. A right-click sets a keyframe where the mouse is.</dd><dd class="wn-n">5.4.1</dd></div>
+          <div><dt>Opacity and volume of a track</dt><dd>Two controls in the head of the track, for everything on it. A muted track stays muted, in the next AI cut and in the finished file.</dd><dd class="wn-n">5.4.2 · 5.4.3</dd></div>
+          <div><dt>Rendered as it lies there</dt><dd>The finished video is always made in high quality, with the sound as you mixed it.</dd><dd class="wn-n">5.4.3</dd></div>
+          <div><dt>Words that move</dt><dd>Pick words from the lyrics, and they appear where they are sung, in one of nineteen looks. A word can bring its own clip or picture.</dd><dd class="wn-n">5.3.3 · 5.4.0</dd></div>
+          <div><dt>Effects and transitions</dt><dd>Forty-six effects for a clip, on the beat if you like, and twenty-nine ways to get from one clip to the next. One of them flies through a letter.</dd><dd class="wn-n">5.2.3 · 5.2.4 · 5.3.3 · 5.3.4</dd></div>
+          <div><dt>A camera for still pictures</dt><dd>Mark the face and the hands once. The camera moves closer, or travels from one to the other, and arrives on the beat.</dd><dd class="wn-n">5.4.0</dd></div>
+          <div><dt>A fade at both ends</dt><dd>A cut can come out of black or white and go back into it, on the tracks you choose. The sound has a curve of its own.</dd><dd class="wn-n">5.3.1 · 5.3.4</dd></div>
+          <div><dt>The rest of the editor</dt><dd>Right-click menus, smooth slow motion, adjustment layers, shapes, and a cut inside a cut.</dd><dd class="wn-n">5.2.4</dd></div>
+          <div><dt>Two songs in one cut</dt><dd>Mixed like a DJ would: one tempo for both, and up to sixteen bars to get from one to the other.</dd><dd class="wn-n">5.3.1</dd></div>
+          <div><dt>Songs, the short way</dt><dd>Say the sound in your own words, let the lyrics decide, or start from one of 31 ready sounds. A take from Suno can be done again in another style.</dd><dd class="wn-n">5.1.1 · 5.3.0 · 5.3.3</dd></div>
+          <div><dt>Seedance 2.6</dt><dd>And 2.6 Flash, on Wavespeed, also with references and to extend a clip.</dd><dd class="wn-n">5.2.6</dd></div>
+          <div><dt>One list of AI models</dt><dd>The same picker wherever a model reads or writes for you, on the PC and on the phone. Each place remembers what you used there.</dd><dd class="wn-n">5.2.6</dd></div>
+          <div><dt>Images in your order</dt><dd>Newest, oldest or by name. One search goes through My pictures and References, and a filter shows only pictures that have a prompt.</dd><dd class="wn-n">5.2.6</dd></div>
+          <div><dt>Thighs up</dt><dd>The frame between half body and full body. It is read from a picture and it can be asked for.</dd><dd class="wn-n">5.4.0</dd></div>
         </dl>
-        <p class="note wn-os">Versions between the big ones are for Windows. macOS and Linux get all of this with the next big release; until then their newest version is <span data-all>5.0.8</span>.</p>
+        <p class="note wn-os">What says 5.4.1, 5.4.2 or 5.4.3 is on Windows only so far; macOS and Linux get it with the next bigger version. Everything else is in 5.4.0, for all three.</p>
         <p class="wn-log">Every version with every line: <a class="more" href="https://github.com/valerie-4659/promptinghelper-app/releases">the release notes</a></p>
         <div class="next"><a class="key oct" href="download.html">Download Octarine <span class="arrow">→</span></a><a class="key cream" href="usage.html">How-to articles</a></div>
       </div>
@@ -240,6 +299,5 @@
       <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
     </div>
   </footer>
-  <script src="assets/release.js"></script>
 </body>
 </html>

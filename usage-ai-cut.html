@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Let the AI cut — Octarine</title>
+  <meta name="description" content="A pile of clips and a song, and a finished music video: listen to the song, choose a kind of video, let the AI cut, keep what you like and render." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-ai-cut.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-ai-cut.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Let the AI cut" />
+  <meta property="og:description" content="A pile of clips and a song, and a finished music video: listen to the song, choose a kind of video, let the AI cut, keep what you like and render." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Let the AI cut" />
+  <meta name="twitter:description" content="A pile of clips and a song, and a finished music video: listen to the song, choose a kind of video, let the AI cut, keep what you like and render." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+    <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 4 of 7</p>
+        <h1 id="a-h">Let the AI cut</h1>
+        <p class="u-dek">A pile of clips and a song, and a music video at the end.</p>
+        <p class="u-lede">You have clips and a song. You do not have the patience to place every cut on the beat by hand. Give the AI the song, the clips and a few decisions, get a finished cut back, and change what you do not like. On a first try, steps 1, 2, 5, 8 and 12 are enough.</p>
+        <ul class="u-meta"><li>12 steps</li><li>Song, clips, one render</li></ul>
+        <figure class="shot"><a href="assets/usage/ai-cut/01-result.webp"><img src="assets/usage/ai-cut/01-result.webp" width="1800" height="1125" alt="The video editor with tabs Original, AI 1 and AI 2, a picture of an autumn hill in the monitor and a timeline cut into many short pieces" decoding="async" /></a><figcaption>A version the AI made, beside your Original (example answers).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol><li><a href="#step-1"><span>1</span>Put the song in</a></li><li><a href="#step-2"><span>2</span>Bring in the clips</a></li><li><a href="#step-3"><span>3</span>Prepare the clips that matter</a></li><li><a href="#step-4"><span>4</span>Say which words and parts count</a></li><li><a href="#step-5"><span>5</span>Choose the kind of video</a></li><li><a href="#step-6"><span>6</span>Say how much your own order counts</a></li><li><a href="#step-7"><span>7</span>Effects, transitions, and a pattern</a></li><li><a href="#step-8"><span>8</span>Ask, and read the answer</a></li><li><a href="#step-9"><span>9</span>Draw the pace, and cut again</a></li><li><a href="#step-10"><span>10</span>Keep what you like, swap what you do not</a></li><li><a href="#step-11"><span>11</span>Make a clip for a word that has no picture</a></li><li><a href="#step-12"><span>12</span>Render</a></li></ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A song, and some clips. <a href="usage-video-make.html">Making clips</a> shows how they come about; videos from your disk are just as welcome.</li>
+              <li>A text AI set up in Settings. For the words of the song, also a service that listens. For a new clip, something that makes video.</li>
+              <li>A Videos folder, set in Settings › Storage &amp; folders, for the finished file.</li>
+              <li>Some of this is newer than version 5.4.0, which macOS and Linux still have: keywords that are always set, clip length and the From Clips window are so far in the Windows version only.</li>
+              <li>The screens come from the app itself with demo clips. The AI answers in them are examples.</li>
+            </ul>
+          </aside>
+
+<section class="step" id="step-1" aria-labelledby="s1">
+<header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Put the song in</h2></header>
+<p>Make a cut first: on the Video page, <span class="ui">Start</span>, then <span class="ui">New cut</span>. A name, a shape, done. <a href="usage-video-editor.html#step-1">The cut editor</a> has the details.</p>
+<p>The song goes in next. Select nothing, open the <span class="ui">Song</span> tab on the right and press <span class="ui">From Songs</span> for a song you made in the app, or <span class="ui">Choose a song…</span> for a file. The app measures the tempo and lays a grid of beats over the timeline.</p>
+<p>A cut that follows the words also needs to know when each word is sung. Open the <span class="ui">Lyrics</span> tab and press <span class="ui">Listen to the song</span>. It sends the song to the speech-to-text service from your Settings, on your key, so it costs what that service charges. It runs when you press it and not before. The answer is the lyrics line by line with their times, and the parts of the song: verse, chorus, whatever the written lyrics call them.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/02-listen.webp"><img src="assets/usage/ai-cut/02-listen.webp" width="1800" height="1125" alt="The Lyrics tab of the inspector with the text The song has lyrics, but nobody has listened to when each word is sung, and the buttons Listen to the song and Other lyrics" loading="lazy" decoding="async" /></a><figcaption>The song has lyrics, but nobody has listened yet. One button.</figcaption></figure><aside class="callout"><p><span class="runin">A file instead of a song?</span> Then <span class="ui">Choose the lyrics</span> says whose lyrics are sung in it, or <span class="ui">Write down the lyrics</span> takes you to write them. No lyrics at all is fine too: you still get the beats and the energy of the song, only no words.</p></aside><aside class="callout"><p><span class="runin">Too little heard?</span> If the service recognises only a small part of the words, the app sets nothing. That usually means the wrong song, or lyrics that are not what is sung. A chorus sung three times has to be written three times.</p></aside>
+</section>
+
+<section class="step" id="step-2" aria-labelledby="s2">
+<header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Bring in the clips</h2></header>
+<p><span class="ui">Add files</span> takes videos, pictures and sound from your disk. <span class="ui">From Clips</span> opens the videos you made: <span class="ui">Search name or prompt</span>, <span class="ui">Sort</span>, move the mouse across a picture to look through it, and click in the order you want them. <span class="ui">Add to pool</span> puts them in the list on the left.</p>
+<p>Then decide whether the AI may use all of them. <span class="ui">Make a new version</span> works with the clips on the timeline you see, plus any you have marked in the pool. For a first try, drag everything you like onto a video track, in any order. It will be reshuffled anyway.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/03-from-clips.webp"><img src="assets/usage/ai-cut/03-from-clips.webp" width="1800" height="1125" alt="The From Clips window with a search field, sort and filter menus, a wall of video pictures, two of them numbered, a large preview on the right and the button Add 2 to pool" loading="lazy" decoding="async" /></a><figcaption>From Clips: the number on a clip is the order you picked it in (demo clips).</figcaption></figure>
+</section>
+
+<section class="step" id="step-3" aria-labelledby="s3">
+<header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Prepare the clips that matter</h2></header>
+<p>This step can wait for your second attempt. It is still the one that turns a lucky cut into a good one. Double-click a clip in the pool and it opens on its own.</p>
+<p>Pull the ends in so only the good part stays. <span class="ui">Find scenes</span> marks where the picture changes, <span class="ui">Leave this scene out</span> drops one. Give the clip <span class="ui">Keywords</span> that say what happens in it: a turn, a kneeling, a lamp. <span class="ui">Suggest keywords</span> lets a vision model have a first look, and you correct it.</p>
+<p>Is there a moment that should meet the music, a head turning or a door shutting? Stop there and press <span class="ui">Lands on the beat</span>. And if a zoom should go somewhere in particular, <span class="ui">New area</span> draws a circle round it. An area named after a sung word gets the zoom when that word is sung.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/04-prepare.webp"><img src="assets/usage/ai-cut/04-prepare.webp" width="1800" height="1125" alt="The clip view of roses_turn with two scenes under the picture, keywords for the whole clip and for each scene, Frame in this cut, At most 2 times and the button Lands on the beat" loading="lazy" decoding="async" /></a><figcaption>One clip, two scenes, keywords for each, and the frame that lands on the beat.</figcaption></figure>
+</section>
+
+<section class="step" id="step-4" aria-labelledby="s4">
+<header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Say which words and parts count</h2></header>
+<p>In the <span class="ui">Lyrics</span> tab, <span class="ui">Always</span> holds the words that must be on the picture every time they are sung. Press <span class="ui">Add a word</span>, or take one from <span class="ui">Most sung</span>. Drag over several words and they are one keyword: "she kneels" stays together. A keyword is a cut at the moment it is sung, with a clip of its own if one fits. Yellow words have a picture, outlined ones have none yet.</p>
+<p>Where nobody sings, the parts of the song take keywords instead. In the <span class="ui">Song</span> tab each part has a card with <span class="ui">Add a word</span>; clips with that word go into that part.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/05-words.webp"><img src="assets/usage/ai-cut/05-words.webp" width="1800" height="1125" alt="The Lyrics tab with the lists Always and Most sung, the lyrics with yellow keywords including she kneels, and the buttons Pick the words and Put the lyrics on the Text track" loading="lazy" decoding="async" /></a><figcaption>Always on the left of the question: what must not be missed.</figcaption></figure>
+</section>
+
+<section class="step" id="step-5" aria-labelledby="s5">
+<header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Choose the kind of video</h2></header>
+<p>Press <span class="ui">Ask the AI for a cut</span>. For a first try, three things matter: the <span class="ui">Kind of video</span>, the <span class="ui">Length</span>, and the AI under <span class="ui">Cut by</span>. Everything else has a sensible start.</p>
+<p><span class="ui">Power</span> cuts on energy and drops, with hits, zooms and a black beat before the drop. <span class="ui">Emotional</span> uses long pictures and soft joins. <span class="ui">Instrumental</span> flows and mirrors. <span class="ui">Dance</span> works with a repeating pattern and a few clips that come back often. <span class="ui">Story</span> follows the parts of the song and a voice, keeps your order and uses each clip at most once. A kind is a start and not a cage: change anything afterwards, and one Undo takes the whole kind back.</p>
+<p><span class="ui">Clip length</span> stops the nervous cutting: <span class="ui">Min. N seconds</span>, either <span class="ui">Mostly</span> (shorter where the song is loud or a keyword needs it) or <span class="ui">Always</span>.</p>
+<p><span class="ui">Length</span> is the whole song, one part of it, or a time you type. <span class="ui">Wish</span> takes a sentence such as "slow start, fast chorus".</p>
+<figure class="shot"><a href="assets/usage/ai-cut/06-question.webp"><img src="assets/usage/ai-cut/06-question.webp" width="1800" height="1125" alt="The question to the AI with Kind of video on Power, the rows Cut on, Your clips and May use, the opened list of transitions, zooms, keywords and moments, and the button Make a new version" loading="lazy" decoding="async" /></a><figcaption>Power, with Choose each one open. You never have to open it.</figcaption></figure>
+</section>
+
+<section class="step" id="step-6" aria-labelledby="s6">
+<header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Say how much your own order counts</h2></header>
+<p>The row <span class="ui">Your clips</span> has two dials, <span class="ui">Keywords</span> and <span class="ui">Order in the pool</span>. Each goes <span class="ui">Ignore</span>, <span class="ui">A hint</span>, <span class="ui">Mostly</span>, <span class="ui">Always</span>. Ignore: the AI is not told. A hint: it is told and may forget. Mostly and Always: it is told, and the app corrects the answer afterwards. <span class="ui">Each clip</span> stops one favourite from appearing nine times.</p>
+<p>If your clips cannot fill the song under that limit, a yellow line says so before you ask. Raise the limit or add clips.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/07-your-clips.webp"><img src="assets/usage/ai-cut/07-your-clips.webp" width="1800" height="1125" alt="The row Your clips with Keywords on Mostly, Order in the pool on A hint and Each clip at most 3 times, and a yellow line saying the clips will fill only part of the song" loading="lazy" decoding="async" /></a><figcaption>The yellow line does the arithmetic so you do not have to.</figcaption></figure>
+</section>
+
+<section class="step" id="step-7" aria-labelledby="s7">
+<header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Effects, transitions, and a pattern</h2></header>
+<p><span class="ui">May use</span> is the box the AI may take from: <span class="ui">Transitions</span>, <span class="ui">Slow zooms</span>, <span class="ui">Speed</span>, <span class="ui">Dynamic</span>, <span class="ui">Power</span>, <span class="ui">Emotion</span> and <span class="ui">Keywords as text</span>. Switch a group off and it cannot appear. <span class="ui">Choose each one</span> opens the whole list, and also decides what happens before a drop, on it, after a sung line and at the very end.</p>
+<p>With <span class="ui">Pattern</span> in the row <span class="ui">Cut on</span>, the order repeats for every bar or every two bars: A, B, A, C, where each letter is a clip. Leave a cell empty and the picture stands.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/08-pattern.webp"><img src="assets/usage/ai-cut/08-pattern.webp" width="1800" height="1125" alt="The question on Dance with the row Pattern, cells A, B, A and C, repeats every bar, in the whole song" loading="lazy" decoding="async" /></a><figcaption>Dance with its own pattern. The letters are clips taking turns.</figcaption></figure>
+</section>
+
+<section class="step" id="step-8" aria-labelledby="s8">
+<header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Ask, and read the answer</h2></header>
+<p><span class="ui">Show what will be sent</span> shows every word before it goes. It is text only, unless you switch on <span class="ui">Poster frames</span>. Then press <span class="ui">Make a new version</span>. The AI is the one you chose, so it costs whatever that service charges, and nothing if it runs on your own PC.</p>
+<p>The answer comes as a new tab beside <span class="ui">Original</span>, such as AI 1. <span class="ui">Original</span> is yours and stays as it was. Ask as often as you like; <span class="ui">Delete version</span> clears the ones you do not want. The line above the editor says what the version was made from, with <span class="ui">Show what was sent</span>.</p>
+<p>No answer, or a message instead of a cut? Read the message. Often the key is missing, or the answer was too long for the model; pick another under <span class="ui">Cut by</span>, or a shorter <span class="ui">Length</span>.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/01-result.webp"><img src="assets/usage/ai-cut/01-result.webp" width="1800" height="1125" alt="A cut with the tabs Original, AI 1 Beats and AI 2 Energy, drops; 62 pieces from Original, with Show what was sent, Put Chorus into Original and Refine this cut" loading="lazy" decoding="async" /></a><figcaption>A version beside Original (example answers).</figcaption></figure>
+</section>
+
+<section class="step" id="step-9" aria-labelledby="s9">
+<header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Draw the pace, and cut again</h2></header>
+<p>Press <span class="ui">Curves</span> above the tracks. Three lines lie over the song: <span class="ui">Cuts</span>, <span class="ui">Transitions</span> and <span class="ui">Effects</span>. Pull one up where it may get busy, down where it should breathe. The song itself is where they start.</p>
+<p>Then <span class="ui">Cut again along the curves</span> in the <span class="ui">Cut</span> tab makes a new version with the same clips in the same order. No AI, no cost, no waiting. It is the fastest way to calm a frantic chorus.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/09-curves.webp"><img src="assets/usage/ai-cut/09-curves.webp" width="1800" height="1125" alt="Three curves for Cuts, Transitions and Effects over the whole song, with Louder, Calmer, All from the song and Cut again along the curves on the right" loading="lazy" decoding="async" /></a><figcaption>Calm verses, busy chorus.</figcaption></figure>
+</section>
+
+<section class="step" id="step-10" aria-labelledby="s10">
+<header class="step-h"><span class="step-n" aria-hidden="true">10</span><h2 id="s10">Keep what you like, swap what you do not</h2></header>
+<p>Watch the version from start to end. A piece you love: right-click it and choose <span class="ui">Keep this piece</span>, or press <kbd>Shift</kbd>+<kbd>K</kbd>. It gets a green <span class="ui">Keep</span>, and the next answer goes round it.</p>
+<p>Then press <span class="ui">Refine this cut</span>, write what should change under <span class="ui">Wish</span> and press <span class="ui">Make a new version</span>. Or take one part only: click the chorus on the ruler and press <span class="ui">Put Chorus into Original</span>.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/10-keep.webp"><img src="assets/usage/ai-cut/10-keep.webp" width="1800" height="1125" alt="Three pieces on the video track marked Keep, and the tick Keep this piece in the inspector of a selected clip" loading="lazy" decoding="async" /></a><figcaption>Three pieces kept. The next cut leaves them alone (example answers).</figcaption></figure><p>Right moment, wrong clip: right-click and choose <span class="ui">Other clips for this spot…</span>. Clips whose keywords fit come first. Each one plays in that place with the music, and <span class="ui">Use this clip</span> swaps it in.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/11-other-clips.webp"><img src="assets/usage/ai-cut/11-other-clips.webp" width="1800" height="1125" alt="The column Other clips for this spot with a list of clips, those fitting the word gold first and one greyed as too short, and the buttons Use this clip and Pick any clip" loading="lazy" decoding="async" /></a><figcaption>Seven others for four seconds. One is too short and says so.</figcaption></figure>
+</section>
+
+<section class="step" id="step-11" aria-labelledby="s11">
+<header class="step-h"><span class="step-n" aria-hidden="true">11</span><h2 id="s11">Make a clip for a word that has no picture</h2></header>
+<p>A word with an outline is sung and has nothing to show. In the <span class="ui">Lyrics</span> tab choose it, open <span class="ui">Picture</span> and press <span class="ui">Make a clip…</span>. Pick the picture to start from, write what happens or press <span class="ui">Write it with AI</span>, choose the model and length, and press <span class="ui">Make this clip</span>. The window says what it costs before you press. <span class="ui">Only the picture, with a move</span> is the free way out.</p>
+<p>Making the clip needs something that makes video. When it is finished, ask for a new version and the word has its clip.</p>
+<figure class="shot"><a href="assets/usage/ai-cut/12-make-clip.webp"><img src="assets/usage/ai-cut/12-make-clip.webp" width="1800" height="1125" alt="The window Make a clip for breathe with a start picture to choose, a text field with the sung line, Model, Length, Keywords and the buttons Cancel, Only the picture, with a move and Make this clip" loading="lazy" decoding="async" /></a><figcaption>The word breathe gets a clip. The picture before it is the start.</figcaption></figure>
+</section>
+
+<section class="step" id="step-12" aria-labelledby="s12">
+<header class="step-h"><span class="step-n" aria-hidden="true">12</span><h2 id="s12">Render</h2></header>
+<p>Press <span class="ui">Render video</span> at the top right. Choose a <span class="ui">Shape</span>, check <span class="ui">Where the file goes</span>, and press <span class="ui">Render video</span> in the window. The result is an mp4 in your Videos folder, listed in <span class="ui">Clips</span>. <a href="usage-video-editor.html#step-13">The render window</a> is explained in the cut editor article.</p>
+<p>Then watch it. Once. Then go back to step 10, because you will want to.</p>
+</section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-video-editor.html"><span class="lab">Before this</span><b>The cut editor</b></a>
+            <a class="nx" href="usage-storyboard.html"><span class="lab">Next</span><b>Storyboard</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script>document.documentElement.classList.add('js')</script>
   <title>Getting models: checkpoints and LoRAs — Octarine</title>
-  <meta name="description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, and keep each model's details. With a narrated film." />
+  <meta name="description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, keep each model's details, or train a LoRA of your own. With a narrated film." />
   <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Octarine" />
   <meta property="og:title" content="Getting models: checkpoints and LoRAs" />
-  <meta property="og:description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, and keep each model's details. With a narrated film." />
+  <meta property="og:description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, keep each model's details, or train a LoRA of your own. With a narrated film." />
   <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Getting models: checkpoints and LoRAs" />
-  <meta name="twitter:description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, and keep each model's details. With a narrated film." />
+  <meta name="twitter:description" content="Find and download checkpoints and LoRAs from Civitai inside Octarine, bring files from Hugging Face, keep each model's details, or train a LoRA of your own. With a narrated film." />
   <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <!-- /site:head -->
   <meta name="theme-color" content="#dcd3bf" />
@@ -114,11 +114,11 @@
   <main>
     <section class="u-hero" aria-labelledby="a-h">
       <div class="u-hero-in">
-        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 3 of 5</p>
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 3 of 6</p>
         <h1 id="a-h">Getting models</h1>
         <p class="u-dek">Checkpoints and LoRAs, with what they need to know.</p>
-        <p class="u-lede">A checkpoint is the model that draws; a LoRA teaches it one more thing, a style or a face. Octarine finds both on Civitai without leaving the app, fetches them from Civitai and Hugging Face pages through its own browser extension, takes files you bring, and keeps with each one what a render needs from it. Nine steps.</p>
-        <ul class="u-meta"><li>9 steps</li><li>About 10 minutes, plus the download</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
+        <p class="u-lede">A checkpoint is the model that draws; a LoRA teaches it one more thing, a style or a face. Octarine finds both on Civitai without leaving the app, fetches them from Civitai and Hugging Face pages through its own browser extension, takes files you bring, and keeps with each one what a render needs from it. If the LoRA you want does not exist, it helps you train one. Ten steps.</p>
+        <ul class="u-meta"><li>10 steps</li><li>About 10 minutes, plus the download</li><li>Film <span data-film-len>1:15</span>, narrated</li></ul>
         <figure class="u-film">
           <div class="mat"><div class="yt" data-film="models" role="group" aria-label="The film" aria-describedby="film-text"><img src="assets/usage/models/poster.jpg" alt="The film: Getting models" width="1920" height="1080" /><button class="yt-play" type="button" hidden><span class="pf-dot" aria-hidden="true"></span>Play the film</button><p class="yt-soon">The film is coming soon — the steps below say the same.</p></div></div>
           <figcaption><i>From the search to a model that is ready to render.</i><span class="silent">Narrated. Every word is in the text below.</span></figcaption>
@@ -156,6 +156,7 @@
             <li><a href="#step-7"><span>7</span>Keys, if you want them</a></li>
             <li><a href="#step-8"><span>8</span>A checkpoint's details</a></li>
             <li><a href="#step-9"><span>9</span>A LoRA's details</a></li>
+            <li><a href="#step-10"><span>10</span>Or train a LoRA yourself</a></li>
           </ol>
         </nav>
 
@@ -224,9 +225,22 @@
             <p>From here the model is ready: pick the checkpoint in a job's <span class="ui">05 Machine</span>, as in <a href="usage-first-render.html">Your first render</a>, and switch the LoRA on in the job.</p>
           </section>
 
+          <section class="step" id="step-10" aria-labelledby="s10">
+            <header class="step-h"><span class="step-n" aria-hidden="true">10</span><h2 id="s10">Or train a LoRA yourself<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2></header>
+            <p><span class="ui">Train a LoRA</span> sits at a character's reference pictures and in her models table. For a style, an outfit, a thing or a pose, select two or more pictures in <a href="usage-images.html#step-5">Images</a> and find it in the bar at the bottom.</p>
+            <p>The window lists what a training needs, with a reason per line, for the base model you work with. <span class="ui">Look through my pictures</span> searches your library, first for free on your PC, then with one AI call per picture it wants to look at closely. Per line, <span class="ui">Render</span> makes what is missing with a job of that model, <span class="ui">Find</span> searches for that line only, and <span class="ui">Pick myself</span> opens Images.</p>
+            <figure class="shot"><a href="assets/usage/models/13-train-needs.webp"><img src="assets/usage/models/13-train-needs.webp" width="1920" height="1200" alt="Train a LoRA of Iris for Anima: she needs about 18 pictures in four rows, each with Render, Find and Pick myself, and below Render all 18 and Look through my pictures" loading="lazy" decoding="async" /></a><figcaption>What Iris needs, before anything is chosen. Demo data.</figcaption></figure>
+            <p>What the AI leaves out has its reason under it, and a click takes it in anyway. In <span class="ui">Pick myself</span> it only looks when you press <span class="ui">Check</span>. <span class="ui">Crop</span> cuts one person out of a picture of two; the picture in your library stays as it is.</p>
+            <figure class="shot"><a href="assets/shots/new/lora-crop.webp"><img src="assets/shots/new/lora-crop.webp" width="1920" height="1200" alt="Crop for Her face, close up: a frame around one of two women in a picture, with the note that the part is small and a larger picture teaches more" loading="lazy" decoding="async" /></a><figcaption>A small crop is allowed. It is also mentioned.</figcaption></figure>
+            <p><span class="ui">Train the LoRA</span> does the rest: captions, the trainer's setup the first time, room on the graphics card, the training, then test pictures of the last versions. You can close the window; the run is on the Queue page and in Activity. <span class="ui">Stop</span> keeps the last saved step, and <span class="ui">Go on</span> takes it up there.</p>
+            <p>At the end the best version is on the character, or in the library for everything else. <span class="ui">Use this</span> under another one swaps it. A style is also shown without the LoRA, so you can see what it adds.</p>
+            <figure class="shot"><a href="assets/usage/models/14-train-style.webp"><img src="assets/usage/models/14-train-style.webp" width="1920" height="1200" alt="A trained style compared: two prompts rendered without the LoRA and with two versions of it, the chosen one marked" loading="lazy" decoding="async" /></a><figcaption>A style, with and without its LoRA. Demo data.</figcaption></figure>
+            <aside class="callout warn"><p><span class="runin">What it needs.</span> An Nvidia graphics card on Windows and Linux, about 5 GB of free space, and a ComfyUI the app started itself. If you started ComfyUI outside the app, the run asks you to close it and then goes on. How long it takes depends on your card.</p></aside>
+          </section>
+
           <nav class="u-end" aria-label="More articles">
             <a class="prev" href="usage-character-settings.html"><span class="lab">Before this</span><b>What the picture shows of her</b></a>
-            <a class="nx" href="usage-draft-to-final.html"><span class="lab">Next</span><b>From Draft to final</b></a>
+            <a class="nx" href="usage-lora.html"><span class="lab">Next</span><b>Train a LoRA</b></a>
           </nav>
         </div>
       </div>

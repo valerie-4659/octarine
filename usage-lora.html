@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Train a LoRA — Octarine</title>
+  <meta name="description" content="Teach your model a character, a style, an outfit, a thing or a pose on your own PC, from picking the pictures to the best version in use." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-lora.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-lora.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Train a LoRA" />
+  <meta property="og:description" content="Teach your model a character, a style, an outfit, a thing or a pose on your own PC, from picking the pictures to the best version in use." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Train a LoRA" />
+  <meta name="twitter:description" content="Teach your model a character, a style, an outfit, a thing or a pose on your own PC, from picking the pictures to the best version in use." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    /* Tables on the usage pages: hairline rules, no fills. Scoped to .u-table; scrolls in its own box on a phone. */
+    .u-table-wrap { margin: 1.3rem 0 1.6rem; overflow-x: auto; -webkit-overflow-scrolling: touch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .u-table-wrap:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .u-table { border-collapse: collapse; width: 100%; min-width: 42rem; font-family: var(--display); font-size: .88rem; line-height: 1.4; text-align: left; }
+    .u-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .u-table th, .u-table td { padding: .55rem .8rem .55rem 0; vertical-align: top; border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table thead th { font-size: .72rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--ink); white-space: nowrap; }
+    .u-table tbody th { font-weight: 600; color: var(--ink); white-space: normal; min-width: 7.5rem; }
+    .u-table tbody th[rowspan] { border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table td:last-child { padding-right: 0; }
+    .u-table tr.own th, .u-table tr.own td { color: var(--ink-2); }
+    .u-table tr:last-child th, .u-table tr:last-child td { border-bottom: 0; }
+    /* a step number with two digits needs its room on a phone */
+    @media (max-width: 640px) { #step-10 .step-h, #step-11 .step-h { grid-template-columns: 3rem minmax(0, 1fr); } #step-10 .step-n, #step-11 .step-n { font-size: 2.1rem; } }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Go further, 4 of 6</p>
+        <h1 id="a-h">Train a LoRA <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">Teach the model one person, one look or one thing, on your own PC.</p>
+        <p class="u-lede">A LoRA is a small add-on that teaches an image model something it did not know: the face of your character, a style, an outfit, a thing, a pose. Octarine walks you through it. It says which pictures it needs, helps you find them, tells you which ones are weak, trains on your own PC and shows you the last versions side by side. You pick one. Then it is in use.</p>
+        <ul class="u-meta"><li>11 steps</li></ul>
+        <figure class="shot"><a href="assets/usage/lora/11-beststyle.webp"><img src="assets/usage/lora/11-beststyle.webp" width="1800" height="1125" alt="The result of a style training: Painted light is ready for Anima, two test pictures without the LoRA, with step 1500 marked In your library and with step 2000 with Use this" decoding="async" /></a><figcaption>A style, compared with and without (example pictures).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Where you start</a></li>
+            <li><a href="#step-2"><span>2</span>What it needs from you</a></li>
+            <li><a href="#step-3"><span>3</span>Find the pictures</a></li>
+            <li><a href="#step-4"><span>4</span>Pick them yourself</a></li>
+            <li><a href="#step-5"><span>5</span>The weak ones</a></li>
+            <li><a href="#step-6"><span>6</span>Crop</a></li>
+            <li><a href="#step-7"><span>7</span>Start</a></li>
+            <li><a href="#step-8"><span>8</span>While it trains</a></li>
+            <li><a href="#step-9"><span>9</span>If it stops</a></li>
+            <li><a href="#step-10"><span>10</span>Compare</a></li>
+            <li><a href="#step-11"><span>11</span>Use it</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>An Nvidia graphics card on Windows or Linux. On a Mac the trainer calls its support experimental.</li>
+              <li>Git on the PC (git-scm.com), about 5 GB of free disk space, and an internet connection the first time, when the trainer is set up.</li>
+              <li>A ComfyUI for renders and the test pictures. It has to be closed while the training runs; step 8 explains.</li>
+              <li>A text service that can see pictures, set up under Settings, Services &amp; keys, for checking and describing them. What a question costs is settled with that service.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Start at the character, or at the pictures</h2></header>
+            <p>There are two doors.</p>
+            <ul>
+              <li><b>A character:</b> open her page and press <span class="ui">Train a LoRA</span> under <span class="ui">Reference images</span>, or in the table of her models.</li>
+              <li><b>A style, outfit, thing or pose:</b> go to <span class="ui">Images</span> under <b>PICTURES</b>, tick two or more pictures that share what you want, and press <span class="ui">Train a LoRA</span> in the bar.</li>
+            </ul>
+            <p>For the second door the window asks what it should learn: <span class="ui">The style</span>, <span class="ui">The outfit</span>, <span class="ui">The thing</span> or <span class="ui">The pose</span>. Give it a <span class="ui">Name</span>, write <span class="ui">The look</span> or press <span class="ui">Describe the look (1 AI call)</span>, and go on with <span class="ui">Look through my pictures</span>.</p>
+            <figure class="shot"><a href="assets/usage/lora/05-style.webp"><img src="assets/usage/lora/05-style.webp" width="1800" height="1125" alt="Train a LoRA from 3 pictures: three landscape paintings, It should learn with The style picked, the name Painted light and a few lines under The look" loading="lazy" decoding="async" /></a><figcaption>A style from three pictures. It will ask for more.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Read what it asks for, and check the model</h2></header>
+            <p>The window states what it needs. A character needs about 18 pictures: her face close up, from the waist up, full length, and from the side and behind. A style needs about 25 pictures of very different things. Outfit, thing and pose need about 18. Twelve good ones are enough to train (18 for a style).</p>
+            <p>At the top stands the base model, <i>For Anima</i>, taken from the job you changed last. <span class="ui">Change model</span> picks another. <span class="ui">Settings</span> shows the trigger word (one rare word that calls it up in a prompt), and <span class="ui">Quick</span>, <span class="ui">Standard</span> or <span class="ui">Thorough</span>. Leave <span class="ui">Standard</span> if you have no opinion yet.</p>
+            <figure class="shot"><a href="assets/usage/lora/01-needs.webp"><img src="assets/usage/lora/01-needs.webp" width="1800" height="1125" alt="Train a LoRA of Iris for Anima: it needs about 18 pictures in four lines, close up, from the waist up, full length, side and behind, each with Render, Find and Pick myself, and Look through my pictures at the bottom" loading="lazy" decoding="async" /></a><figcaption>Four lines, four kinds of picture.</figcaption></figure>
+            <figure class="shot"><a href="assets/usage/lora/06-settings.webp"><img src="assets/usage/lora/06-settings.webp" width="1800" height="1125" alt="Settings for Iris: the trainer ai-toolkit is ready, Base model Anima, Train on, Trigger word iris_ch and Training with Quick, Standard and Thorough" loading="lazy" decoding="async" /></a><figcaption>The settings. You can leave them alone.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Let it find the pictures, or render them</h2></header>
+            <p><span class="ui">Look through my pictures</span> searches your own library for free on your PC, then lets the AI check the best ones, one call per picture. Or go line by line: <span class="ui">Render 5</span> renders with a job of yours for that base model, <span class="ui">Find</span> searches, and you can drop a whole folder on the window.</p>
+            <p>In the pictures view the suggestions are marked already. Click a tile to take it in or out. Under a picture it says why it was left, such as <i>Eyes closed</i> or <i>Hat shades her eyes</i>. <span class="ui">More like my picks</span> and <span class="ui">Show more</span> look further. <span class="ui">Next: From the waist up</span> goes on, <span class="ui">Use all picks</span> takes the lot.</p>
+            <figure class="shot"><a href="assets/usage/lora/02-choose.webp"><img src="assets/usage/lora/02-choose.webp" width="1800" height="1125" alt="Pictures for Iris: five close-ups marked on top, five others below with their reasons such as Twice the same, Eyes closed and Two people" loading="lazy" decoding="async" /></a><figcaption>Five marked, five left out, each with a reason (example answers).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Or pick them yourself</h2></header>
+            <p><span class="ui">Pick myself</span> opens your pictures with a list of the lines on the right. Click the pictures you want. For each pick the AI says <span class="ui">Good</span> or what is wrong, with advice. Then <span class="ui">Add 3 pictures</span>, or however many you took. Nothing goes into the training before you add it, and a weak pick is still taken if you insist. The AI only advises.</p>
+            <figure class="shot"><a href="assets/usage/lora/03-pick.webp"><img src="assets/usage/lora/03-pick.webp" width="1800" height="1125" alt="Pick pictures for Iris: a grid of pictures with three ticked and, on the right, the line counts and a verdict for each pick: Good for Full length, Hat shades her eyes and Two people, each with Crop and Remove" loading="lazy" decoding="async" /></a><figcaption>Three picks, three verdicts (example answers).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Look at what is weak</h2></header>
+            <p>A weak picture gets an orange frame and one sentence on why. <span class="ui">Render again</span> makes a new one, <span class="ui">Use it</span> keeps it anyway, <span class="ui">Pick myself</span> replaces it by hand. A line with enough says <span class="ui">Enough</span>. A picture used twice and one with a second person are flagged too.</p>
+            <figure class="shot"><a href="assets/usage/lora/04-weak.webp"><img src="assets/usage/lora/04-weak.webp" width="1800" height="1125" alt="Train a LoRA of Iris: 17 pictures in four lines, one close-up framed in orange because the hat shades her eyes, with Render again, Use it and Pick myself, the other lines marked Enough, and Train the LoRA at the bottom" loading="lazy" decoding="async" /></a><figcaption>One picture to sort out. The hat had a good run.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Crop instead of throwing away</h2></header>
+            <p>Two people, or a lot of empty street? Press <span class="ui">Crop</span> on the picture. Draw the part you want and press <span class="ui">Use this part</span>. It says when the part is small; a larger picture teaches more. Your original stays as it is.</p>
+            <figure class="shot"><a href="assets/shots/new/lora-crop.webp"><img src="assets/shots/new/lora-crop.webp" width="1920" height="1200" alt="The Crop window for a line of the list, with a free frame over one picture and the buttons Use this part and Cancel" loading="lazy" decoding="async" /></a><figcaption>Cut out the person you mean.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Start the training</h2></header>
+            <p>Press <span class="ui">Train the LoRA</span>, or <span class="ui">Train with these 17</span> if you have fewer than planned. The window shows its steps: Pictures, Captions (the AI describes each one), Training and Test. The first time, <i>Trainer</i> comes before Training while it is installed. It brings its own Python and is several gigabytes, and it leaves your ComfyUI alone. You can close the window; the work goes on. <span class="ui">Stop</span> stops it.</p>
+            <figure class="shot"><a href="assets/usage/lora/07-run.webp"><img src="assets/usage/lora/07-run.webp" width="1800" height="1125" alt="Training Iris for Anima: Pictures and Captions done, Training at step 640 of 2000 with 41 minutes left, Test waiting, and Stop" loading="lazy" decoding="async" /></a><figcaption>Step 640 of 2000, with a guess at the time left.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Know what happens to ComfyUI</h2></header>
+            <p>Training needs the whole graphics card. So it waits for renders that are running, then closes ComfyUI: <i>Waits for 2 renders, then closes ComfyUI</i>. New renders for this PC wait in the queue until the training is done. Other machines go on as usual.</p>
+            <p>If you started ComfyUI outside the app, the app cannot close it. It asks you to, and goes on by itself. The training also shows on the <span class="ui">Queue</span> page and in <span class="ui">Activity</span>.</p>
+            <figure class="shot"><a href="assets/usage/lora/08-outside.webp"><img src="assets/usage/lora/08-outside.webp" width="1800" height="1125" alt="The training window says: ComfyUI was started outside this app. Close it, then the training starts by itself" loading="lazy" decoding="async" /></a><figcaption>Close it, and it goes on.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">Go on after an interruption</h2></header>
+            <p>If the app was closed, you pressed <span class="ui">Stop</span> or the disk ran full, the window says so and offers <span class="ui">Go on from step 750</span>, or <span class="ui">Start again</span> if there is nothing saved. After you closed the app, it waits for your click before it starts again.</p>
+            <p>If the graphics memory runs full, it tries twice more with smaller pictures by itself. If that is not enough, it asks you to close other programs.</p>
+            <figure class="shot"><a href="assets/usage/lora/09-closed.webp"><img src="assets/usage/lora/09-closed.webp" width="1800" height="1125" alt="The training window says Stopped when the app was closed, with Go on from step 750 and Train again" loading="lazy" decoding="async" /></a><figcaption>It remembers where it was.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-10" aria-labelledby="s10">
+            <header class="step-h"><span class="step-n" aria-hidden="true">10</span><h2 id="s10">Compare the last versions</h2></header>
+            <p>When it is done, the app renders the last versions with one prompt and lets the AI pick the best. The window says why in a sentence. Each version has its step number; the one in use says <span class="ui">On Iris</span>, or <span class="ui">In your library</span>. <span class="ui">Use this</span> swaps in another. For a style you also see the test without the LoRA.</p>
+            <p>If you have no job for that base model, there is nothing to test with, and the last version is used.</p>
+            <figure class="shot"><a href="assets/usage/lora/10-best.webp"><img src="assets/usage/lora/10-best.webp" width="1800" height="1125" alt="Iris has her LoRA for Anima: four versions at steps 1250, 1500, 1750 and 2000, step 1500 marked On Iris, the others with Use this, and Train again and Render with her" loading="lazy" decoding="async" /></a><figcaption>Later is not always better. The green coat insisted (example answer).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-11" aria-labelledby="s11">
+            <header class="step-h"><span class="step-n" aria-hidden="true">11</span><h2 id="s11">Use it in a render</h2></header>
+            <p>Press <span class="ui">Render with her</span> (or <span class="ui">Render with it</span>). It opens a job of yours in the Builder with her, or with the LoRA, in place. The file is in your LoRA folder, in the folder for its base model, and in the Model Library with its trigger word. A character&#8217;s LoRA sits on her, so picking her brings it along.</p>
+            <p>Not quite right? <span class="ui">Train again</span>, with better pictures. The pictures are usually the problem. The model is rarely sorry.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-models.html"><span class="lab">Before this</span><b>Getting models: checkpoints and LoRAs</b></a>
+            <a class="nx" href="usage-draft-to-final.html"><span class="lab">Next</span><b>From Draft to final</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

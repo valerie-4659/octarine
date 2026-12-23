@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Which way to a video? — Octarine</title>
+  <meta name="description" content="One moving picture, a reel, a music video, a story read aloud: seven ways to a video in Octarine, what each one needs, and which to take." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-video-ways.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-video-ways.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="Which way to a video?" />
+  <meta property="og:description" content="One moving picture, a reel, a music video, a story read aloud: seven ways to a video in Octarine, what each one needs, and which to take." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Which way to a video?" />
+  <meta name="twitter:description" content="One moving picture, a reel, a music video, a story read aloud: seven ways to a video in Octarine, what each one needs, and which to take." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+  <style>
+    /* Tables on the usage pages: hairline rules, no fills. Scoped to .u-table; scrolls in its own box on a phone. */
+    .u-table-wrap { margin: 1.3rem 0 1.6rem; overflow-x: auto; -webkit-overflow-scrolling: touch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .u-table-wrap:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .u-table { border-collapse: collapse; width: 100%; min-width: 42rem; font-family: var(--display); font-size: .88rem; line-height: 1.4; text-align: left; }
+    .u-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .u-table th, .u-table td { padding: .55rem .8rem .55rem 0; vertical-align: top; border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table thead th { font-size: .72rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--ink); white-space: nowrap; }
+    .u-table tbody th { font-weight: 600; color: var(--ink); white-space: normal; min-width: 7.5rem; }
+    .u-table tbody th[rowspan] { border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table td:last-child { padding-right: 0; }
+    .u-table tr.own th, .u-table tr.own td { color: var(--ink-2); }
+    .u-table tr:last-child th, .u-table tr:last-child td { border-bottom: 0; }
+    /* a step number with two digits needs its room on a phone */
+    @media (max-width: 640px) { #step-10 .step-h, #step-11 .step-h, #step-12 .step-h { grid-template-columns: 3rem minmax(0, 1fr); } #step-10 .step-n, #step-11 .step-n, #step-12 .step-n { font-size: 2.1rem; } }
+  </style>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 1 of 7</p>
+        <h1 id="a-h">Which way to a video?</h1>
+        <p class="u-dek">It depends on what you already have.</p>
+        <p class="u-lede">There are seven ways to a video in Octarine, and the shortest takes one picture. This page says which one is yours. The voiceover needs version 5.4.1 and the reel 5.4.3, which so far exists for Windows only.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The ways">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="In this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>The table</a></li>
+            <li><a href="#step-2"><span>2</span>One picture that moves</a></li>
+            <li><a href="#step-3"><span>3</span>Clips, but no plan</a></li>
+            <li><a href="#step-4"><span>4</span>Clips and a song</a></li>
+            <li><a href="#step-5"><span>5</span>An idea, or a song that wants a video</a></li>
+            <li><a href="#step-6"><span>6</span>A story read aloud</a></li>
+            <li><a href="#step-7"><span>7</span>Only still pictures</a></li>
+            <li><a href="#step-8"><span>8</span>And then: the file</a></li>
+          </ol>
+        </nav>
+        <div class="u-main">
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">The table</h2></header>
+            <p>Start with what is already on your disk. That decides more than any setting.</p>
+            <div class="u-table-wrap" role="region" aria-labelledby="way-cap" tabindex="0">
+              <table class="u-table">
+                <caption id="way-cap">What you have, where to start, and what it needs</caption>
+                <thead><tr><th scope="col">You have</th><th scope="col">Start with</th><th scope="col">You need</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">One good picture that should move</th><td><a href="usage-video-make.html">Make a clip</a></td><td>A video model on your ComfyUI, or a service with your key</td></tr>
+                  <tr><th scope="row">Finished clips, no plan</th><td><a href="usage-reel.html">New reel from clips</a></td><td>Your clips</td></tr>
+                  <tr><th scope="row">Clips and a song</th><td><a href="usage-ai-cut.html">Ask the AI for a cut</a></td><td>A text AI; for cuts on the words also a service that listens</td></tr>
+                  <tr><th scope="row">Clips and an opinion</th><td><a href="usage-video-editor.html">The cut editor, by hand</a></td><td>Your clips</td></tr>
+                  <tr><th scope="row">An idea</th><td><a href="usage-storyboard.html">New video project</a></td><td>A text AI, something that makes pictures, something that makes clips</td></tr>
+                  <tr><th scope="row">A story to be read aloud</th><td><a href="usage-voiceover.html">New voiceover</a></td><td>A voice service or your own recording, and something that makes pictures</td></tr>
+                  <tr><th scope="row">Only still pictures</th><td><a href="#step-7">Show the picture</a></td><td>The pictures</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>All ways meet in the same place, the cut editor on <span class="ui">Video</span> › <span class="ui">Edit</span>. So a wrong turn costs you little: what you made stays, and you can go on from there.</p>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">One picture that moves</h2></header>
+            <p>Open <span class="ui">Video</span>, go to <span class="ui">Make</span>, choose a picture and say what should happen in it. The clip is rendered on your own ComfyUI or by a service, and lands in <span class="ui">Clips</span> with its prompt, its model and its seed. That is enough for a loop or a short post.</p>
+            <p><a href="usage-video-make.html">Making clips</a> has the eight steps.</p>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Clips, but no plan</h2></header>
+            <p>You rendered a lot, and some of it is good. In the <span class="ui">Storyboard</span>, press <span class="ui">New reel from clips</span>, look through your videos by moving the mouse across them, and click them in the order you want. A song goes under it if you like.</p>
+            <figure class="shot"><a href="assets/usage/reel/02-from-clips.webp"><img src="assets/usage/reel/02-from-clips.webp" width="1800" height="1125" alt="The window From Clips with rows of videos, four of them numbered in the order they were picked" loading="lazy" decoding="async" /></a><figcaption>Pick in order. The planning is done by then.</figcaption></figure>
+            <p><a href="usage-reel.html">A reel from clips you already have</a> shows it click by click.</p>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Clips and a song</h2></header>
+            <p>Put the clips and the song into a cut and decide who cuts.</p>
+            <ul><li><b>The AI.</b> Choose the <span class="ui">Kind of video</span>: Power, Emotional, Instrumental, Dance or Story. It listens to where the song gets loud and cuts to that. You get a version beside your Original, so asking three times does no harm. <a href="usage-ai-cut.html">Let the AI cut</a>.</li><li><b>You.</b> Trim, split and join on the beat grid, with transitions, titles and colour. <a href="usage-video-editor.html">The cut editor</a>.</li><li><b>Both.</b> Let the AI go first, mark the pieces you like with <span class="ui">Keep this piece</span>, and change the rest by hand.</li></ul>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">An idea, or a song that wants a video</h2></header>
+            <p>Press <span class="ui">New video project</span> in the <span class="ui">Storyboard</span>. Under <span class="ui">What sets the pace</span> choose <span class="ui">A song</span> and you get a music video: scenes along the parts of the song, and cuts on its beats. Choose <span class="ui">Nothing</span> and you set the length yourself. The AI writes scenes and shots, each shot gets a picture, each picture a clip.</p>
+            <figure class="shot"><a href="assets/usage/storyboard/05-plan.webp"><img src="assets/usage/storyboard/05-plan.webp" width="1800" height="1125" alt="The board of a video project: song and scenes on one time line, each scene below as a row of shots" loading="lazy" decoding="async" /></a><figcaption>The long way, but you can see all of it from the start.</figcaption></figure>
+            <p>No song yet? <a href="usage-song-simple.html">Write one first</a>, it takes three steps. Then <a href="usage-storyboard.html">Storyboard</a>, start to finish.</p>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">A story read aloud</h2></header>
+            <p>Under <span class="ui">Audio</span> › <span class="ui">Voiceovers</span> you write the text or paste it, mark its sections, and record it with a voice service or bring your own recording. In a new video project, choose <span class="ui">A voiceover</span> under <span class="ui">What sets the pace</span>: every picture then stands for exactly its part of the text.</p>
+            <p><a href="usage-voiceover.html">A voiceover, and pictures to it</a> goes through it.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Only still pictures</h2></header>
+            <p>You do not have to render a single clip. In a video project, a shot can be set to <span class="ui">Show the picture</span> in the Clips step, standing still or with a slow movement. In the cut editor, <span class="ui">Camera</span> does the same for any picture, and travels between the areas you marked.</p>
+          </section>
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">And then: the file</h2></header>
+            <p>Whatever way you took, the last button is <span class="ui">Render video</span> in the cut editor. It makes one mp4 in the shape of your cut, and lists it in <span class="ui">Clips</span>. What lies on the time line is what you get.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-storage.html"><span class="lab">Before this</span><b>Moving in from Prompting Helper</b></a>
+            <a class="nx" href="usage-video-make.html"><span class="lab">Next</span><b>Making clips</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

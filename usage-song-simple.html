@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A song, when you have no lyrics yet — Octarine</title>
+  <meta name="description" content="No lyrics in your head? Start from pictures or from nothing, pick one of three ideas, change the words by talking, let it sing and save the file." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-song-simple.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-song-simple.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A song, when you have no lyrics yet" />
+  <meta property="og:description" content="No lyrics in your head? Start from pictures or from nothing, pick one of three ideas, change the words by talking, let it sing and save the file." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A song, when you have no lyrics yet" />
+  <meta name="twitter:description" content="No lyrics in your head? Start from pictures or from nothing, pick one of three ideas, change the words by talking, let it sing and save the file." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <style>
+    /* Tables on the usage pages: hairline rules, no fills. Scoped to .u-table; scrolls in its own box on a phone. */
+    .u-table-wrap { margin: 1.3rem 0 1.6rem; overflow-x: auto; -webkit-overflow-scrolling: touch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+    .u-table-wrap:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .u-table { border-collapse: collapse; width: 100%; min-width: 42rem; font-family: var(--display); font-size: .88rem; line-height: 1.4; text-align: left; }
+    .u-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .u-table th, .u-table td { padding: .55rem .8rem .55rem 0; vertical-align: top; border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table thead th { font-size: .72rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid var(--ink); white-space: nowrap; }
+    .u-table tbody th { font-weight: 600; color: var(--ink); white-space: normal; min-width: 7.5rem; }
+    .u-table tbody th[rowspan] { border-bottom: 1px solid rgba(33, 29, 24, .22); }
+    .u-table td:last-child { padding-right: 0; }
+    .u-table tr.own th, .u-table tr.own td { color: var(--ink-2); }
+    .u-table tr:last-child th, .u-table tr:last-child td { border-bottom: 0; }
+    /* a step number with two digits needs its room on a phone */
+    @media (max-width: 640px) { #step-10 .step-h, #step-11 .step-h, #step-12 .step-h { grid-template-columns: 3rem minmax(0, 1fr); } #step-10 .step-n, #step-11 .step-n, #step-12 .step-n { font-size: 2.1rem; } }
+  </style>
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Words and songs, 3 of 4</p>
+        <h1 id="a-h">A song, when you have no lyrics yet <span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h1>
+        <p class="u-dek">From an empty page to a file on your disk, the short way.</p>
+        <p class="u-lede">You do not need a line in your head to start. Give the app a few pictures, one thought or nothing at all, and it offers three ideas. From there you talk until you like it, let somebody sing, and save the file. This is the <span class="ui">Simple</span> side of the song studio: three steps, Write, Takes and Finish. The long way, with tunes, remixes and arranging, has <a href="usage-songs.html">its own article</a>.</p>
+        <ul class="u-meta"><li>12 steps</li></ul>
+        <figure class="shot"><a href="assets/usage/song-simple/00-hero.webp"><img src="assets/usage/song-simple/00-hero.webp" width="1800" height="1125" alt="A song in Simple: the three steps Write, Takes and Finish across the top, About, Sound and Language below, the lyrics shown part by part and the chat with the writing partner beside them" decoding="async" /></a><figcaption>Write, Takes, Finish. The demo lyrics are about two coats and a third one (example answers).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>A new song, in Simple</a></li>
+            <li><a href="#step-2"><span>2</span>Who makes the music</a></li>
+            <li><a href="#step-3"><span>3</span>Pictures, a thought, or nothing</a></li>
+            <li><a href="#step-4"><span>4</span>Three ideas</a></li>
+            <li><a href="#step-5"><span>5</span>Read and change the lyrics</a></li>
+            <li><a href="#step-6"><span>6</span>One line, other ways</a></li>
+            <li><a href="#step-7"><span>7</span>Your own language beside it</a></li>
+            <li><a href="#step-8"><span>8</span>The sound</a></li>
+            <li><a href="#step-9"><span>9</span>A song nobody sings</a></li>
+            <li><a href="#step-10"><span>10</span>Let it sing</a></li>
+            <li><a href="#step-11"><span>11</span>Finish and save</a></li>
+            <li><a href="#step-12"><span>12</span>Where the song goes next</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>A text service set up under Settings, Services &amp; keys, for ideas, lyrics and suggestions. To start from pictures, the model has to be able to see them. Without one, the AI buttons stay off and <span class="ui">Open Settings</span> takes you there.</li>
+              <li>Somebody who can make the music. Step 2 has the list. For the writing alone you need nobody.</li>
+              <li>The start with three ideas and the lyrics shown part by part came in version 5.4.3. So far that exists for Windows only; macOS and Linux are on 5.4.0.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Open a new song and pick Simple</h2></header>
+            <p><span class="ui">Audio</span> is in the sidebar under <b>MAKE</b>. Press <span class="ui">New song</span>. At the top right is a switch, <span class="ui">Simple</span> | <span class="ui">Full</span>. Press <span class="ui">Simple</span>. It is one setting for the whole app, so it stays that way until you change it. It starts on <span class="ui">Full</span>.</p>
+            <p>Nothing is lost by switching. Simple hides the rest of the studio and deletes nothing.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/01-home.webp"><img src="assets/usage/song-simple/01-home.webp" width="1800" height="1125" alt="The Audio page with the Songs tab, five songs as cards and the button New song at the top right" loading="lazy" decoding="async" /></a><figcaption>Every song is a card. <span class="ui">New song</span> is the only button you need today.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Say who makes the music</h2></header>
+            <p>The button at the top, beside the title, says <span class="ui">Choose who makes it</span> or shows the current answers, such as <i>Suno &#183; As it comes &#183; Lyrics</i>. Press it. Three questions open: <span class="ui">Who makes the music?</span>, <span class="ui">How long?</span> and <span class="ui">Does anybody sing?</span>.</p>
+            <div class="u-table-wrap" role="region" aria-labelledby="who-cap" tabindex="0">
+              <table class="u-table">
+                <caption id="who-cap">Who makes the music in Simple, and what each one needs</caption>
+                <thead><tr><th scope="col">Who</th><th scope="col">What it needs</th><th scope="col">Paid or free</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Suno</th><td>Your Suno account and one sign-in in your browser.</td><td>Suno credits for singing, a Suno download for each song you bring in</td></tr>
+                  <tr><th scope="row">ACE-Step 1.5</th><td>Your own ComfyUI with its models, about 20 GB, and at least 12 GB of graphics memory.</td><td>Free on your own PC</td></tr>
+                  <tr><th scope="row">MiniMax Music 3</th><td>Your own ComfyUI with its models, about 14 GB, or your Wavespeed key.</td><td>Free on your own PC, paid on Wavespeed</td></tr>
+                  <tr><th scope="row">ElevenLabs Music</th><td>Your ElevenLabs key on a paid plan, or your Wavespeed key.</td><td>Paid, by length</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="u-swipe">Swipe the table for what it needs</p>
+            <p>A maker that is not ready says so: <span class="ui">Connect</span> for Suno, <span class="ui">Set it up</span> for the others. A cloud PC or Comfy Cloud can stand in for your own PC, and both are paid. ACE Music Flash is not offered in Simple, because it sings from notes, and notes are in <span class="ui">Full</span>.</p>
+            <p>For the length, take one of the buttons, <span class="ui">As it comes</span>, your own number or <span class="ui">Same as a cut</span>. Under <span class="ui">Does anybody sing?</span>, <span class="ui">Instrumental</span> means there are no lyrics; step 9 is for that. You can change all three later with the same button.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/02-maker.webp"><img src="assets/usage/song-simple/02-maker.webp" width="1800" height="1125" alt="The three questions opened under the header button: Who makes the music? with Suno connected, MiniMax Music 3, ElevenLabs Music and ACE-Step 1.5 with Set it up, How long? on As it comes and Does anybody sing? on With lyrics" loading="lazy" decoding="async" /></a><figcaption>Three questions, then <span class="ui">Done</span>.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Start from pictures, a thought or nothing</h2></header>
+            <p>A new song opens with <i>No lyrics in your head? Give me something to look at.</i> Drop pictures there, or pick them from <span class="ui">Gallery</span>, <span class="ui">My pictures</span> or <span class="ui">File</span>. Up to eight. Several are read as one story, in the order you put them.</p>
+            <p>A thought goes into <span class="ui">About</span> on top: <i>What is this song about?</i> Leave it empty if you do not know yet. Set the <span class="ui">Language</span> beside it. The feeling chips under <span class="ui">Sound</span>, such as <span class="ui">Calm</span> or <span class="ui">Dark</span>, are optional.</p>
+            <p>Then press one of these:</p>
+            <ul>
+              <li><span class="ui">Give me three ideas</span> works with pictures, with a thought or with neither.</li>
+              <li><span class="ui">Write the lyrics right away</span> skips the ideas.</li>
+              <li><span class="ui">I type my own</span> gives you the empty text.</li>
+            </ul>
+            <p>Sending eight pictures and a shrug is allowed. The model may still be kinder to them than you expect.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/03-start.webp"><img src="assets/usage/song-simple/03-start.webp" width="1800" height="1125" alt="The start of a new song: three pictures numbered 1 to 3, a field to drop more, the buttons Gallery, My pictures and File, then Give me three ideas, Write the lyrics right away and I type my own, with the writing partner beside them" loading="lazy" decoding="async" /></a><figcaption>Three pictures, one story.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Pick an idea, or talk about them</h2></header>
+            <p>You get three cards. Each has a title, what happens, a few lines of lyrics and a sound in one line.</p>
+            <ul>
+              <li><span class="ui">Write this one</span> writes the whole song from that card.</li>
+              <li><span class="ui">More like this</span> keeps the card and brings two new ones next to it.</li>
+              <li><span class="ui">Three others</span> throws all three out and tries again.</li>
+              <li><span class="ui">Change the pictures</span> or <span class="ui">Add pictures</span> goes back for more material.</li>
+            </ul>
+            <p>Or say what you like or miss in <span class="ui">Your writing partner</span>, on the right: <i>the first one, but funnier</i>. It can change the ideas, or write the one you mean.</p>
+            <p>Your own words are not overwritten. If the draft already has text, the new lyrics go into a new draft, and the sound and About are only filled where they are empty.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/04-ideas.webp"><img src="assets/usage/song-simple/04-ideas.webp" width="1800" height="1125" alt="Three ideas from your pictures: the cards Green for nobody, Return to sender and Roof hours, each with a few lines and the buttons Write this one and More like this, and the chat beside them" loading="lazy" decoding="async" /></a><figcaption>Three ideas with lines to read (example answers).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Read the lyrics, and change them by talking</h2></header>
+            <p>The lyrics are shown part by part: <i>Verse 1</i>, <i>Chorus</i> and so on, with a rough length for each. Type into them whenever you like. A new part starts with its name in brackets on a line of its own, such as <i>[Bridge]</i>. Click a part name to rename it.</p>
+            <p>To change something without typing, tell your partner: <i>The second verse does not fit</i>. The new lines go straight into the lyrics, marked. A bar above says how many are new. Then:</p>
+            <ul>
+              <li><span class="ui">Show what it was</span> and <span class="ui">Show what is new</span> switch between the two.</li>
+              <li><span class="ui">Undo</span> brings the old lines back.</li>
+              <li><span class="ui">Keep</span> leaves the new ones and clears the mark.</li>
+            </ul>
+            <p>Under the answer are three quick wishes, <span class="ui">Funnier</span>, <span class="ui">Simpler words</span> and <span class="ui">A better last line</span>. <span class="ui">Write new lyrics</span> starts over from About and the sound. <span class="ui">Copy lyrics</span> takes the whole text with you.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/05-lyrics.webp"><img src="assets/usage/song-simple/05-lyrics.webp" width="1800" height="1125" alt="Lyrics with Verse 1, Chorus and Verse 2 and their lengths, a bar saying 4 lines are new in Verse 2 with Show what it was, Undo and Keep, the new lines marked, and the chat beside them" loading="lazy" decoding="async" /></a><figcaption>Four new lines in verse 2 (example answers). Nothing is kept until you say <span class="ui">Keep</span>.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">Change a single line</h2></header>
+            <p>Click a line. A small card opens, <i>Other ways to say this line</i>. Press <span class="ui">Show me three</span>, or say what you want: <span class="ui">Funnier</span>, <span class="ui">Shorter</span>, <span class="ui">It must rhyme</span>, or your own words followed by <span class="ui">Ask</span>.</p>
+            <p><span class="ui">Use</span> takes a version. <span class="ui">Close</span> leaves your line as it was. Only <span class="ui">Use</span> changes anything.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/06-lineways.webp"><img src="assets/usage/song-simple/06-lineways.webp" width="1800" height="1125" alt="The lyrics with the line Behind us a taxi is writing its will clicked, and under it Other ways to say this line with three versions, their reasons, Use buttons, and Funnier, Shorter, It must rhyme and a field for your own words" loading="lazy" decoding="async" /></a><figcaption>Three other taxis (example answers).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">Read it in your own language</h2></header>
+            <p>If the song is in a language you do not speak well, switch on <span class="ui">Translation</span> above the lyrics and pick a language. Your partner&#8217;s model translates line by line and puts it beside the text.</p>
+            <p>It is only for reading. It is never sent to whoever makes the music. If the lyrics change afterwards, it says it is out of date; press <span class="ui">Translate again</span>. While it is on, clicking a line opens a one-line field instead of the card from step 6.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/07-translate.webp"><img src="assets/usage/song-simple/07-translate.webp" width="1800" height="1125" alt="Lyrics with the Translation switch on: the English lines on the left, the German lines on the right, a language picker, a model picker and Translate again" loading="lazy" decoding="async" /></a><figcaption>English on the left, German on the right (example answers).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-8" aria-labelledby="s8">
+            <header class="step-h"><span class="step-n" aria-hidden="true">8</span><h2 id="s8">Say how it should sound</h2></header>
+            <p>The <span class="ui">Sound</span> box on top shows the current sound. Press <span class="ui">Change the sound</span>, or <span class="ui">Say it in your words</span> on a new song. Three ways open:</p>
+            <ul>
+              <li><span class="ui">Say it in your words</span>, such as <i>like the last train home at night</i>, then <span class="ui">Make a sound of it</span>.</li>
+              <li><span class="ui">Or let the lyrics decide</span>: <span class="ui">Find sounds that fit</span>.</li>
+              <li><span class="ui">Ready sounds</span>: 31 of them, sorted by feeling, with one plain line each. <span class="ui">Yours</span> shows the sounds you saved.</li>
+            </ul>
+            <p><span class="ui">Your sound</span> on the right is the result, and every part of it changes with a click: <span class="ui">Music</span>, <span class="ui">Mood</span>, <span class="ui">Speed</span> from slow to fast, <span class="ui">Voice</span> (Woman, Man, Both or Nobody), <span class="ui">Plays</span> for instruments and <span class="ui">What you hear</span> for the description. <span class="ui">Shorter</span> and <span class="ui">Longer</span> ask the AI for another length of that description.</p>
+            <p>Do not like the new one? <span class="ui">Put the old sound back</span>. Happy with it? <span class="ui">Done</span>. If you leave the sound open, the AI picks one that fits the lyrics.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/08-sound.webp"><img src="assets/usage/song-simple/08-sound.webp" width="1800" height="1125" alt="The sound opened: Say it in your words and Find sounds that fit on the left, ready sounds such as Dark Synthwave and Melancholic Indie Folk in the middle, and Your sound with music, mood, speed, voice, instruments and What you hear on the right" loading="lazy" decoding="async" /></a><figcaption>Change the sound. The ready ones say what you will hear.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-9" aria-labelledby="s9">
+            <header class="step-h"><span class="step-n" aria-hidden="true">9</span><h2 id="s9">For an instrumental: lay out the parts</h2></header>
+            <p>Answer <span class="ui">Instrumental</span> in step 2 and the lyrics turn into <span class="ui">Parts</span>. Each part has a name, a few words for <i>What plays</i> and a number of bars, with minus and plus. <span class="ui">Up</span>, <span class="ui">Down</span> and <span class="ui">Remove</span> move and drop parts. <span class="ui">Add a part</span> adds one, and <span class="ui">More</span> holds <span class="ui">New draft</span>, <span class="ui">Rename this draft</span> and <span class="ui">Delete this draft</span>.</p>
+            <p>The chat can do the arranging: <i>a longer intro, and let the drums stop before the end</i>. There, <span class="ui">Keep</span> and <span class="ui">Undo</span> sit under its answer. A line above the parts says how long the whole thing is so far.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/09-parts.webp"><img src="assets/usage/song-simple/09-parts.webp" width="1800" height="1125" alt="An instrumental in Simple: Parts with a bar of Intro, Groove, Break and Groove, each with its name, what plays and its number of bars, and the chat beside it" loading="lazy" decoding="async" /></a><figcaption>Intro, groove, break, groove (example song).</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-10" aria-labelledby="s10">
+            <header class="step-h"><span class="step-n" aria-hidden="true">10</span><h2 id="s10">Let it sing, and compare the takes</h2></header>
+            <p>Press <span class="ui">Go on to the takes</span>. The card on the left shows the maker, with <span class="ui">Change</span> to pick another, and where it runs under <span class="ui">On</span>. Choose how many takes, <span class="ui">Make 4 takes</span>, and press it. On your own PC they are free and start at four. Anything paid starts at one, and a line above the button says it is paid.</p>
+            <p>With Suno the button reads <span class="ui">Make 2 songs</span>, because Suno always makes two. They play at Suno first: <span class="ui">Listen on Suno</span>. <span class="ui">Bring it in</span> fetches one into the app, uses one of your Suno downloads, and asks a second time before it does.</p>
+            <p>Press <span class="ui">Play</span> and then the number keys. The take changes, the place in the song does not. Mark the one you like with <span class="ui">Keep</span>. <span class="ui">More like this</span> makes more from a kept take, if the model told its seed; how close they come, nobody promises. For a Suno take, <span class="ui">More</span> has <span class="ui">Remix in another style</span>: same words, new sound, two new takes for credits.</p>
+            <p>If a service refuses your words, you read its answer and can have another maker sing it. If the graphics card runs full, the finished takes are safe and <span class="ui">Try again</span> goes on. A song you already have comes in with <span class="ui">Import a song file</span>.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/10-takes.webp"><img src="assets/usage/song-simple/10-takes.webp" width="1800" height="1125" alt="Takes: ACE-Step 1.5 with the computer, four takes and a length on the left, and three takes as waveforms on the right with take 2 kept" loading="lazy" decoding="async" /></a><figcaption>Three takes, number 2 kept. Keys 1 to 3 change the singer, not the spot.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-11" aria-labelledby="s11">
+            <header class="step-h"><span class="step-n" aria-hidden="true">11</span><h2 id="s11">Finish it and save the file</h2></header>
+            <p>Press <span class="ui">Finish take 2</span>, or whatever number you kept. Drag the yellow handles to trim the start and the end, and set <span class="ui">Fade in</span> and <span class="ui">Fade out</span>. <span class="ui">Tempo</span> makes it faster or slower without changing the pitch, or <span class="ui">As long as a cut</span>. <span class="ui">Loudness</span> has <span class="ui">As it is</span>, <span class="ui">Like on streaming services</span> and <span class="ui">Loud</span>. <span class="ui">Sound</span> goes from <span class="ui">As it is</span> to <span class="ui">Warmer</span>, <span class="ui">Clearer</span> or <span class="ui">More punch</span>.</p>
+            <p>Switch between <span class="ui">Finished</span> and <span class="ui">Before</span> while it plays. <span class="ui">Play the start</span> and <span class="ui">Play the end</span> take you straight to the two places that usually need it. Then give it a name, pick <span class="ui">FLAC, full quality</span> or <span class="ui">MP3, small</span>, and press <span class="ui">Save the song</span>. A normal save dialog asks where. The take stays as it was.</p>
+            <figure class="shot"><a href="assets/usage/song-simple/11-finish.webp"><img src="assets/usage/song-simple/11-finish.webp" width="1800" height="1125" alt="Finish: the waveform with yellow handles, fades, Tempo, Loudness set to Like on streaming services, Sound set to Warmer, and the Save and use card with Name, FLAC or MP3, Save the song, Make a music video and Put it in the Video editor" loading="lazy" decoding="async" /></a><figcaption>Trim, tempo, loudness, sound, save.</figcaption></figure>
+          </section>
+
+          <section class="step" id="step-12" aria-labelledby="s12">
+            <header class="step-h"><span class="step-n" aria-hidden="true">12</span><h2 id="s12">Take it further</h2></header>
+            <ul>
+              <li><span class="ui">Make a music video</span> on the Finish page opens a new video project with the song in it.</li>
+              <li><span class="ui">Put it in the Video editor</span> asks whether it goes <span class="ui">Into the open cut</span> or becomes <span class="ui">As a new cut</span>.</li>
+              <li>In a <a href="usage-storyboard.html">storyboard</a>, the Song tab takes a song too.</li>
+              <li>Switch to <span class="ui">Full</span> and the same song has its tune, Remix and Arrange. That is the <a href="usage-songs.html">long article</a>.</li>
+            </ul>
+            <p>Or stop here. A song in a folder is a finished thing.</p>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-stories.html"><span class="lab">Before this</span><b>A story with your characters</b></a>
+            <a class="nx" href="usage-songs.html"><span class="lab">Next</span><b>A song, from the first idea to the last note</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

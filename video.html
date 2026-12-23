@@ -250,38 +250,40 @@
         <header class="s-head">
           <p class="sec">Edit</p>
           <h2 id="cut-h">The cut editor.</h2>
-          <p>Tracks for video, pictures, text, a song and a voice-over. Transitions, keyframes, masks, colour and looks, and a beat grid that the song's beats snap to.</p>
+          <p>Tracks for video, pictures, text, a song and a voice-over. Twenty-nine transitions, forty-six effects, keyframes, masks, colour and looks, and clips that snap to the song's beats.</p>
         </header>
 
         <div class="aicut">
           <div class="ac-copy">
-            <h3>Ask the AI for a cut.</h3>
-            <p>Say what the cut is for and how long it should be. The AI proposes an order from your clips' prompts, lengths, characters and the song's beats. Nothing changes in your cut until you press Keep.</p>
+            <h3>Ask the AI for a cut<span class="new-mark" title="New: built, not yet used live">New</span></h3>
+            <p>Say what kind of video it should be: Power, Emotional, Instrumental, Dance or Story. The editor measures the song, its energy, its drops and its beats, and the AI cuts your clips to that. Each answer is a version beside your Original. Keep a piece you like, and the next version works around it.</p>
+            <p>Or draw how busy it may get, as curves over the song. <b class="ri">Cut again along the curves</b> does the rest without an AI.</p>
             <div class="ac-keys js-only">
               <button class="ac-ask" type="button">Ask the AI for a cut</button>
-              <button class="ac-keep" type="button" disabled>Keep</button>
-              <button class="ac-drop" type="button" disabled>Discard</button>
+              <button class="ac-keep" type="button" disabled>Keep this piece</button>
+              <button class="ac-drop" type="button" disabled>Start over</button>
             </div>
           </div>
           <div class="ac-tl" aria-hidden="true">
             <div class="ac-ruler"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <div class="ac-row ac-mine"><span class="tn">Your cut</span><span class="blk a" style="left:0;width:34%">hill_walk</span><span class="blk b" style="left:34%;width:22%">roses_turn</span></div>
-            <div class="ac-row ac-prop"><span class="tn">Proposed</span><span class="blk b" style="left:0;width:18%">roses_turn</span><span class="blk a" style="left:18%;width:30%">hill_walk</span><span class="blk b" style="left:48%;width:18%">roses_turn</span><span class="blk a" style="left:66%;width:30%">hill_walk</span></div>
-            <div class="ac-row ac-beat"><span class="tn">Beats</span><span class="beats"></span></div>
-            <p class="ac-read" aria-live="polite">Your cut as it is.</p>
+            <div class="ac-row ac-mine"><span class="tn">Original</span><span class="blk a" style="left:0;width:34%">hill_walk</span><span class="blk b" style="left:34%;width:22%">roses_turn</span></div>
+            <div class="ac-row ac-one"><span class="tn">AI 1</span><span class="blk a" style="left:0;width:25%">hill_walk</span><span class="blk b" style="left:25%;width:25%">roses_turn</span><span class="blk a" style="left:50%;width:6.25%"></span><span class="blk b kp" style="left:56.25%;width:12.5%"><i>Keep</i></span><span class="blk a" style="left:68.75%;width:6.25%"></span><span class="blk b" style="left:75%;width:6.25%"></span><span class="blk a" style="left:81.25%;width:18.75%">hill_walk</span></div>
+            <div class="ac-row ac-two"><span class="tn">AI 2</span><span class="blk b" style="left:0;width:18.75%">roses_turn</span><span class="blk a" style="left:18.75%;width:31.25%">hill_walk</span><span class="blk a" style="left:50%;width:6.25%"></span><span class="blk b kp" style="left:56.25%;width:12.5%"><i>Keep</i></span><span class="blk a" style="left:68.75%;width:12.5%"></span><span class="blk b" style="left:81.25%;width:18.75%">roses_turn</span></div>
+            <div class="ac-row ac-song"><span class="tn">Song</span><span class="nrg"><i style="height:22%"></i><i style="height:28%"></i><i style="height:36%"></i><i style="height:48%"></i><i style="height:100%"></i><i style="height:92%"></i><i style="height:86%"></i><i style="height:34%"></i></span><span class="drop">Drop</span></div>
+            <p class="ac-read" aria-live="polite">AI 2: a new cut around the piece you kept.</p>
           </div>
         </div>
 
         <table class="spec render-spec">
           <caption>Render video</caption>
           <tr><th scope="row">Shape</th><td>16:9 · 9:16 · 1:1 · 4:3, and for clips in another shape: fit or fill</td></tr>
-          <tr><th scope="row">Quality</th><td>Draft · Standard · High, an H.264 mp4</td></tr>
+          <tr><th scope="row">Quality</th><td>Always high, an H.264 mp4</td></tr>
           <tr><th scope="row">Loudness</th><td>As mixed · −16 LUFS · −14 LUFS for streaming</td></tr>
           <tr><th scope="row">What is rendered</th><td>The whole cut, or the range you marked</td></tr>
         </table>
 
         <figure class="app-shot wide">
-          <a class="app-shot-a" href="assets/shots/video.jpg"><img src="assets/shots/video.jpg" width="1800" height="1125" alt="The Edit station of the Video page: a pool of clips, the monitor with Iris under an old oak, clip settings, and tracks for text, video, pictures, song and voice-over under section markers" loading="lazy" decoding="async" /></a>
+          <a class="app-shot-a" href="assets/shots/video.jpg"><img src="assets/shots/video.jpg" width="1800" height="1125" alt="The Edit station of the Video page: a pool of clips, the monitor with Iris writing at her desk, the clip's settings, and tracks for text, video, pictures, song and voice-over under the sections of the song" loading="lazy" decoding="async" /></a>
           <figcaption>The real thing: the Edit station with a demo cut. A click opens it large.</figcaption>
         </figure>
       </div>
@@ -293,7 +295,7 @@
         <header class="s-head">
           <p class="sec">Edit, in detail</p>
           <h2 id="shape-h">The shape of the video, the join, the look.</h2>
-          <p>A new cut asks for its name and its output format first: a preset, a size you type, or <b class="ri">Like a clip</b>, which takes the width, height and frame rate of a clip you already have. The monitor draws the frame the video will have, so you see where the picture ends. Where two clips touch, the join carries a Transition tag. The drawings below use the editor's own words; the real screens are on the how-to page.</p>
+          <p>A new cut asks for its name and its output format first: a preset, a size you type, or <b class="ri">Like a clip</b>, which takes the width, height and frame rate of a clip you already have. The monitor draws the frame the video will have, so you see where the picture ends. The drawings below use the editor's own words; the real screens are on the how-to page.</p>
         </header>
         <div class="fmt" data-fmt="0">
           <div class="fmt-keys" role="radiogroup" aria-label="Output format">
@@ -313,27 +315,30 @@
         <div class="join">
           <div class="join-tl" aria-hidden="true">
             <span class="jb a">hill_walk</span><span class="jb b">roses_turn</span>
-            <button class="join-tag js-only" type="button" aria-label="Transition tag on the join: click to change">Transition</button>
-            <span class="join-tag static">Transition</span>
+            <button class="join-tag js-only" type="button" aria-label="The cut between the two clips: click to change">Cut</button>
+            <span class="join-tag static">Cut</span>
           </div>
           <div class="join-copy">
-            <h3>Click the join, not the menu.</h3>
-            <p>While you edit, every join of two touching clips on a video or picture track shows a dashed <b class="ri">Transition</b> tag while it is a plain cut, and the transition's name once it has one. A click selects it and the inspector offers Cut, Crossfade, Dip, Wipe, Zoom, Whip, Morph and Bridge. A dip goes through black or through white.</p>
+            <h3>Twenty-nine ways across a join.</h3>
+            <p>Under <b class="ri">Arrange</b>, the row <b class="ri">Cuts</b> has a tag for every join. A click opens it: Crossfade, Dip or Wipe, a Film burn, a Paper tear, or a Letter dive that flies through a letter of a word. Each has its length, its place over the join, and a say in where the sound changes. While you edit, the same list is in the <b class="ri">Clip</b> tab under <b class="ri">Transition in</b>.</p>
             <p class="join-read" aria-live="polite">A plain cut. Click the tag.</p>
           </div>
         </div>
         <ul class="ed-facts">
-          <li><b>A clip comes in at its real length.</b> The editor measures a clip when you drop it in, so it is not cut short to a guess.</li>
           <li><b>Colour and looks are the Canvas's.</b> The same grade, the same looks, and your LUT files, which have a page of their own under Ingredients. The LUT Maker there makes new ones.</li>
           <li><b>Two or three clips at once.</b> Choose them, then side by side or on top of each other; behind them a blur, black or a colour.</li>
-          <li><b>Sound on a line.</b> <b class="ri">Volume lines</b> puts one across every clip: pull it down under a voice, or mute a whole track.</li>
-          <li><b>A long clip has scenes.</b> <b class="ri">Find scene changes</b> marks them, and one button splits the clip there.</li>
+          <li><b>Effects that know the beat.</b> Forty-six of them, from slow motion to a shockwave, always on or on the beats, the bars or your markers.</li>
+          <li><b>The words of the song.</b> <b class="ri">Lyrics</b> lists them line by line. Click one, and it stands on the picture where it is sung, in one of nineteen looks, with a clip of its own if one fits.</li>
+          <li><b>A camera for what matters.</b> Mark the face and the hands as areas; <b class="ri">Camera</b> then goes closer, away, or travels from one to the other.</li>
+          <li><b>Lines for sound and opacity.</b> Every video track has both: pull the sound down under a voice, or mute the whole track.</li>
+          <li><b>A long clip has scenes.</b> Double-click it in the pool: <b class="ri">Find scenes</b> marks them, you leave out the ones you do not want, and you say which frame <b class="ri">Lands on the beat</b>.</li>
           <li><b>A frame worth keeping.</b> <b class="ri">Extract frame…</b> shows it large, frame by frame, and files it into References.</li>
           <li><b>Save the project.</b> Every edit saves by itself; <b class="ri">Save</b> writes now, and <b class="ri">All cuts</b> lists the cuts, the newest first. Change the frame rate later and the cut is re-timed, so every clip keeps its seconds.</li>
         </ul>
         <div class="next">
           <a class="key cream" href="usage-video-editor.html">How-to: cut a video <span class="arrow">→</span></a>
-          <a class="key cream" href="usage-video-make.html">How-to: make clips <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-ai-cut.html">How-to: let the AI cut <span class="arrow">→</span></a>
+          <a class="key cream" href="usage-video-ways.html">Which way to a video? <span class="arrow">→</span></a>
         </div>
       </div>
     </section>
@@ -343,7 +348,7 @@
         <header class="s-head">
           <p class="sec">Storyboard</p>
           <h2 id="board-h">From an idea to a film.</h2>
-          <p>A video project starts with an idea, a few pictures, or both. The AI turns it into shots with your characters in them; every shot gets a picture, every picture a clip, and the clips go over the song and on to the video editor. Four steps, one row.</p>
+          <p>A video project starts with an idea, a few pictures, or both. The AI turns it into scenes and shots with your characters in them; every shot gets a picture, every picture a clip, and the clips go over the song and on to the video editor. Four steps, one row.</p>
         </header>
 
         <div class="sb" data-stage="0">
@@ -358,7 +363,7 @@
             <div class="sb-panel" id="sbp-0" role="tabpanel" data-s="0">
               <div class="sp-copy">
                 <h3><span>1</span> Plan</h3>
-                <p>Say what the video is about, bring pictures, or let the AI suggest a story from them. <b class="ri">Write the plan</b> makes the shots: what happens, who is in it and what they wear, a prompt for the picture and one for the clip. Change anything; nothing is rendered yet.</p>
+                <p>Say what the video is about, bring pictures, or let the AI suggest a story from them. A song or a voiceover can set the pace. <b class="ri">Write the plan</b> makes the scenes and their shots: what happens, who is in it and what they wear. The board shows all of it on one screen. Change anything; nothing is rendered yet.</p>
                 <p>The finished video has one shape, and every picture may have its own. The picker finds pictures that are landscape, portrait or square, or shaped like one you point at.</p>
               </div>
               <div class="sp-vis bible">
@@ -375,7 +380,7 @@
               <div class="sp-copy">
                 <h3><span>2</span> Pictures</h3>
                 <p>Every clip starts on its picture. Take one from your library, or render it with one of your jobs or an image service. Your own PC, Comfy Cloud and the services work side by side.</p>
-                <p>All tries stay under the picture. Approve the best one, use a good try as reference for the next, or take the picture to the Prompt Builder and back.</p>
+                <p>All pictures hang on one wall, in the order of the film. All tries stay under their picture. Approve the best one, use a good try as reference for the next, or take the picture to the Prompt Builder and back.</p>
               </div>
               <div class="sp-vis scene">
                 <figure class="sc-big"><img class="sc-img" src="assets/img/hill-painted-c.webp" width="900" height="600" alt="Picture 1: Iris on a misty path at morning" /><figcaption class="sc-beat"><b class="sc-id">1</b> <span class="sc-txt">Iris sets out at dawn; mist on the path.</span></figcaption></figure>
@@ -389,7 +394,7 @@
             <div class="sb-panel" id="sbp-2" role="tabpanel" data-s="2" hidden>
               <div class="sp-copy">
                 <h3><span>3</span> Clips</h3>
-                <p>Pick the provider, the model, the length and the resolution for each clip, or set them for all. <b class="ri">Write with AI</b> puts the prompt into the form that model reads. The price shows before anything leaves, if the provider names one. A shot can also simply show its picture, with a slow movement and without a render.</p>
+                <p>Pick the provider, the model, the length and the resolution for each clip, or set them for all. <b class="ri">Go through the prompts</b> writes them all in the form each model reads, holds every one against its picture and corrects only what is wrong; before and after stand side by side. The price shows before anything leaves, if the provider names one. A shot can also simply show its picture, with a slow movement and without a render.</p>
                 <p>All takes of a clip lie side by side. Say what should be better, let the AI improve the prompt, and render again.</p>
               </div>
               <div class="sp-vis handoff">
@@ -423,6 +428,10 @@
           <p class="sb-count"><span class="sb-appr">0</span> of 6 approved</p>
         </div>
 
+        <figure class="app-shot wide"><a class="app-shot-a" href="assets/usage/storyboard/05-plan.webp"><img src="assets/usage/storyboard/05-plan.webp" width="1800" height="1125" alt="The Plan step as a board: the song and the scenes on one time line, each scene below as a row with its shots" loading="lazy" decoding="async" /></a><figcaption>The real thing: song, scenes and shots of a demo project.</figcaption></figure>
+
+        <p class="decks"><b>Already have the clips?</b> <b class="ri">New reel from clips</b> skips the planning: look through your videos, pick them in order, put a song under them. <a href="usage-reel.html">How that goes</a>.</p>
+        <p class="decks"><b>Somebody tells the story?</b> Write a text, mark its sections and have it recorded by a voice service, or bring your own recording. Every picture then stands for its part of the text. <a href="usage-voiceover.html">How that goes</a>.</p>
         <p class="decks">The Storyboard page has two other kinds of project: a <b class="ri">card deck</b> (Deck · Cards · Export), where a card frame and lettering go into every card's prompt word for word, and a <b class="ri">picture series</b>, pictures that belong together, each with its own tool and shape.</p>
 
         <div class="next">

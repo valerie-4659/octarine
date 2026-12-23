@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script>document.documentElement.classList.add('js')</script>
   <title>Model Library: checkpoints and LoRAs with what they need — Octarine</title>
-  <meta name="description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder." />
+  <meta name="description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder. And a LoRA trained from your own pictures." />
   <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Octarine" />
   <meta property="og:title" content="Model Library: checkpoints and LoRAs with what they need" />
-  <meta property="og:description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder." />
+  <meta property="og:description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder. And a LoRA trained from your own pictures." />
   <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Model Library: checkpoints and LoRAs with what they need" />
-  <meta name="twitter:description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder." />
+  <meta name="twitter:description" content="Checkpoints and LoRAs with their sweet spots, sampler, base prompt and trigger words; Civitai searched inside the app by base model, downloads in the right folder. And a LoRA trained from your own pictures." />
   <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
   <!-- /site:head -->
   <meta name="theme-color" content="#dcd3bf" />
@@ -30,8 +30,10 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="css/site.css" />
   <link rel="stylesheet" href="css/models.css" />
+  <link rel="stylesheet" href="css/shot.css" />
   <script src="js/site.js" defer></script>
   <script src="js/models.js" defer></script>
+  <script src="js/shot.js" defer></script>
 </head>
 <body class="models">
   <a class="skip" href="#civitai">Skip to the Civitai shelf</a>
@@ -262,6 +264,31 @@
       </div>
     </section>
 
+    <section class="sheet" id="train" aria-labelledby="tr-h">
+      <div class="sheet-in">
+        <header class="s-head">
+          <p class="sec">Train your own</p>
+          <h2 id="tr-h">A LoRA of her, from pictures you have.<span class="new-mark" aria-hidden="true" title="New: built, not yet used live">New</span></h2>
+          <p>Octarine reads her sheet and says which pictures a training needs and why. It looks for them in your library, renders the ones that are missing, and tells you when a hat shades her eyes. Styles, outfits, things and poses can be learned too.</p>
+        </header>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/models-train.webp"><img src="assets/shots/models-train.webp" width="1920" height="1200" alt="Train a LoRA of Iris: four rows for her face, from the waist up, full length, and from the side and behind; the face row has four of five pictures and a note that the hat shades her eyes, the others say Enough" loading="lazy" decoding="async" /></a>
+          <figcaption>Seventeen good pictures would do. Demo data.</figcaption>
+        </figure>
+        <div class="m-cols facts-cols">
+          <p><span class="runin">Finding the pictures.</span> The first look through your library happens on your PC and is free. After that it is one AI call per picture, and the number stands there first. Or pick them yourself, crop one person out of a picture of two, or drop in a folder.</p>
+          <p><span class="runin">Room on the card.</span> Your renders finish first. Then ComfyUI is closed, the trainer gets the graphics card, and ComfyUI comes back for the test. A ComfyUI you started outside the app is yours to close; the training waits for it.</p>
+          <p><span class="runin">After an interruption.</span> It goes on from the last saved step. If the card runs out of memory, it tries again with smaller pictures. After a restart of the app it waits until you say go.</p>
+          <p><span class="runin">The best version.</span> The last ones render the same prompt with the same seed, and the AI says which it takes and why. That one is on her card already; another is one click.</p>
+        </div>
+        <figure class="app-shot wide">
+          <a class="app-shot-a" href="assets/shots/new/lora-best.webp"><img src="assets/shots/new/lora-best.webp" width="1920" height="1200" alt="Four versions of Iris's LoRA rendered with one prompt; step 1500 is marked and says On Iris, with the AI's reason above" loading="lazy" decoding="async" /></a>
+          <figcaption>Four versions, one prompt. Demo data.</figcaption>
+        </figure>
+        <p class="note">Trains for Illustrious, NoobAI, Pony, SDXL, Anima, Krea 2, Qwen-Image, FLUX.1, FLUX 3, MOSS Image and Wan 2.2, with <i>ai-toolkit</i>, which the app sets up the first time. On Windows and Linux it needs an Nvidia graphics card; on a Mac the trainer calls itself experimental. <a href="usage-models.html#step-10">Step by step</a>.</p>
+      </div>
+    </section>
+
     <section class="sheet" id="more" aria-labelledby="mo-h">
       <div class="sheet-in">
         <header class="s-head">
@@ -282,6 +309,7 @@
           <a class="key cream" href="features.html"><span class="arrow">&larr;</span> All features</a>
           <a class="key cream" href="workflows.html">Workflows <span class="arrow">&rarr;</span></a>
           <a class="key cream" href="usage-models.html">How-to: getting models <span class="arrow">&rarr;</span></a>
+          <a class="key cream" href="usage-lora.html">How-to: train a LoRA <span class="arrow">&rarr;</span></a>
           <a class="key cream" href="usage-conditions.html">How-to: LoRA conditions <span class="arrow">&rarr;</span></a>
           <a class="key oct" href="download.html">Download Octarine <span class="arrow">&rarr;</span></a>
         </div>

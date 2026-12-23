@@ -160,9 +160,9 @@
           <aside class="u-need" aria-labelledby="need-h">
             <h2 id="need-h">Before you start</h2>
             <ul>
-              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) in the Prompt Builder with a Description, ideally one that came from a picture in Example Images. That picture becomes the board&#39;s main picture. If the job has none, <a href="usage-first-render.html">Your first render</a> gets you to a job, and the board still takes pictures you add to it.</li>
+              <li>A job (one picture's setup: base model, workflow, checkpoint, people and words) in the Prompt Builder with a Description, ideally one that came from a picture in Images. That picture becomes the board&#39;s main picture. If the job has none, <a href="usage-first-render.html">Your first render</a> gets you to a job, and the board still takes pictures you add to it.</li>
               <li>A character who plays the person in the Description, if the prompt has one. <a href="usage-character.html">A character that stays the same</a> shows how.</li>
-              <li>For reading a picture, one AI service with your own key. A picture is read when you wire a trait of it, one call per picture. How a picture turns into words is in <a href="usage-images.html">Images</a>. Wiring, joining, thinning and Apply cost nothing.</li>
+              <li>For reading a picture, one AI service with your own key. A picture you have already <a href="usage-images.html#step-4">read in Images</a> brings its traits along and costs no call. Any other is read when you wire a trait of it, one call per picture. Wiring, joining, thinning and Apply cost nothing.</li>
               <li>For the draft try in step 6: ComfyUI API (local) or Comfy Cloud.</li>
             </ul>
           </aside>
@@ -185,7 +185,7 @@
             <figure class="shot"><a href="assets/usage/mix-board/02-board.webp"><img src="assets/usage/mix-board/02-board.webp" width="1800" height="1125" alt="The Mix Board with three pictures on the left, a blend for Lighting in the middle and the prompt on the right, with cables from the pictures to the slots" loading="lazy" decoding="async" /></a><figcaption>Picture 1 is the main picture. The outfit comes from picture 2, the palette from picture 3, and the lighting is a blend of 1 and 3.</figcaption></figure>
             <p>Every slot names its source as a chip: <i>main picture</i>, <i>picture 3</i>, a library item, a character&#39;s card, or <i>your words</i>. A slot nobody wired is drawn wired from the main picture, in a fainter cable. It simply keeps the main picture&#39;s words, and nothing is written for it.</p>
             <p>In the head, <span class="ui">Add picture</span> puts another picture on the board, <span class="ui">Add reference</span> and <span class="ui">From Images</span> bring one from the libraries, <b>S M L</b> sets the picture size, <span class="ui">Only wired</span> hides everything nobody wired, and <span class="ui">View large</span> on a picture shows it whole over the board. <span class="ui">Reset to main picture</span> leaves only the main picture on the board; locks in the Description stay.</p>
-            <aside class="callout"><p><span class="runin">Read once.</span> A picture is read when a trait of it is wired, not when it is added. <span class="ui">Read again</span> on a picture reads it anew. The reading is kept with the picture, so you pay for it once.</p></aside>
+            <aside class="callout"><p><span class="runin">Read once.</span> A picture is read when a trait of it is wired, not when it is added. <span class="ui">Read again</span> on a picture reads it anew. The reading is kept with the picture, so you pay for it once. Read in sentences but needed as tags? <span class="ui">Rewrite as tags · 1 call</span> works from the words that are there, without the picture.</p></aside>
           </section>
 
           <section class="step" id="step-3" aria-labelledby="s3">

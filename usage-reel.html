@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js')</script>
+  <title>A reel from clips you already have — Octarine</title>
+  <meta name="description" content="You have the clips. Pick them in order, set their length, put a song under them and send it to the video editor." />
+  <!-- site:head — written by scripts/site-chrome-sync.cjs from this page's <title> and description; edit those, not this block -->
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="canonical" href="https://valerie-4659.github.io/octarine/usage-reel.html" />
+  <meta property="og:url" content="https://valerie-4659.github.io/octarine/usage-reel.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Octarine" />
+  <meta property="og:title" content="A reel from clips you already have" />
+  <meta property="og:description" content="You have the clips. Pick them in order, set their length, put a song under them and send it to the video editor." />
+  <meta property="og:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Octarine mark, a ring of eight colours, beside the name Octarine and the words: Patch a character all the way into a picture." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A reel from clips you already have" />
+  <meta name="twitter:description" content="You have the clips. Pick them in order, set their length, put a song under them and send it to the video editor." />
+  <meta name="twitter:image" content="https://valerie-4659.github.io/octarine/assets/octarine-card.jpg" />
+  <!-- /site:head -->
+  <meta name="theme-color" content="#dcd3bf" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/usage.css" />
+  <script src="js/site.js" defer></script>
+  <script src="js/usage.js" defer></script>
+</head>
+<body class="usage-page">
+  <a class="skip" href="#steps">Skip to the steps</a>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Octarine, home"><span class="badge"><img src="assets/octarine-mark.svg" alt="" width="34" height="34" /></span><span>Octarine</span></a>
+    <button class="tape menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav aria-label="Site">
+      <ul class="tapes" id="nav">
+        <li class="feat-li">
+          <details class="feat">
+            <summary class="tape">Features</summary>
+            <div class="mega">
+              <div class="mg mg-make">
+                <p class="mg-h">Make pictures</p>
+                <ul>
+                  <li class="mg-lead"><a href="builder.html"><b>Prompt Builder</b><span>The heart. Every model gets the prompt in its own words</span></a></li>
+                  <li><a href="description.html"><b>Description editor</b><span>Placeholders, translations, suggestions as you type</span></a></li>
+                  <li><a href="characters.html"><b>Characters</b><span>The same person in every picture</span></a></li>
+                  <li><a href="wildcards.html"><b>Wildcards</b><span>A deck every render draws from</span></a></li>
+                  <li><a href="styles.html"><b>Styles</b><span>One look, in every model's words</span></a></li>
+                  <li><a href="poses.html"><b>Poses &amp; Backgrounds</b><span>What she does, and where</span></a></li>
+                  <li><a href="references.html"><b>From a picture</b><span>img2img, depth maps, layout boxes, Blender</span></a></li>
+                  <li><a href="flows.html"><b>Flows</b><span>From an idea to the finished picture</span></a></li>
+                  <li><a href="canvas.html"><b>Canvas</b><span>Layers, repairs, a finished picture</span></a></li>
+                  <li><a href="enlarge.html"><b>Enlarge</b><span>Bigger, and still itself</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Models &amp; machines</p>
+                <ul>
+                  <li><a href="models.html"><b>Model Library</b><span>Checkpoints and LoRAs, with what they need</span></a></li>
+                  <li><a href="workflows.html"><b>Workflows</b><span>Tuned to each base model</span></a></li>
+                  <li><a href="machines.html"><b>Machines</b><span>Your own PC first</span></a></li>
+                  <li><a href="setup.html"><b>Setup</b><span>ComfyUI, set up for you</span></a></li>
+                  <li><a href="services.html"><b>Services</b><span>What it works with, on your own keys</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-top">
+                <p class="mg-h">Keep</p>
+                <ul>
+                  <li><a href="library.html"><b>Library</b><span>Your pictures, findable</span></a></li>
+                  <li><a href="images.html"><b>Images</b><span>Pictures to learn from, with their prompts</span></a></li>
+                  <li><a href="jobs.html"><b>Jobs</b><span>A setup you fire again</span></a></li>
+                  <li><a href="dashboard.html"><b>Dashboard</b><span>Ready, made, open, left, full</span></a></li>
+                  <li><a href="storage.html"><b>Your files and folders</b><span>Everything in its place, nothing lost</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Also in the box</p>
+                <ul>
+                  <li><a href="video.html"><b>Video &amp; Storyboard</b><span>From a picture to a cut</span></a></li>
+                  <li><a href="words.html"><b>Words &amp; Songs</b><span>Something to say</span></a></li>
+                </ul>
+              </div>
+              <div class="mg mg-low">
+                <p class="mg-h">Other ways in</p>
+                <ul>
+                  <li><a href="phone.html"><b>Phone</b><span>The Builder in your hand</span></a></li>
+                  <li><a href="hud.html"><b>Floating HUD</b><span>Render from any window</span></a></li>
+                  <li><a href="claude.html"><b>Claude</b><span>Plans, renders, looks, adjusts</span></a></li>
+                </ul>
+              </div>
+              <p class="mg-foot"><a href="features.html">Every feature on one page</a><a href="usage.html">How-to articles and videos</a></p>
+            </div>
+          </details>
+        </li>
+        <li><a aria-current="true" class="tape" href="usage.html">Usage</a></li>
+        <li><a class="tape" href="whats-new.html">What's new</a></li>
+        <li><a class="tape" href="story.html">Story</a></li>
+        <li><a class="tape dl" href="download.html">Download</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="curtain" aria-hidden="true"><span class="screw cw"></span><span class="screw cw2"></span><span class="badge huge"><img src="assets/octarine-mark.svg" alt="" /></span></div>
+
+  <main>
+    <section class="u-hero" aria-labelledby="a-h">
+      <div class="u-hero-in">
+        <p class="u-crumb"><a href="usage.html">Usage</a><span class="sep">/</span>Video, 6 of 7</p>
+        <h1 id="a-h">A reel from clips you already have</h1>
+        <p class="u-dek">No plan, no script. Pick, order, done.</p>
+        <p class="u-lede">A pile of good clips and no story to hang them on. That is allowed. Choose them, put them in order, add a song if you like, and send the lot to the video editor. This article follows version 5.4.3, which so far exists for Windows only. macOS and Linux have 5.4.0, which is older than what is described here.</p>
+        <ul class="u-meta"><li>7 steps</li><li>A few minutes, plus however long you spend scrubbing</li></ul>
+      </div>
+    </section>
+
+    <section class="sheet" id="steps" aria-label="The steps">
+      <div class="sheet-in u-body">
+        <nav class="u-toc" aria-label="Steps in this article">
+          <p>In this article</p>
+          <ol>
+            <li><a href="#step-1"><span>1</span>Two ways in, and when to take which</a></li>
+            <li><a href="#step-2"><span>2</span>Open the chooser</a></li>
+            <li><a href="#step-3"><span>3</span>Find the clips</a></li>
+            <li><a href="#step-4"><span>4</span>Look, then pick in order</a></li>
+            <li><a href="#step-5"><span>5</span>Order and length in Put together</a></li>
+            <li><a href="#step-6"><span>6</span>A song under it, then on to the editor</a></li>
+            <li><a href="#step-7"><span>7</span>The other way: from the video editor</a></li>
+          </ol>
+        </nav>
+
+        <div class="u-main">
+          <aside class="u-need" aria-labelledby="need-h">
+            <h2 id="need-h">Before you start</h2>
+            <ul>
+              <li>Videos in Video › Clips. <a href="usage-video-make.html">Making clips</a> shows how they get there.</li>
+              <li>A song if you want one. It comes from the Audio page.</li>
+              <li>The screens come from the app with demo data, and the clips in them are stills.</li>
+            </ul>
+          </aside>
+
+          <section class="step" id="step-1" aria-labelledby="s1">
+            <header class="step-h"><span class="step-n" aria-hidden="true">1</span><h2 id="s1">Two ways in, and when to take which</h2></header>
+            <p>Both use the same window, <span class="ui">From Clips</span>, with your finished videos from Video › Clips. Which door you take depends on what you want to do next.</p>
+            <ul><li><b><span class="ui">New reel from clips</span> in the Storyboard</b> when you want to set order and length quickly, put a song under it and have it land on the beat. This is the way in steps 2 to 6.</li><li><b><span class="ui">From Clips</span> in the video editor</b> when you already have a cut, or want titles, transitions and colour from the start. That is step 7.</li></ul>
+          </section>
+          <section class="step" id="step-2" aria-labelledby="s2">
+            <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Open the chooser</h2></header>
+            <p>Open <span class="ui">Storyboard</span> and press <span class="ui">New reel from clips</span>. No plan, no form. A window called <span class="ui">From Clips</span> opens with your videos, each in its own shape, so tall ones stay tall.</p>
+            <figure class="shot"><a href="assets/usage/reel/02-from-clips.webp"><img src="assets/usage/reel/02-from-clips.webp" width="1800" height="1125" alt="The window From Clips: rows of videos in their own shapes, four of them numbered 1 to 4, a tray below with the choice in order, on the right the clip blanc_leaves large with a slider, its prompt and Pick this clip, and the button Make a reel from 4 clips" loading="lazy" decoding="async" /></a><figcaption>Move the mouse across a clip and the big picture follows.</figcaption></figure>
+          </section>
+          <section class="step" id="step-3" aria-labelledby="s3">
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Find the clips</h2></header>
+            <p>Type in <span class="ui">Search name or prompt</span>: it searches the name and the words of the prompt, so "roof" finds the clip where somebody stands on one. <span class="ui">Clear</span> empties it, as does Esc. <span class="ui">Sort</span> changes the order. <span class="ui">Engine</span>, <span class="ui">State</span>, <span class="ui">Character</span> and <span class="ui">Shape</span> narrow it down, and <span class="ui">Unused in any cut</span> hides what you already used. If nothing fits, the window says so.</p>
+            <figure class="shot"><a href="assets/usage/reel/03-search.webp"><img src="assets/usage/reel/03-search.webp" width="1800" height="1125" alt="The window From Clips with roof typed into the search field and three videos left, the tray still empty with the line that the first clip gives the reel its shape, and Make a reel greyed out" loading="lazy" decoding="async" /></a><figcaption>Three roofs. Nobody has picked one yet.</figcaption></figure>
+          </section>
+          <section class="step" id="step-4" aria-labelledby="s4">
+            <header class="step-h"><span class="step-n" aria-hidden="true">4</span><h2 id="s4">Look, then pick in order</h2></header>
+            <p>Move the mouse across a clip from left to right: you scrub through it, and the large view on the right follows. Underneath are a slider, <span class="ui">Play</span>, <span class="ui">Frame back</span> and <span class="ui">Frame forward</span>, the engine, size and date, and the prompt with your search word marked. Keys work too: Space plays, the arrows go one frame, Enter picks.</p>
+            <p>Click a clip, or <span class="ui">Pick this clip</span>, and it gets the next number. The numbers are the order of the reel. Drag the small pictures in the tray at the bottom to change it, and click one to look at it again. <span class="ui">Pick none</span> starts over. The first clip gives the reel its shape, so put the one with the right format first.</p>
+            <p>When the order is right, press <span class="ui">Make a reel from 4 clips</span> (the number follows your choice). A file that cannot be read is left out, and a message says so.</p>
+          </section>
+          <section class="step" id="step-5" aria-labelledby="s5">
+            <header class="step-h"><span class="step-n" aria-hidden="true">5</span><h2 id="s5">Order and length in Put together</h2></header>
+            <p>The reel opens on <span class="ui">Put together</span>, the fourth step of an ordinary video project. Every clip is already approved. Drag clips on the time line to reorder them, pull an end to shorten one, or type <span class="ui">from</span> and <span class="ui">to</span> for the clip you clicked. <span class="ui">Use again</span> repeats it and <span class="ui">Take out</span> removes it. <span class="ui">Close gaps</span> pulls everything together. <span class="ui">Shape</span> at the monitor shows the format, here like clip 1, and changes it.</p>
+            <p>Missing a clip? <span class="ui">From Clips…</span> in <span class="ui">Put more in</span> opens the same window again, and what you pick goes to the end.</p>
+            <figure class="shot"><a href="assets/usage/reel/04-together.webp"><img src="assets/usage/reel/04-together.webp" width="1800" height="1125" alt="Put together for a new reel: a tall clip on the monitor, the panel Put more in with the clips of the project, and a time line with six named clips under an empty song row with Choose a song" loading="lazy" decoding="async" /></a><figcaption>Six clips, 35 seconds, and room for a song.</figcaption></figure>
+          </section>
+          <section class="step" id="step-6" aria-labelledby="s6">
+            <header class="step-h"><span class="step-n" aria-hidden="true">6</span><h2 id="s6">A song under it, then on to the editor</h2></header>
+            <p>Press <span class="ui">Choose a song…</span> in the song row and pick one of your songs with <span class="ui">Use this song</span>. The song shows its parts and beats, and <span class="ui">Start clips on a beat</span> lets a clip you drag find the nearest one. <span class="ui">Play</span> to hear and see it. Then press <span class="ui">Send to the video editor</span>: a cut on Video › Edit with the clips and the song on its time line. Send again later and you can <span class="ui">Update that cut</span> or <span class="ui">Make a new cut</span>. The finished file is made in the <a href="usage-video-editor.html">video editor</a>.</p>
+            <p>Changed your mind about planning? This is a normal video project: you can still add shots in <span class="ui">Plan</span> and render new ones beside the old.</p>
+          </section>
+          <section class="step" id="step-7" aria-labelledby="s7">
+            <header class="step-h"><span class="step-n" aria-hidden="true">7</span><h2 id="s7">The other way: from the video editor</h2></header>
+            <p>Already in a cut? In the video editor press <span class="ui">From Clips</span> above the pool. The same window opens, the same search and the same scrubbing. The button reads <span class="ui">Add 2 to pool</span>: your clips land in the pool, not on the time line. Drag each onto the time line as often as you need it.</p>
+            <figure class="shot"><a href="assets/usage/reel/05-editor-pool.webp"><img src="assets/usage/reel/05-editor-pool.webp" width="1800" height="1125" alt="The window From Clips opened from the video editor, two clips picked and the button Add 2 to pool" loading="lazy" decoding="async" /></a><figcaption>Same window, different destination.</figcaption></figure>
+          </section>
+
+          <nav class="u-end" aria-label="More articles">
+            <a class="prev" href="usage-storyboard.html"><span class="lab">Before this</span><b>Storyboard</b></a>
+            <a class="nx" href="usage-voiceover.html"><span class="lab">Next</span><b>A voiceover, and pictures to it</b></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rear">
+    <div class="plate">
+      <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+      <div class="plate-mark"><span class="badge big"><img src="assets/octarine-mark.svg" alt="" width="42" height="42" /></span><b>Octarine</b></div>
+      <dl>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>Runs on</dt><dd>Windows · macOS · Linux</dd>
+        <dt>Formerly</dt><dd>Prompting Helper, and before that SD Prompt Manager</dd>
+      </dl>
+      <a class="key cream" href="download.html">Download</a>
+      <p class="maker" data-maker></p>
+      <p class="warn"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><path d="M11 1l10 18H1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 7v6M11 15v1.5" stroke="currentColor" stroke-width="1.8"/></svg><span>No user-serviceable parts inside. Several characters, though. Releases and issues: <a href="https://github.com/valerie-4659/promptinghelper-app/releases">github.com/valerie-4659/promptinghelper-app</a></span></p>
+      <p class="tm">Wavespeed, Magnific, Civitai, Hugging Face, ComfyUI, RunPod and other names are trademarks of their owners. Octarine is not affiliated with or endorsed by them. What the pictures, films and music on this site are made with: <a href="credits.html">Credits</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
