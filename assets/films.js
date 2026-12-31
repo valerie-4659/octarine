@@ -1,9 +1,10 @@
-// The films' YouTube ids (unlisted videos): one key per film, "trailer" for the home page's film, otherwise the
+// The films' YouTube ids (unlisted videos): one key per film, "showreel" for the home page's film, otherwise the
 // usage article's folder name (assets/usage/<slug>/). js/films.js reads this. An empty id means the film is not
 // on YouTube yet: the page shows its poster and "The film is coming soon". A script rather than JSON because
 // browsers refuse fetch() of a JSON file opened from disk. The upload list: node scripts/site-youtube-pack.cjs.
 window.OCT_FILMS = {
   "trailer": "cBiyhvKvR24",
+  "showreel": "",
   "features": "edhQKIJu3ww",
   "first-setup": "SlPCYhP6th8",
   "first-render": "PtX-3UBorzE",

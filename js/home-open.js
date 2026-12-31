@@ -7,15 +7,15 @@
   var img = fac && fac.querySelector('img');
   if (!img) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var LOOP = 'assets/film/home-loop.mp4';
+  var LOOP = 'assets/film/what-if-loop.mp4';
   var v = document.createElement('video');
   v.className = 'film-v';
   v.width = 1920; v.height = 1080;
   v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto';
   v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
-  v.poster = 'assets/film/home-loop-poster.webp';
+  v.poster = 'assets/film/what-if-loop-poster.webp';
   v.src = LOOP;
-  v.setAttribute('aria-label', 'A silent loop from the film: Iris at night, then the same rooftop written for four models');
+  v.setAttribute('aria-label', 'A silent loop of six moments from the film What if?');
   fac.setAttribute('data-title', img.alt); // the player's title, for js/films.js
   img.replaceWith(v);
   // Once Play has put YouTube's player in its place the loop is detached: stop it for good.
