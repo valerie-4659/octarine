@@ -148,7 +148,7 @@
           <ol>
             <li><a href="#step-1"><span>1</span>Open the Lineup</a></li>
             <li><a href="#step-2"><span>2</span>Pick the jobs to compare</a></li>
-            <li><a href="#step-3"><span>3</span>Render, compare, go fullscreen</a></li>
+            <li><a href="#step-3"><span>3</span>Render and look</a></li>
             <li><a href="#step-4"><span>4</span>Found the winner?</a></li>
             <li><a href="#step-5"><span>5</span>Seeds is the other board</a></li>
             <li><a href="#step-6"><span>6</span>Add a candidate</a></li>
@@ -178,15 +178,13 @@
             <header class="step-h"><span class="step-n" aria-hidden="true">2</span><h2 id="s2">Pick the jobs to compare</h2></header>
             <p>Press <span class="ui">Jobs</span> at the foot of the board. <span class="ui">Compare with jobs</span> lists your jobs, each with the checkpoint it uses. Tick the ones you want; each tick becomes a row. Rows on another base model carry a note that their noise differs, so compare rows, not single cells.</p>
             <figure class="shot"><a href="assets/usage/lineup/02-picker.webp"><img src="assets/usage/lineup/02-picker.webp" width="1800" height="1104" alt="The Lineup with the Compare with jobs panel open, listing Anima studio and Krea 2 portraits, each with a ticked checkpoint" loading="lazy" decoding="async" /></a><figcaption>Each ticked checkpoint becomes a row on the board.</figcaption></figure>
-            <p>The first row is always the job you came from. Its picture is the reference the others are compared against.</p>
+            <p>The first row is always the job you came from.</p>
           </section>
 
           <section class="step" id="step-3" aria-labelledby="s3">
-            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Render, compare, go fullscreen</h2></header>
+            <header class="step-h"><span class="step-n" aria-hidden="true">3</span><h2 id="s3">Render and look</h2></header>
             <p><span class="ui">Render</span> sends every row out on the same seed, as a Draft at each row's own steps. <span class="ui">Quick</span> is the cheap check: one base pass at the count in the <span class="ui">Quick steps</span> field, ten by default, to tell whether a checkpoint fits at all. For how Draft and Prod work, see <a href="usage-draft-to-final.html">From Draft to final</a>.</p>
-            <p>Click a cell and it goes onto the stage, wiped against row one. <span class="ui">Fullscreen</span> lays every picture side by side, which is the honest way to argue. The stage has the thumbs and keys for judging: up for a thumbs up, down for a thumbs down, left and right to walk the seeds. <span class="ui">Judge all in stage</span> does it for the whole board.</p>
-            <figure class="shot"><a href="assets/usage/lineup/03-board.webp"><img src="assets/usage/lineup/03-board.webp" width="1800" height="1104" alt="The Lineup Jobs board with three rows, Illustrious, Anima and Krea 2, one picture each, and the Anima cell wiped against the first row on the stage" loading="lazy" decoding="async" /></a><figcaption>The stage wipes the clicked cell against row one.</figcaption></figure>
-            <figure class="shot"><a href="assets/usage/lineup/04-grid.webp"><img src="assets/usage/lineup/04-grid.webp" width="1800" height="1126" alt="The fullscreen grid showing the three jobs side by side on the same seed, titled All jobs, same seed" loading="lazy" decoding="async" /></a><figcaption>Fullscreen: every job, same seed, side by side.</figcaption></figure>
+            <p>Click a picture to choose it. <span class="ui">View large</span>, a double click or Enter shows it large, and the arrow keys or a swipe walk through the others. The tick on a picture marks it.</p>
           </section>
 
           <section class="step" id="step-4" aria-labelledby="s4">
